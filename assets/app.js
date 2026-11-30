@@ -492,22 +492,67 @@ function blockHTML(b) {
   }
 }
 
+const SUMMARY_RE = /lernspick|merkblatt|zusammenfassung|auf einen blick/i;
+
+function lzGroups(topic) {
+  const groups = [];
+  for (const lz of topic.lernziele) {
+    const g = lz.gruppe ?? "";
+    if (!groups.length || groups.at(-1).g !== g) groups.push({ g, items: [] });
+    groups.at(-1).items.push(lz);
+  }
+  return groups;
+}
+
+// Kapitel im Lernen-Tab: immer zuerst die Lernziele, am Schluss immer eine Zusammenfassung.
+// Hat das Thema schon einen Lernspick/ein Merkblatt als letztes Kapitel, dient dieses als Zusammenfassung.
+function lernKapitel(topic) {
+  const last = topic.lernen.at(-1);
+  const hasSummary = last && SUMMARY_RE.test(`${last.id} ${last.titel}`);
+  const intro = { id: "lernziele", titel: "Deine Lernziele", auto: "ziele" };
+  const outro = hasSummary ? [] : [{ id: "zusammenfassung", titel: "Zusammenfassung", auto: "zusammenfassung" }];
+  return [intro, ...topic.lernen, ...outro];
+}
+
+function autoKapitelHTML(topic, k, chapters) {
+  const chapterFor = (lz) => topic.lernen.find((c) => c.lernziele?.includes(lz.id) && !SUMMARY_RE.test(`${c.id} ${c.titel}`));
+  if (k.auto === "ziele") {
+    return `
+      <p class="lead">Das musst du am Ende dieses Themas können. Lies die Lernziele zuerst durch. Am Schluss findest du eine Zusammenfassung.</p>
+      ${lzGroups(topic).map((g) => `
+        ${g.g ? `<h3 class="lz-group__t">${esc(g.g)}</h3>` : ""}
+        <ol class="goal-list">${g.items.map((lz) => {
+          const c = chapterFor(lz);
+          return `<li><span class="lz__n">${esc(lz.nr ?? lz.id)}</span><span class="goal-list__t">${fmt(lz.text)}${c ? ` <a class="link small" href="#/t/${topic.id}/lernen/${c.id}">${icon("book")} ${esc(c.titel)}</a>` : ""}</span></li>`;
+        }).join("")}</ol>`).join("")}
+      ${topic.lernzielBasis === "selbst-formuliert" ? `<div class="box box--tipp"><strong class="box__title">Eigene Lernziele</strong><div>Gleiche sie vor einer Prüfung mit den Vorgaben deiner Lehrperson ab.</div></div>` : ""}`;
+  }
+  return `
+    <p class="lead">Alle Lernziele mit der wichtigsten Antwort auf einen Blick. Kannst du jede Antwort selbst erklären?</p>
+    ${lzGroups(topic).map((g) => `
+      ${g.g ? `<h3 class="lz-group__t">${esc(g.g)}</h3>` : ""}
+      <ol class="goal-list goal-list--sum">${g.items.map((lz) => `<li><span class="lz__n">${esc(lz.nr ?? lz.id)}</span><span class="goal-list__t"><strong>${fmt(lz.kurz ?? lz.text)}</strong><br>${fmt(lz.antwort ?? "")}</span></li>`).join("")}</ol>`).join("")}
+    <div class="box box--merke"><strong class="box__title">Bereit?</strong><div>Teste dich jetzt mit den Karteikarten, den Übungen und der Testprüfung.</div></div>`;
+}
+
 function tabLernen(topic, body, sub) {
-  const idx = Math.max(0, topic.lernen.findIndex((k) => k.id === sub));
-  const k = topic.lernen[idx];
-  const prev = topic.lernen[idx - 1];
-  const next = topic.lernen[idx + 1];
+  const chapters = lernKapitel(topic);
+  const idx = Math.max(0, chapters.findIndex((k) => k.id === sub));
+  const k = chapters[idx];
+  const prev = chapters[idx - 1];
+  const next = chapters[idx + 1];
+  const isSummary = k.auto === "zusammenfassung" || (idx === chapters.length - 1 && idx > 0);
+  const lzLabel = !k.auto && k.lernziele?.length && !isSummary ? ` · Lernziel ${k.lernziele.map((id) => topic.lernziele.find((lz) => lz.id === id)?.nr ?? id).join(", ")}` : "";
   body.innerHTML = `
     <div class="learn">
       <aside class="toc">
         <p class="side-label">Kapitel</p>
-        <ol>${topic.lernen.map((x, i) => `<li><a class="${i === idx ? "is-on" : ""}" href="#/t/${topic.id}/lernen/${x.id}"><span class="toc__n">${i + 1}</span>${esc(x.titel)}</a></li>`).join("")}</ol>
+        <ol>${chapters.map((x, i) => `<li><a class="${i === idx ? "is-on" : ""}" href="#/t/${topic.id}/lernen/${x.id}"><span class="toc__n">${i + 1}</span>${esc(x.titel)}</a></li>`).join("")}</ol>
       </aside>
       <article class="lesson card">
-        <p class="eyebrow">Kapitel ${idx + 1} von ${topic.lernen.length}${k.lernziele?.length ? ` · Lernziel ${k.lernziele.map((id) => topic.lernziele.find((lz) => lz.id === id)?.nr ?? id).join(", ")}` : ""}</p>
+        <p class="eyebrow">Kapitel ${idx + 1} von ${chapters.length}${idx === 0 ? " · Lernziele" : isSummary ? " · Zusammenfassung" : lzLabel}</p>
         <h2>${esc(k.titel)}</h2>
-        ${k.intro ? `<p class="lead">${fmt(k.intro)}</p>` : ""}
-        ${k.bloecke.map(blockHTML).join("")}
+        ${k.auto ? autoKapitelHTML(topic, k, chapters) : `${k.intro ? `<p class="lead">${fmt(k.intro)}</p>` : ""}${k.bloecke.map(blockHTML).join("")}`}
         <div class="pager">
           ${prev ? `<a class="btn btn--ghost" href="#/t/${topic.id}/lernen/${prev.id}">${icon("back")} ${esc(prev.titel)}</a>` : "<span></span>"}
           ${next ? `<a class="btn" href="#/t/${topic.id}/lernen/${next.id}">${esc(next.titel)} ${icon("next")}</a>` : `<a class="btn" href="#/t/${topic.id}/ueben">Jetzt üben ${icon("next")}</a>`}
@@ -519,12 +564,7 @@ function tabLernen(topic, body, sub) {
 /* ----- Lernziele (Lernspick) ----- */
 
 function tabZiele(topic, body) {
-  const groups = [];
-  for (const lz of topic.lernziele) {
-    const g = lz.gruppe ?? "";
-    if (!groups.length || groups.at(-1).g !== g) groups.push({ g, items: [] });
-    groups.at(-1).items.push(lz);
-  }
+  const groups = lzGroups(topic);
   body.innerHTML = `
     <div class="toolbar">
       <p class="muted">Decke die Antworten zuerst ab und sage sie dir selbst auf. Dann aufdecken und vergleichen.</p>

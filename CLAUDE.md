@@ -14,7 +14,7 @@ Material liegt in `material/klasse-<n>[-<stufe>]/<fach>/<thema>/` (oder wird im 
 
 ### Umfang pro Thema (Richtwert)
 
-- **lernen**: 1 Kapitel pro Lernziel bzw. Unterthema, kindgerecht, mit Beispielen, Merke-/Achtung-Boxen, Abbildungen. Letztes Kapitel gern ein Merkblatt.
+- **lernen**: 1 Kapitel pro Lernziel bzw. Unterthema, kindgerecht, mit Beispielen, Merke-/Achtung-Boxen, Abbildungen. Die App setzt automatisch ein Kapitel «Deine Lernziele» an den Anfang (kein eigenes Kapitel dafür anlegen). Am Schluss steht immer eine Zusammenfassung: Heisst das letzte Kapitel `lernspick`/`merkblatt` (oder enthält der Titel «Lernspick», «Merkblatt», «Zusammenfassung», «auf einen Blick»), gilt es als Zusammenfassung, sonst erzeugt die App eine aus den Lernzielen und ihren Antworten.
 - **lernziele**: jedes mit `antwort` (Lernspick: kurz, mit Fachbegriffen) und `frage` (für die Karteikarte).
 - **karten**: 10–20 zusätzliche Karteikarten (Begriffe, Formeln).
 - **uebungen**: 2–4 pro Lernziel, gemischte Typen, möglichst automatisch korrigierbar. Jede mit `lernziel`.

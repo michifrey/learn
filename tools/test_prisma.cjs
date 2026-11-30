@@ -66,6 +66,11 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
     if (schoolGoals) {
       assert(!view.innerHTML.includes('Eigene Lernziele'));
       assert.match(empty.innerHTML, /Lernziel 1</, 'Show school numbering, not internal IDs');
+      await api.renderTopic(meta.id, 'lernen');
+      assert.match(empty.innerHTML, /Kapitel 1 von 13 · Lernziele/, 'First chapter always lists the goals');
+      assert.match(empty.innerHTML, /lernen\/schulziel-1/, 'Goal overview links to its chapter');
+      await api.renderTopic(meta.id, 'lernen', 'lernspick');
+      assert.match(empty.innerHTML, /Kapitel 13 von 13 · Zusammenfassung/, 'Existing Lernspick serves as summary');
       for (const [i, lz] of topic.lernziele.entries()) {
         assert.equal(lz.nr, String(i + 1));
         assert(topic.lernen.some(k => k.id !== 'lernspick' && k.lernziele.includes(lz.id)));
