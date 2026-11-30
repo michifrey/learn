@@ -477,8 +477,8 @@ async function renderAll() {
   const ks = [...groups.keys()].sort((a, b) => a - b);
   view.innerHTML = `
     <a class="back" href="#/">${icon("back")} Zurück</a>
-    <h1 class="page-title">Alle Themen</h1>
-    ${ks.map((k) => `<section class="fach"><h2 class="fach__title">${k}. Klasse</h2><div class="topic-grid">${groups.get(k).map(topicCard).join("")}</div></section>`).join("") || `<p class="muted">Noch keine Themen.</p>`}`;
+    <header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen</h1><p class="hero-banner__lead">${INDEX.themen.filter((t) => t.status !== "geplant").length} Themen von der ${ks[0] ?? 1}. bis zur ${ks.at(-1) ?? 9}. Klasse.</p></div></header>
+    ${ks.map((k) => `<section class="fach"><h2 class="fach__title"><span class="fach__icon klasse-badge">${k}</span>${k}. Klasse</h2><div class="topic-grid">${groups.get(k).map(topicCard).join("")}</div></section>`).join("") || `<p class="muted">Noch keine Themen.</p>`}`;
 }
 
 /* ---------- Thema ---------- */
@@ -503,7 +503,7 @@ async function renderTopic(id, tab, sub) {
   if (topic.status === "geplant") {
     view.innerHTML = `<div class="topic" style="--h:${f.hue}">
       <a class="back" href="#/">${icon("back")} Übersicht</a>
-      <header class="topic__head"><p class="eyebrow">${esc(f.label)} · ${topic.klasse}. Klasse · ${esc(topic.kapitel ?? "")}</p><h1>${esc(topic.titel)}</h1></header>
+      <header class="topic__head topic-banner">${HERO_DECOR}<div class="topic-banner__body"><p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${topic.klasse}. Klasse${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
       <section class="card"><span class="pill">Geplant</span><h2>Dieses Thema ist vorgemerkt</h2>
       <p>Die Themenübersicht ist angelegt. Lerntexte, Übungen und Testprüfung werden später ergänzt.</p>
       <p>Unterlagen und Lernziele aus der Schule helfen, das Thema passend auszuarbeiten.</p>
@@ -521,14 +521,22 @@ async function renderTopic(id, tab, sub) {
   view.innerHTML = `
     <div class="topic" style="--h:${f.hue}">
       <a class="back" href="#/">${icon("back")} Übersicht</a>
-      <header class="topic__head">
-        <p class="eyebrow">${icon(f.icon ?? f.id)} ${esc(f.label)} · ${topic.klasse}. Klasse${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
-        <h1>${esc(topic.titel)}</h1>
-        ${topic.untertitel ? `<p class="lead">${esc(topic.untertitel)}</p>` : ""}
-        ${topic.lernzielBasis === "selbst-formuliert" ? `<div class="box box--tipp"><strong>Eigene Lernziele</strong><p>Die Lernziele wurden passend zum Thema formuliert. Gleiche sie vor einer Prüfung mit den Vorgaben deiner Lehrperson ab.</p></div>` : ""}
+      <header class="topic__head topic-banner">
+        ${HERO_DECOR}
+        <div class="topic-banner__body">
+          <p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${topic.klasse}. Klasse${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
+          <h1>${esc(topic.titel)}</h1>
+          ${topic.untertitel ? `<p class="topic-banner__lead">${esc(topic.untertitel)}</p>` : ""}
+          <ul class="topic-banner__facts">
+            ${counts.ziele ? `<li>${icon("target")} ${counts.ziele} Lernziele</li>` : ""}
+            ${counts.ueben ? `<li>${icon("pencil")} ${counts.ueben} Übungen</li>` : ""}
+            ${counts.karten ? `<li>${icon("cards")} ${counts.karten} Karteikarten</li>` : ""}
+          </ul>
+          ${topic.lernzielBasis === "selbst-formuliert" ? `<div class="topic-banner__note"><strong>Eigene Lernziele</strong> Die Lernziele wurden passend zum Thema formuliert. Gleiche sie vor einer Prüfung mit den Vorgaben deiner Lehrperson ab.</div>` : ""}
+        </div>
       </header>
       <nav class="tabs" role="tablist">
-        ${TABS.filter((t) => counts[t.id]).map((t) => `<a role="tab" class="tab ${t.id === tab ? "is-on" : ""}" aria-selected="${t.id === tab}" href="#/t/${topic.id}/${t.id}">${icon(t.icon)}<span>${t.label}</span></a>`).join("")}
+        ${TABS.filter((t) => counts[t.id]).map((t) => `<a role="tab" class="tab ${t.id === tab ? "is-on" : ""}" aria-selected="${t.id === tab}" href="#/t/${topic.id}/${t.id}">${icon(t.icon)}<span>${t.label}</span>${["ziele", "karten", "ueben"].includes(t.id) ? `<span class="tab__n">${counts[t.id]}</span>` : ""}</a>`).join("")}
       </nav>
       <div id="tab-body" class="tab-body"></div>
     </div>`;
@@ -955,7 +963,7 @@ function tabUeben(topic, body, lzFilter) {
     const done = pool.filter((x) => prog.aufgaben[x.id]?.ok).length;
     body.innerHTML = `${header()}
       <div class="practice">
-        <div class="practice__bar"><span class="bar"><span style="width:${list.length ? (100 * i) / list.length : 100}%"></span></span>
+        <div class="practice__bar"><span class="progress"><span style="width:${list.length ? (100 * i) / list.length : 100}%"></span></span>
           <span class="muted small">${Math.min(i + 1, list.length)} / ${list.length} · insgesamt ${done}/${pool.length} gekonnt</span></div>
         ${a ? aufgabeHTML(a, { nr: i + 1 }) + `
           <div class="practice__actions">
@@ -1227,11 +1235,10 @@ async function renderMaterial() {
   await Promise.all(INDEX.themen.map((t) => loadTopic(t.id)));
   view.innerHTML = `
     <a class="back" href="#/">${icon("back")} Zurück</a>
-    <h1 class="page-title">Material hochladen</h1>
-    <p class="lead">Aus deinen Unterlagen entstehen Lerninhalte, Karteikarten, Übungen und Testprüfungen. So geht's:</p>
+    <header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Material</p><h1>Material hochladen</h1><p class="hero-banner__lead">Aus deinen Unterlagen entstehen Lerninhalte, Karteikarten, Übungen und Testprüfungen. So geht's:</p></div></header>
     <ol class="howto">
       <li class="card">
-        <h3>1 · Dateien hochladen</h3>
+        <span class="howto__n">1</span><h3>Dateien hochladen</h3>
         <p>PDFs, Fotos (JPG/PNG) oder Word-Dateien: Arbeitsblätter, Lernziele, Merkblätter, alte Prüfungen. Je mehr, desto besser – besonders die <strong>Lernziele</strong>.</p>
         <p>Ordner-Schema: <code>${esc(folder)}&lt;fach&gt;/&lt;thema&gt;/</code><br><span class="muted small">z. B. <code>material/klasse-8-sek/mathe/pythagoras/</code></span></p>
         <div class="row">
@@ -1240,20 +1247,20 @@ async function renderMaterial() {
         </div>
       </li>
       <li class="card">
-        <h3>2 · Claude Bescheid geben</h3>
+        <span class="howto__n">2</span><h3>Claude Bescheid geben</h3>
         <p>In Claude Code (Web oder App) mit diesem Repository:</p>
         <pre class="prompt" id="prompt">${esc(prompt)}</pre>
         <button class="btn btn--ghost" id="copy">${icon("copy")} Text kopieren</button>
       </li>
       <li class="card">
-        <h3>3 · Lernen</h3>
+        <span class="howto__n">3</span><h3>Lernen</h3>
         <p>Nach dem Merge ist das neue Thema nach ca. einer Minute hier in der App – unter der passenden Klasse und dem Fach.</p>
       </li>
     </ol>
     <h2 class="page-sub">Bereits verarbeitetes Material</h2>
     ${INDEX.themen.filter((t) => t.status !== "geplant").map((t) => {
       const topic = topicCache.get(t.id);
-      return `<div class="card mat-row"><a class="link" href="#/t/${t.id}"><strong>${esc(t.titel)}</strong></a> <span class="muted small">${esc(fachById(t.fach).label)} · ${t.klasse}. Klasse</span>
+      return `<div class="card mat-row" style="--h:${fachById(t.fach).hue}"><span class="tag-label">${icon(fachById(t.fach).icon ?? t.fach)} ${esc(fachById(t.fach).label)}</span> <a class="link" href="#/t/${t.id}"><strong>${esc(t.titel)}</strong></a> <span class="muted small">${t.klasse}. Klasse</span>
         <ul class="files files--compact">${topic.quellen.map((q) => `<li><a class="file" href="${esc(q.datei)}" target="_blank" rel="noopener">${icon("file")}<span>${esc(q.titel)}</span></a></li>`).join("")}</ul></div>`;
     }).join("")}`;
   $("#copy").addEventListener("click", async (e) => {
