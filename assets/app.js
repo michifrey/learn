@@ -485,7 +485,7 @@ function blockHTML(b) {
     case "schritte": return `${b.titel ? `<h4>${fmt(b.titel)}</h4>` : ""}<ol class="steps-list">${b.items.map((i) => `<li>${fmt(i)}</li>`).join("")}</ol>`;
     case "tabelle": return `<div class="table-wrap"><table>${b.kopf ? `<thead><tr>${b.kopf.map((k) => `<th>${fmt(k)}</th>`).join("")}</tr></thead>` : ""}<tbody>${b.zeilen.map((z) => `<tr>${z.map((c) => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
     case "beispiel": return `<div class="beispiel">${b.titel ? `<strong class="beispiel__t">${fmt(b.titel)}</strong>` : ""}${b.aufgabe ? `<p>${fmt(b.aufgabe)}</p>` : ""}<div class="rechnung">${b.zeilen.map((z) => `<div>${fmt(z)}</div>`).join("")}</div>${b.notiz ? `<p class="muted small">${fmt(b.notiz)}</p>` : ""}</div>`;
-    case "bild": return `<figure class="figure ${b.klein ? "figure--small" : ""}"><img src="${esc(b.src)}" alt="${esc(b.alt ?? "")}" loading="lazy">${b.caption ? `<figcaption>${fmt(b.caption)}</figcaption>` : ""}</figure>`;
+    case "bild": return `<figure class="figure ${b.klein ? "figure--small" : ""} ${b.gross ? "figure--large" : ""}">${b.gross ? `<a href="${esc(b.src)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img src="${esc(b.src)}" alt="${esc(b.alt ?? "")}" loading="lazy">${b.gross ? "</a>" : ""}${b.caption ? `<figcaption>${fmt(b.caption)}</figcaption>` : ""}</figure>`;
     case "svg": return `<figure class="figure figure--svg ${b.klein ? "figure--small" : ""}">${b.svg}${b.caption ? `<figcaption>${fmt(b.caption)}</figcaption>` : ""}</figure>`;
     case "spalten": return `<div class="cols">${b.spalten.map((col) => `<div>${col.map(blockHTML).join("")}</div>`).join("")}</div>`;
     default: return "";
@@ -546,7 +546,7 @@ function tabZiele(topic, body) {
               <span class="lz__text">${fmt(lz.text)}</span>
               ${st ? `<span class="lz__st ${st.done === st.total ? "is-done" : ""}" title="Übungen richtig gelöst">${st.done}/${st.total}</span>` : ""}
             </summary>
-            <div class="lz__answer">${fmt(lz.antwort)}${lz.bild ? `<img src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">` : ""}
+            <div class="lz__answer">${fmt(lz.antwort)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
               <div class="lz__links">
                 ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}

@@ -1,20 +1,14 @@
 {
   "quellen": [
     {
+      "titel": "Elf Schaubilder im Schulbuchstil",
+      "art": "Eine illustrierte A4-Seite pro Schulziel mit nummerierten Beschriftungen",
+      "seiten": 11,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Schaubilder_11_Lernziele.pdf"
+    },
+    {
       "titel": "Elf illustrierte Lernkarten zu den Schulzielen",
       "art": "Eine A5-Lernkarte pro Lernziel mit Bild, Merksätzen und Selbsttest",
-      "seiten": 11,
-      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf"
-    },
-    {
-      "titel": "Atombau und Periodensystem – ergänzendes Lerndossier",
-      "art": "Ergänzende Grundlagen; entstand vor dem Abgleich mit den elf Schulzielen",
-      "seiten": 11,
-      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf"
-    },
-    {
-      "titel": "Atombau und Periodensystem – ergänzendes Lerndossier",
-      "art": "Ergänzende Grundlagen; entstand vor dem Abgleich mit den elf Schulzielen",
       "seiten": 11,
       "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf"
     },
@@ -37,17 +31,9 @@
     {
       "titel": "Royal Society of Chemistry – Entwicklung des Periodensystems",
       "url": "https://periodic-table.rsc.org/history/about"
-    },
-    {
-      "titel": "Royal Society of Chemistry – Entwicklung des Periodensystems",
-      "url": "https://periodic-table.rsc.org/history/about"
-    },
-    {
-      "titel": "Royal Society of Chemistry – Entwicklung des Periodensystems",
-      "url": "https://periodic-table.rsc.org/history/about"
     }
   ],
-  "lernkartenDatei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf",
+  "lernkartenDatei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Schaubilder_11_Lernziele.pdf",
   "hinweis": "Die elf Lernziele entsprechen dem Originalwortlaut und der Reihenfolge der schulischen Lernziel-Liste. Für die Prüfung sind zusätzlich alle behandelten Arbeitsblätter und Aufgaben zu berücksichtigen.",
   "lernziele": [
     {
@@ -58,8 +44,9 @@
       "text": "Ich kann das Kern-Hülle Modell erklären und aufzeigen, wie dieses anhand des Goldfolienversuches hergeleitet wurde.",
       "frage": "Wie führt der Goldfolienversuch zum Kern-Hülle-Modell?",
       "antwort": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-01.svg",
-      "bildAlt": "Kern und Hülle – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-01.webp",
+      "bildAlt": "Lernziel 1: Kern und Hülle – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-2",
@@ -69,8 +56,9 @@
       "text": "Ich kenne den Aufbau eines Atoms und kann seine Bestandteile benennen, sowie Berechnungen zu Gewicht und Anzahl Teilchen aufstellen.",
       "frage": "Wo sitzen die drei Teilchenarten und wie berechnest du ihre Anzahl?",
       "antwort": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-02.svg",
-      "bildAlt": "Aufbau eines Atoms – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-02.webp",
+      "bildAlt": "Lernziel 2: Aufbau eines Atoms – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-3",
@@ -80,8 +68,9 @@
       "text": "Ich kann das Teilchenmodell vom Atommodell unterscheiden und erklären.",
       "frage": "Was erklärt das Teilchenmodell und was zeigt das Atommodell?",
       "antwort": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-03.svg",
-      "bildAlt": "Teilchenmodell und Atommodell – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-03.webp",
+      "bildAlt": "Lernziel 3: Teilchenmodell und Atommodell – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-4",
@@ -91,8 +80,9 @@
       "text": "Ich kann den Unterschied zwischen Verbindungen und Elementen erklären und die Beziehungen von Reinstoffen und Gemischen im Diagramm aufzeichnen.",
       "frage": "Wie ordnest du Stoffe, Reinstoffe, Gemische, Elemente und Verbindungen?",
       "antwort": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-04.svg",
-      "bildAlt": "Elemente und Stoffgemische – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-04.webp",
+      "bildAlt": "Lernziel 4: Elemente und Stoffgemische – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-5",
@@ -102,8 +92,9 @@
       "text": "Ich kann an Beispielen erklären was Isotope sind und mit mittleren Atommassen Berechnungen anstellen.",
       "frage": "Was sind Isotope und wie berechnest du die mittlere Atommasse?",
       "antwort": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-05.svg",
-      "bildAlt": "Isotope und mittlere Atommasse – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-05.webp",
+      "bildAlt": "Lernziel 5: Isotope und mittlere Atommasse – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-6",
@@ -113,8 +104,9 @@
       "text": "Ich kann erklären, was eine chemische Reaktion ist (Neuanordnung der Atome).",
       "frage": "Was geschieht bei einer chemischen Reaktion mit den Atomen?",
       "antwort": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-06.svg",
-      "bildAlt": "Chemische Reaktionen – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-06.webp",
+      "bildAlt": "Lernziel 6: Chemische Reaktionen – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-7",
@@ -124,8 +116,9 @@
       "text": "Ich kann ein Reaktionsschema in Worten aufstellen.",
       "frage": "Wie schreibst du ein Reaktionsschema in Worten?",
       "antwort": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-07.svg",
-      "bildAlt": "Reaktionsschema in Worten – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-07.webp",
+      "bildAlt": "Lernziel 7: Reaktionsschema in Worten – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-8",
@@ -135,8 +128,9 @@
       "text": "Ich kann die Begriffe Ausgangsstoff und Reaktionsprodukt erklären.",
       "frage": "Was ist ein Ausgangsstoff und was ein Reaktionsprodukt?",
       "antwort": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-08.svg",
-      "bildAlt": "Ausgangsstoff und Produkt – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-08.webp",
+      "bildAlt": "Lernziel 8: Ausgangsstoff und Produkt – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-9",
@@ -146,8 +140,9 @@
       "text": "Ich kenne wichtige Eckpfeiler in der geschichtlichen Entwicklung des Periodensystems.",
       "frage": "Welche Entwicklungsschritte führten zum heutigen Periodensystem?",
       "antwort": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-09.svg",
-      "bildAlt": "Geschichte des Periodensystems – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-09.webp",
+      "bildAlt": "Lernziel 9: Geschichte des Periodensystems – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-10",
@@ -157,8 +152,9 @@
       "text": "Ich kann den Aufbau des Periodensystems erklären, sowie die Zahlen, welche bei einem Element angegeben sind erläutern und mit ihnen rechnen.",
       "frage": "Was verraten Elementkästchen, Perioden und Gruppen im Periodensystem?",
       "antwort": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-10.svg",
-      "bildAlt": "Das Periodensystem lesen – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-10.webp",
+      "bildAlt": "Lernziel 10: Das Periodensystem lesen – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     },
     {
       "id": "schule-11",
@@ -168,8 +164,9 @@
       "text": "Ich kenne Eigenschaften von Alkalimetallen (Flammenfärbung), Edelgasen und Halogenen",
       "frage": "Was kennzeichnet Alkalimetalle, Halogene und Edelgase?",
       "antwort": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen.",
-      "bild": "content/img/prisma/atombau-schulziele/lz-11.svg",
-      "bildAlt": "Drei wichtige Elementfamilien – beschriftete Lernskizze"
+      "bild": "content/img/prisma/atombau-schulbuch/lernziel-11.webp",
+      "bildAlt": "Lernziel 11: Drei wichtige Elementfamilien – beschriftetes Schaubild im Schulbuchstil",
+      "bildGross": true
     }
   ],
   "lernen": [
@@ -188,9 +185,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-01.svg",
-          "alt": "Kern und Hülle – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-01.webp",
+          "alt": "Lernziel 1: Kern und Hülle – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 1. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -225,9 +223,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-02.svg",
-          "alt": "Aufbau eines Atoms – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-02.webp",
+          "alt": "Lernziel 2: Aufbau eines Atoms – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 2. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -262,9 +261,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-03.svg",
-          "alt": "Teilchenmodell und Atommodell – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-03.webp",
+          "alt": "Lernziel 3: Teilchenmodell und Atommodell – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 3. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -299,9 +299,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-04.svg",
-          "alt": "Elemente und Stoffgemische – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-04.webp",
+          "alt": "Lernziel 4: Elemente und Stoffgemische – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 4. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -336,9 +337,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-05.svg",
-          "alt": "Isotope und mittlere Atommasse – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-05.webp",
+          "alt": "Lernziel 5: Isotope und mittlere Atommasse – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 5. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -373,9 +375,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-06.svg",
-          "alt": "Chemische Reaktionen – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-06.webp",
+          "alt": "Lernziel 6: Chemische Reaktionen – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 6. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -410,9 +413,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-07.svg",
-          "alt": "Reaktionsschema in Worten – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-07.webp",
+          "alt": "Lernziel 7: Reaktionsschema in Worten – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 7. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -447,9 +451,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-08.svg",
-          "alt": "Ausgangsstoff und Produkt – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-08.webp",
+          "alt": "Lernziel 8: Ausgangsstoff und Produkt – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 8. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -484,9 +489,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-09.svg",
-          "alt": "Geschichte des Periodensystems – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-09.webp",
+          "alt": "Lernziel 9: Geschichte des Periodensystems – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 9. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -521,9 +527,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-10.svg",
-          "alt": "Das Periodensystem lesen – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-10.webp",
+          "alt": "Lernziel 10: Das Periodensystem lesen – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 10. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",
@@ -558,9 +565,10 @@
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulziele/lz-11.svg",
-          "alt": "Drei wichtige Elementfamilien – beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulbuch/lernziel-11.webp",
+          "alt": "Lernziel 11: Drei wichtige Elementfamilien – beschriftetes Schaubild im Schulbuchstil",
+          "caption": "Schaubild zu Lernziel 11. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "gross": true
         },
         {
           "t": "liste",

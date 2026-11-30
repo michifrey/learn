@@ -208,6 +208,7 @@ th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: 
 .figure { margin: 18px 0; text-align: center; }
 .figure img, .figure--svg svg { max-width: 100%; max-height: 420px; border-radius: 12px; background: #fff; padding: 6px; }
 .figure--small img, .figure--small svg { max-height: 240px; }
+.figure--large img { display: block; width: 100%; max-height: none; padding: 0; }
 .figure--task img, .figure--task svg { max-height: 340px; }
 .figure figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
@@ -228,6 +229,7 @@ th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: 
 .lz[open] summary { border-bottom: 1px dashed var(--border); }
 .lz__answer { padding: 14px 18px 16px 60px; }
 .lz__answer img { display: block; max-height: 260px; margin-top: 10px; border-radius: 10px; background: #fff; }
+.lz__answer img.lz__diagram { width: 100%; max-height: none; }
 .lz__links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: .9rem; }
 
 /* ---------- Karteikarten ---------- */
