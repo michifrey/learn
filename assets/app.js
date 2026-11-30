@@ -878,9 +878,9 @@ function tabUeben(topic, body, lzFilter) {
       const btn = e.currentTarget;
       btn.removeEventListener("click", onCheck);
       if (a.typ === "offen") {
+        lockTask(el);
         fb.hidden = false;
         fb.innerHTML = selfCheckHTML(a);
-        lockTask(el);
         btn.textContent = "Bewertung übernehmen";
         btn.onclick = () => {
           const p = selfPoints(fb);
