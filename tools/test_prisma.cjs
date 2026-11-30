@@ -26,7 +26,7 @@ const context = {
 };
 vm.createContext(context);
 const app = fs.readFileSync(path.join(root, 'assets/app.js'), 'utf8').split('/* ---------- Start ---------- */')[0];
-vm.runInContext(app + `\nthis.api = { loadTopic, renderTopic, renderHome, aufgabeHTML, grade, maxPunkte, selfCheckHTML, deck,
+vm.runInContext(app + `\nthis.api = { loadTopic, renderTopic, renderHome, aufgabeHTML, grade, maxPunkte, selfCheckHTML, deck, videoLinksHTML,
   seed: (index, klasse) => { INDEX = index; store.set('profile', { klasse, stufe: 'sek' }); } };`, context);
 const api = context.api;
 const catalog = index.themen.filter((t) => t.prismaThema);
@@ -79,9 +79,23 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
         const card = api.deck(topic).find(c => c.lernziel === lz.id);
         assert.equal(card.bildHinten, lz.bild, 'Goal diagrams reach the flashcard answer');
         assert(fs.existsSync(path.join(root, card.bildHinten)));
+        assert.equal(lz.videos.filter(v => !v.ergaenzung).length, 1, `One main video per goal: ${lz.nr}`);
+        for (const video of lz.videos) {
+          assert.equal(new URL(video.url).protocol, 'https:');
+          assert(video.titel && video.anbieter && video.sprache === 'Deutsch');
+        }
+        await api.renderTopic(meta.id, 'lernen', `schulziel-${lz.nr}`);
+        assert(empty.innerHTML.includes(lz.videos[0].url), 'Chapter exposes its own goal video');
       }
       await api.renderTopic(meta.id, 'ziele');
       assert.match(empty.innerHTML, /lernen\/schulziel-1/, 'Goal links must resolve by ID');
+      assert.equal((empty.innerHTML.match(/aria-label="Erklärvideos"/g) || []).length, 11);
+      for (const lz of topic.lernziele) assert(empty.innerHTML.includes(lz.videos[0].url));
+      assert(!empty.innerHTML.includes('<iframe'), 'Videos remain external links');
+      assert.equal(api.videoLinksHTML([{ titel: 'Unsafe', url: 'javascript:alert(1)' }]), '');
+      const escapedVideo = api.videoLinksHTML([{ titel: '<img src=x onerror=alert(1)>', url: 'https://example.com/?a=1&b=2', anbieter: 'Test' }]);
+      assert(escapedVideo.includes('&lt;img') && !escapedVideo.includes('<img'));
+      assert(escapedVideo.includes('target="_blank"') && escapedVideo.includes('noopener noreferrer'));
       await api.renderTopic(meta.id, 'karten');
       assert.match(empty.innerHTML, /flashcard__diagram/);
       assert.match(empty.innerHTML, /Lernkarten als PDF/);
