@@ -76,6 +76,7 @@ $("[data-theme-toggle]").addEventListener("click", () => {
 /* ---------- Icons ---------- */
 
 const ICONS = {
+  play: '<circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/>',
   mathe: '<path d="M5 7h6M8 4v6M14 7h5M5 17l5-5M10 17l-5-5M14 15h5M14 19h5"/>',
   bio: '<path d="M12 21c0-6 0-10 6-14-1 6-3 9-6 10"/><path d="M12 21c0-4-1-7-6-9 0 4 2 7 6 8"/>',
   deutsch: '<path d="M4 19h6M7 19V5h3a4 4 0 0 1 0 8H7"/><path d="M14 9h6M17 9v10"/>',
@@ -474,6 +475,16 @@ async function renderTopic(id, tab, sub) {
 
 /* ----- Lernen ----- */
 
+function videoLinksHTML(videos = []) {
+  const links = videos.filter((v) => v?.titel && typeof v.url === "string" && /^https:\/\//i.test(v.url));
+  if (!links.length) return "";
+  const linkHTML = (v) => `<a class="video-link" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">
+    ${icon("play")}<span><strong>${esc(v.titel)}</strong><small>${[v.anbieter, v.dauer, v.sprache].filter(Boolean).map(esc).join(" · ")}</small>${v.hinweis ? `<span class="video-link__hint">${esc(v.hinweis)}</span>` : ""}</span></a>`;
+  const main = links.filter((v) => !v.ergaenzung);
+  const extra = links.filter((v) => v.ergaenzung);
+  return `<section class="video-links" aria-label="Erklärvideos"><h4>Kurzes Erklärvideo</h4>${main.map(linkHTML).join("")}${extra.length ? `<details class="video-links__extra"><summary>Ergänzend anschauen</summary>${extra.map(linkHTML).join("")}</details>` : ""}</section>`;
+}
+
 function blockHTML(b) {
   switch (b.t) {
     case "p": return `<p>${fmt(b.text)}</p>`;
@@ -552,7 +563,7 @@ function tabLernen(topic, body, sub) {
       <article class="lesson card">
         <p class="eyebrow">Kapitel ${idx + 1} von ${chapters.length}${idx === 0 ? " · Lernziele" : isSummary ? " · Zusammenfassung" : lzLabel}</p>
         <h2>${esc(k.titel)}</h2>
-        ${k.auto ? autoKapitelHTML(topic, k, chapters) : `${k.intro ? `<p class="lead">${fmt(k.intro)}</p>` : ""}${k.bloecke.map(blockHTML).join("")}`}
+        ${k.auto ? autoKapitelHTML(topic, k, chapters) : `${k.intro ? `<p class="lead">${fmt(k.intro)}</p>` : ""}${!isSummary ? videoLinksHTML(topic.lernziele.filter((lz) => k.lernziele?.includes(lz.id)).flatMap((lz) => lz.videos ?? [])) : ""}${k.bloecke.map(blockHTML).join("")}`}
         <div class="pager">
           ${prev ? `<a class="btn btn--ghost" href="#/t/${topic.id}/lernen/${prev.id}">${icon("back")} ${esc(prev.titel)}</a>` : "<span></span>"}
           ${next ? `<a class="btn" href="#/t/${topic.id}/lernen/${next.id}">${esc(next.titel)} ${icon("next")}</a>` : `<a class="btn" href="#/t/${topic.id}/ueben">Jetzt üben ${icon("next")}</a>`}
@@ -586,7 +597,7 @@ function tabZiele(topic, body) {
               <span class="lz__text">${fmt(lz.text)}</span>
               ${st ? `<span class="lz__st ${st.done === st.total ? "is-done" : ""}" title="Übungen richtig gelöst">${st.done}/${st.total}</span>` : ""}
             </summary>
-            <div class="lz__answer">${fmt(lz.antwort)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
+            <div class="lz__answer">${fmt(lz.antwort)}${videoLinksHTML(lz.videos)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
               <div class="lz__links">
                 ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}

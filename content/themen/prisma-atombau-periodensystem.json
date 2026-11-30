@@ -46,7 +46,18 @@
       "antwort": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-01.webp",
       "bildAlt": "Lernziel 1: Kern und Hülle – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Rutherford und der Goldfolienversuch",
+          "url": "https://studyflix.de/ingenieurwissenschaften/rutherford-atommodell-4888/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Beobachte, wie aus dem Streuversuch das Kern-Hülle-Modell folgt.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "3:13 Min."
+        }
+      ]
     },
     {
       "id": "schule-2",
@@ -58,7 +69,28 @@
       "antwort": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-02.webp",
       "bildAlt": "Lernziel 2: Aufbau eines Atoms – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Atome einfach erklärt",
+          "url": "https://studyflix.de/chemie/atome-einfach-erklart-4131/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Protonen, Neutronen, Elektronen und ihre Lage im Atom.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "4:35 Min."
+        },
+        {
+          "titel": "Massenzahl und Teilchenzahlen",
+          "url": "https://studyflix.de/chemie/massenzahl-2419/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Ergänzend zum Rechnen: A = Protonen + Neutronen; n = A − Z.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "2:45 Min.",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "schule-3",
@@ -70,7 +102,18 @@
       "antwort": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-03.webp",
       "bildAlt": "Lernziel 3: Teilchenmodell und Atommodell – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Das Teilchenmodell",
+          "url": "https://studyflix.de/chemie/teilchenmodell-3963/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Bewegung, Abstände und Anordnung von Teilchen. Vergleiche danach mit dem inneren Atomaufbau im Schaubild.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "4:30 Min."
+        }
+      ]
     },
     {
       "id": "schule-4",
@@ -82,7 +125,18 @@
       "antwort": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-04.webp",
       "bildAlt": "Lernziel 4: Elemente und Stoffgemische – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Reinstoffe und Stoffgemische",
+          "url": "https://studyflix.de/chemie/stoffgemisch-1990/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Unterscheide Reinstoffe und Gemische und ordne die Beispiele ins Stoffdiagramm ein.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "5:03 Min."
+        }
+      ]
     },
     {
       "id": "schule-5",
@@ -94,7 +148,28 @@
       "antwort": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-05.webp",
       "bildAlt": "Lernziel 5: Isotope und mittlere Atommasse – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Isotope einfach erklärt",
+          "url": "https://studyflix.de/chemie/isotope-2070/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Gleiche Protonenzahl, unterschiedliche Neutronenzahl: Isotope und Beispiele.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "5:18 Min."
+        },
+        {
+          "titel": "Atommasse verstehen",
+          "url": "https://studyflix.de/chemie/atommasse-2426/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Ergänzend zur Atommasse. Übe den gewichteten Mittelwert anschliessend mit dem Rechenbeispiel im Schaubild.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "2:53 Min.",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "schule-6",
@@ -106,7 +181,18 @@
       "antwort": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-06.webp",
       "bildAlt": "Lernziel 6: Chemische Reaktionen – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Was ist eine chemische Reaktion?",
+          "url": "https://studyflix.de/chemie/chemische-reaktion-2476/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Neue Stoffe entstehen. Erkläre mit dem Schaubild, wie die Atome neu angeordnet werden.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "4:28 Min."
+        }
+      ]
     },
     {
       "id": "schule-7",
@@ -118,7 +204,17 @@
       "antwort": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-07.webp",
       "bildAlt": "Lernziel 7: Reaktionsschema in Worten – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Wortgleichungen und Reaktionsschema",
+          "url": "https://unterrichten.zum.de/wiki/Chemische_Reaktionen/Wortgleichungen",
+          "anbieter": "ZUM-Unterrichten · Cloehner",
+          "sprache": "Deutsch",
+          "hinweis": "Kurzes Erklärvideo zur Wortgleichung am Beispiel einer Kerze: Ausgangsstoffe links, Produkte rechts.",
+          "geprueftAm": "2026-11-30"
+        }
+      ]
     },
     {
       "id": "schule-8",
@@ -130,7 +226,18 @@
       "antwort": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-08.webp",
       "bildAlt": "Lernziel 8: Ausgangsstoff und Produkt – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Ausgangsstoffe und Reaktionsprodukte",
+          "url": "https://studyflix.de/chemie/chemische-reaktion-2476/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Achte besonders auf die Begriffe Edukte und Produkte und ihre Stellung im Reaktionsschema.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "4:28 Min."
+        }
+      ]
     },
     {
       "id": "schule-9",
@@ -142,7 +249,18 @@
       "antwort": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-09.webp",
       "bildAlt": "Lernziel 9: Geschichte des Periodensystems – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Erfindung des Periodensystems",
+          "url": "https://schule.zdf.de/video/erfindung-des-periodensystems-creative-commons-clip-100",
+          "anbieter": "ZDF · Terra X",
+          "sprache": "Deutsch",
+          "hinweis": "Mendelejews Ordnung und seine Vorhersagen. Die weiteren Meilensteine findest du im Zeitstrahl.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "ca. 4 Min."
+        }
+      ]
     },
     {
       "id": "schule-10",
@@ -154,7 +272,18 @@
       "antwort": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-10.webp",
       "bildAlt": "Lernziel 10: Das Periodensystem lesen – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Das Periodensystem lesen",
+          "url": "https://studyflix.de/chemie/periodensystem-270/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Perioden, Gruppen, Elementsymbole und die Zahlen im Elementkästchen.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "4:44 Min."
+        }
+      ]
     },
     {
       "id": "schule-11",
@@ -166,7 +295,28 @@
       "antwort": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen.",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-11.webp",
       "bildAlt": "Lernziel 11: Drei wichtige Elementfamilien – beschriftetes Schaubild im Schulbuchstil",
-      "bildGross": true
+      "bildGross": true,
+      "videos": [
+        {
+          "titel": "Hauptgruppen und Elementfamilien",
+          "url": "https://studyflix.de/chemie/periodensystem-hauptgruppen-4190/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Überblick über Hauptgruppen und ihre Eigenschaften, darunter Alkalimetalle, Halogene und Edelgase.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "5:21 Min."
+        },
+        {
+          "titel": "Alkalimetalle und Flammenfärbung",
+          "url": "https://studyflix.de/chemie/alkalimetalle-2269/video",
+          "anbieter": "Studyflix",
+          "sprache": "Deutsch",
+          "hinweis": "Ergänzend: Lithium, Natrium und Kalium und ihre Flammenfarben; Flammenfärbung ab 1:38.",
+          "geprueftAm": "2026-11-30",
+          "dauer": "4:24 Min.",
+          "ergaenzung": true
+        }
+      ]
     }
   ],
   "lernen": [

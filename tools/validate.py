@@ -8,6 +8,7 @@ import json
 import os
 import re
 import sys
+from urllib.parse import urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
@@ -23,6 +24,23 @@ def err(where, msg):
 
 def exists(path):
     return os.path.exists(os.path.join(ROOT, path))
+
+
+def check_videos(where, videos):
+    if not isinstance(videos, list):
+        return err(where, "videos muss eine Liste sein")
+    for i, video in enumerate(videos):
+        if not isinstance(video, dict):
+            err(where, f"Video {i + 1}: Eintrag muss ein Objekt sein")
+            continue
+        if not video.get("titel") or not video.get("anbieter"):
+            err(where, f"Video {i + 1}: Titel oder Anbieter fehlt")
+        try:
+            url = urlsplit(video.get("url", ""))
+            if url.scheme != "https" or not url.hostname or url.username or url.password:
+                raise ValueError()
+        except (ValueError, TypeError):
+            err(where, f"Video {i + 1}: gültige HTTPS-URL erforderlich")
 
 
 def max_punkte(a):
@@ -122,6 +140,9 @@ def main():
             err(w, f"Datei {t['datei']} nicht lesbar: {e}")
             continue
         lz_ids = {lz["id"] for lz in topic.get("lernziele", [])}
+        for lz in topic.get("lernziele", []):
+            if "videos" in lz:
+                check_videos(f"{w}/lernziel/{lz['id']}", lz["videos"])
         for q in topic.get("quellen", []):
             if not exists(q["datei"]):
                 err(w, f"Quelle fehlt: {q['datei']}")

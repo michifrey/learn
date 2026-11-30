@@ -230,6 +230,18 @@ th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: 
 .lz__answer { padding: 14px 18px 16px 60px; }
 .lz__answer img { display: block; max-height: 260px; margin-top: 10px; border-radius: 10px; background: #fff; }
 .lz__answer img.lz__diagram { width: 100%; max-height: none; }
+.video-links { margin: 20px 0; }
+.video-links h4 { margin: 0 0 8px; font-size: .95rem; }
+.video-link { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-2); text-decoration: none; }
+.video-link:hover { border-color: var(--accent); }
+.video-link > svg { margin-top: 3px; color: var(--accent); }
+.video-link > span { min-width: 0; }
+.video-link strong, .video-link small, .video-link__hint { display: block; }
+.video-link small, .video-link__hint { color: var(--muted); font-size: .85rem; line-height: 1.5; }
+.video-link__hint { margin-top: 5px; }
+.video-links__extra { margin-top: 8px; }
+.video-links__extra summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
+.video-links__extra .video-link { margin-top: 8px; }
 .lz__links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: .9rem; }
 
 /* ---------- Karteikarten ---------- */
