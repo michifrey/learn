@@ -250,6 +250,10 @@ th { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: 
 .flashcard__text { font-size: 1.15rem; font-weight: 600; max-height: 240px; overflow: auto; }
 .flashcard__back .flashcard__text { font-weight: 500; font-size: 1.02rem; }
 .flashcard__face img { max-height: 120px; }
+.flashcard--illustrated { display: grid; }
+.flashcard--illustrated .flashcard__face { position: relative; inset: auto; grid-area: 1 / 1; padding: 50px 24px 32px; }
+.flashcard--illustrated .flashcard__text { max-height: none; overflow: visible; }
+.flashcard--illustrated .flashcard__diagram { display: block; width: 100%; max-width: 620px; max-height: none; height: auto; border-radius: 12px; background: #fff; }
 .flashcard__tap { position: absolute; bottom: 14px; font-size: .78rem; color: var(--muted); }
 .flash__actions { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
 

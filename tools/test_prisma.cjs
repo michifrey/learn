@@ -6,7 +6,7 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const index = JSON.parse(fs.readFileSync(path.join(root, 'content/index.json'), 'utf8'));
 const view = { innerHTML: '', addEventListener() {} };
-const empty = { addEventListener() {}, classList: { remove() {}, contains() { return false; } } };
+const empty = { addEventListener() {}, querySelectorAll: () => [], classList: { remove() {}, contains() { return false; } } };
 let fetches = 0;
 const context = {
   document: {
@@ -53,14 +53,34 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
   assert(!view.innerHTML.includes('weitere geplant'));
 
   let automatic = 0; let open = 0;
-  for (const meta of catalog.filter((t) => t.lernzielBasis === 'selbst-formuliert')) {
+  for (const meta of catalog.filter((t) => t.lernzielBasis === 'selbst-formuliert' || t.id === 'prisma-atombau-periodensystem')) {
     const topic = await api.loadTopic(meta.id);
-    assert.equal(topic.lernziele.length, 8); assert.equal(topic.lernen.length, 9);
-    assert.equal(topic.uebungen.length, 24); assert.equal(api.deck(topic).length, 20);
+    const schoolGoals = meta.id === 'prisma-atombau-periodensystem';
+    assert.equal(topic.lernziele.length, schoolGoals ? 11 : 8);
+    assert.equal(topic.lernen.length, schoolGoals ? 12 : 9);
+    assert.equal(topic.uebungen.length, schoolGoals ? 33 : 24);
+    assert.equal(api.deck(topic).length, schoolGoals ? 11 : 20);
     assert.equal(topic.pruefungen.length, 1);
-    assert.equal(topic.pruefungen[0].aufgaben.reduce((s, a) => s + a.punkte, 0), 32);
-    await api.renderTopic(meta.id, 'lernen', 'lz-1');
-    assert.match(view.innerHTML, /Eigene Lernziele/);
+    assert.equal(topic.pruefungen[0].aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
+    await api.renderTopic(meta.id, 'lernen', schoolGoals ? 'schulziel-1' : 'lz-1');
+    if (schoolGoals) {
+      assert(!view.innerHTML.includes('Eigene Lernziele'));
+      assert.match(empty.innerHTML, /Lernziel 1</, 'Show school numbering, not internal IDs');
+      for (const [i, lz] of topic.lernziele.entries()) {
+        assert.equal(lz.nr, String(i + 1));
+        assert(topic.lernen.some(k => k.id !== 'lernspick' && k.lernziele.includes(lz.id)));
+        assert.equal(topic.uebungen.filter(a => a.lernziel === lz.id).length, 3);
+        assert(topic.pruefungen[0].aufgaben.some(a => a.lernziel === lz.id));
+        const card = api.deck(topic).find(c => c.lernziel === lz.id);
+        assert.equal(card.bildHinten, lz.bild, 'Goal diagrams reach the flashcard answer');
+        assert(fs.existsSync(path.join(root, card.bildHinten)));
+      }
+      await api.renderTopic(meta.id, 'ziele');
+      assert.match(empty.innerHTML, /lernen\/schulziel-1/, 'Goal links must resolve by ID');
+      await api.renderTopic(meta.id, 'karten');
+      assert.match(empty.innerHTML, /flashcard__diagram/);
+      assert.match(empty.innerHTML, /Lernkarten als PDF/);
+    } else assert.match(view.innerHTML, /Eigene Lernziele/);
     for (const a of [...topic.uebungen, ...topic.pruefungen[0].aufgaben]) {
       assert(!api.aufgabeHTML(a).includes('undefined'), a.id);
       assert(api.maxPunkte(a) > 0);
@@ -82,6 +102,6 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       automatic++;
     }
   }
-  assert.equal(automatic, 112); assert.equal(open, 112);
+  assert.equal(automatic, 118); assert.equal(open, 118);
   console.log(`✓ 21 Prisma topics, 13 planned routes without missing requests, ${automatic} auto-graded and ${open} open tasks checked.`);
 })().catch((error) => { console.error(error); process.exitCode = 1; });

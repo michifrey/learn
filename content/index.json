@@ -251,12 +251,11 @@
       "prismaBand": 2,
       "kapitel": "Prisma 2 · Thema 9",
       "titel": "Atombau und Periodensystem",
-      "untertitel": "Teilchen, Schalenmodelle, Elemente und Ionen",
+      "untertitel": "Die elf Schulziele: Atommodelle, Reaktionen und Periodensystem",
       "datei": "themen/prisma-atombau-periodensystem.json",
-      "lernzielBasis": "selbst-formuliert",
       "angebot": [
-        "9 Kapitel",
-        "24 Übungen",
+        "12 Kapitel",
+        "33 Übungen",
         "1 Prüfung"
       ]
     },
