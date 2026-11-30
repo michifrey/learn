@@ -93,6 +93,35 @@ const expected = [
  assert.equal(c.themen.length,9);
  assert.equal(automatic,156); assert.equal(open,144); assert.equal(totalPoints,288);
  const existing=JSON.parse(fs.readFileSync(path.join(root,'content/themen/mathe-pythagoras.json'),'utf8'));
- assert.equal(existing.uebungen.length,37); assert.equal(existing.pruefungen.length,2);
+ // Existing tasks and exams retain their IDs; extensions may add more.
+ for (let i=1;i<=37;i++) assert(existing.uebungen.some(a=>a.id===`u${i}`));
+ for (const id of ['probe','schnelltest']) assert(existing.pruefungen.some(e=>e.id===id));
+ const extension=existing.pruefungen.find(e=>e.id==='uebungspruefung-60');
+ assert(extension); assert.equal(extension.richtzeit,60);
+ assert.equal(extension.aufgaben.reduce((s,a)=>s+api.maxPunkte(a),0),60);
+ assert.equal(new Set(extension.aufgaben.map(a=>a.id)).size,extension.aufgaben.length);
+ for (const a of extension.aufgaben) {
+  assert.equal(a.kriterien.reduce((s,k)=>s+k.punkte,0),a.punkte);
+  assert(!api.aufgabeHTML(a).includes('undefined'));
+ }
+ const answers={u38:90-38,u39:90,u43:Math.hypot(7,10),u44:Math.hypot(4,3),u45:Math.hypot(6,2),u46:Math.hypot(3,6),
+  u48:Math.hypot(8,4),u49:Math.hypot(8,4,4),u51:Math.hypot(12,9),u52:Math.hypot(12,9,8),
+  u53:Math.sqrt(5**2-4.6**2),u54:2*Math.sqrt(2.5**2-2.4**2),u55:Math.hypot(1.8,1.5/2),
+  u58:7.32/2,u59:Math.hypot(11,7.32/2),u60:Math.hypot(11,7.32/2,2.44),
+  u61:Math.hypot(11,7.32/2,2.44)/25,u63:Math.hypot(400,300,200)};
+ for (const [id,expected] of Object.entries(answers)) {
+  const a=existing.uebungen.find(a=>a.id===id); assert(a);
+  assert(Math.abs(a.antwort-expected)<.0051,`${id}: independently recalculated answer`);
+  const elFor=value=>({querySelectorAll:()=>[],querySelector:()=>({value:String(value)})});
+  assert.equal(api.grade(a,elFor(a.antwort)).ok,true);
+  assert.equal(api.grade(a,elFor(String(a.antwort).replace('.',','))).ok,true);
+  assert.equal(api.grade(a,elFor(a.antwort+1)).ok,false);
+ }
+ for (const a of existing.uebungen.filter(a=>Number(a.id.slice(1))>=38)) {
+  assert(!api.aufgabeHTML(a).includes('undefined'));
+  if(a.typ==='offen') assert(a.kriterien.length>0);
+  if(a.bild) assert(fs.existsSync(path.join(root,a.bild)));
+ }
+ for (const q of existing.quellen.slice(-2)) assert(fs.readFileSync(path.join(root,q.datei)).subarray(0,5).equals(Buffer.from('%PDF-')));
  console.log(`✓ Mathematik 2: 9 topics, 72 independent arithmetic checks, ${automatic} auto-graded and ${open} open tasks; existing Pythagoras retained.`);
 })().catch(e=>{console.error(e);process.exitCode=1;});

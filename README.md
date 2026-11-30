@@ -47,7 +47,7 @@ python3 -m http.server 8000
 
 | Klasse | Fach | Thema |
 |---|---|---|
-| 8 | Mathematik | Satz des Pythagoras (12 Kapitel, 37 Übungen, Probeprüfung 40 P + Schnelltest 30 P) |
+| 8 | Mathematik | Satz des Pythagoras (13 Kapitel, 64 Übungen, drei Prüfungen einschliesslich Übungsprüfung 60 P) |
 | 8 | Biologie / NT | Kapitel 8: Wachstum von Pflanzen (14 Lernziele, 41 Übungen, Testprüfung 80 P) |
 | 8 | Musik | Quintenzirkel (10 Lernziele, 11 Kapitel, 40 Übungen, Testprüfung 40 P + 12-seitiges Dossier) |
 
@@ -99,7 +99,7 @@ Neun eigene Grundlagen-Dossiers für Klasse 8 orientieren sich an der [öffentli
 
 Je Thema: **8 Lernziele, 9 Lernkapitel mit Lernspick, 12 Zusatzkarten, 24 Übungen, ein Test mit 32 Punkten und ein 12-seitiges PDF**. Die PDFs enthalten drei Lernseiten, einen A4-Lernspick, zwei Übungsblätter, eine dreiseitige Testprüfung und zwei Lösungsseiten. 18 eigene SVGs bieten Lernskizzen und Vorlagen zum Beschriften.
 
-Das bisherige Pythagoras-Thema mit 37 Übungen und zwei Prüfungen bleibt als zusätzliches Thema erhalten. Steuersätze und Wechselkurse sind ausdrücklich vorgegebene Rechenbeispiele. Für Kreise wird mit der π-Taste gerechnet; Ergebnisse werden erst am Schluss gerundet.
+Das zusätzliche Pythagoras-Thema enthält 64 Übungen und drei Prüfungen. Neu sind 27 Übungen zu Winkeln, Koordinaten, Würfelkörpern, Leitern und Elfmeterflugbahnen sowie die Übungsprüfung mit 60 Punkten und 60 Minuten Richtzeit. Die fünfseitige PDF-Prüfung und vierseitige Lösungen stehen unter Material. Die bisherigen Übungen und Prüfungen bleiben erhalten. Steuersätze und Wechselkurse sind ausdrücklich vorgegebene Rechenbeispiele. Für Kreise wird mit der π-Taste gerechnet; Ergebnisse werden erst am Schluss gerundet.
 
 Zusätzliche Prüfung: `node tools/test_mathematik2.cjs` (Rechnungen unabhängig nachgerechnet, Korrektur positiver/falscher Eingaben, Dezimalkomma und offene Punkteraster).
 
