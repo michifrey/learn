@@ -51,13 +51,14 @@ const expected = [
   assert.equal(t.lernzielBasis, 'selbst-formuliert');
   assert.equal(t.lernziele.length,8); assert.equal(t.lernen.length,9);
   assert.equal(t.karten.length,12); assert.equal(api.deck(t).length,20);
-  assert(t.uebungen.length>=24); assert.equal(t.pruefungen.length,1);
+  const hasFractionExtras = meta.id === 'mathe2-brueche-gleichungen-wurzeln';
+  assert.equal(t.uebungen.length,hasFractionExtras ? 36 : 24); assert.equal(t.pruefungen.length,1);
   assert.equal(t.pruefungen[0].aufgaben.reduce((s,a)=>s+a.punkte,0),32);
   await api.renderTopic(meta.id,'lernen','lz-1');
   assert.match(view.innerHTML,/Eigene Lernziele/);
   assert(!view.innerHTML.includes('undefined'));
   for(const [i,g] of t.lernziele.entries()) {
-   assert(t.uebungen.filter(a=>a.lernziel===g.id).length>=3);
+   assert.equal(t.uebungen.filter(a=>a.lernziel===g.id).length,hasFractionExtras && g.id === '4' ? 15 : 3);
    const a=t.uebungen.find(a=>a.id===`u${i+1}-2`);
    assert(Math.abs(a.antwort-expected[j][i])<1e-8,`${meta.id}/${a.id}: independently recalculated answer`);
   }
@@ -68,11 +69,14 @@ const expected = [
     assert.equal(a.kriterien.reduce((s,k)=>s+k.punkte,0),a.punkte);
     assert(api.selfCheckHTML(a).includes('Musterlösung')); open++; continue;
    }
-   if(a.typ==='luecke') {
-    const gapEl=correct=>({querySelectorAll:()=>a.luecken.map((l,i)=>({dataset:{gap:String(i)},value:correct?l[0]:'wrong',classList:{toggle(){}}}))});
-    assert.equal(api.grade(a,gapEl(true)).ok,true);
-    assert.equal(api.grade(a,gapEl(false)).ok,false);
-    automatic++; continue;
+   if (a.typ === 'luecke') {
+    const elForGaps = wrong => ({ querySelectorAll: () => a.luecken.map((xs, i) => ({
+     dataset: { gap: String(i) }, value: wrong ? '__wrong__' : xs[0], classList: { toggle() {} },
+    })) });
+    assert.equal(api.grade(a,elForGaps(false)).ok,true,`${meta.id}/${a.id}: correct fraction`);
+    assert.equal(api.grade(a,elForGaps(true)).ok,false,`${meta.id}/${a.id}: wrong fraction`);
+    automatic++;
+    continue;
    }
    const elFor=value=>({querySelectorAll:()=>[{value:String(value)}],querySelector:()=>({value:String(value)})});
    const correct=a.typ==='mc'?a.richtig:a.antwort;
@@ -87,7 +91,7 @@ const expected = [
  }
  const c=JSON.parse(fs.readFileSync(path.join(root,'content/mathematik2.json'),'utf8'));
  assert.equal(c.themen.length,9);
- assert(automatic>=144); assert(open>=144); assert.equal(totalPoints,288);
+ assert.equal(automatic,156); assert.equal(open,144); assert.equal(totalPoints,288);
  const existing=JSON.parse(fs.readFileSync(path.join(root,'content/themen/mathe-pythagoras.json'),'utf8'));
  // Existing tasks and exams retain their IDs; extensions may add more.
  for (let i=1;i<=37;i++) assert(existing.uebungen.some(a=>a.id===`u${i}`));
