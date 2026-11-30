@@ -504,7 +504,7 @@ function tabLernen(topic, body, sub) {
         <ol>${topic.lernen.map((x, i) => `<li><a class="${i === idx ? "is-on" : ""}" href="#/t/${topic.id}/lernen/${x.id}"><span class="toc__n">${i + 1}</span>${esc(x.titel)}</a></li>`).join("")}</ol>
       </aside>
       <article class="lesson card">
-        <p class="eyebrow">Kapitel ${idx + 1} von ${topic.lernen.length}${k.lernziele?.length ? ` · Lernziel ${k.lernziele.join(", ")}` : ""}</p>
+        <p class="eyebrow">Kapitel ${idx + 1} von ${topic.lernen.length}${k.lernziele?.length ? ` · Lernziel ${k.lernziele.map((id) => topic.lernziele.find((lz) => lz.id === id)?.nr ?? id).join(", ")}` : ""}</p>
         <h2>${esc(k.titel)}</h2>
         ${k.intro ? `<p class="lead">${fmt(k.intro)}</p>` : ""}
         ${k.bloecke.map(blockHTML).join("")}
@@ -531,6 +531,7 @@ function tabZiele(topic, body) {
       <div class="toolbar__actions">
         <button class="btn btn--ghost" id="lz-toggle">Alle aufdecken</button>
         <button class="btn btn--ghost" id="lz-print">${icon("print")} Lernspick drucken</button>
+        ${topic.lernkartenDatei ? `<a class="btn btn--ghost" href="${esc(topic.lernkartenDatei)}" target="_blank" rel="noopener">${icon("file")} Lernkarten als PDF</a>` : ""}
       </div>
     </div>
     ${groups.map((g) => `
@@ -545,9 +546,9 @@ function tabZiele(topic, body) {
               <span class="lz__text">${fmt(lz.text)}</span>
               ${st ? `<span class="lz__st ${st.done === st.total ? "is-done" : ""}" title="Übungen richtig gelöst">${st.done}/${st.total}</span>` : ""}
             </summary>
-            <div class="lz__answer">${fmt(lz.antwort)}${lz.bild ? `<img src="${esc(lz.bild)}" alt="" loading="lazy">` : ""}
+            <div class="lz__answer">${fmt(lz.antwort)}${lz.bild ? `<img src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">` : ""}
               <div class="lz__links">
-                ${topic.lernen.filter((k) => k.lernziele?.includes(lz.nr ?? lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
+                ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}
               </div>
             </div>
@@ -578,6 +579,7 @@ function printSpick(topic) {
 function deck(topic) {
   const fromLz = topic.lernziele.filter((lz) => lz.karte !== false).map((lz) => ({
     id: `lz-${lz.id}`, vorne: lz.frage ?? lz.text, hinten: lz.antwort, lernziel: lz.id,
+    bildHinten: lz.bild, bildAlt: lz.bildAlt,
   }));
   return [...topic.karten.map((k, i) => ({ id: k.id ?? `k${i}`, ...k })), ...fromLz];
 }
@@ -597,20 +599,22 @@ function tabKarten(topic, body) {
     const bx = boxes();
     body.innerHTML = `
       <div class="flash">
+        ${topic.lernkartenDatei ? `<div class="toolbar"><p class="muted">Eine illustrierte Karte pro Schulziel.</p><a class="btn btn--ghost" href="${esc(topic.lernkartenDatei)}" target="_blank" rel="noopener">${icon("file")} Lernkarten als PDF</a></div>` : ""}
         <div class="flash__stats">
           ${["Neu", "Nochmal", "Fast", "Sitzt"].map((l, n) => `<span class="box-stat b${n}"><strong>${bx[n]}</strong> ${l}</span>`).join("")}
         </div>
         ${c ? `
-          <button class="flashcard ${flipped ? "is-flipped" : ""}" id="card" type="button" aria-label="Karte umdrehen">
-            <span class="flashcard__face flashcard__front">
+          <button class="flashcard ${c.bildHinten ? "flashcard--illustrated" : ""} ${flipped ? "is-flipped" : ""}" id="card" type="button" aria-label="Karte umdrehen">
+            <span class="flashcard__face flashcard__front" aria-hidden="${flipped}">
               <span class="flashcard__hint">Frage · ${i + 1}/${queue.length}</span>
               <span class="flashcard__text">${fmt(c.vorne)}</span>
               ${c.bild ? `<img src="${esc(c.bild)}" alt="">` : ""}
               <span class="flashcard__tap">Tippen zum Umdrehen</span>
             </span>
-            <span class="flashcard__face flashcard__back">
+            <span class="flashcard__face flashcard__back" aria-hidden="${!flipped}">
               <span class="flashcard__hint">Antwort</span>
               <span class="flashcard__text">${fmt(c.hinten)}</span>
+              ${c.bildHinten ? `<img class="flashcard__diagram" src="${esc(c.bildHinten)}" alt="${esc(c.bildAlt ?? "Lernskizze zur Antwort")}">` : ""}
             </span>
           </button>
           <div class="flash__actions" ${flipped ? "" : "hidden"}>

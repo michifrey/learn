@@ -1,10 +1,26 @@
 {
-  "lernzielBasis": "selbst-formuliert",
-  "hinweis": "Eigenständig formulierte Lernziele und Inhalte zur Themenübersicht von Prisma 2. Die Lernziele der Schule sind noch nicht abgeglichen.",
   "quellen": [
     {
-      "titel": "Atombau und Periodensystem - Lerndossier",
-      "art": "Eigene Erklärungen, Übungsblätter, Testprüfung und Lösungen",
+      "titel": "Elf illustrierte Lernkarten zu den Schulzielen",
+      "art": "Eine A5-Lernkarte pro Lernziel mit Bild, Merksätzen und Selbsttest",
+      "seiten": 11,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf"
+    },
+    {
+      "titel": "Atombau und Periodensystem – ergänzendes Lerndossier",
+      "art": "Ergänzende Grundlagen; entstand vor dem Abgleich mit den elf Schulzielen",
+      "seiten": 11,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf"
+    },
+    {
+      "titel": "Atombau und Periodensystem – ergänzendes Lerndossier",
+      "art": "Ergänzende Grundlagen; entstand vor dem Abgleich mit den elf Schulzielen",
+      "seiten": 11,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf"
+    },
+    {
+      "titel": "Atombau und Periodensystem – ergänzendes Lerndossier",
+      "art": "Ergänzende Grundlagen; entstand vor dem Abgleich mit den elf Schulzielen",
       "seiten": 12,
       "datei": "material/klasse-8/prisma/atombau-periodensystem/Prisma2_atombau-periodensystem_Lerndossier.pdf"
     }
@@ -17,610 +33,1167 @@
     {
       "titel": "Fachliche Referenz",
       "url": "https://www.leifichemie.de/aufbau-der-materie/periodensystem/grundwissen/atombau-und-periodensystem"
+    },
+    {
+      "titel": "Royal Society of Chemistry – Entwicklung des Periodensystems",
+      "url": "https://periodic-table.rsc.org/history/about"
+    },
+    {
+      "titel": "Royal Society of Chemistry – Entwicklung des Periodensystems",
+      "url": "https://periodic-table.rsc.org/history/about"
+    },
+    {
+      "titel": "Royal Society of Chemistry – Entwicklung des Periodensystems",
+      "url": "https://periodic-table.rsc.org/history/about"
     }
   ],
+  "lernkartenDatei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Lernkarten_11_Lernziele.pdf",
+  "hinweis": "Die elf Lernziele entsprechen dem Originalwortlaut und der Reihenfolge der schulischen Lernziel-Liste. Für die Prüfung sind zusätzlich alle behandelten Arbeitsblätter und Aufgaben zu berücksichtigen.",
   "lernziele": [
     {
-      "id": "1",
+      "id": "schule-1",
       "nr": "1",
-      "gruppe": "Grundlagen",
-      "kurz": "Bausteine des Atoms",
-      "text": "Ich kann Protonen, Neutronen und Elektronen zuordnen und ein Atommodell beschriften.",
-      "frage": "Wie kannst du Protonen, Neutronen und Elektronen zuordnen und ein Atommodell beschriften?",
-      "antwort": "**Protonen (+)** und **Neutronen (neutral)** bilden den Kern. **Elektronen (-)** bilden die Hülle. Ein neutrales Atom hat gleich viele Protonen und Elektronen. Fast die gesamte Masse steckt im Kern."
+      "gruppe": "Atommodelle und Stoffe",
+      "kurz": "Kern und Hülle",
+      "text": "Ich kann das Kern-Hülle Modell erklären und aufzeigen, wie dieses anhand des Goldfolienversuches hergeleitet wurde.",
+      "frage": "Wie führt der Goldfolienversuch zum Kern-Hülle-Modell?",
+      "antwort": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-01.svg",
+      "bildAlt": "Kern und Hülle – beschriftete Lernskizze"
     },
     {
-      "id": "2",
+      "id": "schule-2",
       "nr": "2",
-      "gruppe": "Grundlagen",
-      "kurz": "Ordnungszahl und Massenzahl",
-      "text": "Ich kann aus Ordnungszahl und Massenzahl die Teilchenzahlen bestimmen.",
-      "frage": "Wie kannst du aus Ordnungszahl und Massenzahl die Teilchenzahlen bestimmen?",
-      "antwort": "**Ordnungszahl Z = Protonenzahl. Massenzahl A = Protonen + Neutronen.** Daher: Neutronen = A-Z. Beim neutralen Atom gilt Elektronenzahl = Z. Isotope eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen."
+      "gruppe": "Atommodelle und Stoffe",
+      "kurz": "Aufbau eines Atoms",
+      "text": "Ich kenne den Aufbau eines Atoms und kann seine Bestandteile benennen, sowie Berechnungen zu Gewicht und Anzahl Teilchen aufstellen.",
+      "frage": "Wo sitzen die drei Teilchenarten und wie berechnest du ihre Anzahl?",
+      "antwort": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-02.svg",
+      "bildAlt": "Aufbau eines Atoms – beschriftete Lernskizze"
     },
     {
-      "id": "3",
+      "id": "schule-3",
       "nr": "3",
-      "gruppe": "Grundlagen",
-      "kurz": "Schalenmodell zeichnen",
-      "text": "Ich kann einfache Schalenmodelle für die ersten 20 Elemente zeichnen und Aussenelektronen erkennen.",
-      "frage": "Wie kannst du einfache Schalenmodelle für die ersten 20 Elemente zeichnen und Aussenelektronen erkennen?",
-      "antwort": "Elektronen werden im vereinfachten Modell von innen nach aussen verteilt. Für die **ersten 20 Elemente** nutzt du die Besetzung 2, 8, 8, 2. Die äusserste besetzte Schale trägt die **Aussenelektronen**."
+      "gruppe": "Atommodelle und Stoffe",
+      "kurz": "Teilchenmodell und Atommodell",
+      "text": "Ich kann das Teilchenmodell vom Atommodell unterscheiden und erklären.",
+      "frage": "Was erklärt das Teilchenmodell und was zeigt das Atommodell?",
+      "antwort": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-03.svg",
+      "bildAlt": "Teilchenmodell und Atommodell – beschriftete Lernskizze"
     },
     {
-      "id": "4",
+      "id": "schule-4",
       "nr": "4",
-      "gruppe": "Anwenden und verstehen",
-      "kurz": "Das Periodensystem lesen",
-      "text": "Ich kann Perioden, Gruppen und wichtige Angaben im Periodensystem erklären.",
-      "frage": "Wie kannst du Perioden, Gruppen und wichtige Angaben im Periodensystem erklären?",
-      "antwort": "Elemente sind nach steigender **Ordnungszahl** geordnet. Eine **Periode** ist eine waagrechte Zeile; bei einfachen Schalenmodellen gibt sie die Zahl besetzter Schalen an. **Gruppen** sind senkrechte Spalten. Hauptgruppenelemente einer Gruppe besitzen ähnlich viele Aussenelektronen und ähnliche Eigenschaften."
+      "gruppe": "Atommodelle und Stoffe",
+      "kurz": "Elemente und Stoffgemische",
+      "text": "Ich kann den Unterschied zwischen Verbindungen und Elementen erklären und die Beziehungen von Reinstoffen und Gemischen im Diagramm aufzeichnen.",
+      "frage": "Wie ordnest du Stoffe, Reinstoffe, Gemische, Elemente und Verbindungen?",
+      "antwort": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-04.svg",
+      "bildAlt": "Elemente und Stoffgemische – beschriftete Lernskizze"
     },
     {
-      "id": "5",
+      "id": "schule-5",
       "nr": "5",
-      "gruppe": "Anwenden und verstehen",
-      "kurz": "Elementfamilien und Stoffarten",
-      "text": "Ich kann Metalle, Nichtmetalle und Edelgase mit typischen Eigenschaften vergleichen.",
-      "frage": "Wie kannst du Metalle, Nichtmetalle und Edelgase mit typischen Eigenschaften vergleichen?",
-      "antwort": "**Metalle** leiten meist Strom und Wärme und sind verformbar. **Nichtmetalle** besitzen unterschiedliche Eigenschaften und leiten meist schlecht. **Edelgase** sind unter normalen Bedingungen gasförmig und reagieren wegen ihrer vollen Aussenschale nur sehr wenig."
+      "gruppe": "Atommodelle und Stoffe",
+      "kurz": "Isotope und mittlere Atommasse",
+      "text": "Ich kann an Beispielen erklären was Isotope sind und mit mittleren Atommassen Berechnungen anstellen.",
+      "frage": "Was sind Isotope und wie berechnest du die mittlere Atommasse?",
+      "antwort": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-05.svg",
+      "bildAlt": "Isotope und mittlere Atommasse – beschriftete Lernskizze"
     },
     {
-      "id": "6",
+      "id": "schule-6",
       "nr": "6",
-      "gruppe": "Anwenden und verstehen",
-      "kurz": "Ionen entstehen",
-      "text": "Ich kann erklären, wie positiv und negativ geladene Ionen entstehen.",
-      "frage": "Wie kannst du erklären, wie positiv und negativ geladene Ionen entstehen?",
-      "antwort": "Ein **Ion** ist ein elektrisch geladenes Atom oder eine geladene Atomgruppe. **Elektronenabgabe → positives Ion**, Elektronenaufnahme → negatives Ion. Bei diesen Vorgängen bleibt die Protonenzahl unverändert."
+      "gruppe": "Chemische Reaktionen",
+      "kurz": "Chemische Reaktionen",
+      "text": "Ich kann erklären, was eine chemische Reaktion ist (Neuanordnung der Atome).",
+      "frage": "Was geschieht bei einer chemischen Reaktion mit den Atomen?",
+      "antwort": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-06.svg",
+      "bildAlt": "Chemische Reaktionen – beschriftete Lernskizze"
     },
     {
-      "id": "7",
+      "id": "schule-7",
       "nr": "7",
-      "gruppe": "Zusammenhänge und Kontrolle",
-      "kurz": "Element, Verbindung und Gemisch",
-      "text": "Ich kann Elemente, chemische Verbindungen und Gemische auf Teilchenebene unterscheiden.",
-      "frage": "Wie kannst du Elemente, chemische Verbindungen und Gemische auf Teilchenebene unterscheiden?",
-      "antwort": "Ein **Element** besteht aus einer Atomsorte. Eine **Verbindung** enthält chemisch gebundene Atome verschiedener Elemente in einem festen Verhältnis. Ein **Gemisch** enthält mehrere Stoffe nebeneinander; seine Zusammensetzung kann variieren."
+      "gruppe": "Chemische Reaktionen",
+      "kurz": "Reaktionsschema in Worten",
+      "text": "Ich kann ein Reaktionsschema in Worten aufstellen.",
+      "frage": "Wie schreibst du ein Reaktionsschema in Worten?",
+      "antwort": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-07.svg",
+      "bildAlt": "Reaktionsschema in Worten – beschriftete Lernskizze"
     },
     {
-      "id": "8",
+      "id": "schule-8",
       "nr": "8",
-      "gruppe": "Zusammenhänge und Kontrolle",
-      "kurz": "Modelle und Beobachtungen",
-      "text": "Ich kann erklären, wozu Atommodelle dienen und wo ihre Grenzen liegen.",
-      "frage": "Wie kannst du erklären, wozu Atommodelle dienen und wo ihre Grenzen liegen?",
-      "antwort": "Modelle vereinfachen die Wirklichkeit. Sie machen Unsichtbares erklärbar und helfen bei Vorhersagen. Ein **Teilchenmodell** erklärt Stoffeigenschaften; das **Schalenmodell** beschreibt die Elektronenhülle vereinfacht. Ein Modell ist keine Fotografie und hat einen begrenzten Geltungsbereich."
+      "gruppe": "Chemische Reaktionen",
+      "kurz": "Ausgangsstoff und Produkt",
+      "text": "Ich kann die Begriffe Ausgangsstoff und Reaktionsprodukt erklären.",
+      "frage": "Was ist ein Ausgangsstoff und was ein Reaktionsprodukt?",
+      "antwort": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-08.svg",
+      "bildAlt": "Ausgangsstoff und Produkt – beschriftete Lernskizze"
+    },
+    {
+      "id": "schule-9",
+      "nr": "9",
+      "gruppe": "Periodensystem",
+      "kurz": "Geschichte des Periodensystems",
+      "text": "Ich kenne wichtige Eckpfeiler in der geschichtlichen Entwicklung des Periodensystems.",
+      "frage": "Welche Entwicklungsschritte führten zum heutigen Periodensystem?",
+      "antwort": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-09.svg",
+      "bildAlt": "Geschichte des Periodensystems – beschriftete Lernskizze"
+    },
+    {
+      "id": "schule-10",
+      "nr": "10",
+      "gruppe": "Periodensystem",
+      "kurz": "Das Periodensystem lesen",
+      "text": "Ich kann den Aufbau des Periodensystems erklären, sowie die Zahlen, welche bei einem Element angegeben sind erläutern und mit ihnen rechnen.",
+      "frage": "Was verraten Elementkästchen, Perioden und Gruppen im Periodensystem?",
+      "antwort": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-10.svg",
+      "bildAlt": "Das Periodensystem lesen – beschriftete Lernskizze"
+    },
+    {
+      "id": "schule-11",
+      "nr": "11",
+      "gruppe": "Periodensystem",
+      "kurz": "Drei wichtige Elementfamilien",
+      "text": "Ich kenne Eigenschaften von Alkalimetallen (Flammenfärbung), Edelgasen und Halogenen",
+      "frage": "Was kennzeichnet Alkalimetalle, Halogene und Edelgase?",
+      "antwort": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen.",
+      "bild": "content/img/prisma/atombau-schulziele/lz-11.svg",
+      "bildAlt": "Drei wichtige Elementfamilien – beschriftete Lernskizze"
     }
   ],
   "lernen": [
     {
-      "id": "lz-1",
-      "titel": "Bausteine des Atoms",
+      "id": "schulziel-1",
+      "titel": "Kern und Hülle",
       "lernziele": [
-        "1"
+        "schule-1"
       ],
-      "intro": "Ich kann Protonen, Neutronen und Elektronen zuordnen und ein Atommodell beschriften.",
+      "intro": "Ich kann das Kern-Hülle Modell erklären und aufzeigen, wie dieses anhand des Goldfolienversuches hergeleitet wurde.",
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "**Protonen (+)** und **Neutronen (neutral)** bilden den Kern. **Elektronen (-)** bilden die Hülle. Ein neutrales Atom hat gleich viele Protonen und Elektronen. Fast die gesamte Masse steckt im Kern."
+          "titel": "Das solltest du erklären können",
+          "text": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle."
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-periodensystem.svg",
-          "alt": "Teilchen, Schalenmodelle, Elemente und Ionen - beschriftete Lernskizze",
-          "caption": "Eigene vereinfachte Skizze; nicht massstabsgetreu."
+          "src": "content/img/prisma/atombau-schulziele/lz-01.svg",
+          "alt": "Kern und Hülle – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
         },
         {
-          "t": "p",
-          "text": "Der Kern ist im Vergleich zur Hülle winzig. Die Elektronen sind keine kleinen Planeten auf festen Bahnen. Im vereinfachten Schalenmodell stellen Kreise verschiedene Energiebereiche dar."
-        },
-        {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Ein neutrales Natriumatom hat 11 Protonen und 11 Elektronen. Beim Isotop Natrium-23 kommen 12 Neutronen hinzu."
+          "t": "liste",
+          "items": [
+            "Die meisten Teilchen fliegen gerade durch: viel leerer Raum.",
+            "Wenige werden stark abgelenkt: kleiner, massereicher, positiver Kern.",
+            "Elektronen bilden die negativ geladene Hülle."
           ]
         },
         {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Neutronen sind nicht negativ geladen. Ein Atomkern enthält keine Elektronen."
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Weshalb widerlegt starke Rückstreuung eine gleichmässige Verteilung der positiven Ladung?",
+          "zeilen": [
+            "Ein sehr kleiner, massereicher Kern kann ein positives Alpha-Teilchen stark abstossen."
+          ]
         }
       ]
     },
     {
-      "id": "lz-2",
-      "titel": "Ordnungszahl und Massenzahl",
+      "id": "schulziel-2",
+      "titel": "Aufbau eines Atoms",
       "lernziele": [
-        "2"
+        "schule-2"
       ],
-      "intro": "Ich kann aus Ordnungszahl und Massenzahl die Teilchenzahlen bestimmen.",
+      "intro": "Ich kenne den Aufbau eines Atoms und kann seine Bestandteile benennen, sowie Berechnungen zu Gewicht und Anzahl Teilchen aufstellen.",
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "**Ordnungszahl Z = Protonenzahl. Massenzahl A = Protonen + Neutronen.** Daher: Neutronen = A-Z. Beim neutralen Atom gilt Elektronenzahl = Z. Isotope eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen."
+          "titel": "Das solltest du erklären können",
+          "text": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen."
         },
         {
-          "t": "p",
-          "text": "Die meist nicht ganzzahlige Atommasse im Periodensystem ist ein Mittelwert über Isotope. Sie darf nicht als genaue Massenzahl eines einzelnen Atoms verwendet werden. In Aufgaben wird A ausdrücklich angegeben."
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-02.svg",
+          "alt": "Aufbau eines Atoms – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
         },
         {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Kohlenstoff-14: Z = 6, A = 14 → 6 Protonen, 8 Neutronen, im neutralen Atom 6 Elektronen."
+          "t": "liste",
+          "items": [
+            "Proton: +, Kern, etwa 1 u. Neutron: neutral, Kern, etwa 1 u.",
+            "Elektron: -, Hülle, etwa 1/1836 u.",
+            "Neutral: p = e = Z. Neutronen: n = A - Z. Atommasse ungefähr A u."
           ]
         },
         {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Massenzahl und Ordnungszahl sind nicht dasselbe. Isotope sind auch keine verschieden geladenen Ionen."
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Natrium-23 hat Z = 11. Wie viele p, n und e besitzt ein neutrales Atom?",
+          "zeilen": [
+            "11 Protonen, 12 Neutronen und 11 Elektronen; Masse ungefähr 23 u."
+          ]
         }
       ]
     },
     {
-      "id": "lz-3",
-      "titel": "Schalenmodell zeichnen",
+      "id": "schulziel-3",
+      "titel": "Teilchenmodell und Atommodell",
       "lernziele": [
-        "3"
+        "schule-3"
       ],
-      "intro": "Ich kann einfache Schalenmodelle für die ersten 20 Elemente zeichnen und Aussenelektronen erkennen.",
+      "intro": "Ich kann das Teilchenmodell vom Atommodell unterscheiden und erklären.",
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "Elektronen werden im vereinfachten Modell von innen nach aussen verteilt. Für die **ersten 20 Elemente** nutzt du die Besetzung 2, 8, 8, 2. Die äusserste besetzte Schale trägt die **Aussenelektronen**."
+          "titel": "Das solltest du erklären können",
+          "text": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
         },
         {
-          "t": "p",
-          "text": "Die Zahlen 2-8-8-2 sind eine Schulregel für die ersten 20 Elemente, keine allgemeine maximale Schalenkapazität. Für schwerere Atome braucht man ein genaueres Modell."
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-03.svg",
+          "alt": "Teilchenmodell und Atommodell – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
         },
         {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Natrium Z = 11: 2 | 8 | 1. Magnesium Z = 12: 2 | 8 | 2. Calcium Z = 20: 2 | 8 | 8 | 2."
+          "t": "liste",
+          "items": [
+            "Teilchenmodell: Bewegung, Abstände und Anordnung vieler Teilchen.",
+            "Atommodell: innerer Aufbau eines einzelnen Atoms.",
+            "Modelle vereinfachen; gezeichnete Kugeln und Kreise sind keine Fotografien."
           ]
         },
         {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Nicht alle Elektronen auf die äussere Schale setzen. Die Atomgrösse in der Skizze ist nicht massstabsgetreu."
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Welches Modell erklärt, warum ein Gas zusammengedrückt werden kann?",
+          "zeilen": [
+            "Das Teilchenmodell: Zwischen den Teilchen liegen grosse Abstände."
+          ]
         }
       ]
     },
     {
-      "id": "lz-4",
+      "id": "schulziel-4",
+      "titel": "Elemente und Stoffgemische",
+      "lernziele": [
+        "schule-4"
+      ],
+      "intro": "Ich kann den Unterschied zwischen Verbindungen und Elementen erklären und die Beziehungen von Reinstoffen und Gemischen im Diagramm aufzeichnen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das solltest du erklären können",
+          "text": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-04.svg",
+          "alt": "Elemente und Stoffgemische – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Reinstoff: ein Stoff. Gemisch: mehrere Reinstoffe zusammen.",
+            "Element: eine Atomsorte. Verbindung: verschiedene Atomsorten chemisch gebunden.",
+            "O₂ ist ein Element. H₂O ist eine Verbindung. Salzwasser ist ein Gemisch."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Ist Sauerstoff O₂ eine Verbindung, weil sein Molekül zwei Atome enthält?",
+          "zeilen": [
+            "Nein. Beide Atome gehören zum selben Element; entscheidend ist die Atomsorte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schulziel-5",
+      "titel": "Isotope und mittlere Atommasse",
+      "lernziele": [
+        "schule-5"
+      ],
+      "intro": "Ich kann an Beispielen erklären was Isotope sind und mit mittleren Atommassen Berechnungen anstellen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das solltest du erklären können",
+          "text": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-05.svg",
+          "alt": "Isotope und mittlere Atommasse – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Isotope: gleiche Protonenzahl, verschiedene Neutronenzahl.",
+            "Anteile als Dezimalzahlen verwenden: 75 % = 0.75.",
+            "Übungswerte: 0.75 × 35 u + 0.25 × 37 u = 35.5 u."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Ein Element hat zu 80 % Atome mit 10 u und zu 20 % mit 11 u. Mittelwert?",
+          "zeilen": [
+            "0.80 × 10 u + 0.20 × 11 u = 10.2 u."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schulziel-6",
+      "titel": "Chemische Reaktionen",
+      "lernziele": [
+        "schule-6"
+      ],
+      "intro": "Ich kann erklären, was eine chemische Reaktion ist (Neuanordnung der Atome).",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das solltest du erklären können",
+          "text": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-06.svg",
+          "alt": "Chemische Reaktionen – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Aus Ausgangsstoffen entstehen neue Stoffe mit neuen Eigenschaften.",
+            "Atome werden neu angeordnet; jede Atomsorte bleibt erhalten.",
+            "2 H₂ + O₂ → 2 H₂O: auf beiden Seiten 4 H und 2 O."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Ist das Schmelzen von Eis eine chemische Reaktion?",
+          "zeilen": [
+            "Nein. Es bleibt Wasser; nur Anordnung und Bewegung seiner Teilchen ändern sich."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schulziel-7",
+      "titel": "Reaktionsschema in Worten",
+      "lernziele": [
+        "schule-7"
+      ],
+      "intro": "Ich kann ein Reaktionsschema in Worten aufstellen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das solltest du erklären können",
+          "text": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-07.svg",
+          "alt": "Reaktionsschema in Worten – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Links stehen die Ausgangsstoffe; rechts die Produkte.",
+            "Plus: zusammen mit. Pfeil: reagieren zu.",
+            "Beispiel: Magnesium + Sauerstoff → Magnesiumoxid."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Eisen reagiert mit Schwefel zu Eisensulfid. Wie lautet das Wortschema?",
+          "zeilen": [
+            "Eisen + Schwefel → Eisensulfid."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schulziel-8",
+      "titel": "Ausgangsstoff und Produkt",
+      "lernziele": [
+        "schule-8"
+      ],
+      "intro": "Ich kann die Begriffe Ausgangsstoff und Reaktionsprodukt erklären.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das solltest du erklären können",
+          "text": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-08.svg",
+          "alt": "Ausgangsstoff und Produkt – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Ausgangsstoff oder Edukt: ein Stoff, der umgesetzt wird.",
+            "Reaktionsprodukt: ein Stoff, der neu entsteht.",
+            "Im Schema: Edukte links, Produkte rechts vom Pfeil."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Magnesium + Sauerstoff → Magnesiumoxid: Was sind die Edukte?",
+          "zeilen": [
+            "Magnesium und Sauerstoff. Magnesiumoxid ist das Produkt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schulziel-9",
+      "titel": "Geschichte des Periodensystems",
+      "lernziele": [
+        "schule-9"
+      ],
+      "intro": "Ich kenne wichtige Eckpfeiler in der geschichtlichen Entwicklung des Periodensystems.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das solltest du erklären können",
+          "text": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-09.svg",
+          "alt": "Geschichte des Periodensystems – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "1829 Döbereiner: ähnliche Elemente in Dreiergruppen.",
+            "1864/65 Newlands: Oktaven. 1869 Mendelejew und Meyer: periodische Ordnung.",
+            "Mendelejew sagt fehlende Elemente voraus. 1913 Moseley: Ordnungszahl statt Masse."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Weshalb liess Mendelejew in seiner Tabelle Lücken?",
+          "zeilen": [
+            "Er erwartete noch unentdeckte Elemente und sagte deren Eigenschaften voraus."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schulziel-10",
       "titel": "Das Periodensystem lesen",
       "lernziele": [
-        "4"
+        "schule-10"
       ],
-      "intro": "Ich kann Perioden, Gruppen und wichtige Angaben im Periodensystem erklären.",
+      "intro": "Ich kann den Aufbau des Periodensystems erklären, sowie die Zahlen, welche bei einem Element angegeben sind erläutern und mit ihnen rechnen.",
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "Elemente sind nach steigender **Ordnungszahl** geordnet. Eine **Periode** ist eine waagrechte Zeile; bei einfachen Schalenmodellen gibt sie die Zahl besetzter Schalen an. **Gruppen** sind senkrechte Spalten. Hauptgruppenelemente einer Gruppe besitzen ähnlich viele Aussenelektronen und ähnliche Eigenschaften."
+          "titel": "Das solltest du erklären können",
+          "text": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2."
         },
         {
-          "t": "p",
-          "text": "Das moderne Periodensystem nummeriert Gruppen von 1 bis 18. Bei Hauptgruppen entsprechen 1 und 2 den Aussenelektronenzahlen 1 und 2; bei 13-18 zieht man 10 ab. Helium in Gruppe 18 ist die Ausnahme mit zwei Elektronen."
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-10.svg",
+          "alt": "Das Periodensystem lesen – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
         },
         {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Chlor: Z = 17, Periode 3, Gruppe 17 → 3 Schalen und 7 Aussenelektronen. Neon: Gruppe 18, volle Aussenschale."
+          "t": "liste",
+          "items": [
+            "Z = Protonenzahl; beim neutralen Atom auch Elektronenzahl.",
+            "Zeile = Periode. Spalte = Gruppe mit ähnlichen Eigenschaften.",
+            "Mittlere Atommasse ist kein exaktes A. Für ein gegebenes Isotop gilt n = A - Z."
           ]
         },
         {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Eine Periode ist keine senkrechte Spalte. Die moderne Gruppennummer 17 bedeutet nicht 17 Aussenelektronen."
+          "t": "beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Chlor-37 hat Z = 17. Bestimme p, n und e des neutralen Atoms.",
+          "zeilen": [
+            "17 Protonen, 20 Neutronen, 17 Elektronen."
+          ]
         }
       ]
     },
     {
-      "id": "lz-5",
-      "titel": "Elementfamilien und Stoffarten",
+      "id": "schulziel-11",
+      "titel": "Drei wichtige Elementfamilien",
       "lernziele": [
-        "5"
+        "schule-11"
       ],
-      "intro": "Ich kann Metalle, Nichtmetalle und Edelgase mit typischen Eigenschaften vergleichen.",
+      "intro": "Ich kenne Eigenschaften von Alkalimetallen (Flammenfärbung), Edelgasen und Halogenen",
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "**Metalle** leiten meist Strom und Wärme und sind verformbar. **Nichtmetalle** besitzen unterschiedliche Eigenschaften und leiten meist schlecht. **Edelgase** sind unter normalen Bedingungen gasförmig und reagieren wegen ihrer vollen Aussenschale nur sehr wenig."
+          "titel": "Das solltest du erklären können",
+          "text": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen."
         },
         {
-          "t": "p",
-          "text": "Eigenschaften werden an Stoffen beobachtet. Ein einzelnes Kupferatom ist nicht schon ein sichtbares Metallstück. Typische Merkmale haben Ausnahmen: Graphit leitet elektrischen Strom, obwohl Kohlenstoff ein Nichtmetall ist."
+          "t": "bild",
+          "src": "content/img/prisma/atombau-schulziele/lz-11.svg",
+          "alt": "Drei wichtige Elementfamilien – beschriftete Lernskizze",
+          "caption": "Eigene vereinfachte Lernskizze; nicht massstabsgetreu."
         },
         {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Kupfer als Leiter im Kabel; Sauerstoff als Nichtmetall; Neon als wenig reaktionsfreudiges Edelgas."
+          "t": "liste",
+          "items": [
+            "Alkalimetalle: weich, reaktionsfreudig; Gruppe 1 ohne H, ein Aussenelektron.",
+            "Flammen: Lithium karminrot, Natrium gelb, Kalium violett.",
+            "Halogene: Gruppe 17, sieben Aussenelektronen. Edelgase: Gruppe 18, volle Aussenschale, reagieren wenig."
           ]
         },
         {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Nicht jedes Element ist ein Metall und nicht jedes Nichtmetall ein Gas. Edelgase sind nicht absolut reaktionsunfähig."
-        }
-      ]
-    },
-    {
-      "id": "lz-6",
-      "titel": "Ionen entstehen",
-      "lernziele": [
-        "6"
-      ],
-      "intro": "Ich kann erklären, wie positiv und negativ geladene Ionen entstehen.",
-      "bloecke": [
-        {
-          "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "Ein **Ion** ist ein elektrisch geladenes Atom oder eine geladene Atomgruppe. **Elektronenabgabe → positives Ion**, Elektronenaufnahme → negatives Ion. Bei diesen Vorgängen bleibt die Protonenzahl unverändert."
-        },
-        {
-          "t": "p",
-          "text": "Die Ladung entsteht durch ein Ungleichgewicht von Protonen und Elektronen. Ein Natriumion Na⁺ hat nach der Abgabe eines Elektrons weiterhin 11 Protonen, aber nur noch 10 Elektronen. Ein Chloridion Cl⁻ hat 17 Protonen und 18 Elektronen."
-        },
-        {
           "t": "beispiel",
-          "titel": "Beispiel",
+          "titel": "Prüfe dich selbst",
+          "aufgabe": "Eine Probe färbt die Flamme intensiv gelb. Welches Alkalimetall ist typisch?",
           "zeilen": [
-            "Mg → Mg²⁺ + 2 e⁻: Magnesium gibt zwei Elektronen ab. Cl + e⁻ → Cl⁻: Chlor nimmt ein Elektron auf."
+            "Natrium. Flammenfarben sind ein Hinweis zum Nachweis bestimmter Elemente."
           ]
-        },
-        {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Ein positives Ion hat nicht zusätzliche Elektronen aufgenommen. Die Elektronen sind negativ: Verlust macht positiver."
-        }
-      ]
-    },
-    {
-      "id": "lz-7",
-      "titel": "Element, Verbindung und Gemisch",
-      "lernziele": [
-        "7"
-      ],
-      "intro": "Ich kann Elemente, chemische Verbindungen und Gemische auf Teilchenebene unterscheiden.",
-      "bloecke": [
-        {
-          "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "Ein **Element** besteht aus einer Atomsorte. Eine **Verbindung** enthält chemisch gebundene Atome verschiedener Elemente in einem festen Verhältnis. Ein **Gemisch** enthält mehrere Stoffe nebeneinander; seine Zusammensetzung kann variieren."
-        },
-        {
-          "t": "p",
-          "text": "Ein Molekül besteht aus gebundenen Atomen. O₂ ist ein Molekül aus einem Element, H₂O ein Molekül einer Verbindung. Nicht jede Verbindung besteht aus einzelnen Molekülen: Kochsalz bildet ein Ionengitter."
-        },
-        {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Sauerstoff O₂: Element. Reines Wasser H₂O: Verbindung. Salzwasser: Gemisch. H₂O bedeutet zwei H-Atome und ein O-Atom pro Wassermolekül."
-          ]
-        },
-        {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Molekül ist nicht dasselbe wie Verbindung. O₂ enthält zwei Atome, aber nur eine Atomsorte."
-        }
-      ]
-    },
-    {
-      "id": "lz-8",
-      "titel": "Modelle und Beobachtungen",
-      "lernziele": [
-        "8"
-      ],
-      "intro": "Ich kann erklären, wozu Atommodelle dienen und wo ihre Grenzen liegen.",
-      "bloecke": [
-        {
-          "t": "merke",
-          "titel": "Das Wesentliche",
-          "text": "Modelle vereinfachen die Wirklichkeit. Sie machen Unsichtbares erklärbar und helfen bei Vorhersagen. Ein **Teilchenmodell** erklärt Stoffeigenschaften; das **Schalenmodell** beschreibt die Elektronenhülle vereinfacht. Ein Modell ist keine Fotografie und hat einen begrenzten Geltungsbereich."
-        },
-        {
-          "t": "p",
-          "text": "Trenne Beobachtung und Deutung: Man beobachtet etwa die Leitfähigkeit einer Salzlösung. Bewegliche Ionen sind die Erklärung im Modell. Die Elektronenbahnen eines Bohrbildes beobachtet man dabei nicht direkt."
-        },
-        {
-          "t": "beispiel",
-          "titel": "Beispiel",
-          "zeilen": [
-            "Beobachtung: Ein Stoff löst sich in Wasser. Modell-Deutung: Seine Teilchen verteilen sich zwischen Wasserteilchen. Die Teilchen selbst verschwinden nicht."
-          ]
-        },
-        {
-          "t": "achtung",
-          "titel": "Häufiger Fehler",
-          "text": "Eine grosse Kugel in einer Zeichnung bedeutet nicht, dass man ein Atom mit einer normalen Lupe so sehen kann."
         }
       ]
     },
     {
       "id": "lernspick",
-      "titel": "Lernspick: alle Lernziele mit Kurzantwort",
+      "titel": "Alle elf Lernziele auf einen Blick",
       "lernziele": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8"
+        "schule-1",
+        "schule-2",
+        "schule-3",
+        "schule-4",
+        "schule-5",
+        "schule-6",
+        "schule-7",
+        "schule-8",
+        "schule-9",
+        "schule-10",
+        "schule-11"
       ],
-      "intro": "Eigene Lernziele: mit den schulischen Vorgaben abgleichen.",
+      "intro": "Wiederhole die Schulziele in der vorgegebenen Reihenfolge.",
       "bloecke": [
         {
           "t": "merke",
-          "titel": "1. Bausteine des Atoms",
-          "text": "**Protonen (+)** und **Neutronen (neutral)** bilden den Kern. **Elektronen (-)** bilden die Hülle. Ein neutrales Atom hat gleich viele Protonen und Elektronen. Fast die gesamte Masse steckt im Kern."
+          "titel": "1. Kern und Hülle",
+          "text": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle."
         },
         {
           "t": "merke",
-          "titel": "2. Ordnungszahl und Massenzahl",
-          "text": "**Ordnungszahl Z = Protonenzahl. Massenzahl A = Protonen + Neutronen.** Daher: Neutronen = A-Z. Beim neutralen Atom gilt Elektronenzahl = Z. Isotope eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen."
+          "titel": "2. Aufbau eines Atoms",
+          "text": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen."
         },
         {
           "t": "merke",
-          "titel": "3. Schalenmodell zeichnen",
-          "text": "Elektronen werden im vereinfachten Modell von innen nach aussen verteilt. Für die **ersten 20 Elemente** nutzt du die Besetzung 2, 8, 8, 2. Die äusserste besetzte Schale trägt die **Aussenelektronen**."
+          "titel": "3. Teilchenmodell und Atommodell",
+          "text": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
         },
         {
           "t": "merke",
-          "titel": "4. Das Periodensystem lesen",
-          "text": "Elemente sind nach steigender **Ordnungszahl** geordnet. Eine **Periode** ist eine waagrechte Zeile; bei einfachen Schalenmodellen gibt sie die Zahl besetzter Schalen an. **Gruppen** sind senkrechte Spalten. Hauptgruppenelemente einer Gruppe besitzen ähnlich viele Aussenelektronen und ähnliche Eigenschaften."
+          "titel": "4. Elemente und Stoffgemische",
+          "text": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
         },
         {
           "t": "merke",
-          "titel": "5. Elementfamilien und Stoffarten",
-          "text": "**Metalle** leiten meist Strom und Wärme und sind verformbar. **Nichtmetalle** besitzen unterschiedliche Eigenschaften und leiten meist schlecht. **Edelgase** sind unter normalen Bedingungen gasförmig und reagieren wegen ihrer vollen Aussenschale nur sehr wenig."
+          "titel": "5. Isotope und mittlere Atommasse",
+          "text": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte."
         },
         {
           "t": "merke",
-          "titel": "6. Ionen entstehen",
-          "text": "Ein **Ion** ist ein elektrisch geladenes Atom oder eine geladene Atomgruppe. **Elektronenabgabe → positives Ion**, Elektronenaufnahme → negatives Ion. Bei diesen Vorgängen bleibt die Protonenzahl unverändert."
+          "titel": "6. Chemische Reaktionen",
+          "text": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome."
         },
         {
           "t": "merke",
-          "titel": "7. Element, Verbindung und Gemisch",
-          "text": "Ein **Element** besteht aus einer Atomsorte. Eine **Verbindung** enthält chemisch gebundene Atome verschiedener Elemente in einem festen Verhältnis. Ein **Gemisch** enthält mehrere Stoffe nebeneinander; seine Zusammensetzung kann variieren."
+          "titel": "7. Reaktionsschema in Worten",
+          "text": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln."
         },
         {
           "t": "merke",
-          "titel": "8. Modelle und Beobachtungen",
-          "text": "Modelle vereinfachen die Wirklichkeit. Sie machen Unsichtbares erklärbar und helfen bei Vorhersagen. Ein **Teilchenmodell** erklärt Stoffeigenschaften; das **Schalenmodell** beschreibt die Elektronenhülle vereinfacht. Ein Modell ist keine Fotografie und hat einen begrenzten Geltungsbereich."
+          "titel": "8. Ausgangsstoff und Produkt",
+          "text": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt."
+        },
+        {
+          "t": "merke",
+          "titel": "9. Geschichte des Periodensystems",
+          "text": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl."
+        },
+        {
+          "t": "merke",
+          "titel": "10. Das Periodensystem lesen",
+          "text": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2."
+        },
+        {
+          "t": "merke",
+          "titel": "11. Drei wichtige Elementfamilien",
+          "text": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen."
         }
       ]
     }
   ],
-  "karten": [
-    {
-      "vorne": "Proton",
-      "hinten": "positiv geladen, im Kern"
-    },
-    {
-      "vorne": "Neutron",
-      "hinten": "elektrisch neutral, im Kern"
-    },
-    {
-      "vorne": "Elektron",
-      "hinten": "negativ geladen, in der Hülle"
-    },
-    {
-      "vorne": "Ordnungszahl",
-      "hinten": "Zahl der Protonen"
-    },
-    {
-      "vorne": "Massenzahl",
-      "hinten": "Protonen + Neutronen"
-    },
-    {
-      "vorne": "Isotope",
-      "hinten": "gleiches Element, verschiedene Neutronenzahl"
-    },
-    {
-      "vorne": "Periode",
-      "hinten": "waagrechte Zeile im PSE"
-    },
-    {
-      "vorne": "Gruppe",
-      "hinten": "senkrechte Spalte im PSE"
-    },
-    {
-      "vorne": "Kation",
-      "hinten": "positiv geladenes Ion"
-    },
-    {
-      "vorne": "Anion",
-      "hinten": "negativ geladenes Ion"
-    },
-    {
-      "vorne": "Molekül",
-      "hinten": "Verbund aus gebundenen Atomen"
-    },
-    {
-      "vorne": "Edelgas",
-      "hinten": "volle Aussenschale; sehr geringe Reaktionsfreude"
-    }
-  ],
+  "karten": [],
   "uebungen": [
     {
       "typ": "mc",
-      "frage": "Welches Teilchen ist negativ geladen?",
+      "frage": "Was beobachtet man beim Goldfolienversuch?",
       "optionen": [
-        "Proton",
-        "Neutron",
-        "Elektron"
+        "Fast alle Alpha-Teilchen durchdringen die Folie; sehr wenige werden stark abgelenkt.",
+        "Fast alle Alpha-Teilchen werden zurückgeworfen.",
+        "Die Atome bestehen vollständig aus einer festen Kugel."
       ],
-      "richtig": 2,
-      "id": "u1-1",
-      "lernziel": "1",
+      "richtig": 0,
+      "id": "schulziel-1-u1",
+      "lernziel": "schule-1",
       "punkte": 1,
-      "erklaerung": "**Protonen (+)** und **Neutronen (neutral)** bilden den Kern. **Elektronen (-)** bilden die Hülle. Ein neutrales Atom hat gleich viele Protonen und Elektronen. Fast die gesamte Masse steckt im Kern."
+      "erklaerung": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle."
     },
     {
       "typ": "zuordnen",
-      "frage": "Ordne Teilchen und Ort/Ladung zu.",
+      "frage": "Ordne Beobachtung und Schlussfolgerung zu.",
       "paare": [
         [
-          "Proton",
-          "Kern, positiv"
+          "Die meisten Teilchen passieren geradeaus.",
+          "Das Atom enthält viel leeren Raum."
         ],
         [
-          "Neutron",
-          "Kern, neutral"
-        ],
-        [
-          "Elektron",
-          "Hülle, negativ"
+          "Sehr wenige werden stark zurückgestreut.",
+          "Masse und positive Ladung sind stark konzentriert."
         ]
       ],
-      "id": "u1-2",
-      "lernziel": "1",
+      "id": "schulziel-1-u2",
+      "lernziel": "schule-1",
       "punkte": 1,
-      "erklaerung": "**Protonen (+)** und **Neutronen (neutral)** bilden den Kern. **Elektronen (-)** bilden die Hülle. Ein neutrales Atom hat gleich viele Protonen und Elektronen. Fast die gesamte Masse steckt im Kern."
+      "erklaerung": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle."
     },
     {
-      "id": "u1-3",
       "typ": "offen",
-      "lernziel": "1",
-      "frage": "Zeichne ein Atom als Kern und Hülle. Trage die drei Teilchenarten mit Ladung ein.",
-      "musterloesung": "Kern: Protonen (+), Neutronen (0). Hülle: Elektronen (-). Beim neutralen Atom: Anzahl Protonen = Anzahl Elektronen.",
+      "frage": "Erkläre das Kern-Hülle-Modell mit zwei Beobachtungen aus dem Goldfolienversuch.",
+      "musterloesung": "Die meisten Teilchen durchdringen die Folie: Atome enthalten viel leeren Raum.\nWenige Teilchen werden stark abgelenkt: kleiner, massereicher, positiver Kern.\nElektronen bilden die negativ geladene Hülle.",
       "kriterien": [
         {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
+          "text": "Die meisten Teilchen durchdringen die Folie: Atome enthalten viel leeren Raum.",
+          "punkte": 1
+        },
+        {
+          "text": "Wenige Teilchen werden stark abgelenkt: kleiner, massereicher, positiver Kern.",
+          "punkte": 1
+        },
+        {
+          "text": "Elektronen bilden die negativ geladene Hülle.",
           "punkte": 1
         }
       ],
-      "punkte": 1,
-      "skizze": true,
+      "punkte": 3,
+      "skizze": false,
       "zeilen": 4,
-      "hilfe": "**Protonen (+)** und **Neutronen (neutral)** bilden den Kern. **Elektronen (-)** bilden die Hülle. Ein neutrales Atom hat gleich viele Protonen und Elektronen. Fast die gesamte Masse steckt im Kern."
-    },
-    {
-      "typ": "mc",
-      "frage": "Was legt fest, zu welchem Element ein Atom gehört?",
-      "optionen": [
-        "Protonenzahl",
-        "Neutronenzahl",
-        "Anzahl der Schalen"
-      ],
-      "richtig": 0,
-      "id": "u2-1",
-      "lernziel": "2",
-      "punkte": 1,
-      "erklaerung": "**Ordnungszahl Z = Protonenzahl. Massenzahl A = Protonen + Neutronen.** Daher: Neutronen = A-Z. Beim neutralen Atom gilt Elektronenzahl = Z. Isotope eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen."
+      "id": "schulziel-1-u3",
+      "lernziel": "schule-1",
+      "hilfe": "**Die meisten Alpha-Teilchen durchdringen die Goldfolie:** Atome bestehen grösstenteils aus leerem Raum. **Wenige werden stark abgelenkt oder zurückgeworfen:** Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Die negativ geladenen Elektronen bilden die Hülle."
     },
     {
       "typ": "zahl",
-      "frage": "Ein Atom hat Z = 12 und A = 24. Wie viele Neutronen enthält es?",
-      "antwort": 12,
-      "einheit": "",
+      "frage": "Aluminium-27 hat Z = 13. Wie viele Neutronen enthält es?",
+      "antwort": 14,
       "toleranz": 0.01,
-      "id": "u2-2",
-      "lernziel": "2",
+      "einheit": "",
+      "id": "schulziel-2-u1",
+      "lernziel": "schule-2",
       "punkte": 1,
-      "erklaerung": "**Ordnungszahl Z = Protonenzahl. Massenzahl A = Protonen + Neutronen.** Daher: Neutronen = A-Z. Beim neutralen Atom gilt Elektronenzahl = Z. Isotope eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen."
-    },
-    {
-      "id": "u2-3",
-      "typ": "offen",
-      "lernziel": "2",
-      "frage": "Bestimme p, n und e für neutrales Chlor-37 mit Z = 17.",
-      "musterloesung": "17 Protonen, 20 Neutronen, 17 Elektronen; 37-17 = 20.",
-      "kriterien": [
-        {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
-          "punkte": 1
-        }
-      ],
-      "punkte": 1,
-      "skizze": false,
-      "zeilen": 4,
-      "hilfe": "**Ordnungszahl Z = Protonenzahl. Massenzahl A = Protonen + Neutronen.** Daher: Neutronen = A-Z. Beim neutralen Atom gilt Elektronenzahl = Z. Isotope eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen."
-    },
-    {
-      "typ": "mc",
-      "frage": "Welche Besetzung passt zu neutralem Natrium (Z = 11)?",
-      "optionen": [
-        "2 | 8 | 1",
-        "2 | 9",
-        "8 | 3"
-      ],
-      "richtig": 0,
-      "id": "u3-1",
-      "lernziel": "3",
-      "punkte": 1,
-      "erklaerung": "Elektronen werden im vereinfachten Modell von innen nach aussen verteilt. Für die **ersten 20 Elemente** nutzt du die Besetzung 2, 8, 8, 2. Die äusserste besetzte Schale trägt die **Aussenelektronen**."
-    },
-    {
-      "typ": "luecke",
-      "frage": "Ergänze Magnesium (Z = 12).",
-      "text": "1. Schale: {{0}}; 2. Schale: {{1}}; 3. Schale: {{2}}.",
-      "luecken": [
-        [
-          "2"
-        ],
-        [
-          "8"
-        ],
-        [
-          "2"
-        ]
-      ],
-      "id": "u3-2",
-      "lernziel": "3",
-      "punkte": 1,
-      "erklaerung": "Elektronen werden im vereinfachten Modell von innen nach aussen verteilt. Für die **ersten 20 Elemente** nutzt du die Besetzung 2, 8, 8, 2. Die äusserste besetzte Schale trägt die **Aussenelektronen**."
-    },
-    {
-      "id": "u3-3",
-      "typ": "offen",
-      "lernziel": "3",
-      "frage": "Zeichne Aluminium (Z = 13) im einfachen Schalenmodell. Markiere die Aussenelektronen.",
-      "musterloesung": "2 | 8 | 3; drei Schalen und drei Aussenelektronen.",
-      "kriterien": [
-        {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
-          "punkte": 1
-        }
-      ],
-      "punkte": 1,
-      "skizze": true,
-      "zeilen": 4,
-      "hilfe": "Elektronen werden im vereinfachten Modell von innen nach aussen verteilt. Für die **ersten 20 Elemente** nutzt du die Besetzung 2, 8, 8, 2. Die äusserste besetzte Schale trägt die **Aussenelektronen**."
-    },
-    {
-      "typ": "mc",
-      "frage": "Chlor steht in Periode 3. Was folgt im einfachen Modell?",
-      "optionen": [
-        "Drei besetzte Schalen",
-        "Drei Protonen",
-        "Drei Aussenelektronen"
-      ],
-      "richtig": 0,
-      "id": "u4-1",
-      "lernziel": "4",
-      "punkte": 1,
-      "erklaerung": "Elemente sind nach steigender **Ordnungszahl** geordnet. Eine **Periode** ist eine waagrechte Zeile; bei einfachen Schalenmodellen gibt sie die Zahl besetzter Schalen an. **Gruppen** sind senkrechte Spalten. Hauptgruppenelemente einer Gruppe besitzen ähnlich viele Aussenelektronen und ähnliche Eigenschaften."
+      "erklaerung": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen."
     },
     {
       "typ": "zuordnen",
-      "frage": "Ordne die Begriffe zu.",
+      "frage": "Ordne Ladung und Ort zu.",
       "paare": [
+        [
+          "Proton",
+          "positiv; Kern"
+        ],
+        [
+          "Neutron",
+          "neutral; Kern"
+        ],
+        [
+          "Elektron",
+          "negativ; Hülle"
+        ]
+      ],
+      "id": "schulziel-2-u2",
+      "lernziel": "schule-2",
+      "punkte": 1,
+      "erklaerung": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen."
+    },
+    {
+      "typ": "offen",
+      "frage": "Bestimme p, n, e und die ungefähre Atommasse eines neutralen Sauerstoff-18-Atoms (Z = 8).",
+      "musterloesung": "8 Protonen und 8 Elektronen.\n18 - 8 = 10 Neutronen.\nUngefähre Masse 18 u.",
+      "kriterien": [
+        {
+          "text": "8 Protonen und 8 Elektronen.",
+          "punkte": 1
+        },
+        {
+          "text": "18 - 8 = 10 Neutronen.",
+          "punkte": 1
+        },
+        {
+          "text": "Ungefähre Masse 18 u.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": false,
+      "zeilen": 4,
+      "id": "schulziel-2-u3",
+      "lernziel": "schule-2",
+      "hilfe": "**Protonen (+)** und **Neutronen (neutral)** sitzen im Kern; **Elektronen (-)** in der Hülle. **Z = Protonenzahl**, beim neutralen Atom auch Elektronenzahl. **A = Protonen + Neutronen**, also **n = A - Z**. Proton und Neutron haben je etwa 1 u Masse, ein Elektron rund 1/1836 u. Die Atommasse beträgt näherungsweise A u; Masse und Gewichtskraft sind verschiedene Grössen."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welches Modell beschreibt den inneren Aufbau eines Atoms?",
+      "optionen": [
+        "Atommodell",
+        "Einfaches Teilchenmodell ohne Atomaufbau"
+      ],
+      "richtig": 0,
+      "id": "schulziel-3-u1",
+      "lernziel": "schule-3",
+      "punkte": 1,
+      "erklaerung": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+    },
+    {
+      "typ": "zuordnen",
+      "frage": "Welches Modell passt?",
+      "paare": [
+        [
+          "Gas lässt sich zusammendrücken.",
+          "Teilchenmodell: grosse Abstände"
+        ],
+        [
+          "Elektronen umgeben den Kern.",
+          "Atommodell: innere Struktur"
+        ]
+      ],
+      "id": "schulziel-3-u2",
+      "lernziel": "schule-3",
+      "punkte": 1,
+      "erklaerung": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+    },
+    {
+      "typ": "offen",
+      "frage": "Vergleiche Teilchenmodell und Atommodell an je einem Beispiel.",
+      "musterloesung": "Teilchenmodell erklärt z. B. Gasdruck oder Aggregatzustände mit vielen Teilchen.\nAtommodell zeigt Kern und Elektronenhülle eines Atoms.\nBeide Modelle vereinfachen die Wirklichkeit.",
+      "kriterien": [
+        {
+          "text": "Teilchenmodell erklärt z. B. Gasdruck oder Aggregatzustände mit vielen Teilchen.",
+          "punkte": 1
+        },
+        {
+          "text": "Atommodell zeigt Kern und Elektronenhülle eines Atoms.",
+          "punkte": 1
+        },
+        {
+          "text": "Beide Modelle vereinfachen die Wirklichkeit.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": false,
+      "zeilen": 4,
+      "id": "schulziel-3-u3",
+      "lernziel": "schule-3",
+      "hilfe": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+    },
+    {
+      "typ": "zuordnen",
+      "frage": "Ordne die Stoffarten zu.",
+      "paare": [
+        [
+          "Sauerstoff O₂",
+          "Element"
+        ],
+        [
+          "Reines Wasser H₂O",
+          "Verbindung"
+        ],
+        [
+          "Luft",
+          "Gemisch"
+        ]
+      ],
+      "id": "schulziel-4-u1",
+      "lernziel": "schule-4",
+      "punkte": 1,
+      "erklaerung": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+    },
+    {
+      "typ": "luecke",
+      "frage": "Ergänze das Stoffdiagramm.",
+      "text": "Stoffe teilt man in {{0}} und Gemische ein. Reinstoffe sind Elemente oder {{1}}.",
+      "luecken": [
+        [
+          "Reinstoffe"
+        ],
+        [
+          "Verbindungen"
+        ]
+      ],
+      "id": "schulziel-4-u2",
+      "lernziel": "schule-4",
+      "punkte": 1,
+      "erklaerung": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+    },
+    {
+      "typ": "offen",
+      "frage": "Zeichne das Stoffdiagramm und ordne Eisen, Wasser und Salzwasser ein.",
+      "musterloesung": "Stoffe verzweigen in Reinstoffe und Gemische.\nReinstoffe verzweigen in Elemente und Verbindungen.\nEisen: Element; Wasser: Verbindung; Salzwasser: Gemisch.",
+      "kriterien": [
+        {
+          "text": "Stoffe verzweigen in Reinstoffe und Gemische.",
+          "punkte": 1
+        },
+        {
+          "text": "Reinstoffe verzweigen in Elemente und Verbindungen.",
+          "punkte": 1
+        },
+        {
+          "text": "Eisen: Element; Wasser: Verbindung; Salzwasser: Gemisch.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": true,
+      "zeilen": 6,
+      "id": "schulziel-4-u3",
+      "lernziel": "schule-4",
+      "hilfe": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+    },
+    {
+      "typ": "mc",
+      "frage": "Kohlenstoff-12 und Kohlenstoff-14 haben ...",
+      "optionen": [
+        "gleich viele Protonen, aber verschieden viele Neutronen.",
+        "verschieden viele Protonen.",
+        "die gleiche Massenzahl."
+      ],
+      "richtig": 0,
+      "id": "schulziel-5-u1",
+      "lernziel": "schule-5",
+      "punkte": 1,
+      "erklaerung": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Übungswerte: 75 % mit 35 u, 25 % mit 37 u. Wie gross ist die mittlere Atommasse?",
+      "antwort": 35.5,
+      "toleranz": 0.01,
+      "einheit": "u",
+      "id": "schulziel-5-u2",
+      "lernziel": "schule-5",
+      "punkte": 1,
+      "erklaerung": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte."
+    },
+    {
+      "typ": "offen",
+      "frage": "Erkläre Isotope am Beispiel C-12 und C-14 und berechne den Mittelwert bei 80 % mit 10 u und 20 % mit 11 u.",
+      "musterloesung": "C-12 und C-14 besitzen je 6 Protonen.\nSie besitzen 6 bzw. 8 Neutronen.\n0.80 × 10 u + 0.20 × 11 u = 10.2 u.",
+      "kriterien": [
+        {
+          "text": "C-12 und C-14 besitzen je 6 Protonen.",
+          "punkte": 1
+        },
+        {
+          "text": "Sie besitzen 6 bzw. 8 Neutronen.",
+          "punkte": 1
+        },
+        {
+          "text": "0.80 × 10 u + 0.20 × 11 u = 10.2 u.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": false,
+      "zeilen": 4,
+      "id": "schulziel-5-u3",
+      "lernziel": "schule-5",
+      "hilfe": "**Isotope** eines Elements haben gleich viele Protonen, aber verschieden viele Neutronen. Beispiel: Kohlenstoff-12 und Kohlenstoff-14 besitzen je 6 Protonen, aber 6 bzw. 8 Neutronen. **Mittlere Atommasse = Summe aus Isotopenmasse × Häufigkeitsanteil.** Vereinfachtes Rechenbeispiel: 75 % mit 35 u und 25 % mit 37 u → 0.75 × 35 + 0.25 × 37 = **35.5 u**. Das sind Übungswerte, keine exakten natürlichen Chlorwerte."
+    },
+    {
+      "typ": "mc",
+      "frage": "Was bleibt bei einer chemischen Reaktion erhalten?",
+      "optionen": [
+        "Die Anzahl der Atome jeder Atomsorte.",
+        "Alle ursprünglichen Moleküle.",
+        "Alle Eigenschaften der Ausgangsstoffe."
+      ],
+      "richtig": 0,
+      "id": "schulziel-6-u1",
+      "lernziel": "schule-6",
+      "punkte": 1,
+      "erklaerung": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome."
+    },
+    {
+      "typ": "zahl",
+      "frage": "In 2 H₂ + O₂ → 2 H₂O: Wie viele H-Atome stehen auf jeder Seite?",
+      "antwort": 4,
+      "toleranz": 0.01,
+      "einheit": "",
+      "id": "schulziel-6-u2",
+      "lernziel": "schule-6",
+      "punkte": 1,
+      "erklaerung": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome."
+    },
+    {
+      "typ": "offen",
+      "frage": "Erkläre mit einem Teilchenbild, weshalb 2 H₂ + O₂ → 2 H₂O eine Neuanordnung ist.",
+      "musterloesung": "Vorher: zwei H₂-Moleküle und ein O₂-Molekül.\nNachher: zwei H₂O-Moleküle; Bindungen sind anders angeordnet.\nVorher und nachher: 4 H-Atome und 2 O-Atome.",
+      "kriterien": [
+        {
+          "text": "Vorher: zwei H₂-Moleküle und ein O₂-Molekül.",
+          "punkte": 1
+        },
+        {
+          "text": "Nachher: zwei H₂O-Moleküle; Bindungen sind anders angeordnet.",
+          "punkte": 1
+        },
+        {
+          "text": "Vorher und nachher: 4 H-Atome und 2 O-Atome.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": true,
+      "zeilen": 6,
+      "id": "schulziel-6-u3",
+      "lernziel": "schule-6",
+      "hilfe": "Bei einer **chemischen Reaktion** entstehen neue Stoffe mit neuen Eigenschaften. Die Atome werden **neu angeordnet**: Bindungen lösen sich und neue entstehen. Von jeder Atomsorte bleibt die Anzahl erhalten. Deshalb bleibt in einem geschlossenen System die Gesamtmasse erhalten. Beispiel: **2 H₂ + O₂ → 2 H₂O**; vorher und nachher 4 H-Atome und 2 O-Atome."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welches Wortschema beschreibt die Bildung von Magnesiumoxid?",
+      "optionen": [
+        "Magnesium + Sauerstoff → Magnesiumoxid",
+        "Magnesiumoxid + Sauerstoff → Magnesium",
+        "Magnesium + Magnesiumoxid → Sauerstoff"
+      ],
+      "richtig": 0,
+      "id": "schulziel-7-u1",
+      "lernziel": "schule-7",
+      "punkte": 1,
+      "erklaerung": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln."
+    },
+    {
+      "typ": "luecke",
+      "frage": "Ergänze das Wortschema.",
+      "text": "Eisen + {{0}} → {{1}}",
+      "luecken": [
+        [
+          "Schwefel"
+        ],
+        [
+          "Eisensulfid"
+        ]
+      ],
+      "id": "schulziel-7-u2",
+      "lernziel": "schule-7",
+      "punkte": 1,
+      "erklaerung": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln."
+    },
+    {
+      "typ": "offen",
+      "frage": "Schreibe das Wortschema: Wasserstoff reagiert mit Sauerstoff zu Wasser. Erkläre Plus und Pfeil.",
+      "musterloesung": "Wasserstoff + Sauerstoff → Wasser.\nDas Plus verbindet mehrere Ausgangsstoffe.\nDer Pfeil bedeutet reagieren zu.",
+      "kriterien": [
+        {
+          "text": "Wasserstoff + Sauerstoff → Wasser.",
+          "punkte": 1
+        },
+        {
+          "text": "Das Plus verbindet mehrere Ausgangsstoffe.",
+          "punkte": 1
+        },
+        {
+          "text": "Der Pfeil bedeutet reagieren zu.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": false,
+      "zeilen": 4,
+      "id": "schulziel-7-u3",
+      "lernziel": "schule-7",
+      "hilfe": "Schreibe **Ausgangsstoff + Ausgangsstoff → Reaktionsprodukt**. Links stehen die Stoffe vor der Reaktion, rechts die neu entstandenen Stoffe. Das Plus verbindet mehrere Stoffnamen; der Pfeil bedeutet **reagieren zu**. Beispiel: **Magnesium + Sauerstoff → Magnesiumoxid**. Ein Wortschema verwendet Stoffnamen, keine Formeln."
+    },
+    {
+      "typ": "zuordnen",
+      "frage": "Eisen + Schwefel → Eisensulfid: Ordne zu.",
+      "paare": [
+        [
+          "Eisen",
+          "Ausgangsstoff 1"
+        ],
+        [
+          "Schwefel",
+          "Ausgangsstoff 2"
+        ],
+        [
+          "Eisensulfid",
+          "Reaktionsprodukt"
+        ]
+      ],
+      "id": "schulziel-8-u1",
+      "lernziel": "schule-8",
+      "punkte": 1,
+      "erklaerung": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt."
+    },
+    {
+      "typ": "mc",
+      "frage": "Wo stehen die Edukte im Reaktionsschema?",
+      "optionen": [
+        "Links vom Reaktionspfeil.",
+        "Rechts vom Reaktionspfeil.",
+        "Immer auf beiden Seiten."
+      ],
+      "richtig": 0,
+      "id": "schulziel-8-u2",
+      "lernziel": "schule-8",
+      "punkte": 1,
+      "erklaerung": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt."
+    },
+    {
+      "typ": "offen",
+      "frage": "Erkläre Edukt und Produkt anhand von Magnesium + Sauerstoff → Magnesiumoxid.",
+      "musterloesung": "Edukte sind die umgesetzten Ausgangsstoffe.\nMagnesium und Sauerstoff sind hier die Edukte.\nMagnesiumoxid ist das neu gebildete Reaktionsprodukt.",
+      "kriterien": [
+        {
+          "text": "Edukte sind die umgesetzten Ausgangsstoffe.",
+          "punkte": 1
+        },
+        {
+          "text": "Magnesium und Sauerstoff sind hier die Edukte.",
+          "punkte": 1
+        },
+        {
+          "text": "Magnesiumoxid ist das neu gebildete Reaktionsprodukt.",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": false,
+      "zeilen": 4,
+      "id": "schulziel-8-u3",
+      "lernziel": "schule-8",
+      "hilfe": "**Ausgangsstoffe (Edukte)** liegen vor der chemischen Reaktion vor und werden umgesetzt. **Reaktionsprodukte** entstehen bei der Reaktion. Im Reaktionsschema stehen Edukte links und Produkte rechts vom Pfeil. Bei **Eisen + Schwefel → Eisensulfid** sind Eisen und Schwefel die Edukte; Eisensulfid ist das Produkt."
+    },
+    {
+      "typ": "zuordnen",
+      "frage": "Ordne den Beitrag zu.",
+      "paare": [
+        [
+          "Döbereiner",
+          "Dreiergruppen"
+        ],
+        [
+          "Newlands",
+          "Oktaven"
+        ],
+        [
+          "Mendelejew",
+          "Lücken und Vorhersagen"
+        ],
+        [
+          "Moseley",
+          "Ordnungszahl"
+        ]
+      ],
+      "id": "schulziel-9-u1",
+      "lernziel": "schule-9",
+      "punkte": 1,
+      "erklaerung": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl."
+    },
+    {
+      "typ": "reihenfolge",
+      "frage": "Ordne die Entwicklung zeitlich.",
+      "items": [
+        "Döbereiner: Dreiergruppen (1829)",
+        "Newlands: Oktaven (1864/65)",
+        "Mendelejew und Meyer: periodische Ordnung (1869)",
+        "Moseley: Ordnungszahl (1913)"
+      ],
+      "id": "schulziel-9-u2",
+      "lernziel": "schule-9",
+      "punkte": 1,
+      "erklaerung": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl."
+    },
+    {
+      "typ": "offen",
+      "frage": "Nenne drei Meilensteine der Entwicklung des Periodensystems mit dem jeweiligen Beitrag.",
+      "musterloesung": "Döbereiner: Dreiergruppen mit ähnlichen Eigenschaften (1829).\nMendelejew und unabhängig Meyer: periodische Ordnung; Mendelejew sagt fehlende Elemente voraus (1869).\nMoseley: Ordnungszahl als richtige Ordnungsgrösse (1913).",
+      "kriterien": [
+        {
+          "text": "Döbereiner: Dreiergruppen mit ähnlichen Eigenschaften (1829).",
+          "punkte": 1
+        },
+        {
+          "text": "Mendelejew und unabhängig Meyer: periodische Ordnung; Mendelejew sagt fehlende Elemente voraus (1869).",
+          "punkte": 1
+        },
+        {
+          "text": "Moseley: Ordnungszahl als richtige Ordnungsgrösse (1913).",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "skizze": false,
+      "zeilen": 4,
+      "id": "schulziel-9-u3",
+      "lernziel": "schule-9",
+      "hilfe": "**1829 Döbereiner:** Dreiergruppen mit ähnlichen Eigenschaften. **1864/65 Newlands:** wiederkehrende Eigenschaften bei Ordnung nach Atommasse (Oktaven). **1869 Mendelejew und unabhängig Lothar Meyer:** periodische Ordnung nach Masse und Eigenschaften; Mendelejew liess Lücken und sagte Elemente voraus. **1913 Moseley:** Die Ordnungszahl erklärt die richtige Reihenfolge; heute ordnen wir nach Protonenzahl."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Chlor-37 hat Z = 17. Wie viele Neutronen enthält es?",
+      "antwort": 20,
+      "toleranz": 0.01,
+      "einheit": "",
+      "id": "schulziel-10-u1",
+      "lernziel": "schule-10",
+      "punkte": 1,
+      "erklaerung": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2."
+    },
+    {
+      "typ": "zuordnen",
+      "frage": "Ordne die Angaben zu.",
+      "paare": [
+        [
+          "Ordnungszahl",
+          "Protonenzahl"
+        ],
         [
           "Periode",
           "waagrechte Zeile"
@@ -630,49 +1203,65 @@
           "senkrechte Spalte"
         ],
         [
-          "Ordnungszahl",
-          "Protonenzahl"
+          "Mittlere Atommasse",
+          "gewichteter Isotopenmittelwert"
         ]
       ],
-      "id": "u4-2",
-      "lernziel": "4",
+      "id": "schulziel-10-u2",
+      "lernziel": "schule-10",
       "punkte": 1,
-      "erklaerung": "Elemente sind nach steigender **Ordnungszahl** geordnet. Eine **Periode** ist eine waagrechte Zeile; bei einfachen Schalenmodellen gibt sie die Zahl besetzter Schalen an. **Gruppen** sind senkrechte Spalten. Hauptgruppenelemente einer Gruppe besitzen ähnlich viele Aussenelektronen und ähnliche Eigenschaften."
+      "erklaerung": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2."
     },
     {
-      "id": "u4-3",
       "typ": "offen",
-      "lernziel": "4",
-      "frage": "Aluminium steht in Periode 3 und Gruppe 13. Was verrät das über seine Hülle?",
-      "musterloesung": "Drei besetzte Schalen; drei Aussenelektronen.",
+      "frage": "Lies Natrium im PSE: Z = 11, mittlere Atommasse 22.99 u, Periode 3, Gruppe 1. Erkläre die Angaben; berechne n für Na-23.",
+      "musterloesung": "11 Protonen; neutrales Atom mit 11 Elektronen.\nPeriode 3: drei besetzte Schalen; Gruppe 1: ein Aussenelektron.\n22.99 u ist ein Mittelwert; für Na-23 gilt n = 23 - 11 = 12.",
       "kriterien": [
         {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
+          "text": "11 Protonen; neutrales Atom mit 11 Elektronen.",
+          "punkte": 1
+        },
+        {
+          "text": "Periode 3: drei besetzte Schalen; Gruppe 1: ein Aussenelektron.",
+          "punkte": 1
+        },
+        {
+          "text": "22.99 u ist ein Mittelwert; für Na-23 gilt n = 23 - 11 = 12.",
           "punkte": 1
         }
       ],
-      "punkte": 1,
+      "punkte": 3,
       "skizze": false,
       "zeilen": 4,
-      "hilfe": "Elemente sind nach steigender **Ordnungszahl** geordnet. Eine **Periode** ist eine waagrechte Zeile; bei einfachen Schalenmodellen gibt sie die Zahl besetzter Schalen an. **Gruppen** sind senkrechte Spalten. Hauptgruppenelemente einer Gruppe besitzen ähnlich viele Aussenelektronen und ähnliche Eigenschaften."
-    },
-    {
-      "typ": "mc",
-      "frage": "Welche Zuordnung stimmt?",
-      "optionen": [
-        "Kupfer: Metall; Sauerstoff: Nichtmetall; Neon: Edelgas",
-        "Sauerstoff: Metall; Neon: Metall",
-        "Alle gasförmigen Elemente sind Edelgase"
-      ],
-      "richtig": 0,
-      "id": "u5-1",
-      "lernziel": "5",
-      "punkte": 1,
-      "erklaerung": "**Metalle** leiten meist Strom und Wärme und sind verformbar. **Nichtmetalle** besitzen unterschiedliche Eigenschaften und leiten meist schlecht. **Edelgase** sind unter normalen Bedingungen gasförmig und reagieren wegen ihrer vollen Aussenschale nur sehr wenig."
+      "id": "schulziel-10-u3",
+      "lernziel": "schule-10",
+      "hilfe": "Das **Periodensystem** ordnet Elemente nach steigender **Ordnungszahl Z** (= Protonenzahl). **Perioden** sind Zeilen; im einfachen Schalenmodell entsprechen sie besetzten Schalen. **Gruppen** sind Spalten mit ähnlichen Eigenschaften. Im Kästchen stehen Symbol, Name, Z und mittlere Atommasse. Diese ist **keine Massenzahl A** eines einzelnen Isotops. Für Natrium-23 mit Z = 11 gilt p = e = 11, n = 23 - 11 = 12. Hauptgruppen: 1/2 bzw. 13-18 → 1/2 bzw. 3-8 Aussenelektronen; Helium hat 2."
     },
     {
       "typ": "zuordnen",
-      "frage": "Ordne Beispiel und Familie zu.",
+      "frage": "Ordne die Flammenfarben zu.",
+      "paare": [
+        [
+          "Lithium",
+          "karminrot"
+        ],
+        [
+          "Natrium",
+          "gelb"
+        ],
+        [
+          "Kalium",
+          "violett"
+        ]
+      ],
+      "id": "schulziel-11-u1",
+      "lernziel": "schule-11",
+      "punkte": 1,
+      "erklaerung": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen."
+    },
+    {
+      "typ": "zuordnen",
+      "frage": "Ordne die Familie zu.",
       "paare": [
         [
           "Natrium",
@@ -683,424 +1272,333 @@
           "Halogen"
         ],
         [
-          "Argon",
+          "Neon",
           "Edelgas"
         ]
       ],
-      "id": "u5-2",
-      "lernziel": "5",
+      "id": "schulziel-11-u2",
+      "lernziel": "schule-11",
       "punkte": 1,
-      "erklaerung": "**Metalle** leiten meist Strom und Wärme und sind verformbar. **Nichtmetalle** besitzen unterschiedliche Eigenschaften und leiten meist schlecht. **Edelgase** sind unter normalen Bedingungen gasförmig und reagieren wegen ihrer vollen Aussenschale nur sehr wenig."
+      "erklaerung": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen."
     },
     {
-      "id": "u5-3",
       "typ": "offen",
-      "lernziel": "5",
-      "frage": "Begründe, warum Kupfer für Stromkabel geeignet ist. Nenne eine Eigenschaft von Neon.",
-      "musterloesung": "Kupfer leitet elektrischen Strom und ist zu Drähten verformbar. Neon reagiert wenig und ist gasförmig.",
+      "frage": "Vergleiche Alkalimetalle, Halogene und Edelgase. Nenne die drei Flammenfarben Li, Na und K.",
+      "musterloesung": "Alkalimetalle sind reaktionsfreudige Metalle in Gruppe 1 ohne H.\nHalogene sind reaktionsfreudige Nichtmetalle in Gruppe 17; Edelgase in Gruppe 18 reagieren wenig.\nLi karminrot; Na gelb; K violett.",
       "kriterien": [
         {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
+          "text": "Alkalimetalle sind reaktionsfreudige Metalle in Gruppe 1 ohne H.",
+          "punkte": 1
+        },
+        {
+          "text": "Halogene sind reaktionsfreudige Nichtmetalle in Gruppe 17; Edelgase in Gruppe 18 reagieren wenig.",
+          "punkte": 1
+        },
+        {
+          "text": "Li karminrot; Na gelb; K violett.",
           "punkte": 1
         }
       ],
-      "punkte": 1,
+      "punkte": 3,
       "skizze": false,
       "zeilen": 4,
-      "hilfe": "**Metalle** leiten meist Strom und Wärme und sind verformbar. **Nichtmetalle** besitzen unterschiedliche Eigenschaften und leiten meist schlecht. **Edelgase** sind unter normalen Bedingungen gasförmig und reagieren wegen ihrer vollen Aussenschale nur sehr wenig."
-    },
-    {
-      "typ": "mc",
-      "frage": "Ein neutrales Atom gibt ein Elektron ab. Es wird ...",
-      "optionen": [
-        "positiv geladen",
-        "negativ geladen",
-        "zu einem anderen Element"
-      ],
-      "richtig": 0,
-      "id": "u6-1",
-      "lernziel": "6",
-      "punkte": 1,
-      "erklaerung": "Ein **Ion** ist ein elektrisch geladenes Atom oder eine geladene Atomgruppe. **Elektronenabgabe → positives Ion**, Elektronenaufnahme → negatives Ion. Bei diesen Vorgängen bleibt die Protonenzahl unverändert."
-    },
-    {
-      "typ": "zahl",
-      "frage": "Wie viele Elektronen hat Na⁺ bei 11 Protonen?",
-      "antwort": 10,
-      "einheit": "",
-      "toleranz": 0.01,
-      "id": "u6-2",
-      "lernziel": "6",
-      "punkte": 1,
-      "erklaerung": "Ein **Ion** ist ein elektrisch geladenes Atom oder eine geladene Atomgruppe. **Elektronenabgabe → positives Ion**, Elektronenaufnahme → negatives Ion. Bei diesen Vorgängen bleibt die Protonenzahl unverändert."
-    },
-    {
-      "id": "u6-3",
-      "typ": "offen",
-      "lernziel": "6",
-      "frage": "Erkläre, wie aus einem neutralen Chloratom ein Chloridion wird.",
-      "musterloesung": "Ein Elektron wird aufgenommen; aus 17 Elektronen werden 18, bei weiterhin 17 Protonen. Die Ladung ist -1.",
-      "kriterien": [
-        {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
-          "punkte": 1
-        }
-      ],
-      "punkte": 1,
-      "skizze": false,
-      "zeilen": 4,
-      "hilfe": "Ein **Ion** ist ein elektrisch geladenes Atom oder eine geladene Atomgruppe. **Elektronenabgabe → positives Ion**, Elektronenaufnahme → negatives Ion. Bei diesen Vorgängen bleibt die Protonenzahl unverändert."
-    },
-    {
-      "typ": "mc",
-      "frage": "Was ist reines Wasser H₂O?",
-      "optionen": [
-        "Eine Verbindung",
-        "Ein Element",
-        "Ein Gemisch"
-      ],
-      "richtig": 0,
-      "id": "u7-1",
-      "lernziel": "7",
-      "punkte": 1,
-      "erklaerung": "Ein **Element** besteht aus einer Atomsorte. Eine **Verbindung** enthält chemisch gebundene Atome verschiedener Elemente in einem festen Verhältnis. Ein **Gemisch** enthält mehrere Stoffe nebeneinander; seine Zusammensetzung kann variieren."
-    },
-    {
-      "typ": "zuordnen",
-      "frage": "Ordne zu.",
-      "paare": [
-        [
-          "O₂",
-          "Element aus Molekülen"
-        ],
-        [
-          "H₂O",
-          "chemische Verbindung"
-        ],
-        [
-          "Luft",
-          "Gasgemisch"
-        ]
-      ],
-      "id": "u7-2",
-      "lernziel": "7",
-      "punkte": 1,
-      "erklaerung": "Ein **Element** besteht aus einer Atomsorte. Eine **Verbindung** enthält chemisch gebundene Atome verschiedener Elemente in einem festen Verhältnis. Ein **Gemisch** enthält mehrere Stoffe nebeneinander; seine Zusammensetzung kann variieren."
-    },
-    {
-      "id": "u7-3",
-      "typ": "offen",
-      "lernziel": "7",
-      "frage": "Zeichne Teilchenbilder für O₂, H₂O und ein Gemisch aus beiden.",
-      "musterloesung": "O₂: Paare gleicher Atome. H₂O: zwei H und ein O pro Molekül. Gemisch: beide Molekülarten nebeneinander.",
-      "kriterien": [
-        {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
-          "punkte": 1
-        }
-      ],
-      "punkte": 1,
-      "skizze": true,
-      "zeilen": 4,
-      "hilfe": "Ein **Element** besteht aus einer Atomsorte. Eine **Verbindung** enthält chemisch gebundene Atome verschiedener Elemente in einem festen Verhältnis. Ein **Gemisch** enthält mehrere Stoffe nebeneinander; seine Zusammensetzung kann variieren."
-    },
-    {
-      "typ": "mc",
-      "frage": "Welche Aussage ist eine Beobachtung?",
-      "optionen": [
-        "Die Flüssigkeit leitet Strom.",
-        "Die Ionen bewegen sich zur Elektrode.",
-        "Das Modell erklärt die Leitfähigkeit."
-      ],
-      "richtig": 0,
-      "id": "u8-1",
-      "lernziel": "8",
-      "punkte": 1,
-      "erklaerung": "Modelle vereinfachen die Wirklichkeit. Sie machen Unsichtbares erklärbar und helfen bei Vorhersagen. Ein **Teilchenmodell** erklärt Stoffeigenschaften; das **Schalenmodell** beschreibt die Elektronenhülle vereinfacht. Ein Modell ist keine Fotografie und hat einen begrenzten Geltungsbereich."
-    },
-    {
-      "typ": "luecke",
-      "frage": "Ergänze.",
-      "text": "Ein Modell ist eine {{0}} der Wirklichkeit, keine {{1}}.",
-      "luecken": [
-        [
-          "Vereinfachung",
-          "vereinfachte Darstellung"
-        ],
-        [
-          "Fotografie",
-          "Foto"
-        ]
-      ],
-      "id": "u8-2",
-      "lernziel": "8",
-      "punkte": 1,
-      "erklaerung": "Modelle vereinfachen die Wirklichkeit. Sie machen Unsichtbares erklärbar und helfen bei Vorhersagen. Ein **Teilchenmodell** erklärt Stoffeigenschaften; das **Schalenmodell** beschreibt die Elektronenhülle vereinfacht. Ein Modell ist keine Fotografie und hat einen begrenzten Geltungsbereich."
-    },
-    {
-      "id": "u8-3",
-      "typ": "offen",
-      "lernziel": "8",
-      "frage": "Nenne einen Nutzen und eine Grenze des Schalenmodells.",
-      "musterloesung": "Es hilft beim Zählen und Verteilen der Elektronen. Es zeigt keine realen festen Umlaufbahnen und ist für kompliziertere Atome nur begrenzt geeignet.",
-      "kriterien": [
-        {
-          "text": "Antwort beziehungsweise Zeichnung stimmt inhaltlich mit der Musterlösung überein.",
-          "punkte": 1
-        }
-      ],
-      "punkte": 1,
-      "skizze": false,
-      "zeilen": 4,
-      "hilfe": "Modelle vereinfachen die Wirklichkeit. Sie machen Unsichtbares erklärbar und helfen bei Vorhersagen. Ein **Teilchenmodell** erklärt Stoffeigenschaften; das **Schalenmodell** beschreibt die Elektronenhülle vereinfacht. Ein Modell ist keine Fotografie und hat einen begrenzten Geltungsbereich."
+      "id": "schulziel-11-u3",
+      "lernziel": "schule-11",
+      "hilfe": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen."
     }
   ],
   "pruefungen": [
     {
-      "id": "test-32",
-      "titel": "Atombau und Periodensystem - Testprüfung",
+      "id": "schulziele-test",
+      "titel": "Testprüfung zu den elf Schulzielen",
       "richtzeit": 45,
-      "hinweis": "32 Punkte. Grundlagenprüfung zu selbst formulierten Lernzielen; noch kein Abgleich mit den Prüfungszielen der Schule. Zeichnungen auf Papier. Offene Aufgaben anhand der Kriterien selbst bewerten.",
+      "hinweis": "33 Punkte. Alle elf Schulziele in Originalreihenfolge. Zeichnungen auf Papier; offene Antworten anhand der Kriterien selbst bewerten.",
       "aufgaben": [
         {
-          "id": "p1",
+          "typ": "offen",
+          "frage": "Erkläre das Kern-Hülle-Modell mit zwei Beobachtungen aus dem Goldfolienversuch.",
+          "musterloesung": "Die meisten Teilchen durchdringen die Folie: Atome enthalten viel leeren Raum.\nWenige Teilchen werden stark abgelenkt: kleiner, massereicher, positiver Kern.\nElektronen bilden die negativ geladene Hülle.",
+          "kriterien": [
+            {
+              "text": "Die meisten Teilchen durchdringen die Folie: Atome enthalten viel leeren Raum.",
+              "punkte": 1
+            },
+            {
+              "text": "Wenige Teilchen werden stark abgelenkt: kleiner, massereicher, positiver Kern.",
+              "punkte": 1
+            },
+            {
+              "text": "Elektronen bilden die negativ geladene Hülle.",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "skizze": false,
+          "zeilen": 4,
+          "id": "schulziel-1-p",
+          "lernziel": "schule-1",
           "nr": "1",
+          "titel": "Kern und Hülle"
+        },
+        {
           "typ": "offen",
-          "lernziel": "1",
-          "titel": "Bausteine des Atoms",
-          "frage": "Zeichne ein Atommodell und beschrifte Kern, Hülle, Proton und Elektron. Ergänze die Ladung von Proton und Elektron.",
-          "punkte": 4,
-          "musterloesung": "Kern korrekt abgegrenzt\nHülle um den Kern eingezeichnet\nProton im Kern mit positiver Ladung\nElektron in der Hülle mit negativer Ladung",
+          "frage": "Ein neutrales Magnesium-26-Atom hat Z = 12. Berechne p, n und e sowie die ungefähre Atommasse.",
+          "musterloesung": "12 Protonen und 12 Elektronen.\n26 - 12 = 14 Neutronen.\nUngefähre Masse 26 u.",
           "kriterien": [
             {
-              "text": "Kern korrekt abgegrenzt",
+              "text": "12 Protonen und 12 Elektronen.",
               "punkte": 1
             },
             {
-              "text": "Hülle um den Kern eingezeichnet",
+              "text": "14 Neutronen.",
               "punkte": 1
             },
             {
-              "text": "Proton im Kern mit positiver Ladung",
-              "punkte": 1
-            },
-            {
-              "text": "Elektron in der Hülle mit negativer Ladung",
+              "text": "Ungefähre Masse 26 u.",
               "punkte": 1
             }
           ],
-          "skizze": true,
-          "zeilen": 6
-        },
-        {
-          "id": "p2",
+          "punkte": 3,
+          "skizze": false,
+          "zeilen": 4,
+          "id": "schulziel-2-p",
+          "lernziel": "schule-2",
           "nr": "2",
+          "titel": "Aufbau eines Atoms"
+        },
+        {
           "typ": "offen",
-          "lernziel": "2",
-          "titel": "Ordnungszahl und Massenzahl",
-          "frage": "Ein neutrales Sauerstoff-18-Atom hat Z = 8 und A = 18. Bestimme Protonen, Neutronen und Elektronen. Erkläre den Unterschied zu Sauerstoff-16.",
-          "punkte": 4,
-          "musterloesung": "8 Protonen\n10 Neutronen\n8 Elektronen\nSauerstoff-16 hat ebenfalls 8 Protonen, aber nur 8 Neutronen",
+          "frage": "Vergleiche Teilchenmodell und Atommodell an je einem Beispiel.",
+          "musterloesung": "Teilchenmodell erklärt z. B. Gasdruck oder Aggregatzustände mit vielen Teilchen.\nAtommodell zeigt Kern und Elektronenhülle eines Atoms.\nBeide Modelle vereinfachen die Wirklichkeit.",
           "kriterien": [
             {
-              "text": "8 Protonen",
+              "text": "Teilchenmodell erklärt z. B. Gasdruck oder Aggregatzustände mit vielen Teilchen.",
               "punkte": 1
             },
             {
-              "text": "10 Neutronen",
+              "text": "Atommodell zeigt Kern und Elektronenhülle eines Atoms.",
               "punkte": 1
             },
             {
-              "text": "8 Elektronen",
-              "punkte": 1
-            },
-            {
-              "text": "Sauerstoff-16 hat ebenfalls 8 Protonen, aber nur 8 Neutronen",
+              "text": "Beide Modelle vereinfachen die Wirklichkeit.",
               "punkte": 1
             }
           ],
+          "punkte": 3,
           "skizze": false,
-          "zeilen": 4
-        },
-        {
-          "id": "p3",
+          "zeilen": 4,
+          "id": "schulziel-3-p",
+          "lernziel": "schule-3",
           "nr": "3",
+          "titel": "Teilchenmodell und Atommodell"
+        },
+        {
           "typ": "offen",
-          "lernziel": "3",
-          "titel": "Schalenmodell zeichnen",
-          "frage": "Zeichne ein neutrales Magnesiumatom (Z = 12) im Schalenmodell. Gib die Elektronenverteilung an und markiere die Aussenelektronen.",
-          "punkte": 4,
-          "musterloesung": "Drei besetzte Schalen\n2 Elektronen auf der ersten Schale\n8 Elektronen auf der zweiten Schale\n2 Elektronen auf der dritten Schale als Aussenelektronen markiert",
+          "frage": "Zeichne das Stoffdiagramm und ordne Eisen, Wasser und Salzwasser ein.",
+          "musterloesung": "Stoffe verzweigen in Reinstoffe und Gemische.\nReinstoffe verzweigen in Elemente und Verbindungen.\nEisen: Element; Wasser: Verbindung; Salzwasser: Gemisch.",
           "kriterien": [
             {
-              "text": "Drei besetzte Schalen",
+              "text": "Stoffe verzweigen in Reinstoffe und Gemische.",
               "punkte": 1
             },
             {
-              "text": "2 Elektronen auf der ersten Schale",
+              "text": "Reinstoffe verzweigen in Elemente und Verbindungen.",
               "punkte": 1
             },
             {
-              "text": "8 Elektronen auf der zweiten Schale",
-              "punkte": 1
-            },
-            {
-              "text": "2 Elektronen auf der dritten Schale als Aussenelektronen markiert",
+              "text": "Eisen: Element; Wasser: Verbindung; Salzwasser: Gemisch.",
               "punkte": 1
             }
           ],
+          "punkte": 3,
           "skizze": true,
-          "zeilen": 6
-        },
-        {
-          "id": "p4",
+          "zeilen": 6,
+          "id": "schulziel-4-p",
+          "lernziel": "schule-4",
           "nr": "4",
+          "titel": "Elemente und Stoffgemische"
+        },
+        {
           "typ": "offen",
-          "lernziel": "4",
-          "titel": "Das Periodensystem lesen",
-          "frage": "Erkläre Periode und Gruppe. Bestimme für Natrium (Periode 3, Gruppe 1) die Zahl der besetzten Schalen und der Aussenelektronen.",
-          "punkte": 4,
-          "musterloesung": "Periode = waagrechte Zeile\nGruppe = senkrechte Spalte\nNatrium hat drei besetzte Schalen\nNatrium hat ein Aussenelektron",
+          "frage": "Erkläre Isotope am Beispiel Neon-20 und Neon-22 (Z = 10). Übungswerte: 90 % mit 20 u, 10 % mit 22 u. Berechne die mittlere Atommasse.",
+          "musterloesung": "Beide besitzen 10 Protonen.\nNeon-20 hat 10, Neon-22 hat 12 Neutronen.\n0.90 × 20 u + 0.10 × 22 u = 20.2 u.",
           "kriterien": [
             {
-              "text": "Periode = waagrechte Zeile",
+              "text": "Gleiche Protonenzahl (10).",
               "punkte": 1
             },
             {
-              "text": "Gruppe = senkrechte Spalte",
+              "text": "10 bzw. 12 Neutronen.",
               "punkte": 1
             },
             {
-              "text": "Natrium hat drei besetzte Schalen",
-              "punkte": 1
-            },
-            {
-              "text": "Natrium hat ein Aussenelektron",
+              "text": "Gewichteter Mittelwert 20.2 u.",
               "punkte": 1
             }
           ],
+          "punkte": 3,
           "skizze": false,
-          "zeilen": 4
-        },
-        {
-          "id": "p5",
+          "zeilen": 4,
+          "id": "schulziel-5-p",
+          "lernziel": "schule-5",
           "nr": "5",
+          "titel": "Isotope und mittlere Atommasse"
+        },
+        {
           "typ": "offen",
-          "lernziel": "5",
-          "titel": "Elementfamilien und Stoffarten",
-          "frage": "Nenne zwei typische Metalleigenschaften. Ordne Sauerstoff den Nichtmetallen zu und begründe die geringe Reaktionsfreude von Edelgasen im einfachen Modell.",
-          "punkte": 4,
-          "musterloesung": "Metalle leiten elektrischen Strom gut\nMetalle sind meist gut verformbar\nSauerstoff ist ein Nichtmetall\nEdelgase besitzen eine volle Aussenschale",
+          "frage": "Erkläre mit einem Teilchenbild, weshalb 2 H₂ + O₂ → 2 H₂O eine Neuanordnung ist.",
+          "musterloesung": "Vorher: zwei H₂-Moleküle und ein O₂-Molekül.\nNachher: zwei H₂O-Moleküle; Bindungen sind anders angeordnet.\nVorher und nachher: 4 H-Atome und 2 O-Atome.",
           "kriterien": [
             {
-              "text": "Metalle leiten elektrischen Strom gut",
+              "text": "Vorher: zwei H₂-Moleküle und ein O₂-Molekül.",
               "punkte": 1
             },
             {
-              "text": "Metalle sind meist gut verformbar",
+              "text": "Nachher: zwei H₂O-Moleküle; Bindungen sind anders angeordnet.",
               "punkte": 1
             },
             {
-              "text": "Sauerstoff ist ein Nichtmetall",
-              "punkte": 1
-            },
-            {
-              "text": "Edelgase besitzen eine volle Aussenschale",
+              "text": "Vorher und nachher: 4 H-Atome und 2 O-Atome.",
               "punkte": 1
             }
           ],
-          "skizze": false,
-          "zeilen": 4
-        },
-        {
-          "id": "p6",
+          "punkte": 3,
+          "skizze": true,
+          "zeilen": 6,
+          "id": "schulziel-6-p",
+          "lernziel": "schule-6",
           "nr": "6",
+          "titel": "Chemische Reaktionen"
+        },
+        {
           "typ": "offen",
-          "lernziel": "6",
-          "titel": "Ionen entstehen",
-          "frage": "Ein neutrales Magnesiumatom (12 Protonen, 12 Elektronen) gibt zwei Elektronen ab. Nenne die neue Elektronenzahl, die Ladung, das Ionensymbol und die unveränderte Teilchenzahl.",
-          "punkte": 4,
-          "musterloesung": "10 Elektronen\nLadung +2\nIonensymbol Mg²⁺\nProtonenzahl bleibt 12",
+          "frage": "Kupfer reagiert mit Sauerstoff zu Kupferoxid. Schreibe das Wortschema und erkläre Plus und Pfeil.",
+          "musterloesung": "Kupfer + Sauerstoff → Kupferoxid.\nPlus verbindet die Ausgangsstoffe.\nPfeil bedeutet reagieren zu.",
           "kriterien": [
             {
-              "text": "10 Elektronen",
+              "text": "Kupfer + Sauerstoff → Kupferoxid.",
               "punkte": 1
             },
             {
-              "text": "Ladung +2",
+              "text": "Plus verbindet die Ausgangsstoffe.",
               "punkte": 1
             },
             {
-              "text": "Ionensymbol Mg²⁺",
-              "punkte": 1
-            },
-            {
-              "text": "Protonenzahl bleibt 12",
+              "text": "Pfeil bedeutet reagieren zu.",
               "punkte": 1
             }
           ],
+          "punkte": 3,
           "skizze": false,
-          "zeilen": 4
-        },
-        {
-          "id": "p7",
+          "zeilen": 4,
+          "id": "schulziel-7-p",
+          "lernziel": "schule-7",
           "nr": "7",
-          "typ": "offen",
-          "lernziel": "7",
-          "titel": "Element, Verbindung und Gemisch",
-          "frage": "Ordne O₂, H₂O und Salzwasser als Element, Verbindung oder Gemisch ein. Erkläre zusätzlich, warum O₂ trotz zweier Atome keine Verbindung ist.",
-          "punkte": 4,
-          "musterloesung": "O₂ ist ein Element\nH₂O ist eine Verbindung\nSalzwasser ist ein Gemisch\nO₂ enthält nur eine Atomsorte",
-          "kriterien": [
-            {
-              "text": "O₂ ist ein Element",
-              "punkte": 1
-            },
-            {
-              "text": "H₂O ist eine Verbindung",
-              "punkte": 1
-            },
-            {
-              "text": "Salzwasser ist ein Gemisch",
-              "punkte": 1
-            },
-            {
-              "text": "O₂ enthält nur eine Atomsorte",
-              "punkte": 1
-            }
-          ],
-          "skizze": false,
-          "zeilen": 4
+          "titel": "Reaktionsschema in Worten"
         },
         {
-          "id": "p8",
-          "nr": "8",
           "typ": "offen",
-          "lernziel": "8",
-          "titel": "Modelle und Beobachtungen",
-          "frage": "Nenne zwei Vorteile eines Atommodells und zwei Grenzen einer Schalenzeichnung.",
-          "punkte": 4,
-          "musterloesung": "Unsichtbare Strukturen werden anschaulich\nTeilchenzahlen oder einfache Zusammenhänge lassen sich erklären\nZeichnung ist nicht massstabsgetreu\nElektronen bewegen sich nicht wie Planeten auf gezeichneten festen Kreisbahnen",
+          "frage": "Erkläre Edukt und Produkt anhand von Magnesium + Sauerstoff → Magnesiumoxid.",
+          "musterloesung": "Edukte sind die umgesetzten Ausgangsstoffe.\nMagnesium und Sauerstoff sind hier die Edukte.\nMagnesiumoxid ist das neu gebildete Reaktionsprodukt.",
           "kriterien": [
             {
-              "text": "Unsichtbare Strukturen werden anschaulich",
+              "text": "Edukte sind die umgesetzten Ausgangsstoffe.",
               "punkte": 1
             },
             {
-              "text": "Teilchenzahlen oder einfache Zusammenhänge lassen sich erklären",
+              "text": "Magnesium und Sauerstoff sind hier die Edukte.",
               "punkte": 1
             },
             {
-              "text": "Zeichnung ist nicht massstabsgetreu",
-              "punkte": 1
-            },
-            {
-              "text": "Elektronen bewegen sich nicht wie Planeten auf gezeichneten festen Kreisbahnen",
+              "text": "Magnesiumoxid ist das neu gebildete Reaktionsprodukt.",
               "punkte": 1
             }
           ],
+          "punkte": 3,
           "skizze": false,
-          "zeilen": 4
+          "zeilen": 4,
+          "id": "schulziel-8-p",
+          "lernziel": "schule-8",
+          "nr": "8",
+          "titel": "Ausgangsstoff und Produkt"
+        },
+        {
+          "typ": "offen",
+          "frage": "Nenne drei Meilensteine der Entwicklung des Periodensystems mit dem jeweiligen Beitrag.",
+          "musterloesung": "Döbereiner: Dreiergruppen mit ähnlichen Eigenschaften (1829).\nMendelejew und unabhängig Meyer: periodische Ordnung; Mendelejew sagt fehlende Elemente voraus (1869).\nMoseley: Ordnungszahl als richtige Ordnungsgrösse (1913).",
+          "kriterien": [
+            {
+              "text": "Döbereiner: Dreiergruppen mit ähnlichen Eigenschaften (1829).",
+              "punkte": 1
+            },
+            {
+              "text": "Mendelejew und unabhängig Meyer: periodische Ordnung; Mendelejew sagt fehlende Elemente voraus (1869).",
+              "punkte": 1
+            },
+            {
+              "text": "Moseley: Ordnungszahl als richtige Ordnungsgrösse (1913).",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "skizze": false,
+          "zeilen": 4,
+          "id": "schulziel-9-p",
+          "lernziel": "schule-9",
+          "nr": "9",
+          "titel": "Geschichte des Periodensystems"
+        },
+        {
+          "typ": "offen",
+          "frage": "Lies Natrium im PSE: Z = 11, mittlere Atommasse 22.99 u, Periode 3, Gruppe 1. Erkläre die Angaben; berechne n für Na-23.",
+          "musterloesung": "11 Protonen; neutrales Atom mit 11 Elektronen.\nPeriode 3: drei besetzte Schalen; Gruppe 1: ein Aussenelektron.\n22.99 u ist ein Mittelwert; für Na-23 gilt n = 23 - 11 = 12.",
+          "kriterien": [
+            {
+              "text": "11 Protonen; neutrales Atom mit 11 Elektronen.",
+              "punkte": 1
+            },
+            {
+              "text": "Periode 3: drei besetzte Schalen; Gruppe 1: ein Aussenelektron.",
+              "punkte": 1
+            },
+            {
+              "text": "22.99 u ist ein Mittelwert; für Na-23 gilt n = 23 - 11 = 12.",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "skizze": false,
+          "zeilen": 4,
+          "id": "schulziel-10-p",
+          "lernziel": "schule-10",
+          "nr": "10",
+          "titel": "Das Periodensystem lesen"
+        },
+        {
+          "typ": "offen",
+          "frage": "Vergleiche Alkalimetalle, Halogene und Edelgase. Nenne die drei Flammenfarben Li, Na und K.",
+          "musterloesung": "Alkalimetalle sind reaktionsfreudige Metalle in Gruppe 1 ohne H.\nHalogene sind reaktionsfreudige Nichtmetalle in Gruppe 17; Edelgase in Gruppe 18 reagieren wenig.\nLi karminrot; Na gelb; K violett.",
+          "kriterien": [
+            {
+              "text": "Alkalimetalle sind reaktionsfreudige Metalle in Gruppe 1 ohne H.",
+              "punkte": 1
+            },
+            {
+              "text": "Halogene sind reaktionsfreudige Nichtmetalle in Gruppe 17; Edelgase in Gruppe 18 reagieren wenig.",
+              "punkte": 1
+            },
+            {
+              "text": "Li karminrot; Na gelb; K violett.",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "skizze": false,
+          "zeilen": 4,
+          "id": "schulziel-11-p",
+          "lernziel": "schule-11",
+          "nr": "11",
+          "titel": "Drei wichtige Elementfamilien"
         }
       ]
     }

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="374.4pt" viewBox="0 0 648 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T06:46:00.531367</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4 
+L 648 374.4 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.196518 176.4 
+Q 325.799229 176.4 603.047839 176.4 
+" clip-path="url(#p2b88d83f04)" style="fill: none; stroke: #2563eb; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 596.647839 173.2 
+L 603.047839 176.4 
+L 596.647839 179.6 
+z
+" clip-path="url(#p2b88d83f04)" style="fill: #2563eb; stroke: #2563eb; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 79.2 167.76 
+C 81.491355 167.76 83.68917 168.670365 85.309403 170.290597 
+C 86.929635 171.91083 87.84 174.108645 87.84 176.4 
+C 87.84 178.691355 86.929635 180.88917 85.309403 182.509403 
+C 83.68917 184.129635 81.491355 185.04 79.2 185.04 
+C 76.908645 185.04 74.71083 184.129635 73.090597 182.509403 
+C 71.470365 180.88917 70.56 178.691355 70.56 176.4 
+C 70.56 174.108645 71.470365 171.91083 73.090597 170.290597 
+C 74.71083 168.670365 76.908645 167.76 79.2 167.76 
+z
+" clip-path="url(#p2b88d83f04)" style="fill: #2563eb; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 234 167.76 
+C 236.291355 167.76 238.48917 168.670365 240.109403 170.290597 
+C 241.729635 171.91083 242.64 174.108645 242.64 176.4 
+C 242.64 178.691355 241.729635 180.88917 240.109403 182.509403 
+C 238.48917 184.129635 236.291355 185.04 234 185.04 
+C 231.708645 185.04 229.51083 184.129635 227.890597 182.509403 
+C 226.270365 180.88917 225.36 178.691355 225.36 176.4 
+C 225.36 174.108645 226.270365 171.91083 227.890597 170.290597 
+C 229.51083 168.670365 231.708645 167.76 234 167.76 
+z
+" clip-path="url(#p2b88d83f04)" style="fill: #2563eb; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 396 167.76 
+C 398.291355 167.76 400.48917 168.670365 402.109403 170.290597 
+C 403.729635 171.91083 404.64 174.108645 404.64 176.4 
+C 404.64 178.691355 403.729635 180.88917 402.109403 182.509403 
+C 400.48917 184.129635 398.291355 185.04 396 185.04 
+C 393.708645 185.04 391.51083 184.129635 389.890597 182.509403 
+C 388.270365 180.88917 387.36 178.691355 387.36 176.4 
+C 387.36 174.108645 388.270365 171.91083 389.890597 170.290597 
+C 391.51083 168.670365 393.708645 167.76 396 167.76 
+z
+" clip-path="url(#p2b88d83f04)" style="fill: #2563eb; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 565.2 167.76 
+C 567.491355 167.76 569.68917 168.670365 571.309403 170.290597 
+C 572.929635 171.91083 573.84 174.108645 573.84 176.4 
+C 573.84 178.691355 572.929635 180.88917 571.309403 182.509403 
+C 569.68917 184.129635 567.491355 185.04 565.2 185.04 
+C 562.908645 185.04 560.71083 184.129635 559.090597 182.509403 
+C 557.470365 180.88917 556.56 178.691355 556.56 176.4 
+C 556.56 174.108645 557.470365 171.91083 559.090597 170.290597 
+C 560.71083 168.670365 562.908645 167.76 565.2 167.76 
+z
+" clip-path="url(#p2b88d83f04)" style="fill: #2563eb; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="79.2" y="143.146563" transform="rotate(-0 79.2 143.146563)">1829</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="79.2" y="228.166875" transform="rotate(-0 79.2 228.166875)">Döbereiner</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="79.2" y="284.939062" transform="rotate(-0 79.2 284.939062)">Dreiergruppen</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="234" y="143.146563" transform="rotate(-0 234 143.146563)">1864/65</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="234" y="228.166875" transform="rotate(-0 234 228.166875)">Newlands</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="234" y="284.939062" transform="rotate(-0 234 284.939062)">Oktaven</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="396" y="143.146563" transform="rotate(-0 396 143.146563)">1869</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(335.290781 216.5805)">Mendelejew</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(342.140625 239.612625)">und Meyer</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="396" y="284.939062" transform="rotate(-0 396 284.939062)">periodische Ordnung</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="565.2" y="143.146563" transform="rotate(-0 565.2 143.146563)">1913</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="565.2" y="228.096563" transform="rotate(-0 565.2 228.096563)">Moseley</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="565.2" y="284.939062" transform="rotate(-0 565.2 284.939062)">Ordnungszahl</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="324" y="52.939375" transform="rotate(-0 324 52.939375)">Von ähnlichen Eigenschaften zur Protonenzahl</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #008b8b" x="324" y="343.090938" transform="rotate(-0 324 343.090938)">Mendelejew liess Lücken für noch unbekannte Elemente.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2b88d83f04">
+   <rect x="0" y="0" width="648" height="374.4"/>
+  </clipPath>
+ </defs>
+</svg>
