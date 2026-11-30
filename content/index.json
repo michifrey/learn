@@ -677,6 +677,20 @@
       ]
     },
     {
+      "id": "rzg-absolutismus-aufklaerung-revolution",
+      "fach": "rzg",
+      "klasse": 8,
+      "stufen": [],
+      "titel": "Absolutismus, Aufklärung und Revolution",
+      "untertitel": "Ludwig XIV., Versailles, Merkantilismus, Menschenrechte und die 16 Schulziele",
+      "datei": "themen/rzg-absolutismus-aufklaerung-revolution.json",
+      "angebot": [
+        "16 Kapitel",
+        "24 Übungen",
+        "2 Prüfungen"
+      ]
+    },
+    {
       "id": "prisma-vernetzte-lebensraeume",
       "fach": "bio",
       "klasse": 9,
