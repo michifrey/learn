@@ -60,10 +60,25 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
     assert.equal(topic.lernen.length, schoolGoals ? 12 : 9);
     assert.equal(topic.uebungen.length, schoolGoals ? 33 : 24);
     assert.equal(api.deck(topic).length, schoolGoals ? 11 : 20);
-    assert.equal(topic.pruefungen.length, 1);
-    assert.equal(topic.pruefungen[0].aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
+    assert.equal(topic.pruefungen.length, schoolGoals ? 2 : 1);
+    assert.equal(topic.pruefungen.find(p => p.id !== "test-60-beschriften").aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
     await api.renderTopic(meta.id, 'lernen', schoolGoals ? 'schulziel-1' : 'lz-1');
     if (schoolGoals) {
+      const exam = topic.pruefungen.find(p => p.id === 'test-60-beschriften');
+      assert(exam);
+      assert.equal(exam.richtzeit, 60);
+      assert.equal(exam.aufgaben.length, 11);
+      assert.equal(exam.aufgaben.reduce((s, a) => s + a.punkte, 0), 60);
+      assert.deepEqual(Array.from(exam.aufgaben, a => a.lernziel), Array.from(topic.lernziele, lz => lz.id));
+      assert.equal(exam.aufgaben.filter(a => a.bild).length, 5);
+      for (const a of exam.aufgaben) {
+        if (a.bild) {
+          assert(fs.existsSync(path.join(root, a.bild)));
+          assert(api.aufgabeHTML(a).includes(a.bild), 'Exam renders its blank diagram');
+        }
+        if (a.loesungBild) assert(fs.existsSync(path.join(root, a.loesungBild)));
+      }
+      assert(topic.quellen.some(q => q.url?.endsWith('Chemie_Uebungspruefung_11_Lernziele.pdf') || q.datei?.endsWith('Chemie_Uebungspruefung_11_Lernziele.pdf')));
       assert(!view.innerHTML.includes('Eigene Lernziele'));
       assert.match(empty.innerHTML, /Lernziel 1</, 'Show school numbering, not internal IDs');
       await api.renderTopic(meta.id, 'lernen');
@@ -100,7 +115,7 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       assert.match(empty.innerHTML, /flashcard__diagram/);
       assert.match(empty.innerHTML, /Lernkarten als PDF/);
     } else assert.match(view.innerHTML, /Eigene Lernziele/);
-    for (const a of [...topic.uebungen, ...topic.pruefungen[0].aufgaben]) {
+    for (const a of [...topic.uebungen, ...topic.pruefungen.flatMap(p => p.aufgaben)]) {
       assert(!api.aufgabeHTML(a).includes('undefined'), a.id);
       assert(api.maxPunkte(a) > 0);
       if (a.typ === 'offen') {
@@ -121,6 +136,6 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       automatic++;
     }
   }
-  assert.equal(automatic, 118); assert.equal(open, 118);
+  assert.equal(automatic, 118); assert.equal(open, 129);
   console.log(`✓ 21 Prisma topics, 13 planned routes without missing requests, ${automatic} auto-graded and ${open} open tasks checked.`);
 })().catch((error) => { console.error(error); process.exitCode = 1; });

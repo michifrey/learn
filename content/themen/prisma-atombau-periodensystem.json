@@ -17,6 +17,18 @@
       "art": "Ergänzende Grundlagen; entstand vor dem Abgleich mit den elf Schulzielen",
       "seiten": 12,
       "datei": "material/klasse-8/prisma/atombau-periodensystem/Prisma2_atombau-periodensystem_Lerndossier.pdf"
+    },
+    {
+      "titel": "Übungsprüfung mit Bildern zum Beschriften",
+      "art": "Testprüfung · 60 Punkte · 60 Minuten",
+      "seiten": 5,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Uebungspruefung_11_Lernziele.pdf"
+    },
+    {
+      "titel": "Lösungen und Bewertungsraster zur Übungsprüfung",
+      "art": "Separater Lösungsschlüssel mit Teilpunkten",
+      "seiten": 2,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Uebungspruefung_Loesungen.pdf"
     }
   ],
   "referenzen": [
@@ -1467,6 +1479,343 @@
     }
   ],
   "pruefungen": [
+    {
+      "id": "test-60-beschriften",
+      "titel": "Übungsprüfung mit Bildern zum Beschriften",
+      "richtzeit": 60,
+      "hinweis": "60 Punkte zu allen elf Lernzielen. Bilder auf Papier beschriften und ergänzen; Rechnungen mit Lösungsweg. Taschenrechner erlaubt, keine Lernunterlagen. Offene Antworten anhand des Rasters selbst bewerten.",
+      "aufgaben": [
+        {
+          "id": "bilder60-1",
+          "nr": "1",
+          "typ": "offen",
+          "lernziel": "schule-1",
+          "titel": "Goldfolienversuch",
+          "frage": "Beschrifte im Bild 1 bis 3. Erkläre danach: Was folgt aus dem geraden Durchgang der meisten Alpha-Teilchen? Was sagt die starke Ablenkung weniger Teilchen über Grösse und Ladung des Kerns? Wo sitzt fast die ganze Masse?",
+          "punkte": 6,
+          "musterloesung": "1 Alpha-Quelle; 2 dünne Goldfolie; 3 Alpha-Teilchen (je 1 P.)\nAtome enthalten viel leeren Raum.\nDer Kern ist sehr klein und positiv geladen.\nFast die ganze Masse sitzt im Atomkern.",
+          "kriterien": [
+            {
+              "text": "1 Alpha-Quelle; 2 dünne Goldfolie; 3 Alpha-Teilchen (je 1 P.)",
+              "punkte": 3
+            },
+            {
+              "text": "Atome enthalten viel leeren Raum.",
+              "punkte": 1
+            },
+            {
+              "text": "Der Kern ist sehr klein und positiv geladen.",
+              "punkte": 1
+            },
+            {
+              "text": "Fast die ganze Masse sitzt im Atomkern.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 8,
+          "bild": "content/img/prisma/chemie-pruefung/goldfolie.svg",
+          "bildAlt": "Unbeschriftetes Prüfungsbild zu Aufgabe 1 mit nummerierten Teilen"
+        },
+        {
+          "id": "bilder60-2",
+          "nr": "2",
+          "typ": "offen",
+          "lernziel": "schule-2",
+          "titel": "Aufbau und Teilchenzahlen",
+          "frage": "Beschrifte die fünf nummerierten Teile des Atoms. Berechne danach p, n und e eines neutralen Magnesium-26-Atoms mit Z = 12 und A = 26.",
+          "punkte": 8,
+          "musterloesung": "1 Atomkern; 2 Elektronenhülle; 3 Proton; 4 Neutron; 5 Elektron (je 1 P.)\n12 Protonen.\n26 − 12 = 14 Neutronen.\n12 Elektronen, weil das Atom neutral ist.",
+          "kriterien": [
+            {
+              "text": "1 Atomkern; 2 Elektronenhülle; 3 Proton; 4 Neutron; 5 Elektron (je 1 P.)",
+              "punkte": 5
+            },
+            {
+              "text": "12 Protonen.",
+              "punkte": 1
+            },
+            {
+              "text": "26 − 12 = 14 Neutronen.",
+              "punkte": 1
+            },
+            {
+              "text": "12 Elektronen, weil das Atom neutral ist.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 8,
+          "bild": "content/img/prisma/chemie-pruefung/atom.svg",
+          "bildAlt": "Unbeschriftetes Prüfungsbild zu Aufgabe 2 mit nummerierten Teilen"
+        },
+        {
+          "id": "bilder60-3",
+          "nr": "3",
+          "typ": "offen",
+          "lernziel": "schule-3",
+          "titel": "Teilchenmodell und Atommodell",
+          "frage": "Ordne zu: Welches Modell zeigt den inneren Aufbau eines Atoms, welches beschreibt Abstände und Bewegung vieler Teilchen? Erkläre danach mit dem passenden Modell, warum Luft zusammengedrückt werden kann.",
+          "punkte": 3,
+          "musterloesung": "Innerer Aufbau: Atommodell.\nAbstände und Bewegung vieler Teilchen: Teilchenmodell.\nTeilchenmodell: Die grossen Abstände zwischen Gasteilchen werden kleiner.",
+          "kriterien": [
+            {
+              "text": "Innerer Aufbau: Atommodell.",
+              "punkte": 1
+            },
+            {
+              "text": "Abstände und Bewegung vieler Teilchen: Teilchenmodell.",
+              "punkte": 1
+            },
+            {
+              "text": "Teilchenmodell: Die grossen Abstände zwischen Gasteilchen werden kleiner.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 5
+        },
+        {
+          "id": "bilder60-4",
+          "nr": "4",
+          "typ": "offen",
+          "lernziel": "schule-4",
+          "titel": "Stoffe ordnen",
+          "frage": "Fülle die vier nummerierten Felder des Stoffbaums. Ordne danach Eisen (Fe), reines Wasser (H₂O), Luft und Salzwasser als Element, Verbindung oder Gemisch ein.",
+          "punkte": 6,
+          "musterloesung": "Stoffbaum 1 Reinstoffe; 2 Gemische; 3 Elemente; 4 Verbindungen (je 1 P.)\nEisen: Element; reines Wasser: Verbindung; Luft und Salzwasser: Gemische (je 0.5 P.)",
+          "kriterien": [
+            {
+              "text": "Stoffbaum 1 Reinstoffe; 2 Gemische; 3 Elemente; 4 Verbindungen (je 1 P.)",
+              "punkte": 4
+            },
+            {
+              "text": "Eisen: Element; reines Wasser: Verbindung; Luft und Salzwasser: Gemische (je 0.5 P.)",
+              "punkte": 2
+            }
+          ],
+          "skizze": true,
+          "zeilen": 5,
+          "bild": "content/img/prisma/chemie-pruefung/stoffbaum.svg",
+          "bildAlt": "Unbeschriftetes Prüfungsbild zu Aufgabe 4 mit nummerierten Teilen"
+        },
+        {
+          "id": "bilder60-5",
+          "nr": "5",
+          "typ": "offen",
+          "lernziel": "schule-5",
+          "titel": "Isotope und Atommasse",
+          "frage": "Neon-20 und Neon-22 haben beide Z = 10. Bestimme für beide p und n. Erkläre, weshalb es Isotope sind. Berechne mit Lösungsweg die mittlere Atommasse einer gedachten Probe: 80 % mit 20 u und 20 % mit 22 u (vereinfachte Übungswerte).",
+          "punkte": 7,
+          "musterloesung": "Neon-20: 10 Protonen, 10 Neutronen; Neon-22: 10 Protonen, 12 Neutronen (je 0.5 P.)\nBeide haben dieselbe Protonenzahl.\nSie haben verschiedene Neutronenzahlen.\nHäufigkeiten korrekt: 80 % = 0.80 und 20 % = 0.20.\nAnsatz: 0.80 × 20 u + 0.20 × 22 u.\nErgebnis: 20.4 u.",
+          "kriterien": [
+            {
+              "text": "Neon-20: 10 Protonen, 10 Neutronen; Neon-22: 10 Protonen, 12 Neutronen (je 0.5 P.)",
+              "punkte": 2
+            },
+            {
+              "text": "Beide haben dieselbe Protonenzahl.",
+              "punkte": 1
+            },
+            {
+              "text": "Sie haben verschiedene Neutronenzahlen.",
+              "punkte": 1
+            },
+            {
+              "text": "Häufigkeiten korrekt: 80 % = 0.80 und 20 % = 0.20.",
+              "punkte": 1
+            },
+            {
+              "text": "Ansatz: 0.80 × 20 u + 0.20 × 22 u.",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis: 20.4 u.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 8
+        },
+        {
+          "id": "bilder60-6",
+          "nr": "6",
+          "typ": "offen",
+          "lernziel": "schule-6",
+          "titel": "Neuanordnung der Atome",
+          "frage": "Zeichne rechts alle entstehenden Wassermoleküle (je 2 H und 1 O). Alle Atome müssen erhalten bleiben. Bestimme die Anzahl H und O vor und nach der Reaktion. Erkläre, was sich verändert und was erhalten bleibt.",
+          "punkte": 6,
+          "musterloesung": "Gezeichnete Wassermoleküle enthalten je 2 H und 1 O.\nGenau zwei Wassermoleküle gezeichnet.\nH: vorher 4, nachher 4; O: vorher 2, nachher 2 (je 0.5 P.)\nDie Atome werden neu angeordnet bzw. neue Bindungen entstehen.\nDie Anzahl der Atome jeder Atomsorte bleibt erhalten.",
+          "kriterien": [
+            {
+              "text": "Gezeichnete Wassermoleküle enthalten je 2 H und 1 O.",
+              "punkte": 1
+            },
+            {
+              "text": "Genau zwei Wassermoleküle gezeichnet.",
+              "punkte": 1
+            },
+            {
+              "text": "H: vorher 4, nachher 4; O: vorher 2, nachher 2 (je 0.5 P.)",
+              "punkte": 2
+            },
+            {
+              "text": "Die Atome werden neu angeordnet bzw. neue Bindungen entstehen.",
+              "punkte": 1
+            },
+            {
+              "text": "Die Anzahl der Atome jeder Atomsorte bleibt erhalten.",
+              "punkte": 1
+            }
+          ],
+          "skizze": true,
+          "zeilen": 5,
+          "bild": "content/img/prisma/chemie-pruefung/reaktion.svg",
+          "bildAlt": "Unbeschriftetes Prüfungsbild zu Aufgabe 6 mit nummerierten Teilen",
+          "loesungBild": "content/img/prisma/chemie-pruefung/reaktion-loesung.svg"
+        },
+        {
+          "id": "bilder60-7",
+          "nr": "7",
+          "typ": "offen",
+          "lernziel": "schule-7",
+          "titel": "Reaktionsschema in Worten",
+          "frage": "Schreibe Wortgleichungen mit Pluszeichen und Reaktionspfeil: a) Magnesium reagiert mit Sauerstoff zu Magnesiumoxid. b) Eisen reagiert mit Schwefel zu Eisensulfid.",
+          "punkte": 4,
+          "musterloesung": "Magnesium + Sauerstoff links vom Pfeil.\n→ Magnesiumoxid rechts vom Pfeil.\nEisen + Schwefel links vom Pfeil.\n→ Eisensulfid rechts vom Pfeil.",
+          "kriterien": [
+            {
+              "text": "Magnesium + Sauerstoff links vom Pfeil.",
+              "punkte": 1
+            },
+            {
+              "text": "→ Magnesiumoxid rechts vom Pfeil.",
+              "punkte": 1
+            },
+            {
+              "text": "Eisen + Schwefel links vom Pfeil.",
+              "punkte": 1
+            },
+            {
+              "text": "→ Eisensulfid rechts vom Pfeil.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 5
+        },
+        {
+          "id": "bilder60-8",
+          "nr": "8",
+          "typ": "offen",
+          "lernziel": "schule-8",
+          "titel": "Ausgangsstoff und Produkt",
+          "frage": "Kohlenstoff + Sauerstoff → Kohlenstoffdioxid. Nenne beide Ausgangsstoffe und das Produkt. Erkläre allgemein den Begriff Reaktionsprodukt.",
+          "punkte": 3,
+          "musterloesung": "Edukte: Kohlenstoff und Sauerstoff (je 0.5 P.).\nProdukt: Kohlenstoffdioxid.\nEin Reaktionsprodukt ist ein bei der Reaktion neu entstehender Stoff.",
+          "kriterien": [
+            {
+              "text": "Edukte: Kohlenstoff und Sauerstoff (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Produkt: Kohlenstoffdioxid.",
+              "punkte": 1
+            },
+            {
+              "text": "Ein Reaktionsprodukt ist ein bei der Reaktion neu entstehender Stoff.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 5
+        },
+        {
+          "id": "bilder60-9",
+          "nr": "9",
+          "typ": "offen",
+          "lernziel": "schule-9",
+          "titel": "Geschichte des Periodensystems",
+          "frage": "Ordne den Jahren 1829, 1864/65, 1869 und 1913 die Namen Döbereiner, Newlands, Mendelejew und Meyer sowie Moseley zu. Warum liess Mendelejew Lücken? Nach welcher Grösse ordnet man heute?",
+          "punkte": 4,
+          "musterloesung": "1829 Döbereiner; 1864/65 Newlands; 1869 Mendelejew und Meyer; 1913 Moseley (je 0.5 P.).\nMendelejew erwartete noch unentdeckte Elemente und sagte deren Eigenschaften voraus.\nHeute: steigende Ordnungszahl bzw. Protonenzahl.",
+          "kriterien": [
+            {
+              "text": "1829 Döbereiner; 1864/65 Newlands; 1869 Mendelejew und Meyer; 1913 Moseley (je 0.5 P.).",
+              "punkte": 2
+            },
+            {
+              "text": "Mendelejew erwartete noch unentdeckte Elemente und sagte deren Eigenschaften voraus.",
+              "punkte": 1
+            },
+            {
+              "text": "Heute: steigende Ordnungszahl bzw. Protonenzahl.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 5
+        },
+        {
+          "id": "bilder60-10",
+          "nr": "10",
+          "typ": "offen",
+          "lernziel": "schule-10",
+          "titel": "Periodensystem lesen",
+          "frage": "Benenne die vier nummerierten Angaben im Bild. Bestimme für ein neutrales Chlor-37-Atom mit Z = 17 und A = 37 die Neutronen- und Elektronenzahl. Warum ist die mittlere Atommasse 35.45 nicht A eines einzelnen Chloratoms?",
+          "punkte": 7,
+          "musterloesung": "1 Periode (waagrechte Zeile); 2 Gruppe (senkrechte Spalte); 3 Ordnungszahl; 4 mittlere Atommasse (je 1 P.).\nNeutronen: 37 − 17 = 20.\nElektronen: 17 beim neutralen Atom.\n35.45 ist ein Häufigkeitsmittelwert über Isotope; A ist eine ganze Teilchenzahl eines bestimmten Isotops.",
+          "kriterien": [
+            {
+              "text": "1 Periode (waagrechte Zeile); 2 Gruppe (senkrechte Spalte); 3 Ordnungszahl; 4 mittlere Atommasse (je 1 P.).",
+              "punkte": 4
+            },
+            {
+              "text": "Neutronen: 37 − 17 = 20.",
+              "punkte": 1
+            },
+            {
+              "text": "Elektronen: 17 beim neutralen Atom.",
+              "punkte": 1
+            },
+            {
+              "text": "35.45 ist ein Häufigkeitsmittelwert über Isotope; A ist eine ganze Teilchenzahl eines bestimmten Isotops.",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 8,
+          "bild": "content/img/prisma/chemie-pruefung/periodensystem.svg",
+          "bildAlt": "Unbeschriftetes Prüfungsbild zu Aufgabe 10 mit nummerierten Teilen"
+        },
+        {
+          "id": "bilder60-11",
+          "nr": "11",
+          "typ": "offen",
+          "lernziel": "schule-11",
+          "titel": "Elementfamilien und Flammenfarben",
+          "frage": "Ordne Natrium, Chlor und Neon einer Elementfamilie zu und nenne je eine typische Eigenschaft. Nenne die Flammenfarben von Lithium, Natrium und Kalium. Erkläre mit der Elektronenhülle, warum Edelgase wenig reagieren.",
+          "punkte": 6.0,
+          "musterloesung": "Natrium: Alkalimetall; z. B. weich oder sehr reaktionsfreudig. Chlor: Halogen; z. B. reaktionsfreudiges Nichtmetall oder Salzbildner. Neon: Edelgas; z. B. reaktionsträge oder einatomiges Gas. Je 0.5 P. für Familie und passende Eigenschaft.\nLithium karminrot; Natrium gelb; Kalium violett (je 0.5 P.).\nEdelgase besitzen eine volle Aussenschale (1 P.) und geben bzw. nehmen deshalb nur schwer Elektronen ab/auf (0.5 P.).",
+          "kriterien": [
+            {
+              "text": "Natrium: Alkalimetall; z. B. weich oder sehr reaktionsfreudig. Chlor: Halogen; z. B. reaktionsfreudiges Nichtmetall oder Salzbildner. Neon: Edelgas; z. B. reaktionsträge oder einatomiges Gas. Je 0.5 P. für Familie und passende Eigenschaft.",
+              "punkte": 3
+            },
+            {
+              "text": "Lithium karminrot; Natrium gelb; Kalium violett (je 0.5 P.).",
+              "punkte": 1.5
+            },
+            {
+              "text": "Edelgase besitzen eine volle Aussenschale (1 P.) und geben bzw. nehmen deshalb nur schwer Elektronen ab/auf (0.5 P.).",
+              "punkte": 1.5
+            }
+          ],
+          "skizze": false,
+          "zeilen": 8
+        }
+      ]
+    },
     {
       "id": "schulziele-test",
       "titel": "Testprüfung zu den elf Schulzielen",
