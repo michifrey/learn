@@ -129,7 +129,7 @@
       "kurz": "Teilchenmodell und Atommodell",
       "text": "Ich kann das Teilchenmodell vom Atommodell unterscheiden und erklären.",
       "frage": "Was erklärt das Teilchenmodell und was zeigt das Atommodell?",
-      "antwort": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen.",
+      "antwort": "**Teilchenmodell: Wie verhalten sich viele Teilchen eines Stoffes?** Es zeigt ihre Anordnung, Abstände und Bewegung. Den inneren Aufbau der Teilchen lässt es weg. Beispiel: Luft lässt sich zusammendrücken, weil die Abstände zwischen den Teilchen kleiner werden. **Atommodell: Wie ist ein Atom aufgebaut?** Hier betrachten wir Kern und Elektronenhülle: Protonen und Neutronen im Kern, Elektronen in der Hülle. **Teilchen ist der Oberbegriff:** Bei Wasser sind die Stoffteilchen H₂O-Moleküle aus drei Atomen; bei Helium sind es einzelne Atome. Auch Ionen können Stoffteilchen sein. **Merksatz: Teilchenmodell = zwischen den Teilchen; Atommodell = im Atom.**",
       "bild": "content/img/prisma/atombau-schulbuch/lernziel-03.webp",
       "bildAlt": "Lernziel 3: Teilchenmodell und Atommodell – beschriftetes Schaubild im Schulbuchstil",
       "bildGross": true,
@@ -473,8 +473,73 @@
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das solltest du erklären können",
-          "text": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+          "titel": "Zwei Modelle - zwei Fragen",
+          "text": "**Teilchenmodell:** Wie sind die Teilchen eines Stoffes angeordnet und wie bewegen sie sich? **Atommodell:** Wie ist ein einzelnes Atom aufgebaut?"
+        },
+        {
+          "t": "p",
+          "text": "Ein Modell ist eine **vereinfachte Vorstellung**, die etwas Unsichtbares verständlich macht. Die beiden Modelle helfen bei unterschiedlichen Fragen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Vergleich",
+            "Teilchenmodell",
+            "Atommodell (hier: Kern und Hülle)"
+          ],
+          "zeilen": [
+            [
+              "Was betrachten wir?",
+              "Viele Teilchen eines Stoffes.",
+              "Den Aufbau eines einzelnen Atoms."
+            ],
+            [
+              "Was wird dargestellt?",
+              "Anordnung, Abstände, Bewegung und Anziehung der Teilchen.",
+              "Atomkern mit Protonen und Neutronen; Elektronen in der Hülle."
+            ],
+            [
+              "Was lassen wir weg?",
+              "Den inneren Aufbau der Teilchen.",
+              "Die Anordnung und Bewegung vieler Stoffteilchen im Gefäss."
+            ],
+            [
+              "Welche Frage passt?",
+              "Warum lässt sich Luft zusammendrücken?",
+              "Wo befinden sich die Elektronen eines Atoms?"
+            ],
+            [
+              "Wie lautet die Erklärung?",
+              "Zwischen Gasteilchen ist viel Abstand. Beim Zusammendrücken werden die Abstände kleiner.",
+              "Die Elektronen bilden die Hülle um den Atomkern."
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Ein Teilchen ist nicht automatisch ein Atom",
+          "text": "**Teilchen** ist hier ein Sammelbegriff für die winzigen Bausteine eines Stoffes. Das können **Atome, Moleküle oder Ionen** sein. Beispiel: Bei Helium ist ein Stoffteilchen ein einzelnes Atom. Bei Wasser ist ein Stoffteilchen ein **H₂O-Molekül aus zwei Wasserstoffatomen und einem Sauerstoffatom**. Ein Wassermolekül ist also kein einzelnes Atom."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Beispiel 1: Wasser wird zu Wasserdampf",
+          "aufgabe": "Du erhitzt flüssiges Wasser, bis es verdampft. Welches Modell hilft?",
+          "zeilen": [
+            "**Teilchenmodell:** Im flüssigen Wasser liegen die Wassermoleküle nahe beieinander. Im Wasserdampf sind ihre mittleren Abstände viel grösser und sie bewegen sich frei durch den Raum.",
+            "**Die Moleküle bleiben H₂O-Moleküle.** Beim Verdampfen zerfällt Wasser nicht in Wasserstoff und Sauerstoff.",
+            "**Atommodell:** Willst du dagegen wissen, wie ein Sauerstoffatom innerhalb eines Wassermoleküls aufgebaut ist, betrachtest du seinen Kern und seine Elektronenhülle."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Beispiel 2: Luft in einer verschlossenen Spritze",
+          "aufgabe": "Du hältst die Öffnung zu und drückst den Kolben hinein. Warum geht das?",
+          "zeilen": [
+            "Die Luftteilchen haben zunächst grosse Abstände zueinander.",
+            "Beim Drücken wird der Platz zwischen den Teilchen kleiner. Ihre Anzahl bleibt gleich.",
+            "**Die Teilchen selbst werden dabei nicht kleiner.** Wir drücken im Schulversuch die Abstände zusammen, nicht die Atomkerne.",
+            "Diese Erklärung gehört zum **Teilchenmodell**."
+          ]
         },
         {
           "t": "bild",
@@ -484,20 +549,27 @@
           "gross": true
         },
         {
-          "t": "liste",
+          "t": "schritte",
+          "titel": "So entscheidest du in einer Prüfungsaufgabe",
           "items": [
-            "Teilchenmodell: Bewegung, Abstände und Anordnung vieler Teilchen.",
-            "Atommodell: innerer Aufbau eines einzelnen Atoms.",
-            "Modelle vereinfachen; gezeichnete Kugeln und Kreise sind keine Fotografien."
+            "Geht es um **Bewegung, Abstände oder Anordnung vieler Teilchen**, z. B. Verdampfen oder Zusammendrücken? → **Teilchenmodell**.",
+            "Geht es um **Kern, Hülle, Protonen, Neutronen oder Elektronen eines Atoms**? → **Atommodell**."
           ]
         },
         {
           "t": "beispiel",
           "titel": "Prüfe dich selbst",
-          "aufgabe": "Welches Modell erklärt, warum ein Gas zusammengedrückt werden kann?",
+          "aufgabe": "Begründe die Zuordnung jeweils mit einem Satz.",
           "zeilen": [
-            "Das Teilchenmodell: Zwischen den Teilchen liegen grosse Abstände."
+            "**Warum verteilt sich ein Duft im Zimmer?** Teilchenmodell: Duftteilchen bewegen sich und verteilen sich zwischen den Luftteilchen.",
+            "**Wo sitzen die Protonen eines Atoms?** Atommodell: Die Protonen befinden sich im Atomkern.",
+            "**Ist ein Wassermolekül ein Atom?** Nein. Es ist ein Stoffteilchen aus drei miteinander verbundenen Atomen."
           ]
+        },
+        {
+          "t": "merke",
+          "titel": "Ein Satz zum Merken",
+          "text": "**Teilchenmodell = zwischen den Teilchen. Atommodell = im Atom.** Beide Modelle vereinfachen die Wirklichkeit; gezeichnete Kugeln und Kreise sind keine Fotografien."
         }
       ]
     },
@@ -836,7 +908,7 @@
         {
           "t": "merke",
           "titel": "3. Teilchenmodell und Atommodell",
-          "text": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+          "text": "**Teilchenmodell: Wie verhalten sich viele Teilchen eines Stoffes?** Es zeigt ihre Anordnung, Abstände und Bewegung. Den inneren Aufbau der Teilchen lässt es weg. Beispiel: Luft lässt sich zusammendrücken, weil die Abstände zwischen den Teilchen kleiner werden. **Atommodell: Wie ist ein Atom aufgebaut?** Hier betrachten wir Kern und Elektronenhülle: Protonen und Neutronen im Kern, Elektronen in der Hülle. **Teilchen ist der Oberbegriff:** Bei Wasser sind die Stoffteilchen H₂O-Moleküle aus drei Atomen; bei Helium sind es einzelne Atome. Auch Ionen können Stoffteilchen sein. **Merksatz: Teilchenmodell = zwischen den Teilchen; Atommodell = im Atom.**"
         },
         {
           "t": "merke",
@@ -1009,7 +1081,7 @@
       "id": "schulziel-3-u1",
       "lernziel": "schule-3",
       "punkte": 1,
-      "erklaerung": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+      "erklaerung": "**Teilchenmodell: Wie verhalten sich viele Teilchen eines Stoffes?** Es zeigt ihre Anordnung, Abstände und Bewegung. Den inneren Aufbau der Teilchen lässt es weg. Beispiel: Luft lässt sich zusammendrücken, weil die Abstände zwischen den Teilchen kleiner werden. **Atommodell: Wie ist ein Atom aufgebaut?** Hier betrachten wir Kern und Elektronenhülle: Protonen und Neutronen im Kern, Elektronen in der Hülle. **Teilchen ist der Oberbegriff:** Bei Wasser sind die Stoffteilchen H₂O-Moleküle aus drei Atomen; bei Helium sind es einzelne Atome. Auch Ionen können Stoffteilchen sein. **Merksatz: Teilchenmodell = zwischen den Teilchen; Atommodell = im Atom.**"
     },
     {
       "typ": "zuordnen",
@@ -1027,19 +1099,19 @@
       "id": "schulziel-3-u2",
       "lernziel": "schule-3",
       "punkte": 1,
-      "erklaerung": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+      "erklaerung": "**Teilchenmodell: Wie verhalten sich viele Teilchen eines Stoffes?** Es zeigt ihre Anordnung, Abstände und Bewegung. Den inneren Aufbau der Teilchen lässt es weg. Beispiel: Luft lässt sich zusammendrücken, weil die Abstände zwischen den Teilchen kleiner werden. **Atommodell: Wie ist ein Atom aufgebaut?** Hier betrachten wir Kern und Elektronenhülle: Protonen und Neutronen im Kern, Elektronen in der Hülle. **Teilchen ist der Oberbegriff:** Bei Wasser sind die Stoffteilchen H₂O-Moleküle aus drei Atomen; bei Helium sind es einzelne Atome. Auch Ionen können Stoffteilchen sein. **Merksatz: Teilchenmodell = zwischen den Teilchen; Atommodell = im Atom.**"
     },
     {
       "typ": "offen",
       "frage": "Vergleiche Teilchenmodell und Atommodell an je einem Beispiel.",
-      "musterloesung": "Teilchenmodell erklärt z. B. Gasdruck oder Aggregatzustände mit vielen Teilchen.\nAtommodell zeigt Kern und Elektronenhülle eines Atoms.\nBeide Modelle vereinfachen die Wirklichkeit.",
+      "musterloesung": "Teilchenmodell: In einer verschlossenen Spritze werden beim Drücken die Abstände zwischen den Luftteilchen kleiner; die Teilchen selbst bleiben gleich gross.\nAtommodell: Ein Sauerstoffatom hat einen Kern mit Protonen und Neutronen und eine Hülle mit Elektronen.\nBeide Modelle sind vereinfachte Darstellungen; das Teilchenmodell lässt den inneren Aufbau der Stoffteilchen weg.",
       "kriterien": [
         {
-          "text": "Teilchenmodell erklärt z. B. Gasdruck oder Aggregatzustände mit vielen Teilchen.",
+          "text": "Passendes Beispiel zum Teilchenmodell mit einer Erklärung über Abstände, Bewegung oder Anordnung vieler Teilchen.",
           "punkte": 1
         },
         {
-          "text": "Atommodell zeigt Kern und Elektronenhülle eines Atoms.",
+          "text": "Passendes Beispiel zum Atommodell mit Kern und Elektronenhülle eines Atoms.",
           "punkte": 1
         },
         {
@@ -1052,7 +1124,7 @@
       "zeilen": 4,
       "id": "schulziel-3-u3",
       "lernziel": "schule-3",
-      "hilfe": "Das **Teilchenmodell** beschreibt Stoffe als Ansammlungen kleinster Teilchen mit Abständen und Bewegung, z. B. beim Schmelzen oder Verdampfen. Die Teilchen können Atome, Moleküle oder Ionen sein. Das **Atommodell** beschreibt den inneren Aufbau eines Atoms aus Kern und Elektronenhülle. Beide sind vereinfachte Darstellungen."
+      "hilfe": "**Teilchenmodell: Wie verhalten sich viele Teilchen eines Stoffes?** Es zeigt ihre Anordnung, Abstände und Bewegung. Den inneren Aufbau der Teilchen lässt es weg. Beispiel: Luft lässt sich zusammendrücken, weil die Abstände zwischen den Teilchen kleiner werden. **Atommodell: Wie ist ein Atom aufgebaut?** Hier betrachten wir Kern und Elektronenhülle: Protonen und Neutronen im Kern, Elektronen in der Hülle. **Teilchen ist der Oberbegriff:** Bei Wasser sind die Stoffteilchen H₂O-Moleküle aus drei Atomen; bei Helium sind es einzelne Atome. Auch Ionen können Stoffteilchen sein. **Merksatz: Teilchenmodell = zwischen den Teilchen; Atommodell = im Atom.**"
     },
     {
       "typ": "zuordnen",
