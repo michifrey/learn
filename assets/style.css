@@ -671,3 +671,67 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
   .topic-banner__note { font-size: .82rem; }
   .page-banner .hero-banner__dots, .topic-banner .hero-banner__dots { display: none; }
 }
+
+/* ---------- Kompakter für kleinere Bildschirme (Laptops) ---------- */
+.view { padding-top: 14px; }
+.back { margin-bottom: 8px; }
+
+/* Startseite: Banner flacher, Kennzahlen als schmale Kacheln */
+.hero-banner { margin: 4px 0 20px; padding: clamp(18px, 2.6vw, 28px) clamp(20px, 3vw, 32px); gap: 20px; border-radius: 22px; }
+.hero-banner h1 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); margin: 0 0 6px; }
+.hero-banner__eyebrow { margin-bottom: 4px; }
+.hero-banner__lead { font-size: .98rem; margin: 0 0 14px; }
+.search--hero input { padding: 10px 0; }
+.hero-stats { gap: 8px; }
+.stat { padding: 10px 14px; border-radius: 14px; }
+.stat:nth-child(even) { transform: none; }
+.stat strong { font-size: clamp(1.25rem, 2.2vw, 1.6rem); }
+.stat span { font-size: .8rem; }
+.home-section { margin-bottom: 18px; }
+.home-section__head { margin-bottom: 8px; }
+.home-section__head h2 { font-size: 1.15rem; }
+.fach-tile { padding: 10px 12px; border-radius: 14px; }
+.fach-tile__icon { width: 36px; height: 36px; border-radius: 10px; }
+.fach { margin: 20px 0; }
+.fach__title { font-size: 1.15rem; margin-bottom: 10px; }
+.fach__icon { width: 32px; height: 32px; }
+
+/* Themenseiten: Banner flacher, Tabs knapp darunter */
+.topic-banner { padding: 18px clamp(18px, 3vw, 30px) 40px; border-radius: 22px; }
+.topic-banner__body { max-width: none; }
+.topic-banner__eyebrow { margin-bottom: 4px; font-size: .72rem; }
+.topic-banner__icon { width: 24px; height: 24px; border-radius: 8px; }
+.topic__head.topic-banner h1 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); margin: 0 0 2px; }
+.topic-banner__lead { font-size: .95rem; }
+.topic-banner__facts { margin-top: 10px; gap: 6px; }
+.topic-banner__facts li { padding: 3px 10px; font-size: .78rem; }
+.topic-banner__facts .topic-banner__note { margin: 0; border-radius: 99px; background: rgb(255 255 255 / .26); border: 1px solid rgb(255 255 255 / .35); cursor: help; }
+.tabs { margin: -24px 14px 16px; padding: 4px; border-radius: 14px; }
+.tab { padding: 7px 13px; }
+.toc { top: 68px; padding: 10px 8px; max-height: calc(100vh - 84px); }
+.toc a { padding: 5px 8px; font-size: .86rem; }
+.lesson { padding: 22px clamp(16px, 3vw, 32px); }
+.toolbar { padding: 8px 10px; margin-bottom: 12px; }
+.task.card { padding: 18px; }
+
+/* Material / Alle Themen */
+.page-banner { margin-bottom: 18px; padding: clamp(18px, 2.6vw, 26px) clamp(20px, 3vw, 32px); border-radius: 22px; }
+.page-banner h1 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: 0 0 4px; }
+
+/* Wenig Höhe (z. B. 1280×720): Dekor und Untertitel straffen */
+@media (max-height: 820px) and (min-width: 561px) {
+  .hero-banner__lead { margin-bottom: 10px; }
+  .topic-banner__lead { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hero-banner__ring { width: 180px; height: 180px; border-width: 26px; }
+}
+.home-section__head:has(.filters--bar) { align-items: center; }
+.home-section__head .filters--bar { flex: 1 1 auto; justify-content: flex-end; margin: 0; }
+.home-section__head .filters--bar .filters__view { margin-left: 0; }
+.home-section__head .segmented button { padding: 5px 10px; }
+@media (max-width: 860px) { .home-section__head .filters--bar { justify-content: flex-start; flex-basis: 100%; } }
+@media (max-width: 560px) {
+  .hero-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .stat { padding: 8px 6px; text-align: center; border-radius: 12px; }
+  .stat strong { font-size: 1.15rem; }
+  .stat span { font-size: .68rem; overflow: hidden; text-overflow: ellipsis; }
+}

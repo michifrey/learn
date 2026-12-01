@@ -294,7 +294,7 @@ function renderHome() {
     { n: ready, l: ready === 1 ? "Thema" : "Themen", c: "a" },
     { n: angebotSum(readyTopics, "Übung"), l: "Übungen", c: "b" },
     { n: angebotSum(readyTopics, "Kapitel"), l: "Kapitel", c: "c" },
-    { n: angebotSum(readyTopics, "Prüfung"), l: "Testprüfungen", c: "d" },
+    { n: angebotSum(readyTopics, "Prüfung"), l: "Prüfungen", c: "d" },
   ].filter((x) => x.n);
 
   // Filterzustand bleibt im Browser gespeichert (Suche nicht)
@@ -321,12 +321,7 @@ function renderHome() {
     <section id="home-continue" class="home-section" hidden></section>
     ${topics.length ? `
     <section class="home-section">
-      <div class="home-section__head"><h2>Deine Fächer</h2></div>
-      <div class="fach-tiles" role="group" aria-label="Fach">
-        <button type="button" class="fach-tile" style="--h:225" data-fach=""><span class="fach-tile__icon">${icon("book")}</span><strong>Alle Fächer</strong><small>${themen(ready)}</small></button>
-        ${withTopics.map((f) => `<button type="button" class="fach-tile" style="--h:${f.hue}" data-fach="${f.id}"><span class="fach-tile__icon">${icon(f.icon ?? f.id)}</span><strong>${esc(f.label)}</strong><small>${themen(countIn(f.id))}</small></button>`).join("")}
-      </div>
-    </section>
+      <div class="home-section__head"><h2>Deine Fächer</h2>
     <div class="filters filters--bar">
       <div class="segmented" role="group" aria-label="Lernstand">
         ${[["alle", "Alle"], ["neu", "Noch nicht begonnen"], ["angefangen", "Angefangen"]].map(([v, l]) => `<button type="button" data-stand="${v}">${l}</button>`).join("")}
@@ -336,7 +331,13 @@ function renderHome() {
         <button type="button" data-ansicht="karten">Karten</button>
         <button type="button" data-ansicht="liste">Liste</button>
       </div>
-    </div>` : ""}
+    </div></div>
+      <div class="fach-tiles" role="group" aria-label="Fach">
+        <button type="button" class="fach-tile" style="--h:225" data-fach=""><span class="fach-tile__icon">${icon("book")}</span><strong>Alle Fächer</strong><small>${themen(ready)}</small></button>
+        ${withTopics.map((f) => `<button type="button" class="fach-tile" style="--h:${f.hue}" data-fach="${f.id}"><span class="fach-tile__icon">${icon(f.icon ?? f.id)}</span><strong>${esc(f.label)}</strong><small>${themen(countIn(f.id))}</small></button>`).join("")}
+      </div>
+    </section>
+` : ""}
     <div id="home-results"></div>
     <section class="cta-banner">
       <span class="cta-banner__art" aria-hidden="true">${icon("upload")}</span>
@@ -531,8 +532,8 @@ async function renderTopic(id, tab, sub) {
             ${counts.ziele ? `<li>${icon("target")} ${counts.ziele} Lernziele</li>` : ""}
             ${counts.ueben ? `<li>${icon("pencil")} ${counts.ueben} Übungen</li>` : ""}
             ${counts.karten ? `<li>${icon("cards")} ${counts.karten} Karteikarten</li>` : ""}
+            ${topic.lernzielBasis === "selbst-formuliert" ? `<li class="topic-banner__note" title="Die Lernziele wurden passend zum Thema formuliert. Gleiche sie vor einer Prüfung mit den Vorgaben deiner Lehrperson ab.">${icon("target")} Eigene Lernziele</li>` : ""}
           </ul>
-          ${topic.lernzielBasis === "selbst-formuliert" ? `<div class="topic-banner__note"><strong>Eigene Lernziele</strong> Die Lernziele wurden passend zum Thema formuliert. Gleiche sie vor einer Prüfung mit den Vorgaben deiner Lehrperson ab.</div>` : ""}
         </div>
       </header>
       <nav class="tabs" role="tablist">
