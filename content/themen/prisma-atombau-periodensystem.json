@@ -161,9 +161,9 @@
       "kurz": "Elemente und Stoffgemische",
       "text": "Ich kann den Unterschied zwischen Verbindungen und Elementen erklären und die Beziehungen von Reinstoffen und Gemischen im Diagramm aufzeichnen.",
       "frage": "Wie ordnest du Stoffe, Reinstoffe, Gemische, Elemente und Verbindungen?",
-      "antwort": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar.",
-      "bild": "content/img/prisma/atombau-schulbuch/lernziel-04.webp",
-      "bildAlt": "Lernziel 4: Elemente und Stoffgemische – beschriftetes Schaubild im Schulbuchstil",
+      "antwort": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein **Element** enthält nur eine Atomsorte: Eisen Fe oder Sauerstoff O₂. Auch O₂ ist ein Element, weil beide Atome Sauerstoffatome sind. Eine **Verbindung** enthält verschiedene Atomsorten, die in festem Verhältnis chemisch gebunden sind: Jedes Wassermolekül H₂O enthält zwei H-Atome und ein O-Atom. Ein **Gemisch** enthält mehrere Reinstoffe und ist durch physikalische Verfahren trennbar: Luft oder Salzwasser. **Auch in einem Gemisch können chemische Bindungen innerhalb der enthaltenen Moleküle bestehen.** Deshalb bedeutet Gemisch nicht „keine chemischen Bindungen“.",
+      "bild": "content/img/prisma/stoffsystematik-korrigiert.svg",
+      "bildAlt": "Stoffbaum: Reinstoffe mit Elementen und Verbindungen sowie Gemische. Gleiche Wassermoleküle und ein Gemisch aus N₂ und O₂.",
       "bildGross": true,
       "videos": [
         {
@@ -583,31 +583,79 @@
       "bloecke": [
         {
           "t": "merke",
-          "titel": "Das solltest du erklären können",
-          "text": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+          "titel": "So ordnest du Stoffe ein",
+          "text": "**Stoffe werden in Reinstoffe und Gemische eingeteilt. Reinstoffe unterteilen sich in Elemente und Verbindungen.** Entscheidend sind die Stoffsorten und Atomsorten, nicht die Anzahl gezeichneter Kugeln."
         },
         {
           "t": "bild",
-          "src": "content/img/prisma/atombau-schulbuch/lernziel-04.webp",
-          "alt": "Lernziel 4: Elemente und Stoffgemische – beschriftetes Schaubild im Schulbuchstil",
-          "caption": "Schaubild zu Lernziel 4. Zum Vergrössern auf das Bild tippen. Vereinfachte Darstellung.",
+          "src": "content/img/prisma/stoffsystematik-korrigiert.svg",
+          "alt": "Stoffbaum: Reinstoffe mit Elementen und Verbindungen sowie Gemische. Gleiche Wassermoleküle und ein Gemisch aus N₂ und O₂.",
+          "caption": "Korrigierte Stoffübersicht: Die beiden Element-Beispiele sind getrennte Reinstoffe. Alle Wassermoleküle haben denselben Aufbau. Zum Vergrössern auf das Bild tippen.",
           "gross": true
         },
         {
-          "t": "liste",
-          "items": [
-            "Reinstoff: ein Stoff. Gemisch: mehrere Reinstoffe zusammen.",
-            "Element: eine Atomsorte. Verbindung: verschiedene Atomsorten chemisch gebunden.",
-            "O₂ ist ein Element. H₂O ist eine Verbindung. Salzwasser ist ein Gemisch."
+          "t": "tabelle",
+          "kopf": [
+            "Stoffklasse",
+            "Woran erkennst du sie?",
+            "Beispiele"
+          ],
+          "zeilen": [
+            [
+              "Element (Reinstoff)",
+              "Nur eine Atomsorte. Die Atome können einzeln oder miteinander verbunden vorliegen.",
+              "Eisen Fe; Sauerstoff O₂"
+            ],
+            [
+              "Verbindung (Reinstoff)",
+              "Verschiedene Atomsorten sind chemisch gebunden. Das Zahlenverhältnis ist fest.",
+              "Reines Wasser H₂O: immer zwei H-Atome und ein O-Atom pro Molekül"
+            ],
+            [
+              "Gemisch",
+              "Mehrere Reinstoffe sind vermischt. Sie lassen sich durch physikalische Verfahren trennen.",
+              "Luft; Salzwasser"
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Gemisch bedeutet nicht „keine chemischen Bindungen“",
+          "text": "Luft ist ein Gemisch. Trotzdem sind die zwei O-Atome in jedem Sauerstoffmolekül **O₂ chemisch miteinander verbunden**. Bei einem Gemisch sind verschiedene Reinstoffe miteinander vermischt; ihre Teilchen müssen dabei nicht zu einer neuen Verbindung reagieren."
+        },
+        {
+          "t": "beispiel",
+          "titel": "O₂ und H₂O: Die Atomsorten entscheiden",
+          "aufgabe": "Warum ist O₂ ein Element und H₂O eine Verbindung?",
+          "zeilen": [
+            "**O₂:** Zwei Atome, aber nur eine Atomsorte: Sauerstoff. Deshalb ein Element.",
+            "**H₂O:** Drei Atome aus zwei Atomsorten: Wasserstoff und Sauerstoff. Deshalb eine Verbindung.",
+            "**Reines Wasser:** Alle Wassermoleküle sind gleich aufgebaut. Trotz verschiedener Atomsorten ist Wasser ein Reinstoff."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Gemische physikalisch trennen",
+          "aufgabe": "Wie erhältst du das Salz aus Salzwasser zurück?",
+          "zeilen": [
+            "Lasse das Wasser verdampfen. Das gelöste Salz bleibt zurück.",
+            "Das ist eine physikalische Trennung. Soll auch das Wasser aufgefangen werden, verwendet man Destillation."
           ]
         },
         {
           "t": "beispiel",
           "titel": "Prüfe dich selbst",
-          "aufgabe": "Ist Sauerstoff O₂ eine Verbindung, weil sein Molekül zwei Atome enthält?",
+          "aufgabe": "Ordne zu und begründe: Eisen, Sauerstoff, reines Wasser, Luft, Salzwasser.",
           "zeilen": [
-            "Nein. Beide Atome gehören zum selben Element; entscheidend ist die Atomsorte."
+            "Eisen und Sauerstoff: Elemente; jeweils nur eine Atomsorte.",
+            "Reines Wasser: Verbindung; H und O sind in festem Verhältnis chemisch gebunden.",
+            "Luft und Salzwasser: Gemische; sie enthalten mehrere Reinstoffe."
           ]
+        },
+        {
+          "t": "merke",
+          "titel": "Merksatz",
+          "text": "**Element = eine Atomsorte. Verbindung = verschiedene Atomsorten chemisch gebunden. Gemisch = mehrere Reinstoffe vermischt.** Sowohl Elemente als auch Verbindungen können Reinstoffe sein."
         }
       ]
     },
@@ -913,7 +961,7 @@
         {
           "t": "merke",
           "titel": "4. Elemente und Stoffgemische",
-          "text": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+          "text": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein **Element** enthält nur eine Atomsorte: Eisen Fe oder Sauerstoff O₂. Auch O₂ ist ein Element, weil beide Atome Sauerstoffatome sind. Eine **Verbindung** enthält verschiedene Atomsorten, die in festem Verhältnis chemisch gebunden sind: Jedes Wassermolekül H₂O enthält zwei H-Atome und ein O-Atom. Ein **Gemisch** enthält mehrere Reinstoffe und ist durch physikalische Verfahren trennbar: Luft oder Salzwasser. **Auch in einem Gemisch können chemische Bindungen innerhalb der enthaltenen Moleküle bestehen.** Deshalb bedeutet Gemisch nicht „keine chemischen Bindungen“."
         },
         {
           "t": "merke",
@@ -1146,7 +1194,7 @@
       "id": "schulziel-4-u1",
       "lernziel": "schule-4",
       "punkte": 1,
-      "erklaerung": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+      "erklaerung": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein **Element** enthält nur eine Atomsorte: Eisen Fe oder Sauerstoff O₂. Auch O₂ ist ein Element, weil beide Atome Sauerstoffatome sind. Eine **Verbindung** enthält verschiedene Atomsorten, die in festem Verhältnis chemisch gebunden sind: Jedes Wassermolekül H₂O enthält zwei H-Atome und ein O-Atom. Ein **Gemisch** enthält mehrere Reinstoffe und ist durch physikalische Verfahren trennbar: Luft oder Salzwasser. **Auch in einem Gemisch können chemische Bindungen innerhalb der enthaltenen Moleküle bestehen.** Deshalb bedeutet Gemisch nicht „keine chemischen Bindungen“."
     },
     {
       "typ": "luecke",
@@ -1163,7 +1211,7 @@
       "id": "schulziel-4-u2",
       "lernziel": "schule-4",
       "punkte": 1,
-      "erklaerung": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+      "erklaerung": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein **Element** enthält nur eine Atomsorte: Eisen Fe oder Sauerstoff O₂. Auch O₂ ist ein Element, weil beide Atome Sauerstoffatome sind. Eine **Verbindung** enthält verschiedene Atomsorten, die in festem Verhältnis chemisch gebunden sind: Jedes Wassermolekül H₂O enthält zwei H-Atome und ein O-Atom. Ein **Gemisch** enthält mehrere Reinstoffe und ist durch physikalische Verfahren trennbar: Luft oder Salzwasser. **Auch in einem Gemisch können chemische Bindungen innerhalb der enthaltenen Moleküle bestehen.** Deshalb bedeutet Gemisch nicht „keine chemischen Bindungen“."
     },
     {
       "typ": "offen",
@@ -1188,7 +1236,7 @@
       "zeilen": 6,
       "id": "schulziel-4-u3",
       "lernziel": "schule-4",
-      "hilfe": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein Element enthält eine Atomsorte, z. B. Eisen oder Sauerstoff O₂. Eine Verbindung enthält chemisch gebundene verschiedene Atomsorten in festem Verhältnis, z. B. Wasser H₂O. Gemische enthalten mehrere Reinstoffe, z. B. Luft oder Salzwasser. Sie sind durch physikalische Verfahren trennbar."
+      "hilfe": "**Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.** Ein **Element** enthält nur eine Atomsorte: Eisen Fe oder Sauerstoff O₂. Auch O₂ ist ein Element, weil beide Atome Sauerstoffatome sind. Eine **Verbindung** enthält verschiedene Atomsorten, die in festem Verhältnis chemisch gebunden sind: Jedes Wassermolekül H₂O enthält zwei H-Atome und ein O-Atom. Ein **Gemisch** enthält mehrere Reinstoffe und ist durch physikalische Verfahren trennbar: Luft oder Salzwasser. **Auch in einem Gemisch können chemische Bindungen innerhalb der enthaltenen Moleküle bestehen.** Deshalb bedeutet Gemisch nicht „keine chemischen Bindungen“."
     },
     {
       "typ": "mc",
