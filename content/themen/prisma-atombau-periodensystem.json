@@ -1,6 +1,12 @@
 {
   "quellen": [
     {
+      "titel": "Der Bauplan der Materie – alle 21 Folien",
+      "art": "Bildpräsentation mit Lernziel-Zuordnung und fachlichen Präzisierungen",
+      "seiten": 21,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Bauplan_der_Materie.html"
+    },
+    {
       "titel": "Elf Schaubilder im Schulbuchstil",
       "art": "Eine illustrierte A4-Seite pro Schulziel mit nummerierten Beschriftungen",
       "seiten": 11,
@@ -422,6 +428,40 @@
           "zeilen": [
             "Ein sehr kleiner, massereicher Kern kann ein positives Alpha-Teilchen stark abstossen."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-05.webp",
+          "alt": "Die Entwicklung der Atommodelle",
+          "gross": true,
+          "caption": "Originalfolie 5: Die Entwicklung der Atommodelle. Zum Vergrössern antippen."
+        },
+        {
+          "t": "p",
+          "text": "**Dalton:** Atome als Kugeln. **Thomson:** negative Elektronen in einer positiven Grundmasse. **Rutherford:** positive Ladung und fast die gesamte Masse sind im Kern konzentriert. Neue Beobachtungen führen zu besseren Modellen."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-06.webp",
+          "alt": "Goldfolienversuch: Beobachtung und Schlussfolgerung",
+          "gross": true,
+          "caption": "Originalfolie 6: Goldfolienversuch: Beobachtung und Schlussfolgerung. Zum Vergrössern antippen."
+        },
+        {
+          "t": "achtung",
+          "text": "Der Goldfolienversuch zeigt die Konzentration der positiven Ladung und Masse im Kern. Er zeigt keine festen Elektronenbahnen. Zahlen zur Häufigkeit der Ablenkungen hängen vom Versuchsaufbau ab."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Selbsttest",
+          "aufgabe": "Weshalb fliegen die meisten Alpha-Teilchen durch die Folie?",
+          "zeilen": [
+            "Der Atomkern ist im Vergleich zum Atom winzig. Die meisten Teilchen gelangen nicht nahe an einen Kern und werden kaum abgelenkt."
+          ]
         }
       ]
     },
@@ -459,6 +499,69 @@
           "aufgabe": "Natrium-23 hat Z = 11. Wie viele p, n und e besitzt ein neutrales Atom?",
           "zeilen": [
             "11 Protonen, 12 Neutronen und 11 Elektronen; Masse ungefähr 23 u."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-07.webp",
+          "alt": "Atomkern und Elektronenhülle",
+          "gross": true,
+          "caption": "Originalfolie 7: Atomkern und Elektronenhülle. Zum Vergrössern antippen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Teilchen",
+            "Ladung",
+            "Ort",
+            "Masse ungefähr"
+          ],
+          "zeilen": [
+            [
+              "Proton",
+              "positiv (+)",
+              "Kern",
+              "1 u"
+            ],
+            [
+              "Neutron",
+              "neutral (0)",
+              "Kern",
+              "1 u"
+            ],
+            [
+              "Elektron",
+              "negativ (−)",
+              "Hülle",
+              "1/1836 u"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Elektronenschalen richtig verstehen"
+        },
+        {
+          "t": "p",
+          "text": "Im einfachen **Schalenmodell** ordnen wir Elektronen den Schalen K, L, M … zu. K kann höchstens 2 Elektronen aufnehmen, L höchstens 8. Bei den ersten 18 Elementen verwenden wir im Grundzustand die Verteilung 2 | 8 | bis zu 8. Für Natrium ist sie **2 | 8 | 1**, für Chlor **2 | 8 | 7**."
+        },
+        {
+          "t": "achtung",
+          "text": "Die M-Schale kann insgesamt 18 Elektronen aufnehmen. Daraus folgt aber nicht, dass sie vollständig gefüllt wird, bevor die N-Schale beginnt: Kalium hat beispielsweise 2 | 8 | 8 | 1. Gezeichnete Kreise sind Modellbilder, keine festen Kreisbahnen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Rechnen mit Z und A",
+          "aufgabe": "Ein neutrales Magnesium-24-Atom hat Z = 12. Bestimme seine Teilchenzahlen.",
+          "zeilen": [
+            "Protonen: p = Z = 12.",
+            "Elektronen: e = p = 12, weil das Atom neutral ist.",
+            "Neutronen: n = A − Z = 24 − 12 = 12.",
+            "Elektronenverteilung im einfachen Schalenmodell: 2 | 8 | 2."
           ]
         }
       ]
@@ -570,6 +673,38 @@
           "t": "merke",
           "titel": "Ein Satz zum Merken",
           "text": "**Teilchenmodell = zwischen den Teilchen. Atommodell = im Atom.** Beide Modelle vereinfachen die Wirklichkeit; gezeichnete Kugeln und Kreise sind keine Fotografien."
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-02.webp",
+          "alt": "Teilchenbewegung, Diffusion und Temperatur",
+          "gross": true,
+          "caption": "Originalfolie 2: Teilchenbewegung, Diffusion und Temperatur. Zum Vergrössern antippen."
+        },
+        {
+          "t": "achtung",
+          "text": "Die Kugeln sind Symbole für Stoffteilchen. In Feststoffen schwingen die Teilchen um feste Plätze; in Flüssigkeiten und Gasen bewegen sie sich gegeneinander. Je höher die Temperatur, desto stärker ist ihre thermische Bewegung. −273.15 °C ist der absolute Nullpunkt; die Vorstellung völlig stillstehender Kugeln ist eine Grenze des einfachen Modells."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-03.webp",
+          "alt": "Welches Modell passt zu welcher Frage?",
+          "gross": true,
+          "caption": "Originalfolie 3: Welches Modell passt zu welcher Frage?. Zum Vergrössern antippen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Ein Stoff – zwei Blickrichtungen",
+          "aufgabe": "Was zeigen Teilchenmodell und Atommodell beim Helium?",
+          "zeilen": [
+            "Teilchenmodell: Viele Heliumatome bewegen sich mit grossen Abständen durch ein Gefäss.",
+            "Atommodell: Ein einzelnes Heliumatom hat einen Kern mit 2 Protonen; beim Isotop Helium-4 auch 2 Neutronen. In seiner Hülle sind 2 Elektronen.",
+            "Bei Wasser steht eine Kugel im einfachen Teilchenmodell dagegen oft für ein ganzes H₂O-Molekül."
+          ]
         }
       ]
     },
@@ -656,6 +791,56 @@
           "t": "merke",
           "titel": "Merksatz",
           "text": "**Element = eine Atomsorte. Verbindung = verschiedene Atomsorten chemisch gebunden. Gemisch = mehrere Reinstoffe vermischt.** Sowohl Elemente als auch Verbindungen können Reinstoffe sein."
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-04.webp",
+          "alt": "Stoffbaum: Reinstoffe, Gemische, Elemente und Verbindungen",
+          "gross": true,
+          "caption": "Originalfolie 4: Stoffbaum: Reinstoffe, Gemische, Elemente und Verbindungen. Zum Vergrössern antippen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Beispiel",
+            "Einordnung",
+            "Begründung"
+          ],
+          "zeilen": [
+            [
+              "Eisen Fe",
+              "Element / Reinstoff",
+              "Nur Eisenatome."
+            ],
+            [
+              "Sauerstoff O₂",
+              "Element / Reinstoff",
+              "Zwei Atome pro Molekül, aber nur eine Atomsorte."
+            ],
+            [
+              "Reines Wasser H₂O",
+              "Verbindung / Reinstoff",
+              "Wasserstoff und Sauerstoff sind chemisch gebunden."
+            ],
+            [
+              "Salzwasser",
+              "Gemisch",
+              "Enthält Wasser und gelöstes Salz."
+            ],
+            [
+              "Luft",
+              "Gemisch",
+              "Enthält mehrere Gase."
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "**Eine Verbindung ist ein Reinstoff.** Mehrere Atomsorten in einer Verbindung bedeuten nicht automatisch ein Gemisch. Reinstoffe können durch Mischen zu einem Gemisch werden; in einer chemischen Reaktion können neue Verbindungen entstehen."
         }
       ]
     },
@@ -693,6 +878,42 @@
           "aufgabe": "Ein Element hat zu 80 % Atome mit 10 u und zu 20 % mit 11 u. Mittelwert?",
           "zeilen": [
             "0.80 × 10 u + 0.20 × 11 u = 10.2 u."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-09.webp",
+          "alt": "Isotope: gleiche Protonenzahl, unterschiedliche Neutronenzahl",
+          "gross": true,
+          "caption": "Originalfolie 9: Isotope: gleiche Protonenzahl, unterschiedliche Neutronenzahl. Zum Vergrössern antippen."
+        },
+        {
+          "t": "p",
+          "text": "Neon hat immer **10 Protonen**. Neon-20 enthält 10 Neutronen, Neon-22 enthält 12. Neutrale Atome beider Isotope haben je 10 Elektronen. Die Zahl nach dem Namen ist die **Massenzahl A**."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-10.webp",
+          "alt": "Mittlere Atommasse als gewichteter Durchschnitt",
+          "gross": true,
+          "caption": "Originalfolie 10: Mittlere Atommasse als gewichteter Durchschnitt. Zum Vergrössern antippen."
+        },
+        {
+          "t": "achtung",
+          "text": "80 % Neon-20 und 20 % Neon-22 sind **vereinfachte Übungswerte**. Die Rechnung ergibt 20.4 u, aber das ist nicht die tatsächliche natürliche mittlere Atommasse von Neon; natürliches Neon enthält auch Neon-21."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Selbst rechnen",
+          "aufgabe": "Eine Probe enthält 60 % Atome mit 10 u und 40 % mit 11 u. Wie gross ist die mittlere Atommasse?",
+          "zeilen": [
+            "60 % = 0.60; 40 % = 0.40.",
+            "0.60 × 10 u + 0.40 × 11 u = 6 u + 4.4 u = **10.4 u**.",
+            "Kontrolle: Das Ergebnis liegt zwischen 10 u und 11 u."
           ]
         }
       ]
@@ -732,6 +953,55 @@
           "zeilen": [
             "Nein. Es bleibt Wasser; nur Anordnung und Bewegung seiner Teilchen ändern sich."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-18.webp",
+          "alt": "Chemische Reaktion: Atome werden neu angeordnet",
+          "gross": true,
+          "caption": "Originalfolie 18: Chemische Reaktion: Atome werden neu angeordnet. Zum Vergrössern antippen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Vorher",
+            "Nachher"
+          ],
+          "zeilen": [
+            [
+              "2 Wasserstoffmoleküle H₂ und 1 Sauerstoffmolekül O₂",
+              "2 Wassermoleküle H₂O"
+            ],
+            [
+              "4 H-Atome und 2 O-Atome",
+              "4 H-Atome und 2 O-Atome"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Massenerhaltung"
+        },
+        {
+          "t": "p",
+          "text": "In einem **geschlossenen System** bleibt bei einer chemischen Reaktion die Gesamtmasse gleich: Es kommt kein Stoff hinzu und keiner entweicht. Beim Verbrennen in einem offenen Gefäss muss auch der Sauerstoff aus der Luft mitgerechnet werden."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Selbsttest",
+          "aufgabe": "24 g Magnesium reagieren vollständig mit 16 g Sauerstoff. Wie viel Magnesiumoxid entsteht?",
+          "zeilen": [
+            "24 g + 16 g = **40 g Magnesiumoxid**.",
+            "Die Atome werden neu verbunden; ihre Gesamtmasse bleibt erhalten."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Die **Anzahl der Atome jeder Atomsorte** bleibt erhalten. Die Anzahl der Moleküle muss nicht gleich bleiben: Aus 3 Molekülen können wie im Wasserbeispiel 2 Moleküle entstehen."
         }
       ]
     },
@@ -770,6 +1040,31 @@
           "zeilen": [
             "Eisen + Schwefel → Eisensulfid."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-19.webp",
+          "alt": "Reaktionsschema in Worten",
+          "gross": true,
+          "caption": "Originalfolie 19: Reaktionsschema in Worten. Zum Vergrössern antippen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Wortschema aufstellen",
+          "aufgabe": "Kupfer reagiert mit Sauerstoff zu Kupferoxid. Schreibe das Schema.",
+          "zeilen": [
+            "Ausgangsstoffe erkennen: Kupfer und Sauerstoff.",
+            "Produkt erkennen: Kupferoxid.",
+            "**Kupfer + Sauerstoff → Kupferoxid**."
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Lies den Pfeil als **reagieren zu**. Ein Wort-Reaktionsschema zeigt die beteiligten Stoffe. Es enthält keine Angaben zu ihren Mengen."
         }
       ]
     },
@@ -807,6 +1102,40 @@
           "aufgabe": "Magnesium + Sauerstoff → Magnesiumoxid: Was sind die Edukte?",
           "zeilen": [
             "Magnesium und Sauerstoff. Magnesiumoxid ist das Produkt."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Begriff",
+            "Bedeutung",
+            "Im Schema"
+          ],
+          "zeilen": [
+            [
+              "Ausgangsstoff / Edukt",
+              "Wird bei der Reaktion umgesetzt.",
+              "Links vom Pfeil."
+            ],
+            [
+              "Reaktionsprodukt",
+              "Entsteht neu bei der Reaktion.",
+              "Rechts vom Pfeil."
+            ]
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Begriffe anwenden",
+          "aufgabe": "Kohlenstoff + Sauerstoff → Kohlenstoffdioxid. Was sind die Edukte und was ist das Produkt?",
+          "zeilen": [
+            "Edukte: **Kohlenstoff und Sauerstoff**.",
+            "Produkt: **Kohlenstoffdioxid**.",
+            "Das Plus verbindet mehrere Stoffe auf derselben Seite; es trennt nicht Edukte und Produkte."
           ]
         }
       ]
@@ -846,6 +1175,51 @@
           "zeilen": [
             "Er erwartete noch unentdeckte Elemente und sagte deren Eigenschaften voraus."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-11.webp",
+          "alt": "Geschichtliche Entwicklung des Periodensystems",
+          "gross": true,
+          "caption": "Originalfolie 11: Geschichtliche Entwicklung des Periodensystems. Zum Vergrössern antippen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Zeit",
+            "Person",
+            "Idee"
+          ],
+          "zeilen": [
+            [
+              "1829",
+              "Döbereiner",
+              "Dreiergruppen mit ähnlichen Eigenschaften."
+            ],
+            [
+              "1864/65",
+              "Newlands",
+              "Wiederkehrende Eigenschaften: Oktaven."
+            ],
+            [
+              "1869",
+              "Mendelejew; Meyer unabhängig",
+              "Ordnung nach Masse und Eigenschaften; Mendelejew lässt Lücken und sagt Elemente voraus."
+            ],
+            [
+              "1913",
+              "Moseley",
+              "Ordnungszahl als Grundlage der Reihenfolge."
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "**Heute entscheidet die Protonenzahl, nicht die Atommasse**, über die Reihenfolge im Periodensystem."
         }
       ]
     },
@@ -884,6 +1258,68 @@
           "zeilen": [
             "17 Protonen, 20 Neutronen, 17 Elektronen."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-13.webp",
+          "alt": "Perioden und Gruppen im Periodensystem",
+          "gross": true,
+          "caption": "Originalfolie 13: Perioden und Gruppen im Periodensystem. Zum Vergrössern antippen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Angabe",
+            "Bedeutung",
+            "Beispiel Natrium"
+          ],
+          "zeilen": [
+            [
+              "Ordnungszahl Z",
+              "Anzahl der Protonen.",
+              "11"
+            ],
+            [
+              "Symbol",
+              "Kurzzeichen des Elements.",
+              "Na"
+            ],
+            [
+              "Mittlere Atommasse",
+              "Mittelwert über die Isotope; hier in u.",
+              "Etwa 22.99 u"
+            ],
+            [
+              "Periode",
+              "Zeile; im einfachen Modell Anzahl besetzter Schalen.",
+              "3 → 3 Schalen"
+            ],
+            [
+              "Hauptgruppe",
+              "Spalte; ähnliche Aussenelektronen-Besetzung.",
+              "Gruppe 1 → 1 Aussenelektron"
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "**A ist die Massenzahl eines bestimmten Isotops**, kein allgemeines Zeichen für die mittlere Atommasse im Elementkästchen. **n = A − Z** braucht die Massenzahl dieses Isotops. Das Runden der mittleren Atommasse liefert nicht allgemein die Neutronenzahl. Aus 35.45 u bei Chlor folgt beispielsweise nicht, dass alle Chloratome gleich viele Neutronen besitzen."
+        },
+        {
+          "t": "h",
+          "text": "Atomgrösse und Aussenelektronen"
+        },
+        {
+          "t": "p",
+          "text": "In einer Hauptgruppe nimmt der Atomradius nach unten im Allgemeinen zu: Es kommt eine weitere besetzte Schale hinzu. Von links nach rechts innerhalb einer Periode nimmt er im Allgemeinen ab: Die stärkere **elektrische Anziehung** des Kerns zieht die Elektronenhülle stärker an. Protonen kommen zum **Kern**, nicht in die Elektronenschale."
+        },
+        {
+          "t": "merke",
+          "text": "Für das chemische Verhalten sind vor allem die **Aussenelektronen** wichtig. Für die Hauptgruppen gilt: Gruppen 1 und 2 haben 1 und 2; Gruppen 13 bis 18 haben 3 bis 8 Aussenelektronen. Ausnahme: Helium hat 2."
         }
       ]
     },
@@ -921,6 +1357,55 @@
           "aufgabe": "Eine Probe färbt die Flamme intensiv gelb. Welches Alkalimetall ist typisch?",
           "zeilen": [
             "Natrium. Flammenfarben sind ein Hinweis zum Nachweis bestimmter Elemente."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Der Bauplan der Materie – Vertiefung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-16.webp",
+          "alt": "Alkalimetalle, Halogene und Edelgase",
+          "gross": true,
+          "caption": "Originalfolie 16: Alkalimetalle, Halogene und Edelgase. Zum Vergrössern antippen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Familie",
+            "Aussenelektronen",
+            "Eigenschaften und Beispiele"
+          ],
+          "zeilen": [
+            [
+              "Alkalimetalle: Gruppe 1 ohne H",
+              "1",
+              "Weich, sehr reaktionsfreudig. Lithium: karminrote Flamme; Natrium: gelbe; Kalium: violette."
+            ],
+            [
+              "Halogene: Gruppe 17",
+              "7",
+              "Reaktionsfreudige Nichtmetalle; bilden mit Metallen Salze. Beispiele: Fluor, Chlor, Brom."
+            ],
+            [
+              "Edelgase: Gruppe 18",
+              "8; Helium 2",
+              "Sehr reaktionsträge, gasförmig, einzelne Atome. Beispiele: Helium, Neon, Argon."
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "**Reaktionsträge** bedeutet: Edelgase reagieren unter normalen Bedingungen kaum. Es bedeutet nicht, dass sie unter allen Bedingungen überhaupt keine Verbindungen bilden können. Wasserstoff steht zwar in Gruppe 1, ist aber kein Alkalimetall."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Selbsttest",
+          "aufgabe": "Warum verhalten sich Lithium und Natrium chemisch ähnlich?",
+          "zeilen": [
+            "Beide sind Alkalimetalle und haben **ein Aussenelektron**.",
+            "Ihre Aussenelektronen sind für viele Reaktionen entscheidend."
           ]
         }
       ]
@@ -997,6 +1482,17 @@
           "t": "merke",
           "titel": "11. Drei wichtige Elementfamilien",
           "text": "**Alkalimetalle (Gruppe 1, ohne Wasserstoff):** weich, reaktionsfreudig, 1 Aussenelektron; Flammenfärbung: Lithium karminrot, Natrium gelb, Kalium violett. **Halogene (Gruppe 17):** reaktionsfreudige Nichtmetalle mit 7 Aussenelektronen, bilden mit Metallen Salze; z. B. Chlor. **Edelgase (Gruppe 18):** volle Aussenschale, wenig reaktionsfreudig, einzelne Atome; z. B. Neon und Argon. Helium hat 2, die anderen 8 Aussenelektronen."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/bauplan-materie/folie-21.webp",
+          "alt": "Der Bauplan der Materie auf einen Blick",
+          "gross": true,
+          "caption": "Originalfolie 21: Der Bauplan der Materie auf einen Blick. Zum Vergrössern antippen."
+        },
+        {
+          "t": "achtung",
+          "text": "Die Übersicht dient als Merkhilfe. Für Rechnungen gilt: **Z = Protonenzahl; e = Z nur beim neutralen Atom; n = A − Z nur mit der Massenzahl eines bestimmten Isotops.**"
         }
       ]
     }
