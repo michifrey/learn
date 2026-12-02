@@ -3213,23 +3213,39 @@
           "frage": "Beschrifte die fünf Nummern im Atom-Bild. Die folgende Rechenaufgabe betrifft ein anderes Atom: Bestimme p, n und e eines neutralen Silicium-30-Atoms mit Z = 14 und A = 30.",
           "punkte": 4,
           "zeilen": 6,
-          "musterloesung": "1 Atomkern und 2 Elektronenhülle (je 0.5 P.).\n3 Proton, 4 Neutron und 5 Elektron richtig benannt (1 P. zusammen).\n14 Protonen und 14 Elektronen (je 0.5 P.).\n30 − 14 = 16 Neutronen.",
+          "musterloesung": "1 Atomkern.\n2 Elektronenhülle.\n3 Proton.\n4 Neutron.\n5 Elektron.\nSilicium-30 hat 14 Protonen.\nDas neutrale Silicium-30-Atom hat 14 Elektronen.\n30 − 14 = 16 Neutronen.",
           "kriterien": [
             {
-              "text": "1 Atomkern und 2 Elektronenhülle (je 0.5 P.).",
-              "punkte": 1
+              "text": "1 Atomkern.",
+              "punkte": 0.5
             },
             {
-              "text": "3 Proton, 4 Neutron und 5 Elektron richtig benannt (1 P. zusammen).",
-              "punkte": 1
+              "text": "2 Elektronenhülle.",
+              "punkte": 0.5
             },
             {
-              "text": "14 Protonen und 14 Elektronen (je 0.5 P.).",
-              "punkte": 1
+              "text": "3 Proton.",
+              "punkte": 0.5
+            },
+            {
+              "text": "4 Neutron.",
+              "punkte": 0.5
+            },
+            {
+              "text": "5 Elektron.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Silicium-30 hat 14 Protonen.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Das neutrale Silicium-30-Atom hat 14 Elektronen.",
+              "punkte": 0.5
             },
             {
               "text": "30 − 14 = 16 Neutronen.",
-              "punkte": 1
+              "punkte": 0.5
             }
           ],
           "bild": "content/img/prisma/chemie-pruefung/atom.svg",
@@ -3273,23 +3289,39 @@
           "frage": "Fülle die vier Felder des Stoffbaums aus. Ordne O₂ und reines H₂O ein. Ordne Salzwasser ein und nenne eine physikalische Trennmethode.",
           "punkte": 4,
           "zeilen": 6,
-          "musterloesung": "Obere Felder: 1 Reinstoffe und 2 Gemische (je 0.5 P.).\nUntere Felder: 3 Elemente und 4 Verbindungen (je 0.5 P.).\nO₂: Element; reines H₂O: Verbindung (je 0.5 P.).\nSalzwasser: Gemisch; z. B. Eindampfen oder Destillation als physikalische Trennung (je 0.5 P.).",
+          "musterloesung": "Feld 1: Reinstoffe.\nFeld 2: Gemische.\nFeld 3: Elemente.\nFeld 4: Verbindungen.\nO₂ ist ein Element.\nReines H₂O ist eine Verbindung.\nSalzwasser ist ein Gemisch.\nPassende physikalische Trennung, z. B. Eindampfen oder Destillation.",
           "kriterien": [
             {
-              "text": "Obere Felder: 1 Reinstoffe und 2 Gemische (je 0.5 P.).",
-              "punkte": 1
+              "text": "Feld 1: Reinstoffe.",
+              "punkte": 0.5
             },
             {
-              "text": "Untere Felder: 3 Elemente und 4 Verbindungen (je 0.5 P.).",
-              "punkte": 1
+              "text": "Feld 2: Gemische.",
+              "punkte": 0.5
             },
             {
-              "text": "O₂: Element; reines H₂O: Verbindung (je 0.5 P.).",
-              "punkte": 1
+              "text": "Feld 3: Elemente.",
+              "punkte": 0.5
             },
             {
-              "text": "Salzwasser: Gemisch; z. B. Eindampfen oder Destillation als physikalische Trennung (je 0.5 P.).",
-              "punkte": 1
+              "text": "Feld 4: Verbindungen.",
+              "punkte": 0.5
+            },
+            {
+              "text": "O₂ ist ein Element.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Reines H₂O ist eine Verbindung.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Salzwasser ist ein Gemisch.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Passende physikalische Trennung, z. B. Eindampfen oder Destillation.",
+              "punkte": 0.5
             }
           ],
           "bild": "content/img/prisma/chemie-pruefung/stoffbaum.svg",
@@ -3334,7 +3366,7 @@
           "frage": "Aus den links gezeichneten Teilchen sollen NH₃-Moleküle entstehen. Jedes NH₃-Molekül enthält 1 N-Atom und 3 H-Atome. Zeichne rechts alle möglichen Produkte, ohne Atome übrig zu lassen. Zähle H und N vorher und nachher und erkläre, was sich bei der Reaktion verändert.",
           "punkte": 4,
           "zeilen": 6,
-          "musterloesung": "Jedes gezeichnete NH₃-Molekül enthält genau 1 N-Atom und 3 H-Atome.\nEs entstehen genau zwei NH₃-Moleküle.\nVorher und nachher: 6 H-Atome und 2 N-Atome (je 0.5 P. für H und N).\nDie Bindungen bzw. die Anordnung der Atome ändern sich; die Atome bleiben erhalten.",
+          "musterloesung": "Jedes gezeichnete NH₃-Molekül enthält genau 1 N-Atom und 3 H-Atome.\nEs entstehen genau zwei NH₃-Moleküle.\nVorher und nachher jeweils 6 H-Atome.\nVorher und nachher jeweils 2 N-Atome.\nDie Bindungen bzw. die Anordnung der Atome ändern sich; die Atome bleiben erhalten.",
           "kriterien": [
             {
               "text": "Jedes gezeichnete NH₃-Molekül enthält genau 1 N-Atom und 3 H-Atome.",
@@ -3345,8 +3377,12 @@
               "punkte": 1
             },
             {
-              "text": "Vorher und nachher: 6 H-Atome und 2 N-Atome (je 0.5 P. für H und N).",
-              "punkte": 1
+              "text": "Vorher und nachher jeweils 6 H-Atome.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Vorher und nachher jeweils 2 N-Atome.",
+              "punkte": 0.5
             },
             {
               "text": "Die Bindungen bzw. die Anordnung der Atome ändern sich; die Atome bleiben erhalten.",
@@ -3396,11 +3432,15 @@
           "frage": "Zink + Schwefel → Zinksulfid. Nenne die Ausgangsstoffe und das Produkt. Erkläre zusätzlich allgemein, was ein Ausgangsstoff und was ein Reaktionsprodukt ist.",
           "punkte": 4,
           "zeilen": 6,
-          "musterloesung": "Ausgangsstoffe: Zink und Schwefel (je 0.5 P.).\nProdukt: Zinksulfid.\nEin Ausgangsstoff liegt vor der Reaktion vor und wird dabei umgesetzt.\nEin Reaktionsprodukt ist ein bei der Reaktion neu entstehender Stoff.",
+          "musterloesung": "Zink ist ein Ausgangsstoff.\nSchwefel ist ein Ausgangsstoff.\nProdukt: Zinksulfid.\nEin Ausgangsstoff liegt vor der Reaktion vor und wird dabei umgesetzt.\nEin Reaktionsprodukt ist ein bei der Reaktion neu entstehender Stoff.",
           "kriterien": [
             {
-              "text": "Ausgangsstoffe: Zink und Schwefel (je 0.5 P.).",
-              "punkte": 1
+              "text": "Zink ist ein Ausgangsstoff.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Schwefel ist ein Ausgangsstoff.",
+              "punkte": 0.5
             },
             {
               "text": "Produkt: Zinksulfid.",
@@ -3454,15 +3494,31 @@
           "frage": "Benenne die vier Nummern im Bild. Bestimme n und e für ein neutrales Chlor-35-Atom mit Z = 17 und A = 35. Erkläre, warum die mittlere Atommasse 35.45 u nicht die Massenzahl dieses einzelnen Atoms ist.",
           "punkte": 4,
           "zeilen": 6,
-          "musterloesung": "1 Periode, 2 Gruppe, 3 Ordnungszahl und 4 mittlere Atommasse (je 0.5 P.).\nn = 35 − 17 = 18 und e = 17 (je 0.5 P.).\n35.45 u ist ein Mittelwert über Isotope; die Massenzahl A eines bestimmten Atoms zählt Protonen und Neutronen und ist ganzzahlig.",
+          "musterloesung": "1 Periode.\n2 Gruppe.\n3 Ordnungszahl.\n4 Mittlere Atommasse.\nChlor-35 hat n = 35 − 17 = 18 Neutronen.\nDas neutrale Chlor-35-Atom hat 17 Elektronen.\n35.45 u ist ein Mittelwert über Isotope; die Massenzahl A eines bestimmten Atoms zählt Protonen und Neutronen und ist ganzzahlig.",
           "kriterien": [
             {
-              "text": "1 Periode, 2 Gruppe, 3 Ordnungszahl und 4 mittlere Atommasse (je 0.5 P.).",
-              "punkte": 2
+              "text": "1 Periode.",
+              "punkte": 0.5
             },
             {
-              "text": "n = 35 − 17 = 18 und e = 17 (je 0.5 P.).",
-              "punkte": 1
+              "text": "2 Gruppe.",
+              "punkte": 0.5
+            },
+            {
+              "text": "3 Ordnungszahl.",
+              "punkte": 0.5
+            },
+            {
+              "text": "4 Mittlere Atommasse.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Chlor-35 hat n = 35 − 17 = 18 Neutronen.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Das neutrale Chlor-35-Atom hat 17 Elektronen.",
+              "punkte": 0.5
             },
             {
               "text": "35.45 u ist ein Mittelwert über Isotope; die Massenzahl A eines bestimmten Atoms zählt Protonen und Neutronen und ist ganzzahlig.",
@@ -3478,26 +3534,42 @@
           "lernziel": "schule-11",
           "titel": "Drei wichtige Elementfamilien",
           "typ": "offen",
-          "frage": "a) Nenne ein Alkalimetall und eine typische Eigenschaft. b) Nenne ein Halogen und eine typische Eigenschaft. c) Nenne ein Edelgas und begründe seine geringe Reaktionsfreude. d) Nenne die Flammenfarben von Lithium, Natrium und Kalium.",
+          "frage": "a) Nenne ein Alkalimetall und eine typische Eigenschaft. b) Nenne ein Halogen und eine typische Eigenschaft. c) Nenne ein Edelgas und begründe seine geringe Reaktionsfreude. d) Nenne die Flammenfarben von Lithium und Kalium.",
           "punkte": 4,
           "zeilen": 6,
-          "musterloesung": "Alkalimetall, z. B. Natrium oder Kalium; typische Eigenschaft, z. B. weich oder reaktionsfreudig (je 0.5 P.).\nHalogen, z. B. Chlor oder Brom; typische Eigenschaft, z. B. reaktionsfreudiges Nichtmetall oder Salzbildner (je 0.5 P.).\nEdelgas, z. B. Neon oder Argon; geringe Reaktionsfreude wegen voller Aussenschale (je 0.5 P.).\nLithium karminrot; Natrium gelb; Kalium violett (1 P. zusammen).",
+          "musterloesung": "Alkalimetall genannt, z. B. Natrium oder Kalium.\nTypische Eigenschaft der Alkalimetalle, z. B. weich oder reaktionsfreudig.\nHalogen genannt, z. B. Chlor oder Brom.\nTypische Eigenschaft der Halogene, z. B. reaktionsfreudiges Nichtmetall oder Salzbildner.\nEdelgas genannt, z. B. Neon oder Argon.\nGeringe Reaktionsfreude durch volle Aussenschale begründet.\nLithium: karminrot.\nKalium: violett.",
           "kriterien": [
             {
-              "text": "Alkalimetall, z. B. Natrium oder Kalium; typische Eigenschaft, z. B. weich oder reaktionsfreudig (je 0.5 P.).",
-              "punkte": 1
+              "text": "Alkalimetall genannt, z. B. Natrium oder Kalium.",
+              "punkte": 0.5
             },
             {
-              "text": "Halogen, z. B. Chlor oder Brom; typische Eigenschaft, z. B. reaktionsfreudiges Nichtmetall oder Salzbildner (je 0.5 P.).",
-              "punkte": 1
+              "text": "Typische Eigenschaft der Alkalimetalle, z. B. weich oder reaktionsfreudig.",
+              "punkte": 0.5
             },
             {
-              "text": "Edelgas, z. B. Neon oder Argon; geringe Reaktionsfreude wegen voller Aussenschale (je 0.5 P.).",
-              "punkte": 1
+              "text": "Halogen genannt, z. B. Chlor oder Brom.",
+              "punkte": 0.5
             },
             {
-              "text": "Lithium karminrot; Natrium gelb; Kalium violett (1 P. zusammen).",
-              "punkte": 1
+              "text": "Typische Eigenschaft der Halogene, z. B. reaktionsfreudiges Nichtmetall oder Salzbildner.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Edelgas genannt, z. B. Neon oder Argon.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Geringe Reaktionsfreude durch volle Aussenschale begründet.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Lithium: karminrot.",
+              "punkte": 0.5
+            },
+            {
+              "text": "Kalium: violett.",
+              "punkte": 0.5
             }
           ]
         }
