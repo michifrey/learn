@@ -456,6 +456,10 @@
           "text": "Der Goldfolienversuch zeigt die Konzentration der positiven Ladung und Masse im Kern. Er zeigt keine festen Elektronenbahnen. Zahlen zur Häufigkeit der Ablenkungen hängen vom Versuchsaufbau ab."
         },
         {
+          "t": "p",
+          "text": "**Warum werden Alpha-Teilchen abgelenkt?** Alpha-Teilchen sind positiv geladene Heliumkerne. Der Atomkern ist ebenfalls positiv geladen. Gleiche elektrische Ladungen stossen sich ab. Kommt ein Alpha-Teilchen nahe an einen Atomkern, kann seine Bahn stark abgelenkt werden. Weil der Kern so klein ist, kommen die meisten Teilchen nicht nahe genug heran und fliegen fast gerade weiter. Diese Erklärung gehört zur Beobachtung auf Buchseite 46."
+        },
+        {
           "t": "beispiel",
           "titel": "Selbsttest",
           "aufgabe": "Weshalb fliegen die meisten Alpha-Teilchen durch die Folie?",
@@ -552,6 +556,25 @@
         {
           "t": "achtung",
           "text": "Die M-Schale kann insgesamt 18 Elektronen aufnehmen. Daraus folgt aber nicht, dass sie vollständig gefüllt wird, bevor die N-Schale beginnt: Kalium hat beispielsweise 2 | 8 | 8 | 1. Gezeichnete Kreise sind Modellbilder, keine festen Kreisbahnen."
+        },
+        {
+          "t": "h",
+          "text": "Die zwei Zahlen am Elementsymbol lesen"
+        },
+        {
+          "t": "p",
+          "text": "In der Isotopenschreibweise steht die **Massenzahl A oben links**, die **Ordnungszahl Z unten links** am Elementsymbol. Z zählt nur die Protonen. A zählt Protonen und Neutronen zusammen. Elektronen werden bei A nicht mitgezählt. Ist das Atom neutral, gleichen sich die positiven und negativen Ladungen aus: Es hat gleich viele Elektronen wie Protonen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Calcium-40 Schritt für Schritt erklärt",
+          "aufgabe": "Das Beispiel aus der Schulunterlage hat A = 40 und Z = 20 (Buchseiten 47 und 49).",
+          "zeilen": [
+            "**20 Protonen:** Die Ordnungszahl 20 bestimmt das Element Calcium.",
+            "**20 Elektronen:** Das Atom ist neutral, deshalb gleichen 20 negative Elektronen die 20 positiven Protonen aus.",
+            "**20 Neutronen:** Von den 40 Kernteilchen sind 20 Protonen. Es bleiben 40 − 20 = 20 Neutronen.",
+            "**Masse ungefähr 40 u:** Protonen und Neutronen tragen jeweils ungefähr 1 u bei; die Elektronenmasse ist im Vergleich sehr klein."
+          ]
         },
         {
           "t": "beispiel",
@@ -896,6 +919,43 @@
           "text": "Neon hat immer **10 Protonen**. Neon-20 enthält 10 Neutronen, Neon-22 enthält 12. Neutrale Atome beider Isotope haben je 10 Elektronen. Die Zahl nach dem Namen ist die **Massenzahl A**."
         },
         {
+          "t": "h",
+          "text": "Warum alle drei Kohlenstoff bleiben"
+        },
+        {
+          "t": "p",
+          "text": "Auf Buchseite 47 werden Kohlenstoff-12, Kohlenstoff-13 und Kohlenstoff-14 verglichen. **Alle drei haben 6 Protonen.** Darum sind alle Kohlenstoff. Nur die Neutronenzahl verändert sich. Bei neutralen Atomen bleibt auch die Elektronenzahl gleich."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Isotop",
+            "Protonen",
+            "Neutronen",
+            "Elektronen (neutral)"
+          ],
+          "zeilen": [
+            [
+              "Kohlenstoff-12",
+              "6",
+              "12 − 6 = 6",
+              "6"
+            ],
+            [
+              "Kohlenstoff-13",
+              "6",
+              "13 − 6 = 7",
+              "6"
+            ],
+            [
+              "Kohlenstoff-14",
+              "6",
+              "14 − 6 = 8",
+              "6"
+            ]
+          ]
+        },
+        {
           "t": "bild",
           "src": "content/img/prisma/bauplan-materie/folie-10.webp",
           "alt": "Mittlere Atommasse als gewichteter Durchschnitt",
@@ -905,6 +965,11 @@
         {
           "t": "achtung",
           "text": "80 % Neon-20 und 20 % Neon-22 sind **vereinfachte Übungswerte**. Die Rechnung ergibt 20.4 u, aber das ist nicht die tatsächliche natürliche mittlere Atommasse von Neon; natürliches Neon enthält auch Neon-21."
+        },
+        {
+          "t": "merke",
+          "titel": "Massenzahl zählen, Atommasse mitteln",
+          "text": "**A ist eine ganze Anzahl von Kernteilchen.** Die Atommasse wird dagegen in **u** angegeben. Die mittlere Atommasse im Periodensystem berücksichtigt die Massen und Häufigkeiten der Isotope. Ein Wert wie 35.45 u bedeutet deshalb nicht, dass ein einzelnes Atom Bruchteile eines Protons oder Neutrons enthält. Für einfache Schulrechnungen wird die Masse eines Isotops oft näherungsweise als A u eingesetzt."
         },
         {
           "t": "beispiel",
@@ -966,19 +1031,31 @@
           "caption": "Originalfolie 18: Chemische Reaktion: Atome werden neu angeordnet. Zum Vergrössern antippen."
         },
         {
+          "t": "p",
+          "text": "**So liest du 2 H₂ + O₂ → 2 H₂O:** Die kleine tiefgestellte Zahl gehört zur Formel eines Moleküls: H₂ enthält zwei H-Atome. Die grosse Zahl davor zählt ganze Moleküle und gilt für die ganze Formel: 2 H₂O sind zwei Wassermoleküle, also insgesamt vier H-Atome und zwei O-Atome. Ohne grosse Zahl ist ein Molekül gemeint. Das erklärt die Teilchenbilder auf Buchseite 45."
+        },
+        {
           "t": "tabelle",
           "kopf": [
-            "Vorher",
-            "Nachher"
+            "Was wird gezählt?",
+            "Vorher: 2 H₂ + O₂",
+            "Nachher: 2 H₂O"
           ],
           "zeilen": [
             [
-              "2 Wasserstoffmoleküle H₂ und 1 Sauerstoffmolekül O₂",
-              "2 Wassermoleküle H₂O"
+              "H-Atome",
+              "2 × 2 = 4",
+              "2 × 2 = 4"
             ],
             [
-              "4 H-Atome und 2 O-Atome",
-              "4 H-Atome und 2 O-Atome"
+              "O-Atome",
+              "1 × 2 = 2",
+              "2 × 1 = 2"
+            ],
+            [
+              "Moleküle insgesamt",
+              "2 + 1 = 3",
+              "2"
             ]
           ]
         },
@@ -1311,6 +1388,74 @@
         },
         {
           "t": "h",
+          "text": "Hauptgruppen im Buch und auf der Plattform"
+        },
+        {
+          "t": "p",
+          "text": "Die Schulunterlage verwendet auf den Buchseiten 50–53 die ältere Bezeichnung **I bis VIII für die acht Hauptgruppen**. Moderne Periodensysteme nummerieren dagegen alle Spalten von **1 bis 18**. Zwischen Gruppe 2 und Gruppe 13 liegt der Block der Übergangsmetalle. Deshalb entspricht die alte Hauptgruppe VII heute Gruppe 17."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Hauptgruppe im Buch",
+            "Gruppe heute",
+            "Aussenelektronen"
+          ],
+          "zeilen": [
+            [
+              "I",
+              "1",
+              "1"
+            ],
+            [
+              "II",
+              "2",
+              "2"
+            ],
+            [
+              "III",
+              "13",
+              "3"
+            ],
+            [
+              "IV",
+              "14",
+              "4"
+            ],
+            [
+              "V",
+              "15",
+              "5"
+            ],
+            [
+              "VI",
+              "16",
+              "6"
+            ],
+            [
+              "VII",
+              "17",
+              "7"
+            ],
+            [
+              "VIII",
+              "18",
+              "8; Helium hat 2"
+            ]
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Gleiche Periode, andere Hauptgruppe",
+          "aufgabe": "Natrium und Chlor stehen beide in Periode 3. Trotzdem reagieren sie chemisch unterschiedlich.",
+          "zeilen": [
+            "**Natrium:** Elektronenverteilung 2 | 8 | 1. Drei besetzte Schalen → Periode 3. Ein Aussenelektron → Gruppe 1.",
+            "**Chlor:** Elektronenverteilung 2 | 8 | 7. Ebenfalls drei besetzte Schalen → Periode 3. Sieben Aussenelektronen → Gruppe 17, im Buch Hauptgruppe VII.",
+            "**Merke:** Die Periode verrät die Zahl der besetzten Schalen. Bei Hauptgruppenelementen verrät die Gruppenzuordnung die Zahl der Aussenelektronen. Gruppe 17 bedeutet nicht 17 Aussenelektronen."
+          ]
+        },
+        {
+          "t": "h",
           "text": "Atomgrösse und Aussenelektronen"
         },
         {
@@ -1394,6 +1539,10 @@
               "Sehr reaktionsträge, gasförmig, einzelne Atome. Beispiele: Helium, Neon, Argon."
             ]
           ]
+        },
+        {
+          "t": "p",
+          "text": "**Warum haben Elemente einer Familie ähnliche Eigenschaften?** Entscheidend ist die ähnliche Besetzung der äussersten Elektronenschale (Buchseiten 48, 50 und 51). Lithium und Natrium besitzen je ein Aussenelektron, das sie bei vielen Reaktionen leicht abgeben können. Halogenen mit sieben Aussenelektronen fehlt ein Elektron bis zur vollen Aussenschale; sie können es bei geeigneten Reaktionen aufnehmen. Edelgase haben bereits eine volle Aussenschale und reagieren deshalb unter normalen Bedingungen kaum. Helium benötigt dafür nur zwei Elektronen, Neon und Argon acht."
         },
         {
           "t": "achtung",
