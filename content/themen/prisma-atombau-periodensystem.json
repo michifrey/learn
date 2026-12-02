@@ -1497,7 +1497,184 @@
       ]
     }
   ],
-  "karten": [],
+  "karten": [
+    {
+      "id": "vertiefung-1-1",
+      "lernziel": "schule-1",
+      "vorne": "Was folgt daraus, dass die meisten Alpha-Teilchen die Goldfolie durchdringen?",
+      "hinten": "Atome bestehen grösstenteils aus leerem Raum. Die Masse füllt nicht das ganze Atom gleichmässig aus.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-01.webp",
+      "bildAlt": "Lernziel 1: Kern und Hülle – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-1-2",
+      "lernziel": "schule-1",
+      "vorne": "Was zeigen die wenigen stark abgelenkten oder zurückgeworfenen Alpha-Teilchen?",
+      "hinten": "Im Atom gibt es einen winzigen, massereichen, positiv geladenen Kern. Die positiv geladenen Alpha-Teilchen werden in seiner Nähe abgestossen.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-01.webp",
+      "bildAlt": "Lernziel 1: Kern und Hülle – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-2-1",
+      "lernziel": "schule-2",
+      "vorne": "Ein neutrales Aluminium-27-Atom hat Z = 13. Wie viele p, n und e besitzt es?",
+      "hinten": "13 Protonen, 13 Elektronen und 27 − 13 = **14 Neutronen**. Beim neutralen Atom gilt p = e.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-02.webp",
+      "bildAlt": "Lernziel 2: Aufbau eines Atoms – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-2-2",
+      "lernziel": "schule-2",
+      "vorne": "Wie hängen Ordnungszahl Z und Massenzahl A mit den Teilchenzahlen zusammen?",
+      "hinten": "**Z = Protonenzahl. A = Protonen + Neutronen.** Deshalb n = A − Z. Beim neutralen Atom gilt Elektronenzahl = Z.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-02.webp",
+      "bildAlt": "Lernziel 2: Aufbau eines Atoms – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-3-1",
+      "lernziel": "schule-3",
+      "vorne": "Ist ein Wasserteilchen automatisch ein Atom?",
+      "hinten": "Nein. Ein Wasserteilchen ist ein **H₂O-Molekül aus drei Atomen**: zwei H-Atomen und einem O-Atom. „Teilchen“ kann je nach Stoff Atom, Molekül oder Ion bedeuten.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-03.webp",
+      "bildAlt": "Lernziel 3: Teilchenmodell und Atommodell – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-3-2",
+      "lernziel": "schule-3",
+      "vorne": "Luft wird in einer verschlossenen Spritze zusammengedrückt. Welches Modell erklärt das?",
+      "hinten": "Das **Teilchenmodell**: Die Abstände zwischen den Luftteilchen werden kleiner; die Teilchen selbst schrumpfen dabei nicht. Der innere Aufbau eines Atoms ist eine Frage für das Atommodell.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-03.webp",
+      "bildAlt": "Lernziel 3: Teilchenmodell und Atommodell – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-4-1",
+      "lernziel": "schule-4",
+      "vorne": "Warum ist O₂ ein Element, H₂O aber eine Verbindung?",
+      "hinten": "O₂ enthält nur **eine Atomsorte**, nämlich Sauerstoff. H₂O enthält zwei verschiedene Atomsorten, Wasserstoff und Sauerstoff, chemisch gebunden im festen Verhältnis 2 : 1.",
+      "bildHinten": "content/img/prisma/stoffsystematik-korrigiert.svg",
+      "bildAlt": "Stoffbaum: Reinstoffe mit Elementen und Verbindungen sowie Gemische. Gleiche Wassermoleküle und ein Gemisch aus N₂ und O₂."
+    },
+    {
+      "id": "vertiefung-4-2",
+      "lernziel": "schule-4",
+      "vorne": "Wie gewinnst du Salz aus Salzwasser zurück, und was zeigt das?",
+      "hinten": "Lasse das Wasser verdampfen; das Salz bleibt zurück. Salzwasser ist ein **Gemisch**, das physikalisch getrennt werden kann. Reines Wasser ist dagegen eine Verbindung und zugleich ein Reinstoff.",
+      "bildHinten": "content/img/prisma/stoffsystematik-korrigiert.svg",
+      "bildAlt": "Stoffbaum: Reinstoffe mit Elementen und Verbindungen sowie Gemische. Gleiche Wassermoleküle und ein Gemisch aus N₂ und O₂."
+    },
+    {
+      "id": "vertiefung-5-1",
+      "lernziel": "schule-5",
+      "vorne": "Was ist bei Isotopen desselben Elements gleich, was verschieden?",
+      "hinten": "Gleich ist die **Protonenzahl**. Verschieden ist die **Neutronenzahl** und damit die Massenzahl. Beispiel: Magnesium-24 und Magnesium-26 haben je 12 Protonen, aber 12 bzw. 14 Neutronen.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-05.webp",
+      "bildAlt": "Lernziel 5: Isotope und mittlere Atommasse – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-5-2",
+      "lernziel": "schule-5",
+      "vorne": "Übungsprobe: 25 % der Atome haben 24 u und 75 % haben 26 u. Mittlere Atommasse?",
+      "hinten": "0.25 × 24 u + 0.75 × 26 u = 6 u + 19.5 u = **25.5 u**. Häufigkeiten zuerst in Anteile umrechnen. Das sind vereinfachte Übungswerte.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-05.webp",
+      "bildAlt": "Lernziel 5: Isotope und mittlere Atommasse – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-6-1",
+      "lernziel": "schule-6",
+      "vorne": "Was bleibt bei einer chemischen Reaktion erhalten?",
+      "hinten": "Die **Anzahl der Atome jeder Atomsorte** bleibt erhalten. Die Atome werden neu angeordnet, Bindungen ändern sich und neue Stoffe entstehen. Im geschlossenen System bleibt die Gesamtmasse erhalten.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-06.webp",
+      "bildAlt": "Lernziel 6: Chemische Reaktionen – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-6-2",
+      "lernziel": "schule-6",
+      "vorne": "Warum ist das Verdampfen von Wasser keine chemische Reaktion?",
+      "hinten": "Die Wassermoleküle bleiben H₂O-Moleküle. Es entsteht kein neuer Stoff. Es ändern sich Aggregatzustand und Abstände der Moleküle: ein **physikalischer Vorgang**.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-06.webp",
+      "bildAlt": "Lernziel 6: Chemische Reaktionen – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-7-1",
+      "lernziel": "schule-7",
+      "vorne": "Kupfer reagiert mit Sauerstoff zu Kupferoxid. Wie lautet die Wortgleichung?",
+      "hinten": "**Kupfer + Sauerstoff → Kupferoxid.** Ausgangsstoffe links, Reaktionsprodukt rechts. Der Pfeil bedeutet „reagieren zu“.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-07.webp",
+      "bildAlt": "Lernziel 7: Reaktionsschema in Worten – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-7-2",
+      "lernziel": "schule-7",
+      "vorne": "Was unterscheidet eine Wortgleichung von einer Formelgleichung?",
+      "hinten": "Die **Wortgleichung verwendet Stoffnamen**, z. B. Magnesium + Sauerstoff → Magnesiumoxid. Die Formelgleichung verwendet chemische Formeln und passende Zahlen, z. B. 2 Mg + O₂ → 2 MgO.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-07.webp",
+      "bildAlt": "Lernziel 7: Reaktionsschema in Worten – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-8-1",
+      "lernziel": "schule-8",
+      "vorne": "Zink + Schwefel → Zinksulfid: Was sind Edukte und Produkt?",
+      "hinten": "**Edukte/Ausgangsstoffe:** Zink und Schwefel. **Produkt:** Zinksulfid. Das Produkt ist der bei der Reaktion neu entstandene Stoff.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-08.webp",
+      "bildAlt": "Lernziel 8: Ausgangsstoff und Produkt – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-8-2",
+      "lernziel": "schule-8",
+      "vorne": "Wo stehen Ausgangsstoffe und Produkte im Reaktionsschema?",
+      "hinten": "**Links vom Pfeil:** Ausgangsstoffe/Edukte, die umgesetzt werden. **Rechts vom Pfeil:** Produkte, die bei der Reaktion entstehen.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-08.webp",
+      "bildAlt": "Lernziel 8: Ausgangsstoff und Produkt – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-9-1",
+      "lernziel": "schule-9",
+      "vorne": "Warum liess Mendelejew Lücken in seinem Periodensystem?",
+      "hinten": "Er erwartete **noch unentdeckte Elemente** und sagte einige ihrer Eigenschaften voraus. Die Lücken gehörten zu seiner Ordnung, statt die bekannten Elemente ohne Lücken aneinanderzureihen.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-09.webp",
+      "bildAlt": "Lernziel 9: Geschichte des Periodensystems – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-9-2",
+      "lernziel": "schule-9",
+      "vorne": "Welche Beiträge gehören zu Döbereiner, Newlands und Moseley?",
+      "hinten": "**Döbereiner (1829):** Dreiergruppen mit ähnlichen Eigenschaften. **Newlands (1864/65):** wiederkehrende Eigenschaften/Oktaven. **Moseley (1913):** Ordnungszahl als richtige Ordnungsgrösse.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-09.webp",
+      "bildAlt": "Lernziel 9: Geschichte des Periodensystems – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-10-1",
+      "lernziel": "schule-10",
+      "vorne": "Ein neutrales Schwefel-34-Atom hat Z = 16. Bestimme p, n und e.",
+      "hinten": "p = **16**, e = **16**, n = 34 − 16 = **18**. Für die Neutronenzahl verwendest du die Massenzahl des bestimmten Isotops.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-10.webp",
+      "bildAlt": "Lernziel 10: Das Periodensystem lesen – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-10-2",
+      "lernziel": "schule-10",
+      "vorne": "Was bedeuten Periode 3 und Gruppe 17 beim Chlor im einfachen Schalenmodell?",
+      "hinten": "**Periode 3:** drei besetzte Elektronenschalen. **Gruppe 17:** sieben Aussenelektronen. Periode = Zeile, Gruppe = Spalte. Die Elemente einer Gruppe haben ähnliche Eigenschaften.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-10.webp",
+      "bildAlt": "Lernziel 10: Das Periodensystem lesen – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-11-1",
+      "lernziel": "schule-11",
+      "vorne": "Zu welchen Familien gehören Kalium, Brom und Argon?",
+      "hinten": "**Kalium:** Alkalimetall (Gruppe 1). **Brom:** Halogen (Gruppe 17). **Argon:** Edelgas (Gruppe 18). Edelgase reagieren wegen ihrer vollen Aussenschale nur wenig.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-11.webp",
+      "bildAlt": "Lernziel 11: Drei wichtige Elementfamilien – beschriftetes Schaubild im Schulbuchstil"
+    },
+    {
+      "id": "vertiefung-11-2",
+      "lernziel": "schule-11",
+      "vorne": "Welche Flammenfarben zeigen Lithium, Natrium und Kalium?",
+      "hinten": "**Lithium: karminrot. Natrium: gelb. Kalium: violett.** Die Flammenfarbe hilft beim Unterscheiden der Alkalimetalle.",
+      "bildHinten": "content/img/prisma/atombau-schulbuch/lernziel-11.webp",
+      "bildAlt": "Lernziel 11: Drei wichtige Elementfamilien – beschriftetes Schaubild im Schulbuchstil"
+    }
+  ],
   "uebungen": [
     {
       "typ": "mc",
@@ -2777,6 +2954,552 @@
           "lernziel": "schule-11",
           "nr": "11",
           "titel": "Drei wichtige Elementfamilien"
+        }
+      ]
+    },
+    {
+      "id": "wissenstest-22",
+      "titel": "Wissenstest – automatisch korrigiert",
+      "richtzeit": 20,
+      "hinweis": "22 Punkte: eine Aufgabe zu jedem der elf Lernziele. Ohne Unterlagen, Taschenrechner erlaubt. Die Auswertung erfolgt automatisch.",
+      "aufgaben": [
+        {
+          "id": "check-22-1",
+          "nr": "1",
+          "lernziel": "schule-1",
+          "titel": "Kern und Hülle",
+          "typ": "mc",
+          "frage": "Die meisten Alpha-Teilchen durchdringen die Goldfolie fast ungehindert. Welche Schlussfolgerung passt?",
+          "punkte": 2,
+          "optionen": [
+            "Atome bestehen grösstenteils aus leerem Raum.",
+            "Die ganze Masse ist gleichmässig in der Hülle verteilt.",
+            "Atome haben keinen Kern.",
+            "Alle Alpha-Teilchen treffen auf den Kern."
+          ],
+          "richtig": 0,
+          "erklaerung": "Der kleine Kern nimmt nur einen winzigen Teil des Atomvolumens ein. Deshalb gehen die meisten Alpha-Teilchen vorbei."
+        },
+        {
+          "id": "check-22-2",
+          "nr": "2",
+          "lernziel": "schule-2",
+          "titel": "Aufbau eines Atoms",
+          "typ": "zahl",
+          "frage": "Ein neutrales Natrium-23-Atom hat Z = 11. Wie viele Neutronen besitzt es?",
+          "punkte": 2,
+          "antwort": 12,
+          "toleranz": 0,
+          "erklaerung": "n = A − Z = 23 − 11 = 12 Neutronen."
+        },
+        {
+          "id": "check-22-3",
+          "nr": "3",
+          "lernziel": "schule-3",
+          "titel": "Teilchenmodell und Atommodell",
+          "typ": "zuordnen",
+          "frage": "Ordne jeder Aussage das passende Modell zu.",
+          "punkte": 2,
+          "paare": [
+            [
+              "Luft lässt sich zusammendrücken.",
+              "Teilchenmodell"
+            ],
+            [
+              "Protonen sitzen im Kern.",
+              "Atommodell"
+            ],
+            [
+              "Wasser verdampft; die Molekülabstände werden grösser.",
+              "Teilchenmodell"
+            ],
+            [
+              "Elektronen bilden die Hülle um den Kern.",
+              "Atommodell"
+            ]
+          ],
+          "erklaerung": "Teilchenmodell: Bewegung, Abstände und Anordnung vieler Teilchen. Atommodell: innerer Aufbau einzelner Atome."
+        },
+        {
+          "id": "check-22-4",
+          "nr": "4",
+          "lernziel": "schule-4",
+          "titel": "Elemente und Stoffgemische",
+          "typ": "mc",
+          "frage": "Welche zwei Beispiele sind Elemente? Wähle beide aus.",
+          "punkte": 2,
+          "optionen": [
+            "Reiner Sauerstoff O₂",
+            "Reines Eisen Fe",
+            "Reines Wasser H₂O",
+            "Salzwasser"
+          ],
+          "richtig": [
+            0,
+            1
+          ],
+          "erklaerung": "O₂ enthält nur Sauerstoffatome; Eisen nur Eisenatome. Wasser ist eine Verbindung, Salzwasser ein Gemisch."
+        },
+        {
+          "id": "check-22-5",
+          "nr": "5",
+          "lernziel": "schule-5",
+          "titel": "Isotope und mittlere Atommasse",
+          "typ": "zahl",
+          "frage": "Eine gedachte Probe enthält 25 % Atome mit 24 u und 75 % mit 26 u. Berechne die mittlere Atommasse (vereinfachte Übungswerte).",
+          "punkte": 2,
+          "antwort": 25.5,
+          "toleranz": 0.001,
+          "einheit": "u",
+          "erklaerung": "0.25 × 24 u + 0.75 × 26 u = 6 u + 19.5 u = 25.5 u."
+        },
+        {
+          "id": "check-22-6",
+          "nr": "6",
+          "lernziel": "schule-6",
+          "titel": "Chemische Reaktionen",
+          "typ": "mc",
+          "frage": "Was geschieht bei einer chemischen Reaktion?",
+          "punkte": 2,
+          "optionen": [
+            "Atome werden neu angeordnet; neue Stoffe entstehen.",
+            "Atome verschwinden und neue Atomsorten entstehen.",
+            "Die Protonenzahl jedes Atoms ändert sich.",
+            "Es ändern sich immer nur die Abstände; die Stoffe bleiben gleich."
+          ],
+          "richtig": 0,
+          "erklaerung": "Die Anzahl jeder Atomsorte bleibt erhalten. Die Atome werden neu angeordnet; alte Bindungen werden gelöst und neue entstehen."
+        },
+        {
+          "id": "check-22-7",
+          "nr": "7",
+          "lernziel": "schule-7",
+          "titel": "Reaktionsschema in Worten",
+          "typ": "mc",
+          "frage": "Welche Wortgleichung beschreibt: Magnesium reagiert mit Sauerstoff zu Magnesiumoxid?",
+          "punkte": 2,
+          "optionen": [
+            "Magnesium + Sauerstoff → Magnesiumoxid",
+            "Magnesiumoxid → Magnesium + Sauerstoff",
+            "Magnesium + Magnesiumoxid → Sauerstoff",
+            "Magnesium → Sauerstoff + Magnesiumoxid"
+          ],
+          "richtig": 0,
+          "erklaerung": "Die beiden Ausgangsstoffe stehen links, das neu entstehende Produkt steht rechts."
+        },
+        {
+          "id": "check-22-8",
+          "nr": "8",
+          "lernziel": "schule-8",
+          "titel": "Ausgangsstoff und Produkt",
+          "typ": "mc",
+          "frage": "Zink + Schwefel → Zinksulfid. Welche Aussage stimmt?",
+          "punkte": 2,
+          "optionen": [
+            "Zink und Schwefel sind Ausgangsstoffe; Zinksulfid ist das Produkt.",
+            "Zinksulfid und Zink sind Ausgangsstoffe.",
+            "Schwefel ist das einzige Produkt.",
+            "Alle drei Stoffe sind Produkte."
+          ],
+          "richtig": 0,
+          "erklaerung": "Edukte/Ausgangsstoffe werden umgesetzt. Das Produkt entsteht bei der Reaktion."
+        },
+        {
+          "id": "check-22-9",
+          "nr": "9",
+          "lernziel": "schule-9",
+          "titel": "Geschichte des Periodensystems",
+          "typ": "reihenfolge",
+          "frage": "Bringe die Entwicklungsschritte in die richtige zeitliche Reihenfolge. Beginne mit dem ältesten.",
+          "punkte": 2,
+          "items": [
+            "Döbereiner: Dreiergruppen ähnlicher Elemente",
+            "Newlands: Gesetz der Oktaven",
+            "Mendelejew und Meyer: periodische Ordnung; Mendelejew lässt Lücken",
+            "Moseley: Ordnungszahl als Ordnungsgrösse"
+          ],
+          "erklaerung": "1829 Döbereiner → 1864/65 Newlands → 1869 Mendelejew/Meyer → 1913 Moseley."
+        },
+        {
+          "id": "check-22-10",
+          "nr": "10",
+          "lernziel": "schule-10",
+          "titel": "Das Periodensystem lesen",
+          "typ": "mc",
+          "frage": "Im Chlor-Kästchen stehen Z = 17 und die mittlere Atommasse 35.45 u. Kannst du damit die genaue Neutronenzahl eines einzelnen Chloratoms bestimmen?",
+          "punkte": 2,
+          "optionen": [
+            "Nein. Dafür brauche ich die Massenzahl A des betreffenden Isotops.",
+            "Ja. Jedes Chloratom hat genau 18 Neutronen.",
+            "Ja. Es sind immer 17 Neutronen.",
+            "Ja. Die Neutronenzahl beträgt 35.45."
+          ],
+          "richtig": 0,
+          "erklaerung": "35.45 u ist ein Mittelwert. Chlor-35 hat 18, Chlor-37 hat 20 Neutronen; beide haben 17 Protonen."
+        },
+        {
+          "id": "check-22-11",
+          "nr": "11",
+          "lernziel": "schule-11",
+          "titel": "Drei wichtige Elementfamilien",
+          "typ": "zuordnen",
+          "frage": "Ordne die Elementfamilien und die Flammenfarbe zu.",
+          "punkte": 2,
+          "paare": [
+            [
+              "Natrium",
+              "Alkalimetall"
+            ],
+            [
+              "Chlor",
+              "Halogen"
+            ],
+            [
+              "Neon",
+              "Edelgas"
+            ],
+            [
+              "Flammenfarbe von Natrium",
+              "gelb"
+            ]
+          ],
+          "erklaerung": "Natrium gehört zu Gruppe 1, Chlor zu Gruppe 17 und Neon zu Gruppe 18. Natrium färbt die Flamme gelb."
+        }
+      ]
+    },
+    {
+      "id": "anwendungstest-44",
+      "titel": "Anwendungstest – erklären, rechnen und beschriften",
+      "richtzeit": 50,
+      "hinweis": "44 Punkte zu allen elf Lernzielen. Zeichnungen und Beschriftungen auf Papier, Rechnungen mit Lösungsweg. Taschenrechner erlaubt. Offene Antworten nach Abgabe mit Musterlösungen und Kriterien selbst bewerten.",
+      "aufgaben": [
+        {
+          "id": "anwenden-44-1",
+          "nr": "1",
+          "lernziel": "schule-1",
+          "titel": "Kern und Hülle",
+          "typ": "offen",
+          "frage": "Nutze das Bild: Nenne zwei verschiedene Beobachtungen aus dem Goldfolienversuch. Leite aus jeder Beobachtung eine Aussage über den Aufbau des Atoms ab.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Die meisten Alpha-Teilchen fliegen fast ungehindert durch die Goldfolie.\nDaraus folgt: Atome bestehen grösstenteils aus leerem Raum.\nSehr wenige Alpha-Teilchen werden stark abgelenkt oder zurückgeworfen.\nDaraus folgt: Ein winziger, massereicher, positiv geladener Kern konzentriert die Masse und positive Ladung.",
+          "kriterien": [
+            {
+              "text": "Die meisten Alpha-Teilchen fliegen fast ungehindert durch die Goldfolie.",
+              "punkte": 1
+            },
+            {
+              "text": "Daraus folgt: Atome bestehen grösstenteils aus leerem Raum.",
+              "punkte": 1
+            },
+            {
+              "text": "Sehr wenige Alpha-Teilchen werden stark abgelenkt oder zurückgeworfen.",
+              "punkte": 1
+            },
+            {
+              "text": "Daraus folgt: Ein winziger, massereicher, positiv geladener Kern konzentriert die Masse und positive Ladung.",
+              "punkte": 1
+            }
+          ],
+          "bild": "content/img/prisma/chemie-pruefung/goldfolie.svg",
+          "bildAlt": "Goldfolienversuch mit geraden, abgelenkten und zurückgeworfenen Teilchenbahnen"
+        },
+        {
+          "id": "anwenden-44-2",
+          "nr": "2",
+          "lernziel": "schule-2",
+          "titel": "Aufbau eines Atoms",
+          "typ": "offen",
+          "frage": "Beschrifte die fünf Nummern im Atom-Bild. Die folgende Rechenaufgabe betrifft ein anderes Atom: Bestimme p, n und e eines neutralen Silicium-30-Atoms mit Z = 14 und A = 30.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "1 Atomkern und 2 Elektronenhülle (je 0.5 P.).\n3 Proton, 4 Neutron und 5 Elektron richtig benannt (1 P. zusammen).\n14 Protonen und 14 Elektronen (je 0.5 P.).\n30 − 14 = 16 Neutronen.",
+          "kriterien": [
+            {
+              "text": "1 Atomkern und 2 Elektronenhülle (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "3 Proton, 4 Neutron und 5 Elektron richtig benannt (1 P. zusammen).",
+              "punkte": 1
+            },
+            {
+              "text": "14 Protonen und 14 Elektronen (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "30 − 14 = 16 Neutronen.",
+              "punkte": 1
+            }
+          ],
+          "bild": "content/img/prisma/chemie-pruefung/atom.svg",
+          "bildAlt": "Atommodell mit fünf nummerierten Strukturen; die Teilchenzahlen werden für ein anderes Atom berechnet"
+        },
+        {
+          "id": "anwenden-44-3",
+          "nr": "3",
+          "lernziel": "schule-3",
+          "titel": "Teilchenmodell und Atommodell",
+          "typ": "offen",
+          "frage": "a) Erkläre mit dem passenden Modell, warum Luft in einer verschlossenen Spritze zusammengedrückt werden kann. b) Welche Frage beantwortet dagegen das Atommodell? Nenne ein Beispiel. c) Was ist ein Stoffteilchen bei Helium und bei Wasser?",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Teilchenmodell: Die Abstände zwischen den Luftteilchen werden kleiner; die Teilchen selbst schrumpfen nicht.\nAtommodell: innerer Aufbau eines Atoms, z. B. Protonen im Kern und Elektronen in der Hülle.\nBei Helium ist ein Stoffteilchen ein einzelnes Atom.\nBei Wasser ist ein Stoffteilchen ein H₂O-Molekül aus zwei H-Atomen und einem O-Atom.",
+          "kriterien": [
+            {
+              "text": "Teilchenmodell: Die Abstände zwischen den Luftteilchen werden kleiner; die Teilchen selbst schrumpfen nicht.",
+              "punkte": 1
+            },
+            {
+              "text": "Atommodell: innerer Aufbau eines Atoms, z. B. Protonen im Kern und Elektronen in der Hülle.",
+              "punkte": 1
+            },
+            {
+              "text": "Bei Helium ist ein Stoffteilchen ein einzelnes Atom.",
+              "punkte": 1
+            },
+            {
+              "text": "Bei Wasser ist ein Stoffteilchen ein H₂O-Molekül aus zwei H-Atomen und einem O-Atom.",
+              "punkte": 1
+            }
+          ]
+        },
+        {
+          "id": "anwenden-44-4",
+          "nr": "4",
+          "lernziel": "schule-4",
+          "titel": "Elemente und Stoffgemische",
+          "typ": "offen",
+          "frage": "Fülle die vier Felder des Stoffbaums aus. Ordne O₂ und reines H₂O ein. Ordne Salzwasser ein und nenne eine physikalische Trennmethode.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Obere Felder: 1 Reinstoffe und 2 Gemische (je 0.5 P.).\nUntere Felder: 3 Elemente und 4 Verbindungen (je 0.5 P.).\nO₂: Element; reines H₂O: Verbindung (je 0.5 P.).\nSalzwasser: Gemisch; z. B. Eindampfen oder Destillation als physikalische Trennung (je 0.5 P.).",
+          "kriterien": [
+            {
+              "text": "Obere Felder: 1 Reinstoffe und 2 Gemische (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Untere Felder: 3 Elemente und 4 Verbindungen (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "O₂: Element; reines H₂O: Verbindung (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Salzwasser: Gemisch; z. B. Eindampfen oder Destillation als physikalische Trennung (je 0.5 P.).",
+              "punkte": 1
+            }
+          ],
+          "bild": "content/img/prisma/chemie-pruefung/stoffbaum.svg",
+          "bildAlt": "Stoffbaum mit vier leeren nummerierten Feldern",
+          "skizze": true
+        },
+        {
+          "id": "anwenden-44-5",
+          "nr": "5",
+          "lernziel": "schule-5",
+          "titel": "Isotope und mittlere Atommasse",
+          "typ": "offen",
+          "frage": "Magnesium-24 und Magnesium-26 haben Z = 12. Erkläre, weshalb sie Isotope sind, und bestimme ihre Neutronenzahlen. Eine gedachte Probe enthält 25 % Mg-24 mit 24 u und 75 % Mg-26 mit 26 u. Berechne die mittlere Atommasse mit Lösungsweg. Die Werte sind vereinfacht.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Beide sind Isotope desselben Elements, weil sie je 12 Protonen, aber unterschiedliche Neutronenzahlen besitzen.\nMg-24: 12 Neutronen; Mg-26: 14 Neutronen (je 0.5 P.).\nAnsatz: 0.25 × 24 u + 0.75 × 26 u.\nErgebnis: 25.5 u.",
+          "kriterien": [
+            {
+              "text": "Beide sind Isotope desselben Elements, weil sie je 12 Protonen, aber unterschiedliche Neutronenzahlen besitzen.",
+              "punkte": 1
+            },
+            {
+              "text": "Mg-24: 12 Neutronen; Mg-26: 14 Neutronen (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Ansatz: 0.25 × 24 u + 0.75 × 26 u.",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis: 25.5 u.",
+              "punkte": 1
+            }
+          ]
+        },
+        {
+          "id": "anwenden-44-6",
+          "nr": "6",
+          "lernziel": "schule-6",
+          "titel": "Chemische Reaktionen",
+          "typ": "offen",
+          "frage": "Aus den links gezeichneten Teilchen sollen NH₃-Moleküle entstehen. Jedes NH₃-Molekül enthält 1 N-Atom und 3 H-Atome. Zeichne rechts alle möglichen Produkte, ohne Atome übrig zu lassen. Zähle H und N vorher und nachher und erkläre, was sich bei der Reaktion verändert.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Jedes gezeichnete NH₃-Molekül enthält genau 1 N-Atom und 3 H-Atome.\nEs entstehen genau zwei NH₃-Moleküle.\nVorher und nachher: 6 H-Atome und 2 N-Atome (je 0.5 P. für H und N).\nDie Bindungen bzw. die Anordnung der Atome ändern sich; die Atome bleiben erhalten.",
+          "kriterien": [
+            {
+              "text": "Jedes gezeichnete NH₃-Molekül enthält genau 1 N-Atom und 3 H-Atome.",
+              "punkte": 1
+            },
+            {
+              "text": "Es entstehen genau zwei NH₃-Moleküle.",
+              "punkte": 1
+            },
+            {
+              "text": "Vorher und nachher: 6 H-Atome und 2 N-Atome (je 0.5 P. für H und N).",
+              "punkte": 1
+            },
+            {
+              "text": "Die Bindungen bzw. die Anordnung der Atome ändern sich; die Atome bleiben erhalten.",
+              "punkte": 1
+            }
+          ],
+          "bild": "content/img/prisma/chemie-pruefung/ammoniak-aufgabe.svg",
+          "bildAlt": "Drei H₂-Moleküle und ein N₂-Molekül links, rechts ein leeres Zeichenfeld",
+          "loesungBild": "content/img/prisma/chemie-pruefung/ammoniak-loesung.svg",
+          "skizze": true
+        },
+        {
+          "id": "anwenden-44-7",
+          "nr": "7",
+          "lernziel": "schule-7",
+          "titel": "Reaktionsschema in Worten",
+          "typ": "offen",
+          "frage": "Schreibe jeweils eine Wortgleichung mit Pluszeichen und Pfeil: a) Kupfer reagiert mit Sauerstoff zu Kupferoxid. b) Zink reagiert mit Schwefel zu Zinksulfid.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "a) Kupfer + Sauerstoff stehen links vom Pfeil.\na) → Kupferoxid steht rechts vom Pfeil.\nb) Zink + Schwefel stehen links vom Pfeil.\nb) → Zinksulfid steht rechts vom Pfeil.",
+          "kriterien": [
+            {
+              "text": "a) Kupfer + Sauerstoff stehen links vom Pfeil.",
+              "punkte": 1
+            },
+            {
+              "text": "a) → Kupferoxid steht rechts vom Pfeil.",
+              "punkte": 1
+            },
+            {
+              "text": "b) Zink + Schwefel stehen links vom Pfeil.",
+              "punkte": 1
+            },
+            {
+              "text": "b) → Zinksulfid steht rechts vom Pfeil.",
+              "punkte": 1
+            }
+          ]
+        },
+        {
+          "id": "anwenden-44-8",
+          "nr": "8",
+          "lernziel": "schule-8",
+          "titel": "Ausgangsstoff und Produkt",
+          "typ": "offen",
+          "frage": "Zink + Schwefel → Zinksulfid. Nenne die Ausgangsstoffe und das Produkt. Erkläre zusätzlich allgemein, was ein Ausgangsstoff und was ein Reaktionsprodukt ist.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Ausgangsstoffe: Zink und Schwefel (je 0.5 P.).\nProdukt: Zinksulfid.\nEin Ausgangsstoff liegt vor der Reaktion vor und wird dabei umgesetzt.\nEin Reaktionsprodukt ist ein bei der Reaktion neu entstehender Stoff.",
+          "kriterien": [
+            {
+              "text": "Ausgangsstoffe: Zink und Schwefel (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Produkt: Zinksulfid.",
+              "punkte": 1
+            },
+            {
+              "text": "Ein Ausgangsstoff liegt vor der Reaktion vor und wird dabei umgesetzt.",
+              "punkte": 1
+            },
+            {
+              "text": "Ein Reaktionsprodukt ist ein bei der Reaktion neu entstehender Stoff.",
+              "punkte": 1
+            }
+          ]
+        },
+        {
+          "id": "anwenden-44-9",
+          "nr": "9",
+          "lernziel": "schule-9",
+          "titel": "Geschichte des Periodensystems",
+          "typ": "offen",
+          "frage": "Nenne zu den Jahren 1829, 1869 und 1913 jeweils die zugehörigen Forscher und ihren Beitrag zum Periodensystem. Erkläre ausserdem, warum Mendelejew Lücken liess.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "1829 Döbereiner: Dreiergruppen von Elementen mit ähnlichen Eigenschaften.\n1869 Mendelejew und unabhängig Meyer: periodische Ordnung nach Masse und Eigenschaften.\n1913 Moseley: Ordnungszahl als richtige Ordnungsgrösse.\nMendelejew erwartete unentdeckte Elemente und sagte Eigenschaften voraus.",
+          "kriterien": [
+            {
+              "text": "1829 Döbereiner: Dreiergruppen von Elementen mit ähnlichen Eigenschaften.",
+              "punkte": 1
+            },
+            {
+              "text": "1869 Mendelejew und unabhängig Meyer: periodische Ordnung nach Masse und Eigenschaften.",
+              "punkte": 1
+            },
+            {
+              "text": "1913 Moseley: Ordnungszahl als richtige Ordnungsgrösse.",
+              "punkte": 1
+            },
+            {
+              "text": "Mendelejew erwartete unentdeckte Elemente und sagte Eigenschaften voraus.",
+              "punkte": 1
+            }
+          ]
+        },
+        {
+          "id": "anwenden-44-10",
+          "nr": "10",
+          "lernziel": "schule-10",
+          "titel": "Das Periodensystem lesen",
+          "typ": "offen",
+          "frage": "Benenne die vier Nummern im Bild. Bestimme n und e für ein neutrales Chlor-35-Atom mit Z = 17 und A = 35. Erkläre, warum die mittlere Atommasse 35.45 u nicht die Massenzahl dieses einzelnen Atoms ist.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "1 Periode, 2 Gruppe, 3 Ordnungszahl und 4 mittlere Atommasse (je 0.5 P.).\nn = 35 − 17 = 18 und e = 17 (je 0.5 P.).\n35.45 u ist ein Mittelwert über Isotope; die Massenzahl A eines bestimmten Atoms zählt Protonen und Neutronen und ist ganzzahlig.",
+          "kriterien": [
+            {
+              "text": "1 Periode, 2 Gruppe, 3 Ordnungszahl und 4 mittlere Atommasse (je 0.5 P.).",
+              "punkte": 2
+            },
+            {
+              "text": "n = 35 − 17 = 18 und e = 17 (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "35.45 u ist ein Mittelwert über Isotope; die Massenzahl A eines bestimmten Atoms zählt Protonen und Neutronen und ist ganzzahlig.",
+              "punkte": 1
+            }
+          ],
+          "bild": "content/img/prisma/chemie-pruefung/periodensystem.svg",
+          "bildAlt": "Periodensystem-Ausschnitt und Chlor-Kästchen mit vier nummerierten Angaben"
+        },
+        {
+          "id": "anwenden-44-11",
+          "nr": "11",
+          "lernziel": "schule-11",
+          "titel": "Drei wichtige Elementfamilien",
+          "typ": "offen",
+          "frage": "a) Nenne ein Alkalimetall und eine typische Eigenschaft. b) Nenne ein Halogen und eine typische Eigenschaft. c) Nenne ein Edelgas und begründe seine geringe Reaktionsfreude. d) Nenne die Flammenfarben von Lithium, Natrium und Kalium.",
+          "punkte": 4,
+          "zeilen": 6,
+          "musterloesung": "Alkalimetall, z. B. Natrium oder Kalium; typische Eigenschaft, z. B. weich oder reaktionsfreudig (je 0.5 P.).\nHalogen, z. B. Chlor oder Brom; typische Eigenschaft, z. B. reaktionsfreudiges Nichtmetall oder Salzbildner (je 0.5 P.).\nEdelgas, z. B. Neon oder Argon; geringe Reaktionsfreude wegen voller Aussenschale (je 0.5 P.).\nLithium karminrot; Natrium gelb; Kalium violett (1 P. zusammen).",
+          "kriterien": [
+            {
+              "text": "Alkalimetall, z. B. Natrium oder Kalium; typische Eigenschaft, z. B. weich oder reaktionsfreudig (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Halogen, z. B. Chlor oder Brom; typische Eigenschaft, z. B. reaktionsfreudiges Nichtmetall oder Salzbildner (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Edelgas, z. B. Neon oder Argon; geringe Reaktionsfreude wegen voller Aussenschale (je 0.5 P.).",
+              "punkte": 1
+            },
+            {
+              "text": "Lithium karminrot; Natrium gelb; Kalium violett (1 P. zusammen).",
+              "punkte": 1
+            }
+          ]
         }
       ]
     }
