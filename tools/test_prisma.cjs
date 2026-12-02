@@ -59,11 +59,49 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
     assert.equal(topic.lernziele.length, schoolGoals ? 11 : 8);
     assert.equal(topic.lernen.length, schoolGoals ? 12 : 9);
     assert.equal(topic.uebungen.length, schoolGoals ? 33 : 24);
-    assert.equal(api.deck(topic).length, schoolGoals ? 11 : 20);
-    assert.equal(topic.pruefungen.length, schoolGoals ? 2 : 1);
-    assert.equal(topic.pruefungen.find(p => p.id !== "test-60-beschriften").aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
+    assert.equal(api.deck(topic).length, schoolGoals ? 33 : 20);
+    assert.equal(topic.pruefungen.length, schoolGoals ? 4 : 1);
+    assert.equal((schoolGoals ? topic.pruefungen.find(p => p.id === "schulziele-test") : topic.pruefungen[0]).aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
     await api.renderTopic(meta.id, 'lernen', schoolGoals ? 'schulziel-1' : 'lz-1');
     if (schoolGoals) {
+      const cards = topic.karten.filter(c => c.id.startsWith('vertiefung-'));
+      assert.equal(cards.length, 22);
+      assert.equal(new Set(cards.map(c => c.id)).size, 22);
+      assert.equal(new Set(cards.map(c => c.vorne)).size, 22);
+      for (const lz of topic.lernziele) {
+        assert.equal(cards.filter(c => c.lernziel === lz.id).length, 2);
+      }
+      for (const c of cards) {
+        assert(c.vorne && c.hinten);
+        assert(fs.existsSync(path.join(root, c.bildHinten)));
+      }
+      for (const [id, points, minutes, type] of [
+        ['wissenstest-22', 22, 20, 'automatic'],
+        ['anwendungstest-44', 44, 50, 'offen'],
+      ]) {
+        const added = topic.pruefungen.find(p => p.id === id);
+        assert(added, id);
+        assert.equal(added.aufgaben.length, 11);
+        assert.equal(added.richtzeit, minutes);
+        assert.equal(added.aufgaben.reduce((sum, a) => sum + a.punkte, 0), points);
+        assert.deepEqual(Array.from(added.aufgaben, a => a.lernziel), Array.from(topic.lernziele, lz => lz.id));
+        assert(added.aufgaben.every(a => type === 'automatic' ? a.typ !== 'offen' : a.typ === 'offen'));
+        for (const a of added.aufgaben) {
+          for (const file of [a.bild, a.loesungBild].filter(Boolean)) assert(fs.existsSync(path.join(root, file)));
+        }
+      }
+      const quick = topic.pruefungen.find(p => p.id === 'wissenstest-22');
+      assert.equal(quick.aufgaben[1].antwort, 23 - 11);
+      assert.equal(quick.aufgaben[4].antwort, 0.25 * 24 + 0.75 * 26);
+      const nitrogenTask = topic.pruefungen.find(p => p.id === 'anwendungstest-44').aufgaben[5];
+      for (const file of [nitrogenTask.bild, nitrogenTask.loesungBild]) {
+        const svg = fs.readFileSync(path.join(root, file), 'utf8');
+        for (const [element, count] of [['H', 6], ['N', 2]]) {
+          const labels = Array.from(svg.matchAll(new RegExp(`<text x="([0-9.]+)"[^>]*>${element}</text>`, 'g')));
+          assert.equal(labels.filter(m => +m[1] < 285).length, count, `${element} atoms before`);
+          assert.equal(labels.filter(m => +m[1] > 350).length, file === nitrogenTask.loesungBild ? count : 0, `${element} atoms after`);
+        }
+      }
       const exam = topic.pruefungen.find(p => p.id === 'test-60-beschriften');
       assert(exam);
       assert.equal(exam.richtzeit, 60);
@@ -91,7 +129,7 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
         assert(topic.lernen.some(k => k.id !== 'lernspick' && k.lernziele.includes(lz.id)));
         assert.equal(topic.uebungen.filter(a => a.lernziel === lz.id).length, 3);
         assert(topic.pruefungen[0].aufgaben.some(a => a.lernziel === lz.id));
-        const card = api.deck(topic).find(c => c.lernziel === lz.id);
+        const card = api.deck(topic).find(c => c.id === `lz-${lz.id}`);
         assert.equal(card.bildHinten, lz.bild, 'Goal diagrams reach the flashcard answer');
         assert(fs.existsSync(path.join(root, card.bildHinten)));
         assert.equal(lz.videos.filter(v => !v.ergaenzung).length, 1, `One main video per goal: ${lz.nr}`);
@@ -136,6 +174,6 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       automatic++;
     }
   }
-  assert.equal(automatic, 118); assert.equal(open, 129);
+  assert.equal(automatic, 129); assert.equal(open, 140);
   console.log(`✓ 21 Prisma topics, 13 planned routes without missing requests, ${automatic} auto-graded and ${open} open tasks checked.`);
 })().catch((error) => { console.error(error); process.exitCode = 1; });
