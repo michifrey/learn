@@ -723,7 +723,7 @@ function tabKarten(topic, body) {
     const bx = boxes();
     body.innerHTML = `
       <div class="flash">
-        ${topic.lernkartenDatei ? `<div class="toolbar"><p class="muted">Eine illustrierte Karte pro Schulziel.</p><a class="btn btn--ghost" href="${esc(topic.lernkartenDatei)}" target="_blank" rel="noopener">${icon("file")} Lernkarten als PDF</a></div>` : ""}
+        ${topic.lernkartenDatei ? `<div class="toolbar"><p class="muted">${cards.length} digitale Lernkarten. Im PDF: ${topic.lernziele.length} Schaubilder zu den Lernzielen.</p><a class="btn btn--ghost" href="${esc(topic.lernkartenDatei)}" target="_blank" rel="noopener">${icon("file")} Lernkarten als PDF</a></div>` : ""}
         <div class="flash__stats">
           ${["Neu", "Nochmal", "Fast", "Sitzt"].map((l, n) => `<span class="box-stat b${n}"><strong>${bx[n]}</strong> ${l}</span>`).join("")}
         </div>
