@@ -152,6 +152,8 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       await api.renderTopic(meta.id, 'karten');
       assert.match(empty.innerHTML, /flashcard__diagram/);
       assert.match(empty.innerHTML, /Lernkarten als PDF/);
+      assert.match(empty.innerHTML, /33 digitale Lernkarten/);
+      assert.match(empty.innerHTML, /11 Schaubilder/);
     } else assert.match(view.innerHTML, /Eigene Lernziele/);
     for (const a of [...topic.uebungen, ...topic.pruefungen.flatMap(p => p.aufgaben)]) {
       assert(!api.aufgabeHTML(a).includes('undefined'), a.id);
