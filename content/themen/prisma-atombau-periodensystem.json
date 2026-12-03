@@ -466,6 +466,14 @@
           "zeilen": [
             "Der Atomkern ist im Vergleich zum Atom winzig. Die meisten Teilchen gelangen nicht nahe an einen Kern und werden kaum abgelenkt."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Viel Raum, fast die ganze Masse im Kern"
+        },
+        {
+          "t": "p",
+          "text": "Der Kern ist im Durchmesser ungefähr **100 000-mal kleiner als das ganze Atom**. Wäre ein Atom so gross wie ein Stadion mit 100 m Durchmesser, wäre sein Kern ungefähr 1 mm gross. Trotzdem steckt fast die gesamte Atommasse in diesem winzigen Kern. Die Hülle bestimmt weitgehend die Grösse des Atoms; die Elektronen tragen nur sehr wenig zur Masse bei. Das Grössenbild ist ein Vergleich, keine massstabsgetreue Zeichnung der Elektronen."
         }
       ]
     },
@@ -586,6 +594,54 @@
             "Neutronen: n = A − Z = 24 − 12 = 12.",
             "Elektronenverteilung im einfachen Schalenmodell: 2 | 8 | 2."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Atom und Ion: Was ändert sich?"
+        },
+        {
+          "t": "p",
+          "text": "Ein **neutrales Atom** hat gleich viele Protonen wie Elektronen. Gibt es Elektronen ab oder nimmt es welche auf, entsteht ein **Ion**. Die Protonenzahl im Kern bleibt dabei gleich; das Element bleibt dasselbe. Elektronenabgabe macht das Teilchen positiv, Elektronenaufnahme negativ."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Teilchen",
+            "Protonen",
+            "Elektronen",
+            "Ladung"
+          ],
+          "zeilen": [
+            [
+              "Natriumatom Na",
+              "11",
+              "11",
+              "0"
+            ],
+            [
+              "Natriumion Na⁺",
+              "11",
+              "10",
+              "+1"
+            ],
+            [
+              "Chloratom Cl",
+              "17",
+              "17",
+              "0"
+            ],
+            [
+              "Chloridion Cl⁻",
+              "17",
+              "18",
+              "−1"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Isotop und Ion auseinanderhalten",
+          "text": "**Anderes Isotop:** Die Neutronenzahl unterscheidet sich. **Ion statt neutralem Atom:** Die Elektronenzahl unterscheidet sich. In beiden Fällen bleibt die Protonenzahl des Elements gleich. Ein Protonenüberschuss beim Ion bedeutet weniger Elektronen, nicht zusätzliche Protonen."
         }
       ]
     },
@@ -728,6 +784,54 @@
             "Atommodell: Ein einzelnes Heliumatom hat einen Kern mit 2 Protonen; beim Isotop Helium-4 auch 2 Neutronen. In seiner Hülle sind 2 Elektronen.",
             "Bei Wasser steht eine Kugel im einfachen Teilchenmodell dagegen oft für ein ganzes H₂O-Molekül."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Einzelatom, Molekül oder Teilchenverband?"
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Beispiel",
+            "Wie liegen die Stoffteilchen vor?",
+            "Element oder Verbindung?"
+          ],
+          "zeilen": [
+            [
+              "Helium He",
+              "Einzelne Atome.",
+              "Element: nur Heliumatome."
+            ],
+            [
+              "Sauerstoff O₂",
+              "Moleküle aus je zwei Sauerstoffatomen.",
+              "Element: nur eine Atomsorte."
+            ],
+            [
+              "Wasser H₂O",
+              "Moleküle aus je zwei H-Atomen und einem O-Atom.",
+              "Verbindung: zwei Atomsorten."
+            ],
+            [
+              "Eisen Fe",
+              "Viele Eisenatome in einem Metallgitter.",
+              "Element: nur Eisen."
+            ],
+            [
+              "Festes Kochsalz NaCl",
+              "Na⁺- und Cl⁻-Ionen in einem ausgedehnten Ionengitter.",
+              "Verbindung: Natrium und Chlor im Verhältnis 1 : 1."
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Nicht jeder Stoff besteht aus Molekülen",
+          "text": "Ein Wassermolekül ist eine abgegrenzte Gruppe aus drei Atomen. Ein Salzkristall ist dagegen ein grosses Gitter aus sehr vielen Ionen. **NaCl bezeichnet das Zahlenverhältnis 1 : 1 im Gitter**, kein einzelnes NaCl-Molekül."
+        },
+        {
+          "t": "p",
+          "text": "**Schalenmodell und Orbitalmodell sind beides Atommodelle.** Das Schalenmodell ordnet Elektronen vereinfacht nach Energieniveaus. Das Orbitalmodell beschreibt Bereiche mit bestimmten Aufenthaltswahrscheinlichkeiten für Elektronen. Ein Orbital ist keine Kreisbahn. Beide betrachten den Aufbau eines Atoms; das einfache Teilchenmodell lässt diesen inneren Aufbau weg."
         }
       ]
     },
@@ -864,6 +968,115 @@
         {
           "t": "merke",
           "text": "**Eine Verbindung ist ein Reinstoff.** Mehrere Atomsorten in einer Verbindung bedeuten nicht automatisch ein Gemisch. Reinstoffe können durch Mischen zu einem Gemisch werden; in einer chemischen Reaktion können neue Verbindungen entstehen."
+        },
+        {
+          "t": "h",
+          "text": "Gleichmässiges Aussehen bedeutet nicht Reinstoff"
+        },
+        {
+          "t": "p",
+          "text": "**Homogen** bedeutet: Das Material erscheint einheitlich. **Heterogen** bedeutet: Es enthält unterscheidbare Bereiche oder Phasen. Diese Unterscheidung beschreibt zunächst das Erscheinungsbild. Sowohl ein Reinstoff als auch ein homogenes Gemisch können einheitlich aussehen. Milch wirkt mit blossem Auge gleichmässig; unter dem Mikroskop erkennt man verteilte Fetttröpfchen."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Beispiel",
+            "Einordnung",
+            "Warum?"
+          ],
+          "zeilen": [
+            [
+              "Reines Wasser",
+              "Reinstoff / Verbindung",
+              "Nur Wasser als Stoff."
+            ],
+            [
+              "Salzwasser",
+              "Homogenes Gemisch",
+              "Salz ist im Wasser gelöst; keine getrennten Bereiche sichtbar."
+            ],
+            [
+              "Saubere Luft",
+              "Homogenes Gasgemisch",
+              "Mehrere Gase sind gleichmässig vermischt, vor allem Stickstoff und Sauerstoff."
+            ],
+            [
+              "Sand in Wasser",
+              "Heterogenes Gemisch",
+              "Feste Sandkörner und flüssiges Wasser bleiben unterscheidbar."
+            ],
+            [
+              "Milch",
+              "Heterogenes Gemisch / Emulsion",
+              "Feine Fetttröpfchen sind in der wässrigen Phase verteilt."
+            ]
+          ]
+        },
+        {
+          "t": "schritte",
+          "titel": "So erweiterst du den vorhandenen Stoffbaum",
+          "items": [
+            "**Stoffe → Reinstoffe oder Gemische.**",
+            "**Reinstoffe → Elemente oder Verbindungen.**",
+            "**Gemische → homogene oder heterogene Gemische.** Homogen und heterogen sind hier Untergruppen der Gemische, keine Alternative zu Element und Verbindung."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Physikalisch trennen oder chemisch zerlegen?"
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Verfahren",
+            "Genutzter Unterschied",
+            "Beispiel und Ergebnis"
+          ],
+          "zeilen": [
+            [
+              "Sedimentieren, dann Dekantieren",
+              "Absetzen durch Schwerkraft; unterschiedliche Dichte.",
+              "Sand setzt sich ab; das darüberstehende Wasser wird abgegossen."
+            ],
+            [
+              "Filtrieren",
+              "Unterschiedliche Teilchengrösse.",
+              "Sand bleibt im Filter; Wasser läuft hindurch. Gelöstes Salz wird so nicht entfernt."
+            ],
+            [
+              "Magnetsortieren",
+              "Magnetisierbarkeit.",
+              "Eisen lässt sich aus einem Eisen-Schwefel-Gemisch abtrennen."
+            ],
+            [
+              "Eindampfen",
+              "Unterschiedliche Flüchtigkeit.",
+              "Aus Salzwasser bleibt Salz zurück, während Wasser verdampft."
+            ],
+            [
+              "Destillieren",
+              "Unterschiedliches Verdampfungs- und Siedeverhalten.",
+              "Wasserdampf wird abgekühlt und wieder als flüssiges Wasser aufgefangen."
+            ],
+            [
+              "Extrahieren",
+              "Unterschiedliche Löslichkeit.",
+              "Wasser löst bestimmte Stoffe aus Kaffeepulver; unlösliche Bestandteile bleiben zurück."
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Bei einer **physikalischen Trennung** entstehen keine neuen Stoffe: Die vorhandenen Stoffe werden voneinander getrennt. Eine **Verbindung** kann dagegen nur durch eine chemische Reaktion in andere Stoffe zerlegt werden. Ein **Element** lässt sich durch chemische Verfahren nicht in andere Elemente zerlegen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Eisen und Schwefel: Gemisch oder neue Verbindung?",
+          "zeilen": [
+            "**Nur gemischt:** Eisen und Schwefel sind weiterhin zwei Stoffe. Das Eisen behält seine magnetischen Eigenschaften und kann mit einem Magneten abgetrennt werden.",
+            "**Chemisch reagiert:** Es entsteht Eisensulfid, ein neuer Stoff mit eigenen Eigenschaften. Das gebundene Eisen lässt sich daraus nicht einfach mit einem Magneten zurückholen.",
+            "**Entscheidend:** In beiden Fällen sind Eisen und Schwefel beteiligt. Ob sie nur vermischt oder chemisch verbunden sind, macht den Unterschied."
+          ]
         }
       ]
     },
@@ -980,6 +1193,24 @@
             "0.60 × 10 u + 0.40 × 11 u = 6 u + 4.4 u = **10.4 u**.",
             "Kontrolle: Das Ergebnis liegt zwischen 10 u und 11 u."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Warum der Mittelwert näher beim häufigeren Isotop liegt"
+        },
+        {
+          "t": "beispiel",
+          "titel": "Die 75-%-Mischung als Gruppe von 100 Atomen",
+          "zeilen": [
+            "Stelle dir 75 Atome mit je 35 u und 25 Atome mit je 37 u vor. Das sind vereinfachte Übungswerte.",
+            "Gesamtmasse: 75 × 35 u + 25 × 37 u = 2625 u + 925 u = **3550 u**.",
+            "Durch 100 Atome teilen: 3550 u ÷ 100 = **35.5 u pro Atom im Durchschnitt**.",
+            "Die häufigeren leichteren Atome beeinflussen das Ergebnis stärker. Deshalb liegt 35.5 u näher bei 35 u als bei 37 u. Ein einfacher Mittelwert (35 + 37) ÷ 2 wäre nur bei gleichen Häufigkeiten richtig."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "**Atommasse und Molekülmasse verbinden:** Für eine einfache Schulrechnung verwenden wir H ≈ 1 u und O ≈ 16 u. Ein H₂O-Molekül hat damit ungefähr 2 × 1 u + 16 u = **18 u**. Der Index 2 vervielfacht hier nur die Masse des Wasserstoffs. Das ist die Masse eines Moleküls, nicht die Masse einer Wasserprobe in Gramm."
         }
       ]
     },
@@ -1079,6 +1310,19 @@
         {
           "t": "achtung",
           "text": "Die **Anzahl der Atome jeder Atomsorte** bleibt erhalten. Die Anzahl der Moleküle muss nicht gleich bleiben: Aus 3 Molekülen können wie im Wasserbeispiel 2 Moleküle entstehen."
+        },
+        {
+          "t": "h",
+          "text": "Neuanordnung heisst: neue Bindungen, neue Eigenschaften"
+        },
+        {
+          "t": "p",
+          "text": "Beim Reagieren von Eisen mit Schwefel bleiben die Eisen- und Schwefelatome erhalten. Sie werden in einem neuen Verband gebunden: **Eisensulfid** entsteht. Deshalb hat das Produkt andere Eigenschaften als das ursprüngliche Gemisch. Eisenatome werden dabei nicht in Schwefelatome umgewandelt. Auch bei der Wasserbildung bleiben Wasserstoff und Sauerstoff als Atomsorten erhalten."
+        },
+        {
+          "t": "achtung",
+          "titel": "Beim Ausgleichen bleiben die Stoffformeln gleich",
+          "text": "Die Zahlen **vor** den Formeln dürfen angepasst werden, um auf beiden Seiten gleich viele Atome jeder Sorte zu erhalten. Die tiefgestellten Zahlen **in** den Formeln dürfen dabei nicht geändert werden. **2 H₂O** bedeutet zwei Wassermoleküle. **H₂O₂** wäre ein anderer Stoff, Wasserstoffperoxid. Das Ausgleichen darf die beteiligten Stoffe nicht verändern."
         }
       ]
     },
@@ -1142,6 +1386,16 @@
         {
           "t": "merke",
           "text": "Lies den Pfeil als **reagieren zu**. Ein Wort-Reaktionsschema zeigt die beteiligten Stoffe. Es enthält keine Angaben zu ihren Mengen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Ein Wortschema kann auch mehrere Produkte haben",
+          "zeilen": [
+            "Bei der chemischen Zerlegung von Wasser entstehen Wasserstoff und Sauerstoff.",
+            "Das Wortschema lautet: **Wasser → Wasserstoff + Sauerstoff**.",
+            "Links steht hier ein Ausgangsstoff; rechts stehen zwei Produkte. Bei der umgekehrten Reaktion lautet es **Wasserstoff + Sauerstoff → Wasser**.",
+            "Die Zerlegung einer Verbindung heisst **Analyse**; der Aufbau einer Verbindung aus einfacheren Stoffen heisst **Synthese**. Die Stoffnamen und die Pfeilrichtung zeigen, welcher Vorgang gemeint ist."
+          ]
         }
       ]
     },
@@ -1465,6 +1719,32 @@
         {
           "t": "merke",
           "text": "Für das chemische Verhalten sind vor allem die **Aussenelektronen** wichtig. Für die Hauptgruppen gilt: Gruppen 1 und 2 haben 1 und 2; Gruppen 13 bis 18 haben 3 bis 8 Aussenelektronen. Ausnahme: Helium hat 2."
+        },
+        {
+          "t": "h",
+          "text": "Gekürztes und vollständiges Periodensystem"
+        },
+        {
+          "t": "p",
+          "text": "Das **gekürzte Periodensystem** im Buch zeigt vor allem die acht Hauptgruppen. Im **vollständigen Periodensystem** stehen zwischen Gruppe 2 und Gruppe 13 zusätzlich die Gruppen 3 bis 12. Dort findest du beispielsweise Eisen Fe, Nickel Ni und Kupfer Cu. Die beiden abgesetzten Reihen unten gehören zu den Perioden 6 und 7; sie werden aus Platzgründen herausgezogen und bilden keine zusätzlichen Perioden."
+        },
+        {
+          "t": "achtung",
+          "text": "Die Regel für die Zahl der Aussenelektronen verwenden wir hier für **Hauptgruppenelemente**. Sie lässt sich nicht einfach auf alle Übergangsmetalle übertragen. Auch bedeutet „periodisch“ nicht, dass sich im ganzen Periodensystem immer nach genau acht Elementen alles wiederholt."
+        },
+        {
+          "t": "p",
+          "text": "**Metalle, Nichtmetalle und Halbmetalle:** Metalle findest du überwiegend links und in der Mitte, Nichtmetalle vor allem rechts oben. Wasserstoff ist ebenfalls ein Nichtmetall. Im Grenzbereich liegen Halbmetalle wie Silicium. Eine eingezeichnete Treppenlinie dient als Orientierung; die Hauptgruppen sind weiterhin die senkrechten Spalten."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Das Elementkästchen von Eisen richtig lesen",
+          "zeilen": [
+            "**Fe** ist das Elementsymbol für Eisen; **26** ist die Ordnungszahl. Ein neutrales Eisenatom hat 26 Protonen und 26 Elektronen.",
+            "Eine Dezimalzahl um **55.85** gibt die mittlere Atommasse an. Sie ist keine Anzahl von Kernteilchen eines einzelnen Atoms.",
+            "Erst mit einem bestimmten Isotop, beispielsweise **Eisen-56**, lässt sich rechnen: n = 56 − 26 = **30 Neutronen**.",
+            "Farben und Zahlenpositionen unterscheiden sich je nach Tabelle. Lies die **Legende**, bevor du eine Farbe als Aggregatzustand oder Stoffgruppe deutest."
+          ]
         }
       ]
     },
@@ -1555,6 +1835,20 @@
           "zeilen": [
             "Beide sind Alkalimetalle und haben **ein Aussenelektron**.",
             "Ihre Aussenelektronen sind für viele Reaktionen entscheidend."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Warum Natrium und Chlor zusammen ein Salz bilden können"
+        },
+        {
+          "t": "beispiel",
+          "titel": "Elektronenübergang am Beispiel Kochsalz",
+          "zeilen": [
+            "**Natrium:** 2 | 8 | 1. Es kann sein einzelnes Aussenelektron abgeben. Das Natriumion Na⁺ hat dann 10 Elektronen mit der Verteilung **2 | 8**.",
+            "**Chlor:** 2 | 8 | 7. Es kann ein Elektron aufnehmen. Das Chloridion Cl⁻ hat dann 18 Elektronen mit der Verteilung **2 | 8 | 8**.",
+            "Die entgegengesetzt geladenen Ionen ziehen sich an und bilden ein **Ionengitter**. Im Kochsalz stehen Na⁺ und Cl⁻ im Verhältnis 1 : 1; die Formel lautet **NaCl**.",
+            "Die Ionen haben nun eine voll besetzte Aussenschale. Sie werden dadurch nicht zu Neon oder Argon: Ihre Protonenzahlen bleiben 11 beziehungsweise 17."
           ]
         }
       ]
