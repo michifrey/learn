@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 144.05,135 L 155.8,135 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 136.808673,107.975 L 146.984472,102.1 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 117.025,88.191327 L 122.9,78.015528 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 90,80.95 L 90,69.2 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 62.975,88.191327 L 57.1,78.015528 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 43.191327,107.975 L 33.015528,102.1 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 35.95,135 L 24.2,135 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 43.191327,162.025 L 33.015528,167.9 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 62.975,181.808673 L 57.1,191.984472 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 90,189.05 L 90,200.8 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 117.025,181.808673 L 122.9,191.984472 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 136.808673,162.025 L 146.984472,167.9 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="90" cy="135" r="47" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,77%,35%); fill-rule: evenodd;"/>
+			<polygon points="305 155, 670 230, 670 40, 305 115" style="stroke: rgb(89%,92%,94%); stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,92%,94%); fill-rule: evenodd;"/>
+			<polygon points="305 155, 650 135, 305 115" style="stroke: rgb(48%,54%,61%); stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,54%,61%); fill-rule: evenodd;"/>
+			<circle cx="290" cy="135" r="20" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="282.0" cy="139.0" r="3.5999999999999996" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="296.0" cy="128.0" r="4.4" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="298.0" cy="142.0" r="2.4" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="284.0" cy="125.0" r="2.2" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="570" cy="135" r="43" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="570.0" cy="135.0" rx="43.0" ry="9.889999999999993" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 570,190 L 570,80 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="530" cy="135" r="5" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,44%,51%); fill-rule: evenodd;"/>
+			<path d="M 160,218 L 650,218 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 650,218 L 641.224174,213.205745 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 650,218 L 641.224174,222.794255 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+		</g>
+	</g>
+</svg>

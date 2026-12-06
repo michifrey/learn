@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 99.9,202 L 106.4,202 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 95.89416,187.05 L 101.523325,183.8 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 84.95,176.10584 L 88.2,170.476675 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 70,172.1 L 70,165.6 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 55.05,176.10584 L 51.8,170.476675 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 44.10584,187.05 L 38.476675,183.8 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 40.1,202 L 33.6,202 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 44.10584,216.95 L 38.476675,220.2 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 55.05,227.89416 L 51.8,233.523325 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 70,231.9 L 70,238.4 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 84.95,227.89416 L 88.2,233.523325 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 95.89416,216.95 L 101.523325,220.2 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="70" cy="202" r="26" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,77%,35%); fill-rule: evenodd;"/>
+			<circle cx="335" cy="202" r="28" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="335.0" cy="202.0" rx="28.0" ry="6.439999999999998" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 335,242 L 335,162 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="520" cy="202" r="14" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="514.4" cy="204.8" r="2.52" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="524.2" cy="197.1" r="3.08" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="525.6" cy="206.9" r="1.68" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="515.8" cy="195.0" r="1.54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<path d="M 110,202 L 610,202 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="625" y="197" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,394) scale(1,-1)">A</text>
+			<path d="M 99.9,67 L 106.4,67 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 95.89416,52.05 L 101.523325,48.8 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 84.95,41.10584 L 88.2,35.476675 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 70,37.1 L 70,30.6 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 55.05,41.10584 L 51.8,35.476675 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 44.10584,52.05 L 38.476675,48.8 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 40.1,67 L 33.6,67 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 44.10584,81.95 L 38.476675,85.2 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 55.05,92.89416 L 51.8,98.523325 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 70,96.9 L 70,103.4 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 84.95,92.89416 L 88.2,98.523325 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 95.89416,81.95 L 101.523325,85.2 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="70" cy="67" r="26" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,77%,35%); fill-rule: evenodd;"/>
+			<circle cx="335" cy="67" r="28" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="335.0" cy="67.0" rx="28.0" ry="6.439999999999998" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 335,107 L 335,27 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="335" cy="127" r="14" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="329.4" cy="129.8" r="2.52" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="339.2" cy="122.1" r="3.08" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="340.6" cy="131.9" r="1.68" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="330.8" cy="120.0" r="1.54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<path d="M 110,67 L 610,67 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 335,67 L 335,129 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="625" y="62" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,124) scale(1,-1)">B</text>
+		</g>
+	</g>
+</svg>

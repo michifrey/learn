@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="350" cy="130" r="70" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="322.0" cy="144.0" r="12.6" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="371.0" cy="105.5" r="15.4" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="378.0" cy="154.5" r="8.4" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="329.0" cy="95.0" r="7.7" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="140" cy="185" r="21" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,92%,95%); fill-rule: evenodd;"/>
+			<rect x="118" y="95" width="44" height="65" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 130,95 L 118,45 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 150,95 L 162,45 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 8;"/>
+			<circle cx="560" cy="185" r="21" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,92%,95%); fill-rule: evenodd;"/>
+			<rect x="538" y="95" width="44" height="65" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 550,95 L 538,45 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 8;"/>
+			<path d="M 570,95 L 582,45 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 8;"/>
+			<circle cx="350" cy="230" r="14" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,96%); fill-rule: evenodd;"/>
+			<ellipse cx="350.0" cy="130.0" rx="170.0" ry="110.0" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="350" cy="130" r="68" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="322.8" cy="143.6" r="12.24" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="370.4" cy="106.19999999999999" r="14.96" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="377.2" cy="153.8" r="8.16" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="329.6" cy="96.0" r="7.48" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="350" cy="241" r="11" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,35%,19%); fill-rule: evenodd;"/>
+			<text x="90" y="10" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 19px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">Armstrong</text>
+			<text x="292" y="10" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 19px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">Collins</text>
+			<text x="527" y="10" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 19px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">Aldrin</text>
+		</g>
+	</g>
+</svg>

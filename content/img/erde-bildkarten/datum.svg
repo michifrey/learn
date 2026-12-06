@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="355" cy="135" r="92" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="355.0" cy="135.0" rx="92.0" ry="21.159999999999997" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 355,239 L 355,31 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="50" y="60" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,120) scale(1,-1)">Westen</text>
+			<text x="555" y="60" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,120) scale(1,-1)">Osten</text>
+			<path d="M 355,245 L 355,25 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="298" y="242" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,484) scale(1,-1)">180°</text>
+			<path d="M 220,170 L 480,170 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 480,170 L 471.224174,165.205745 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 480,170 L 471.224174,174.794255 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="225" y="194" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 24px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,388) scale(1,-1)">−1 Tag</text>
+			<path d="M 480,90 L 220,90 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 220,90 L 228.775826,94.794255 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 220,90 L 228.775826,85.205745 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="225" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 24px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">+1 Tag</text>
+		</g>
+	</g>
+</svg>

@@ -33,6 +33,8 @@ jobs:
         run: node tools/test_deutsch_56.cjs
       - name: Check grade-five NMG space learning material
         run: node tools/test_weltraum.cjs
+      - name: Check Earth-system revision and visual flashcards
+        run: node tools/test_erde9.cjs
 
   deploy:
     if: github.ref == 'refs/heads/main'

@@ -1,6 +1,12 @@
 {
   "quellen": [
     {
+      "titel": "Weltraum: 20 Bild-Lernkärtchen",
+      "art": "Bilder beschreiben statt lange Texte lesen; Vorder- und Rückseiten",
+      "seiten": 10,
+      "datei": "material/klasse-5/nmg/mission-weltraum/Mission_Weltraum_Bildlernkaertchen.pdf"
+    },
+    {
       "titel": "Übungsblätter Mission Weltraum",
       "art": "24 Aufgaben mit Zeichnungen und Schreibplatz",
       "seiten": 6,
@@ -947,6 +953,166 @@
       "lernziel": "17",
       "vorne": "Wird jeder Stern zum Schwarzen Loch?",
       "hinten": "Nein. Nur bestimmte sehr massereiche Sterne können so enden; andere hinterlassen z.B. Weisse Zwerge oder Neutronensterne."
+    },
+    {
+      "id": "bild-01",
+      "lernziel": "1",
+      "vorne": "Was passiert in diesen Luftschichten?",
+      "bild": "content/img/erde-bildkarten/luft.svg",
+      "bildAlt": "Bild zum Beschreiben: Was passiert in diesen Luftschichten?",
+      "hinten": "Von unten: Troposphäre: Wetter. Stratosphäre: Ozonschicht. Mesosphäre: Meteore. Thermosphäre: Polarlichter. Darüber: Exosphäre."
+    },
+    {
+      "id": "bild-02",
+      "lernziel": "2",
+      "vorne": "Wer leuchtet selbst?",
+      "bild": "content/img/erde-bildkarten/stern-planet.svg",
+      "bildAlt": "Bild zum Beschreiben: Wer leuchtet selbst?",
+      "hinten": "Die Sonne ist ein Stern und erzeugt Licht und Wärme. Erde und Mond reflektieren Sonnenlicht. Auch Fixsterne bewegen sich; ihr Muster wirkt fast unverändert."
+    },
+    {
+      "id": "bild-03",
+      "lernziel": "3",
+      "vorne": "Wo wohnen wir im Weltall?",
+      "bild": "content/img/erde-bildkarten/galaxie-illustration.jpg",
+      "bildAlt": "Bild zum Beschreiben: Wo wohnen wir im Weltall?",
+      "hinten": "Erde → Sonnensystem → Milchstrasse → Universum. Die Milchstrasse ist unsere Galaxie mit vielen Sternen, Gas, Staub und Spiralarmen."
+    },
+    {
+      "id": "bild-04",
+      "lernziel": "4",
+      "vorne": "Was gehört zur Familie der Sonne?",
+      "bild": "content/img/erde-bildkarten/planeten.svg",
+      "bildAlt": "Bild zum Beschreiben: Was gehört zur Familie der Sonne?",
+      "hinten": "Die Sonne, acht Planeten, deren Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne hält die Planeten auf ihren Bahnen."
+    },
+    {
+      "id": "bild-05",
+      "lernziel": "5",
+      "vorne": "Nenne die Planeten der Reihe nach.",
+      "bild": "content/img/erde-bildkarten/planeten.svg",
+      "bildAlt": "Bild zum Beschreiben: Nenne die Planeten der Reihe nach.",
+      "hinten": "Merkur grau; Venus gelblich-weiss; Erde blau; Mars rostrot; Jupiter gestreift und am grössten; Saturn blassgelb mit Ringen; Uranus blaugrün; Neptun blau. Erste vier: Gesteinsplaneten. Danach zwei Gas- und zwei Eisriesen."
+    },
+    {
+      "id": "bild-06",
+      "lernziel": "6",
+      "vorne": "Zeige Pole, Achse und Halbkugeln.",
+      "bild": "content/img/erde-bildkarten/globus.svg",
+      "bildAlt": "Bild zum Beschreiben: Zeige Pole, Achse und Halbkugeln.",
+      "hinten": "1 Nordpol; 2 Äquator; 3 Südpol. Die Linie durch die Pole ist die Erdachse. A: Nordhalbkugel. B: Südhalbkugel."
+    },
+    {
+      "id": "bild-07",
+      "lernziel": "6",
+      "vorne": "Erkläre diese Weltraum-Wörter.",
+      "bild": "content/img/erde-bildkarten/begriffe.svg",
+      "bildAlt": "Bild zum Beschreiben: Erkläre diese Weltraum-Wörter.",
+      "hinten": "Ellipse: ovale Kurve. Trabant: Begleiter eines Planeten, zum Beispiel unser Mond. Lichtjahr: Entfernung, die Licht in einem Jahr zurücklegt. Astronomie: Wissenschaft vom Weltall."
+    },
+    {
+      "id": "bild-08",
+      "lernziel": "7",
+      "vorne": "Erzähle fünf Fakten über die Sonne.",
+      "bild": "content/img/erde-bildkarten/sonne-illustration.jpg",
+      "bildAlt": "Bild zum Beschreiben: Erzähle fünf Fakten über die Sonne.",
+      "hinten": "Sonne: 150 Millionen km von der Erde entfernt; Durchmesser 1.4 Millionen km; Oberfläche etwa 5500 °C; Kern etwa 15 Millionen °C; vor allem Wasserstoff und Helium."
+    },
+    {
+      "id": "bild-09",
+      "lernziel": "8",
+      "vorne": "Wo ist bei uns Sommer? Warum?",
+      "bild": "content/img/erde-bildkarten/jahreszeiten.svg",
+      "bildAlt": "Bild zum Beschreiben: Wo ist bei uns Sommer? Warum?",
+      "hinten": "Bei A ist die Nordhalbkugel zur Sonne geneigt: längere Tage und steilere Strahlen. Bei B ist bei uns Winter. Auf der Südhalbkugel ist es umgekehrt. Ursache ist die geneigte Erdachse."
+    },
+    {
+      "id": "bild-10",
+      "lernziel": "9",
+      "vorne": "Warum gibt es den 29. Februar?",
+      "bild": "content/img/erde-bildkarten/schaltjahr.svg",
+      "bildAlt": "Bild zum Beschreiben: Warum gibt es den 29. Februar?",
+      "hinten": "Ein Jahr dauert ungefähr 365 Tage und 6 Stunden. Viermal 6 Stunden ergeben einen zusätzlichen Tag. Deshalb hat ein Schaltjahr 366 Tage. Meist ist alle vier Jahre Schaltjahr."
+    },
+    {
+      "id": "bild-11",
+      "lernziel": "10",
+      "vorne": "Erzähle acht Dinge über den Mond.",
+      "bild": "content/img/erde-bildkarten/mond-boden-illustration.jpg",
+      "bildAlt": "Bild zum Beschreiben: Erzähle acht Dinge über den Mond.",
+      "hinten": "Einziger natürlicher Erdbegleiter. Felsig. Staub und Trümmer. Krater. Gebirge. Keine Atemluft. Kein bekanntes Leben. Grosse Temperaturunterschiede zwischen Tag und Nacht."
+    },
+    {
+      "id": "bild-12",
+      "lernziel": "10",
+      "vorne": "Erkläre die Zahlen und Eigenschaften.",
+      "bild": "content/img/erde-bildkarten/mond-zahlen.svg",
+      "bildAlt": "Bild zum Beschreiben: Erkläre die Zahlen und Eigenschaften.",
+      "hinten": "Durchmesser: 3475 km. Abstand: 384 400 km. Schwerkraft: 1/6 der Erdschwerkraft. Er reflektiert Sonnenlicht. Umlauf und Drehung je 27.3 Tage: fast dieselbe Seite sichtbar. Seine Anziehung verursacht wesentlich Ebbe und Flut."
+    },
+    {
+      "id": "bild-13",
+      "lernziel": "11",
+      "vorne": "Beschreibe die acht Mondphasen.",
+      "bild": "content/img/erde-bildkarten/phasen.svg",
+      "bildAlt": "Bild zum Beschreiben: Beschreibe die acht Mondphasen.",
+      "hinten": "Neumond → zunehmende Sichel → zunehmender Halbmond → zunehmender Dreiviertelmond → Vollmond → abnehmender Dreiviertelmond → abnehmender Halbmond → abnehmende Sichel. Dauer rund 29.5 Tage. Wir sehen unterschiedlich viel der beleuchteten Hälfte, keinen Erdschatten. Sicht von der Nordhalbkugel."
+    },
+    {
+      "id": "bild-14",
+      "lernziel": "12",
+      "vorne": "Was steht jeweils im Mittelpunkt?",
+      "bild": "content/img/erde-bildkarten/weltbilder.svg",
+      "bildAlt": "Bild zum Beschreiben: Was steht jeweils im Mittelpunkt?",
+      "hinten": "A: geozentrisches Weltbild mit der Erde im Mittelpunkt. B: heliozentrisch: Die Planeten umkreisen die Sonne. Die Sonne ist nicht der Mittelpunkt des ganzen Universums."
+    },
+    {
+      "id": "bild-15",
+      "lernziel": "13",
+      "vorne": "Welche Finsternis entsteht hier?",
+      "bild": "content/img/erde-bildkarten/sonnenfinsternis.svg",
+      "bildAlt": "Bild zum Beschreiben: Welche Finsternis entsteht hier?",
+      "hinten": "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht dazwischen; sein Schatten trifft einen Teil der Erde. Möglich bei Neumond und passender Ausrichtung."
+    },
+    {
+      "id": "bild-16",
+      "lernziel": "13",
+      "vorne": "Welche Finsternis entsteht hier?",
+      "bild": "content/img/erde-bildkarten/mondfinsternis.svg",
+      "bildAlt": "Bild zum Beschreiben: Welche Finsternis entsteht hier?",
+      "hinten": "Mondfinsternis: Sonne - Erde - Mond. Der Mond wandert durch den Erdschatten. Möglich bei Vollmond und passender Ausrichtung. Die Mondbahn ist geneigt: nicht jeden Monat eine Finsternis."
+    },
+    {
+      "id": "bild-17",
+      "lernziel": "14",
+      "vorne": "Worin unterscheiden sich die beiden?",
+      "bild": "content/img/erde-bildkarten/raumfahrt.svg",
+      "bildAlt": "Bild zum Beschreiben: Worin unterscheiden sich die beiden?",
+      "hinten": "NASA ist eine staatliche US-Behörde. SpaceX ist ein privates Raumfahrtunternehmen. Elon Musk gründete SpaceX 2002. NASA kann SpaceX für Missionen beauftragen."
+    },
+    {
+      "id": "bild-18",
+      "lernziel": "15",
+      "vorne": "Wer tat bei Apollo 11 was?",
+      "bild": "content/img/erde-bildkarten/apollo-illustration.jpg",
+      "bildAlt": "Bild zum Beschreiben: Wer tat bei Apollo 11 was?",
+      "hinten": "Landung: 20. Juli 1969. Armstrong und Aldrin betraten den Mond; Collins blieb in der Umlaufbahn. Armstrongs erster Schritt war am 21. Juli nach Schweizer Zeit: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»"
+    },
+    {
+      "id": "bild-19",
+      "lernziel": "16",
+      "vorne": "Sind die Sterne wirklich verbunden?",
+      "bild": "content/img/erde-bildkarten/sternbilder.svg",
+      "bildAlt": "Bild zum Beschreiben: Sind die Sterne wirklich verbunden?",
+      "hinten": "Nein. Menschen erkannten Figuren in Sternmustern und erfanden Namen. Verschiedene Kulturen sahen andere Figuren. Die Sterne können sehr weit voneinander entfernt sein."
+    },
+    {
+      "id": "bild-20",
+      "lernziel": "17",
+      "vorne": "Erzähle das Leben eines Sternes.",
+      "bild": "content/img/erde-bildkarten/sternleben.svg",
+      "bildAlt": "Bild zum Beschreiben: Erzähle das Leben eines Sternes.",
+      "hinten": "Gas und Staub ziehen sich zusammen → ein Stern leuchtet. Wie die Sonne: Roter Riese → Weisser Zwerg. Sehr massereich: Supernova → Neutronenstern oder Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch."
     }
   ],
   "uebungen": [
@@ -2364,5 +2530,8 @@
         }
       ]
     }
-  ]
+  ],
+  "bildkartenStart": true,
+  "lernkartenDatei": "material/klasse-5/nmg/mission-weltraum/Mission_Weltraum_Bildlernkaertchen.pdf",
+  "lernkartenHinweis": "20 Bildkarten zu allen17 Lernzielen, mit separater Antwortseite."
 }

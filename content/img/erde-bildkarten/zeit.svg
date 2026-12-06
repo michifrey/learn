@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 100,235 L 100,85 Z" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="60" y="45" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,90) scale(1,-1)">30° W</text>
+			<path d="M 270,235 L 270,85 Z" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="230" y="45" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,90) scale(1,-1)">0°</text>
+			<path d="M 440,235 L 440,85 Z" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="400" y="45" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,90) scale(1,-1)">15° E</text>
+			<path d="M 610,235 L 610,85 Z" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="570" y="45" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,90) scale(1,-1)">30° E</text>
+			<path d="M 120,170 L 590,170 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 590,170 L 581.224174,165.205745 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 590,170 L 581.224174,174.794255 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="190" y="195" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,390) scale(1,-1)">nach Osten: Zeit dazu</text>
+		</g>
+	</g>
+</svg>
