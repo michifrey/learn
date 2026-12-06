@@ -57,9 +57,9 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
     const topic = await api.loadTopic(meta.id);
     const schoolGoals = meta.id === 'prisma-atombau-periodensystem';
     assert.equal(topic.lernziele.length, schoolGoals ? 11 : 8);
-    assert.equal(topic.lernen.length, schoolGoals ? 12 : 9);
-    assert.equal(topic.uebungen.length, schoolGoals ? 33 : 24);
-    assert.equal(api.deck(topic).length, schoolGoals ? 33 : 20);
+    assert.equal(topic.lernen.length, schoolGoals ? 13 : 9);
+    assert.equal(topic.uebungen.length, schoolGoals ? 41 : 24);
+    assert.equal(api.deck(topic).length, schoolGoals ? 41 : 20);
     assert.equal(topic.pruefungen.length, schoolGoals ? 5 : 1);
     assert.equal((schoolGoals ? topic.pruefungen.find(p => p.id === "schulziele-test") : topic.pruefungen[0]).aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
     await api.renderTopic(meta.id, 'lernen', schoolGoals ? 'schulziel-1' : 'lz-1');
@@ -121,14 +121,14 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       assert(!view.innerHTML.includes('Eigene Lernziele'));
       assert.match(empty.innerHTML, /Lernziel 1</, 'Show school numbering, not internal IDs');
       await api.renderTopic(meta.id, 'lernen');
-      assert.match(empty.innerHTML, /Kapitel 1 von 13 · Lernziele/, 'First chapter always lists the goals');
+      assert.match(empty.innerHTML, /Kapitel 1 von 14 · Lernziele/, 'First chapter always lists the goals');
       assert.match(empty.innerHTML, /lernen\/schulziel-1/, 'Goal overview links to its chapter');
       await api.renderTopic(meta.id, 'lernen', 'lernspick');
-      assert.match(empty.innerHTML, /Kapitel 13 von 13 · Zusammenfassung/, 'Existing Lernspick serves as summary');
+      assert.match(empty.innerHTML, /Kapitel 14 von 14 · Zusammenfassung/, 'Existing Lernspick serves as summary');
       for (const [i, lz] of topic.lernziele.entries()) {
         assert.equal(lz.nr, String(i + 1));
         assert(topic.lernen.some(k => k.id !== 'lernspick' && k.lernziele.includes(lz.id)));
-        assert.equal(topic.uebungen.filter(a => a.lernziel === lz.id).length, 3);
+        assert.equal(topic.uebungen.filter(a => a.lernziel === lz.id && a.id.startsWith('schulziel-')).length, 3);
         assert(topic.pruefungen[0].aufgaben.some(a => a.lernziel === lz.id));
         const card = api.deck(topic).find(c => c.id === `lz-${lz.id}`);
         assert.equal(card.bildHinten, lz.bild, 'Goal diagrams reach the flashcard answer');
@@ -153,7 +153,7 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       await api.renderTopic(meta.id, 'karten');
       assert.match(empty.innerHTML, /flashcard__diagram/);
       assert.match(empty.innerHTML, /Lernkarten als PDF/);
-      assert.match(empty.innerHTML, /33 digitale Lernkarten/);
+      assert.match(empty.innerHTML, /41 digitale Lernkarten/);
       assert.match(empty.innerHTML, /11 Schaubilder/);
     } else assert.match(view.innerHTML, /Eigene Lernziele/);
     for (const a of [...topic.uebungen, ...topic.pruefungen.flatMap(p => p.aufgaben)]) {
@@ -177,6 +177,6 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       automatic++;
     }
   }
-  assert.equal(automatic, 129); assert.equal(open, 151);
+  assert.equal(automatic, 134); assert.equal(open, 154);
   console.log(`✓ 21 Prisma topics, 13 planned routes without missing requests, ${automatic} auto-graded and ${open} open tasks checked.`);
 })().catch((error) => { console.error(error); process.exitCode = 1; });

@@ -406,6 +406,131 @@
   ],
   "lernen": [
     {
+      "id": "einfach-erklaert",
+      "titel": "Einfach erklärt: Atom, Periodensystem und Reaktion",
+      "lernziele": [
+        "schule-2",
+        "schule-6",
+        "schule-7",
+        "schule-8",
+        "schule-10"
+      ],
+      "intro": "Vier Bilder verbinden die Grundlagen. Übe zuerst das Erklären mit Natrium und Wasser.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Erst schauen, dann laut erklären",
+          "text": "Bearbeite einen Schritt nach dem anderen. Schau das Bild an, decke den Text ab und erkläre es mit eigenen Worten. Erst dann zum nächsten Schritt."
+        },
+        {
+          "t": "h",
+          "text": "1. Was ist in einem Atom?"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/chemie-einstieg/atom.svg",
+          "alt": "Natrium-23 im Schalenmodell. Jeder blaue Punkt ist ein Elektron.",
+          "caption": "Natrium-23 im Schalenmodell. Jeder blaue Punkt ist ein Elektron.",
+          "gross": true
+        },
+        {
+          "t": "p",
+          "text": "Im **Kern** sitzen positive **Protonen** und ungeladene **Neutronen**. In der **Hülle** sind negative **Elektronen**. Ein neutrales Natriumatom hat 11 Protonen und 11 Elektronen. Im Beispiel Natrium-23 kommen 12 Neutronen dazu."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Dein Satz zum Bild",
+          "aufgabe": "Beschreibe Kern und Hülle. Warum ist das Atom neutral?",
+          "zeilen": [
+            "Im Kern sind 11 positive Protonen und 12 neutrale Neutronen. In der Hülle sind 11 negative Elektronen. Die Ladungen gleichen sich aus."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "2. Wie finde ich dieses Atom im Periodensystem?"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/chemie-einstieg/pse.svg",
+          "alt": "Ausschnitt mit den ersten 18 Elementen. Periode = waagrechte Zeile, Gruppe = senkrechte Spalte.",
+          "caption": "Ausschnitt mit den ersten 18 Elementen. Periode = waagrechte Zeile, Gruppe = senkrechte Spalte.",
+          "gross": true
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "**Ordnungszahl 11:** Natrium hat 11 Protonen. Ein neutrales Natriumatom hat deshalb auch 11 Elektronen.",
+            "**3. Periode:** Das neutrale Natriumatom hat im Grundzustand 3 besetzte Elektronenschalen.",
+            "**Hauptgruppe I (Gruppe 1):** Natrium hat 1 Elektron in seiner äussersten Schale. Die Verteilung lautet 2 | 8 | 1."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "**Chlor zum Vergleichen:** Ordnungszahl 17 → 17 Protonen und im neutralen Atom 17 Elektronen. Periode 3 → 3 besetzte Schalen. Hauptgruppe VII (Gruppe 17) → 7 Aussenelektronen. Also 2 | 8 | 7. Die Regel zur Hauptgruppe gilt für Hauptgruppenelemente; Helium hat eine volle Schale mit 2 Elektronen."
+        },
+        {
+          "t": "merke",
+          "titel": "Drei Fragen zum Periodensystem",
+          "text": "**Ordnungszahl:** Wie viele Protonen? **Periode:** Wie viele besetzte Schalen? **Hauptgruppe:** Wie viele Aussenelektronen? Die Hauptgruppen I–VIII entsprechen den modernen Gruppen 1, 2 und 13–18."
+        },
+        {
+          "t": "h",
+          "text": "3. Was bedeuten Edukte und Produkte?"
+        },
+        {
+          "t": "p",
+          "text": "Die Stoffe **vor** einer chemischen Reaktion heissen **Edukte** oder **Ausgangsstoffe**. Die Stoffe, die dabei **entstehen**, heissen **Produkte**. Links vom Reaktionspfeil stehen die Edukte, rechts die Produkte. Der Pfeil bedeutet „reagiert zu“."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/chemie-einstieg/reaktion.svg",
+          "alt": "Wasserstoff und Sauerstoff sind die Edukte. Wasser ist das Produkt. Die Darstellung zeigt die Mengenverhältnisse.",
+          "caption": "Wasserstoff und Sauerstoff sind die Edukte. Wasser ist das Produkt. Die Darstellung zeigt die Mengenverhältnisse.",
+          "gross": true
+        },
+        {
+          "t": "p",
+          "text": "**In Worten:** Wasserstoff + Sauerstoff → Wasser. **Auf Teilchenebene:** Bindungen der Ausgangsstoffe werden gelöst und neue Bindungen entstehen. Die Atome werden neu angeordnet. In einer gewöhnlichen chemischen Reaktion bleiben die Atomkerne erhalten."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Beschreibe das Bild",
+          "aufgabe": "Welche Stoffe reagieren? Was entsteht? Zähle die Atome auf beiden Seiten.",
+          "zeilen": [
+            "Wasserstoff und Sauerstoff reagieren zu Wasser. Vorher gibt es 4 H-Atome in zwei H₂-Molekülen und 2 O-Atome in einem O₂-Molekül. Danach sind dieselben Atome in zwei H₂O-Molekülen verbunden."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "4. Wie hängt die Reaktion mit den Aussenelektronen zusammen?"
+        },
+        {
+          "t": "p",
+          "text": "An chemischen Bindungen sind vor allem die **Aussenelektronen** beteiligt. Bei der Bildung von Natriumchlorid wird pro Natriumatom ein Elektron auf ein Chloratom übertragen. Dadurch entstehen geladene Teilchen, die **Ionen**."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/prisma/chemie-einstieg/ionen.svg",
+          "alt": "Einzelner Elektronenübergang als Modellschritt. Die Protonenzahlen bleiben bei Na 11 und bei Cl 17.",
+          "caption": "Einzelner Elektronenübergang als Modellschritt. Die Protonenzahlen bleiben bei Na 11 und bei Cl 17.",
+          "gross": true
+        },
+        {
+          "t": "p",
+          "text": "Na⁺ hat 11 Protonen, aber nur noch 10 Elektronen → positiv. Cl⁻ hat 17 Protonen und nun 18 Elektronen → negativ. Beide Ionen haben eine volle Aussenschale. Die elektrische Anziehung zwischen vielen positiven und negativen Ionen hält das **Salzgitter** zusammen."
+        },
+        {
+          "t": "p",
+          "text": "Die gesamte Reaktion lautet **2 Na + Cl₂ → 2 NaCl**. Natrium und Chlor sind die Edukte. Natriumchlorid ist das Produkt. Chlor kommt hier als Cl₂-Molekül vor. Im festen Salz bezeichnet NaCl das Zahlenverhältnis 1 : 1 der Ionen. Bei dieser Reaktion wird insgesamt Energie frei. Andere Stoffe können Bindungen durch gemeinsame Elektronenpaare bilden, beispielsweise Wasser."
+        },
+        {
+          "t": "merke",
+          "titel": "Die Verbindung in vier Sätzen",
+          "text": "Ein Atom hat einen Kern und eine Elektronenhülle. Sein Platz im Periodensystem verrät mir seine Protonenzahl und bei Hauptgruppenelementen den Aufbau der Hülle. Die Aussenelektronen bestimmen wesentlich, wie es Bindungen eingeht. Bei einer chemischen Reaktion werden aus Edukten Produkte, indem Atome neu verbunden werden."
+        }
+      ]
+    },
+    {
       "id": "schulziel-1",
       "titel": "Kern und Hülle",
       "lernziele": [
@@ -1954,6 +2079,70 @@
   ],
   "karten": [
     {
+      "id": "einstieg-bild-1",
+      "lernziel": "schule-2",
+      "bild": "content/img/prisma/chemie-einstieg/atom.svg",
+      "bildAlt": "Beschreibe Kern und Hülle. Warum ist dieses Atom neutral?",
+      "vorne": "Beschreibe Kern und Hülle. Warum ist dieses Atom neutral?",
+      "hinten": "Im Kern sind 11 Protonen und 12 Neutronen. In der Hülle sind 11 Elektronen. 11 positive und 11 negative Ladungen gleichen sich aus."
+    },
+    {
+      "id": "einstieg-bild-2",
+      "lernziel": "schule-2",
+      "bild": "content/img/prisma/chemie-einstieg/atom.svg",
+      "bildAlt": "Welche Teilchen legen fest, dass dieses Atom Natrium ist?",
+      "vorne": "Welche Teilchen legen fest, dass dieses Atom Natrium ist?",
+      "hinten": "Die 11 Protonen im Kern bestimmen das Element Natrium."
+    },
+    {
+      "id": "einstieg-bild-3",
+      "lernziel": "schule-10",
+      "bild": "content/img/prisma/chemie-einstieg/pse.svg",
+      "bildAlt": "Erkläre beim Natrium die Zahl 11, die 3. Periode und Hauptgruppe I.",
+      "vorne": "Erkläre beim Natrium die Zahl 11, die 3. Periode und Hauptgruppe I.",
+      "hinten": "11 Protonen; beim neutralen Atom 11 Elektronen. 3 besetzte Schalen. 1 Aussenelektron. Verteilung 2 | 8 | 1."
+    },
+    {
+      "id": "einstieg-bild-4",
+      "lernziel": "schule-10",
+      "bild": "content/img/prisma/chemie-einstieg/pse.svg",
+      "bildAlt": "Chlor steht in Periode 3 und Hauptgruppe VII. Was bedeutet das?",
+      "vorne": "Chlor steht in Periode 3 und Hauptgruppe VII. Was bedeutet das?",
+      "hinten": "Ein neutrales Chloratom im Grundzustand hat 3 besetzte Schalen und 7 Aussenelektronen. Die Verteilung ist 2 | 8 | 7."
+    },
+    {
+      "id": "einstieg-bild-5",
+      "lernziel": "schule-8",
+      "bild": "content/img/prisma/chemie-einstieg/reaktion.svg",
+      "bildAlt": "Zeige auf die Edukte und auf das Produkt.",
+      "vorne": "Zeige auf die Edukte und auf das Produkt.",
+      "hinten": "Edukte links: Wasserstoff und Sauerstoff. Produkt rechts: Wasser. Der Pfeil bedeutet „reagiert zu“."
+    },
+    {
+      "id": "einstieg-bild-6",
+      "lernziel": "schule-6",
+      "bild": "content/img/prisma/chemie-einstieg/reaktion.svg",
+      "bildAlt": "Was passiert bei der Wasserbildung mit den Atomen?",
+      "vorne": "Was passiert bei der Wasserbildung mit den Atomen?",
+      "hinten": "Die Atome werden neu verbunden. 4 H-Atome und 2 O-Atome sind vor und nach der Reaktion vorhanden. Ihre Bindungen ändern sich."
+    },
+    {
+      "id": "einstieg-bild-7",
+      "lernziel": "schule-2",
+      "bild": "content/img/prisma/chemie-einstieg/ionen.svg",
+      "bildAlt": "Warum wird Na durch die Abgabe eines Elektrons positiv?",
+      "vorne": "Warum wird Na durch die Abgabe eines Elektrons positiv?",
+      "hinten": "Es hat danach 11 positive Protonen und nur noch 10 negative Elektronen. Daraus ergibt sich die Ladung +1."
+    },
+    {
+      "id": "einstieg-bild-8",
+      "lernziel": "schule-6",
+      "bild": "content/img/prisma/chemie-einstieg/ionen.svg",
+      "bildAlt": "Wie entsteht aus den Ionen ein Salz?",
+      "vorne": "Wie entsteht aus den Ionen ein Salz?",
+      "hinten": "Viele positive Na⁺- und negative Cl⁻-Ionen ziehen sich elektrisch an und bilden ein Salzgitter."
+    },
+    {
       "id": "vertiefung-1-1",
       "lernziel": "schule-1",
       "vorne": "Was folgt daraus, dass die meisten Alpha-Teilchen die Goldfolie durchdringen?",
@@ -2131,6 +2320,155 @@
     }
   ],
   "uebungen": [
+    {
+      "id": "einstieg-1",
+      "lernziel": "schule-2",
+      "typ": "mc",
+      "punkte": 1,
+      "frage": "Ein neutrales Natriumatom hat 11 Protonen. Wie viele Elektronen hat es?",
+      "optionen": [
+        "11",
+        "12",
+        "23"
+      ],
+      "richtig": 0,
+      "erklaerung": "Im neutralen Atom gleichen sich positive und negative Ladungen aus. Es hat 11 Elektronen."
+    },
+    {
+      "id": "einstieg-2",
+      "lernziel": "schule-10",
+      "typ": "mc",
+      "punkte": 1,
+      "frage": "Natrium steht in der 3. Periode. Was verrät dir das?",
+      "optionen": [
+        "Es hat 3 Protonen.",
+        "Es hat im Grundzustand 3 besetzte Elektronenschalen.",
+        "Es hat 3 Aussenelektronen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Periodennummer zählt die besetzten Schalen des neutralen Atoms im Grundzustand."
+    },
+    {
+      "id": "einstieg-3",
+      "lernziel": "schule-10",
+      "typ": "mc",
+      "punkte": 1,
+      "frage": "Chlor steht in Hauptgruppe VII (Gruppe 17). Wie viele Aussenelektronen hat sein neutrales Atom?",
+      "optionen": [
+        "17",
+        "3",
+        "7"
+      ],
+      "richtig": 2,
+      "erklaerung": "Hauptgruppe VII bedeutet 7 Aussenelektronen. 17 ist die moderne Gruppennummer und bei Chlor auch die Ordnungszahl."
+    },
+    {
+      "id": "einstieg-4",
+      "lernziel": "schule-8",
+      "typ": "zuordnen",
+      "punkte": 2,
+      "frage": "Wasserstoff + Sauerstoff → Wasser. Ordne die Fachbegriffe zu.",
+      "paare": [
+        [
+          "Wasserstoff und Sauerstoff",
+          "Edukte / Ausgangsstoffe"
+        ],
+        [
+          "Wasser",
+          "Produkt"
+        ]
+      ],
+      "erklaerung": "Links stehen die Ausgangsstoffe, rechts das entstandene Produkt."
+    },
+    {
+      "id": "einstieg-5",
+      "lernziel": "schule-6",
+      "typ": "mc",
+      "punkte": 1,
+      "frage": "Bei 2 H₂ + O₂ → 2 H₂O sind vorher 4 H-Atome und 2 O-Atome vorhanden. Was ist danach vorhanden?",
+      "optionen": [
+        "4 H-Atome und 2 O-Atome, neu verbunden",
+        "2 H-Atome und 1 O-Atom",
+        "Neue Atomkerne eines anderen Elements"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Zahl jeder Atomsorte bleibt gleich. Nur die Bindungen und Anordnung ändern sich."
+    },
+    {
+      "id": "einstieg-6",
+      "lernziel": "schule-2",
+      "typ": "offen",
+      "punkte": 3,
+      "frage": "Beschreibe das Natriumatom mit Kern, Hülle und Ladungen.",
+      "bild": "content/img/prisma/chemie-einstieg/atom.svg",
+      "hilfe": "Schau das Bild an und beginne mit dem ersten Fachwort.",
+      "musterloesung": "Im Kern sind 11 Protonen und 12 Neutronen. In der Hülle sind 11 Elektronen. Die Ladungen gleichen sich aus.",
+      "kriterien": [
+        {
+          "text": "Protonen und Neutronen im Kern",
+          "punkte": 1
+        },
+        {
+          "text": "Elektronen in der Hülle",
+          "punkte": 1
+        },
+        {
+          "text": "Gleiche Protonen- und Elektronenzahl erklärt die Neutralität",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 4
+    },
+    {
+      "id": "einstieg-7",
+      "lernziel": "schule-10",
+      "typ": "offen",
+      "punkte": 3,
+      "frage": "Erkläre Natriums Platz im Periodensystem. Nenne die Bedeutung von Ordnungszahl, Periode und Hauptgruppe.",
+      "bild": "content/img/prisma/chemie-einstieg/pse.svg",
+      "hilfe": "Schau das Bild an und beginne mit dem ersten Fachwort.",
+      "musterloesung": "11 Protonen und im neutralen Atom 11 Elektronen. Periode 3 bedeutet 3 besetzte Schalen. Hauptgruppe I bedeutet 1 Aussenelektron.",
+      "kriterien": [
+        {
+          "text": "Ordnungszahl 11 erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Periode 3 erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Hauptgruppe I erklärt",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 4
+    },
+    {
+      "id": "einstieg-8",
+      "lernziel": "schule-6",
+      "typ": "offen",
+      "punkte": 3,
+      "frage": "Erkläre die Wasserbildung mit den Wörtern Edukte, Produkt, Atome und Bindungen.",
+      "bild": "content/img/prisma/chemie-einstieg/reaktion.svg",
+      "hilfe": "Schau das Bild an und beginne mit dem ersten Fachwort.",
+      "musterloesung": "Die Edukte Wasserstoff und Sauerstoff reagieren zum Produkt Wasser. Die Atome werden durch gelöste und neu gebildete Bindungen neu verbunden. Die Atomzahlen bleiben erhalten.",
+      "kriterien": [
+        {
+          "text": "Edukte und Produkt richtig benannt",
+          "punkte": 1
+        },
+        {
+          "text": "Änderung der Bindungen erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Gleiche Zahl jeder Atomsorte vorher und nachher",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 4
+    },
     {
       "typ": "mc",
       "frage": "Was beobachtet man beim Goldfolienversuch?",

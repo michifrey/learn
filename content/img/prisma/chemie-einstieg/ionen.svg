@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="580" viewBox="0 0 780 580"><rect width="100%" height="100%" fill="white"/>
+<text x="24" y="35" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#19344a" font-weight="700" text-anchor="start">Ein Elektron wechselt von Na zu Cl</text>
+<circle cx="165" cy="193" r="40" fill="none" stroke="#a9bdc9" stroke-width="1.5"/>
+<circle cx="165.0" cy="153.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="165.0" cy="233.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="165" cy="193" r="70" fill="none" stroke="#a9bdc9" stroke-width="1.5"/>
+<circle cx="165.0" cy="123.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="214.49747468305833" cy="143.50252531694167" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="235.0" cy="193.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="214.49747468305833" cy="242.49747468305833" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="165.0" cy="263.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="115.50252531694167" cy="242.49747468305833" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="95.0" cy="193.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="115.50252531694167" cy="143.50252531694167" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="165" cy="193" r="100" fill="none" stroke="#a9bdc9" stroke-width="1.5"/>
+<circle cx="165.0" cy="93.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="165" cy="193" r="30" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<text x="165" y="199" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#19344a" font-weight="700" text-anchor="middle">11 p⁺</text>
+<circle cx="600" cy="193" r="40" fill="none" stroke="#a9bdc9" stroke-width="1.5"/>
+<circle cx="600.0" cy="153.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="600.0" cy="233.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="600" cy="193" r="70" fill="none" stroke="#a9bdc9" stroke-width="1.5"/>
+<circle cx="600.0" cy="123.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="649.4974746830583" cy="143.50252531694167" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="670.0" cy="193.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="649.4974746830583" cy="242.49747468305833" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="600.0" cy="263.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="550.5025253169417" cy="242.49747468305833" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="530.0" cy="193.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="550.5025253169416" cy="143.50252531694167" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="600" cy="193" r="100" fill="none" stroke="#a9bdc9" stroke-width="1.5"/>
+<circle cx="600.0" cy="93.0" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="678.183148246803" cy="130.65101981412664" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="697.4927912181823" cy="215.25209339563145" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="643.3883739117558" cy="283.0968867902419" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="556.6116260882442" cy="283.0968867902419" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="502.50720878181767" cy="215.25209339563145" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="521.816851753197" cy="130.65101981412667" r="5" fill="#287a9b" stroke="#287a9b" stroke-width="1.5"/>
+<circle cx="600" cy="193" r="30" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<text x="600" y="199" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#19344a" font-weight="700" text-anchor="middle">17 p⁺</text>
+<path d="M278,121 L480,121" stroke="#ad6436" stroke-width="3" fill="none"/>
+<path d="M480,121 L465,112" stroke="#ad6436" stroke-width="3" fill="none"/>
+<path d="M480,121 L465,130" stroke="#ad6436" stroke-width="3" fill="none"/>
+<text x="375" y="106" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#ad6436" font-weight="400" text-anchor="middle">ein Elektron</text>
+<text x="165" y="321" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#19344a" font-weight="700" text-anchor="middle">Na · 11 Elektronen</text>
+<text x="600" y="321" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#19344a" font-weight="700" text-anchor="middle">Cl · 17 Elektronen</text>
+<text x="165" y="362" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">gibt 1 Elektron ab</text>
+<text x="600" y="362" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">nimmt 1 Elektron auf</text>
+<path d="M165,382 L165,411" stroke="#287a9b" stroke-width="2" fill="none"/>
+<path d="M600,382 L600,411" stroke="#287a9b" stroke-width="2" fill="none"/>
+<text x="165" y="445" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#26745a" font-weight="700" text-anchor="middle">Na⁺ · 10 Elektronen</text>
+<text x="600" y="445" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#26745a" font-weight="700" text-anchor="middle">Cl⁻ · 18 Elektronen</text>
+<text x="165" y="480" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#19344a" font-weight="400" text-anchor="middle">2 | 8</text>
+<text x="600" y="480" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#19344a" font-weight="400" text-anchor="middle">2 | 8 | 8</text>
+<text x="390" y="528" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#19344a" font-weight="700" text-anchor="middle">Die entgegengesetzt geladenen Ionen ziehen sich an.</text>
+<text x="390" y="560" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">Viele Na⁺- und Cl⁻-Ionen bilden zusammen ein Salzgitter.</text>
+</svg>

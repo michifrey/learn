@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340"><rect width="100%" height="100%" fill="white"/>
+<text x="25" y="35" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#19344a" font-weight="700" text-anchor="start">Wasserbildung · dieselben Atome, neu verbunden</text>
+<text x="25" y="79" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#287a9b" font-weight="700" text-anchor="start">EDUKTE · Ausgangsstoffe</text>
+<text x="486" y="79" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#26745a" font-weight="700" text-anchor="start">PRODUKT · Wasser</text>
+<path d="M53,148 L83,148" stroke="#19344a" stroke-width="2" fill="none"/>
+<circle cx="53" cy="148" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="83" cy="148" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<text x="68" y="197" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">H₂</text>
+<path d="M159,148 L189,148" stroke="#19344a" stroke-width="2" fill="none"/>
+<circle cx="159" cy="148" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="189" cy="148" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<text x="174" y="197" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">H₂</text>
+<path d="M278,148 L324,148" stroke="#19344a" stroke-width="2" fill="none"/>
+<circle cx="278" cy="148" r="22" fill="#dd8d76" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="324" cy="148" r="22" fill="#dd8d76" stroke="#19344a" stroke-width="1.5"/>
+<text x="301" y="197" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">O₂</text>
+<text x="229" y="156" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#19344a" font-weight="400" text-anchor="start">+</text>
+<path d="M371,148 L443,148" stroke="#ad6436" stroke-width="3" fill="none"/>
+<path d="M443,148 L430,140" stroke="#ad6436" stroke-width="3" fill="none"/>
+<path d="M443,148 L430,156" stroke="#ad6436" stroke-width="3" fill="none"/>
+<path d="M530,145 L500,166" stroke="#19344a" stroke-width="2" fill="none"/>
+<path d="M530,145 L560,166" stroke="#19344a" stroke-width="2" fill="none"/>
+<circle cx="530" cy="145" r="22" fill="#dd8d76" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="500" cy="166" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="560" cy="166" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<text x="530" y="210" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">H₂O</text>
+<path d="M677,145 L647,166" stroke="#19344a" stroke-width="2" fill="none"/>
+<path d="M677,145 L707,166" stroke="#19344a" stroke-width="2" fill="none"/>
+<circle cx="677" cy="145" r="22" fill="#dd8d76" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="647" cy="166" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<circle cx="707" cy="166" r="14" fill="#edf4f6" stroke="#19344a" stroke-width="1.5"/>
+<text x="677" y="210" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#19344a" font-weight="400" text-anchor="middle">H₂O</text>
+<text x="390" y="257" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#19344a" font-weight="700" text-anchor="middle">2 H₂ + O₂ → 2 H₂O</text>
+<text x="390" y="296" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#19344a" font-weight="400" text-anchor="middle">Vorher und nachher sind es 4 H-Atome und 2 O-Atome.</text>
+<text x="390" y="326" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#287a9b" font-weight="400" text-anchor="middle">Grau = H · Rot = O · Modellbild, Grössen vereinfacht</text>
+</svg>
