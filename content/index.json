@@ -382,8 +382,8 @@
       "untertitel": "Elf Schulziele mit den Lernfolien «Der Bauplan der Materie», Erklärungen und Übungen",
       "datei": "themen/prisma-atombau-periodensystem.json",
       "angebot": [
-        "12 Kapitel",
-        "33 Übungen",
+        "13 Kapitel",
+        "41 Übungen",
         "5 Prüfungen"
       ]
     },
@@ -806,7 +806,12 @@
       "untertitel": "Fünf Schulziele: Mond, Gezeiten, Ortszeit und Jahreszeiten",
       "datei": "themen/rzg-sonnensystem-erde-9.json",
       "lernzielBasis": "schulisch",
-      "startseite": true
+      "startseite": true,
+      "angebot": [
+        "5 Kapitel",
+        "20 Übungen",
+        "1 Prüfung"
+      ]
     }
   ]
 }
