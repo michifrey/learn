@@ -263,6 +263,16 @@ const angebotSum = (topics, word) => topics.reduce((sum, t) => {
   return sum + (hit ? parseInt(hit, 10) : 0);
 }, 0);
 
+function homeHighlights() {
+  const topics = INDEX.themen.filter((t) => t.startseite && t.status !== "geplant");
+  if (!topics.length) return "";
+  return `<section class="home-section" aria-labelledby="home-highlights-title">
+    <div class="home-section__head"><h2 id="home-highlights-title">Neu in Learn</h2></div>
+    <p class="muted">Diese Lernpakete kannst du unabhängig von deiner Klassenwahl direkt öffnen.</p>
+    <div class="topic-grid">${topics.map(topicCard).join("")}</div>
+  </section>`;
+}
+
 function renderHome() {
   const p = profile();
   if (!p) {
@@ -276,6 +286,7 @@ function renderHome() {
           <button class="btn btn--big btn--light" id="start">${icon("nmg")} Klasse wählen</button>
         </div>
       </section>
+      ${homeHighlights()}
       ${howItWorks()}`;
     $("#start").addEventListener("click", openProfilePicker);
     return;
@@ -318,6 +329,7 @@ function renderHome() {
       </div>
       ${stats.length ? `<div class="hero-stats">${stats.map((x) => `<div class="stat stat--${x.c}"><strong>${x.n}</strong><span>${x.l}</span></div>`).join("")}</div>` : ""}
     </section>
+    ${homeHighlights()}
     <section id="home-continue" class="home-section" hidden></section>
     ${topics.length ? `
     <section class="home-section">
