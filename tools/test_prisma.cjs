@@ -60,7 +60,7 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
     assert.equal(topic.lernen.length, schoolGoals ? 12 : 9);
     assert.equal(topic.uebungen.length, schoolGoals ? 33 : 24);
     assert.equal(api.deck(topic).length, schoolGoals ? 33 : 20);
-    assert.equal(topic.pruefungen.length, schoolGoals ? 4 : 1);
+    assert.equal(topic.pruefungen.length, schoolGoals ? 5 : 1);
     assert.equal((schoolGoals ? topic.pruefungen.find(p => p.id === "schulziele-test") : topic.pruefungen[0]).aufgaben.reduce((s, a) => s + a.punkte, 0), schoolGoals ? 33 : 32);
     await api.renderTopic(meta.id, 'lernen', schoolGoals ? 'schulziel-1' : 'lz-1');
     if (schoolGoals) {
@@ -78,6 +78,7 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       for (const [id, points, minutes, type] of [
         ['wissenstest-22', 22, 20, 'automatic'],
         ['anwendungstest-44', 44, 50, 'offen'],
+        ['probepruefung-b-60', 60, 60, 'offen'],
       ]) {
         const added = topic.pruefungen.find(p => p.id === id);
         assert(added, id);
@@ -176,6 +177,6 @@ assert.deepEqual(catalog.filter((t) => t.klasse === 9).map((t) => t.prismaThema)
       automatic++;
     }
   }
-  assert.equal(automatic, 129); assert.equal(open, 140);
+  assert.equal(automatic, 129); assert.equal(open, 151);
   console.log(`✓ 21 Prisma topics, 13 planned routes without missing requests, ${automatic} auto-graded and ${open} open tasks checked.`);
 })().catch((error) => { console.error(error); process.exitCode = 1; });

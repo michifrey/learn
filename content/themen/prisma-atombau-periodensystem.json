@@ -1,6 +1,18 @@
 {
   "quellen": [
     {
+      "titel": "Chemie - Probeprüfung B",
+      "art": "Neue Aufgaben, 60 Punkte, Bilder zum Beschriften",
+      "seiten": 5,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Probepruefung_B.pdf"
+    },
+    {
+      "titel": "Musterlösungen zur Chemie-Probeprüfung B",
+      "art": "Separate Lösungen und Bewertungsraster",
+      "seiten": 5,
+      "datei": "material/klasse-8/prisma/atombau-periodensystem/Chemie_Probepruefung_B_Loesungen.pdf"
+    },
+    {
       "titel": "Der Bauplan der Materie – alle 21 Folien",
       "art": "Bildpräsentation mit Lernziel-Zuordnung und fachlichen Präzisierungen",
       "seiten": 21,
@@ -4015,6 +4027,446 @@
               "punkte": 0.5
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "probepruefung-b-60",
+      "titel": "Probeprüfung B - neue Aufgaben zu den elf Lernzielen",
+      "richtzeit": 60,
+      "hinweis": "60 Punkte. Zusätzliche Prüfungsvariante mit neuen Beispielen, Rechnungen und Bildern. Rechenwege und Skizzen auf Papier; Antworten in eigenen Worten. PDF und separate Musterlösungen unter Material. Die elf Schulziele bleiben unverändert.",
+      "aufgaben": [
+        {
+          "id": "probe-b-1",
+          "nr": "1",
+          "lernziel": "schule-1",
+          "typ": "offen",
+          "titel": "Vom Versuch zum Atommodell",
+          "frage": "Benenne 1 bis 3 im Bild. Erkläre dann, was der fast gerade Durchgang der meisten Teilchen und die starke Ablenkung weniger Teilchen über den Aufbau des Atoms verraten.",
+          "musterloesung": [
+            "1: Alpha-Quelle; 2: dünne Goldfolie; 3: Detektorschirm.",
+            "Fast gerader Durchgang: Atome enthalten viel leeren Raum.",
+            "Starke Ablenkung: positive Ladung und fast die gesamte Masse sind in einem sehr kleinen Kern konzentriert."
+          ],
+          "kriterien": [
+            {
+              "text": "1 Alpha-Quelle",
+              "punkte": 1
+            },
+            {
+              "text": "2 dünne Goldfolie",
+              "punkte": 1
+            },
+            {
+              "text": "3 Detektorschirm",
+              "punkte": 1
+            },
+            {
+              "text": "Gerader Durchgang mit viel leerem Raum erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Starke Ablenkung mit kleinem, positivem und massereichem Kern erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/goldfolie.svg",
+          "bildAlt": "Vom Versuch zum Atommodell"
+        },
+        {
+          "id": "probe-b-2",
+          "nr": "2",
+          "lernziel": "schule-2",
+          "typ": "offen",
+          "titel": "Teilchen im Atom und Aluminium-27",
+          "frage": "a) Benenne A bis C. Gib zu jedem Teilchen Ladung und Ort im Atom an. b) Ein neutrales Aluminium-27-Atom hat Z = 13 und A = 27. Berechne Protonen, Neutronen und Elektronen. c) Bestimme seine ungefähre Atommasse in u und begründe die Näherung.",
+          "musterloesung": [
+            "A: Proton, positiv, Kern. B: Neutron, neutral, Kern. C: Elektron, negativ, Hülle.",
+            "Aluminium-27: p = 13, n = 27 − 13 = 14, e = 13.",
+            "Die Masse beträgt ungefähr 27 u. Protonen und Neutronen haben jeweils ungefähr 1 u; Elektronen tragen sehr wenig bei."
+          ],
+          "kriterien": [
+            {
+              "text": "A Proton, +, Kern",
+              "punkte": 1
+            },
+            {
+              "text": "B Neutron, 0, Kern",
+              "punkte": 1
+            },
+            {
+              "text": "C Elektron, −, Hülle",
+              "punkte": 1
+            },
+            {
+              "text": "13 Protonen",
+              "punkte": 1
+            },
+            {
+              "text": "14 Neutronen mit A − Z",
+              "punkte": 1
+            },
+            {
+              "text": "13 Elektronen wegen Neutralität",
+              "punkte": 1
+            },
+            {
+              "text": "Ungefähr 27 u",
+              "punkte": 1
+            },
+            {
+              "text": "Masse mit Protonen/Neutronen und kleiner Elektronenmasse begründet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 8,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/atom.svg",
+          "bildAlt": "Teilchen im Atom und Aluminium-27"
+        },
+        {
+          "id": "probe-b-3",
+          "nr": "3",
+          "lernziel": "schule-3",
+          "typ": "offen",
+          "titel": "Welches Modell erklärt was?",
+          "frage": "Eine verschlossene Spritze enthält Luft und wird zusammengedrückt. a) Welches Modell hilft, das Bild zu erklären? b) Was ändert sich, was bleibt gleich? c) Welches Modell brauchst du für die Frage, wo die Protonen eines Luftteilchens sitzen? Erkläre den grundsätzlichen Unterschied.",
+          "musterloesung": [
+            "a) Das Teilchenmodell. b) Die Abstände werden kleiner. Anzahl und Grösse der dargestellten Teilchen bleiben im einfachen Modell gleich.",
+            "c) Das Atommodell erklärt den inneren Aufbau eines Atoms. Das Teilchenmodell beschreibt Anordnung, Abstände und Bewegung vieler Stoffteilchen. Ein Luftmolekül kann aus mehreren Atomen bestehen; Protonen sitzen in deren Kernen."
+          ],
+          "kriterien": [
+            {
+              "text": "Teilchenmodell für die Spritze",
+              "punkte": 1
+            },
+            {
+              "text": "Abstände kleiner, Teilchen nicht kleiner und nicht weniger",
+              "punkte": 1
+            },
+            {
+              "text": "Atommodell für den inneren Aufbau",
+              "punkte": 1
+            },
+            {
+              "text": "Unterschied zwischen vielen Stoffteilchen und innerem Atomaufbau erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/gas.svg",
+          "bildAlt": "Welches Modell erklärt was?"
+        },
+        {
+          "id": "probe-b-4",
+          "nr": "4",
+          "lernziel": "schule-4",
+          "typ": "offen",
+          "titel": "Reinstoff oder Gemisch?",
+          "frage": "Ordne I, II und III als Element, Verbindung oder Gemisch ein. Zeichne danach den Stoffbaum mit Stoffen, Reinstoffen, Gemischen, Elementen und Verbindungen. Erkläre: Warum kann II trotz zwei Atomsorten ein Reinstoff sein?",
+          "musterloesung": [
+            "I: Element (O₂); II: Verbindung (H₂O); III: Gemisch aus Wasser und Sauerstoff.",
+            "Stoffe → Reinstoffe oder Gemische. Reinstoffe → Elemente oder Verbindungen.",
+            "II enthält nur Wasser als Stoff; alle dargestellten Moleküle besitzen denselben Aufbau."
+          ],
+          "kriterien": [
+            {
+              "text": "I Element",
+              "punkte": 1
+            },
+            {
+              "text": "II Verbindung",
+              "punkte": 1
+            },
+            {
+              "text": "III Gemisch",
+              "punkte": 1
+            },
+            {
+              "text": "Stoffe in Reinstoffe und Gemische geteilt",
+              "punkte": 1
+            },
+            {
+              "text": "Elemente und Verbindungen unter Reinstoffe",
+              "punkte": 1
+            },
+            {
+              "text": "Gleiche Wassermoleküle als ein Stoff erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/stoffe.svg",
+          "bildAlt": "Reinstoff oder Gemisch?"
+        },
+        {
+          "id": "probe-b-5",
+          "nr": "5",
+          "lernziel": "schule-5",
+          "typ": "offen",
+          "titel": "Isotope und gewichteter Mittelwert",
+          "frage": "Eine erfundene Modellprobe enthält 60 % Neon-20 mit einer angenommenen Masse von 20 u und 40 % Neon-22 mit 22 u. Beide haben Z = 10. a) Erkläre den Begriff Isotope. b) Bestimme die Neutronenzahl beider Isotope. c) Berechne die mittlere Atommasse dieser Modellprobe. Die Anteile sind keine natürlichen Neonhäufigkeiten.",
+          "musterloesung": [
+            "Isotope gehören zum gleichen Element: gleiche Protonenzahl, unterschiedliche Neutronenzahl.",
+            "Neon-20: 20 − 10 = 10 Neutronen. Neon-22: 22 − 10 = 12 Neutronen.",
+            "Mittlere Masse = 0.60 × 20 u + 0.40 × 22 u = 12 u + 8.8 u = 20.8 u."
+          ],
+          "kriterien": [
+            {
+              "text": "Gleiche Protonenzahl",
+              "punkte": 1
+            },
+            {
+              "text": "Unterschiedliche Neutronenzahl",
+              "punkte": 1
+            },
+            {
+              "text": "Neon-20: 10 Neutronen",
+              "punkte": 1
+            },
+            {
+              "text": "Neon-22: 12 Neutronen",
+              "punkte": 1
+            },
+            {
+              "text": "Gewichteter Ansatz mit 0.60 und 0.40",
+              "punkte": 1
+            },
+            {
+              "text": "20.8 u",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 7
+        },
+        {
+          "id": "probe-b-6",
+          "nr": "6",
+          "lernziel": "schule-6",
+          "typ": "offen",
+          "titel": "Atome werden neu angeordnet",
+          "frage": "Das Bild zeigt Kohlenstoff und Sauerstoff vor einer Reaktion sowie Kohlenstoffdioxid danach. a) Was verändert sich, was bleibt erhalten? b) Zähle C- und O-Atome auf beiden Seiten. c) 6 g Kohlenstoff reagieren vollständig mit 16 g Sauerstoff. Welche Produktmasse entsteht? Begründe mit einem geschlossenen System.",
+          "musterloesung": [
+            "Es entstehen neue Bindungen und ein neuer Stoff. Jede Atomsorte bleibt erhalten.",
+            "Vorher: 2 C-Atome und 4 O-Atome. Nachher: ebenfalls 2 C-Atome und 4 O-Atome.",
+            "6 g + 16 g = 22 g Kohlenstoffdioxid. In einem geschlossenen System gelangt kein Stoff hinein oder hinaus; die Gesamtmasse bleibt erhalten."
+          ],
+          "kriterien": [
+            {
+              "text": "Neue Bindungen und neuer Stoff",
+              "punkte": 1
+            },
+            {
+              "text": "Atome bzw. Atomsorten bleiben erhalten",
+              "punkte": 1
+            },
+            {
+              "text": "C: vorher 2, nachher 2",
+              "punkte": 1
+            },
+            {
+              "text": "O: vorher 4, nachher 4",
+              "punkte": 1
+            },
+            {
+              "text": "Produktmasse 22 g",
+              "punkte": 1
+            },
+            {
+              "text": "Massenerhaltung im geschlossenen System erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/reaktion.svg",
+          "bildAlt": "Atome werden neu angeordnet"
+        },
+        {
+          "id": "probe-b-7",
+          "nr": "7",
+          "lernziel": "schule-7",
+          "typ": "offen",
+          "titel": "Ein Reaktionsschema in Worten",
+          "frage": "Zink reagiert mit Sauerstoff. Dabei entsteht Zinkoxid. Schreibe das Wortschema auf und erkläre die Bedeutung von Pluszeichen und Pfeil.",
+          "musterloesung": [
+            "Zink + Sauerstoff → Zinkoxid.",
+            "Das Plus verbindet Ausgangsstoffe auf derselben Seite. Der Pfeil bedeutet „reagieren zu“."
+          ],
+          "kriterien": [
+            {
+              "text": "Zink und Sauerstoff links, Zinkoxid rechts",
+              "punkte": 1
+            },
+            {
+              "text": "Stoffnamen im korrekten Wortschema",
+              "punkte": 1
+            },
+            {
+              "text": "Plus und Pfeil richtig erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 7
+        },
+        {
+          "id": "probe-b-8",
+          "nr": "8",
+          "lernziel": "schule-8",
+          "typ": "offen",
+          "titel": "Ausgangsstoffe und Produkt",
+          "frage": "Magnesium + Chlor → Magnesiumchlorid. Nenne die Ausgangsstoffe und das Reaktionsprodukt. Erkläre die beiden Begriffe allgemein.",
+          "musterloesung": [
+            "Ausgangsstoffe: Magnesium und Chlor. Produkt: Magnesiumchlorid.",
+            "Ausgangsstoffe werden bei der Reaktion umgesetzt; das Reaktionsprodukt ist der dabei neu entstandene Stoff."
+          ],
+          "kriterien": [
+            {
+              "text": "Magnesium und Chlor als Edukte",
+              "punkte": 1
+            },
+            {
+              "text": "Magnesiumchlorid als Produkt",
+              "punkte": 1
+            },
+            {
+              "text": "Beide Begriffe mit vorher/neu entstanden erläutert",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 7
+        },
+        {
+          "id": "probe-b-9",
+          "nr": "9",
+          "lernziel": "schule-9",
+          "typ": "offen",
+          "titel": "Vier Schritte zum Periodensystem",
+          "frage": "Ordne die Leistungen den Personen zu: Döbereiner, Newlands, Mendelejew/Meyer, Moseley. A: ähnliche Elemente in Dreiergruppen. B: wiederkehrende Eigenschaften als Oktaven. C: periodische Ordnung nach Masse und Eigenschaften; Mendelejew sagt fehlende Elemente voraus. D: Ordnungszahl erklärt die Reihenfolge.",
+          "musterloesung": [
+            "Döbereiner: A (1829). Newlands: B (1864/65). Mendelejew/Meyer: C (1869). Moseley: D (1913)."
+          ],
+          "kriterien": [
+            {
+              "text": "Döbereiner → A",
+              "punkte": 1
+            },
+            {
+              "text": "Newlands → B",
+              "punkte": 1
+            },
+            {
+              "text": "Mendelejew/Meyer → C",
+              "punkte": 1
+            },
+            {
+              "text": "Moseley → D",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 7
+        },
+        {
+          "id": "probe-b-10",
+          "nr": "10",
+          "lernziel": "schule-10",
+          "typ": "offen",
+          "titel": "Das Schwefel-Kästchen lesen",
+          "frage": "Schwefel steht in Periode 3, Gruppe 16 (Hauptgruppe VI). a) Erkläre die beiden Zahlen im Elementkästchen: Welche zählt Protonen, welche ist eine mittlere Masse? Warum ist die Dezimalzahl keine Massenzahl eines einzelnen Atoms? b) Bestimme p, e und n für ein neutrales Schwefel-34-Atom. c) Gib die Anzahl besetzter Schalen, die Aussenelektronen und die Elektronenverteilung an.",
+          "musterloesung": [
+            "16 ist Z und damit die Protonenzahl. 32.06 u ist die mittlere Atommasse; sie berücksichtigt verschiedene Isotope und ihre Häufigkeiten. Eine Massenzahl A zählt Kernteilchen eines bestimmten Isotops und ist ganzzahlig.",
+            "Schwefel-34: p = 16, e = 16, n = 34 − 16 = 18.",
+            "Periode 3: drei besetzte Schalen. Hauptgruppe VI / Gruppe 16: sechs Aussenelektronen. Elektronenverteilung: 2 | 8 | 6."
+          ],
+          "kriterien": [
+            {
+              "text": "Z = 16, 16 Protonen",
+              "punkte": 1
+            },
+            {
+              "text": "Mittlere Atommasse 32.06 u",
+              "punkte": 1
+            },
+            {
+              "text": "Mittelwert über Isotope, keine ganzzahlige Massenzahl A",
+              "punkte": 1
+            },
+            {
+              "text": "16 Elektronen und 18 Neutronen",
+              "punkte": 1
+            },
+            {
+              "text": "Drei besetzte Schalen",
+              "punkte": 1
+            },
+            {
+              "text": "Sechs Aussenelektronen",
+              "punkte": 1
+            },
+            {
+              "text": "Elektronenverteilung 2 | 8 | 6",
+              "punkte": 2
+            }
+          ],
+          "punkte": 8,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/pse.svg",
+          "bildAlt": "Das Schwefel-Kästchen lesen"
+        },
+        {
+          "id": "probe-b-11",
+          "nr": "11",
+          "lernziel": "schule-11",
+          "typ": "offen",
+          "titel": "Elementfamilien und Flammenfarben",
+          "frage": "a) Beschreibe Alkalimetalle, Halogene und Edelgase: Nenne jeweils die Aussenelektronen und eine typische Eigenschaft. b) Welche Alkalimetalle passen zu den Flammen A bis C? Die Farben sind zusätzlich ausgeschrieben. c) Wie viele Aussenelektronen besitzt Helium?",
+          "musterloesung": [
+            "Alkalimetalle: ein Aussenelektron, weich und reaktionsfreudig. Halogene: sieben Aussenelektronen, reaktionsfreudige Nichtmetalle, bilden mit Metallen Salze. Edelgase: volle Aussenschale, unter normalen Bedingungen sehr reaktionsträge.",
+            "A karminrot: Lithium. B gelb: Natrium. C violett: Kalium.",
+            "Helium hat zwei Aussenelektronen; seine erste Schale ist damit voll."
+          ],
+          "kriterien": [
+            {
+              "text": "Alkalimetalle: 1 Aussenelektron und passende Eigenschaft",
+              "punkte": 1
+            },
+            {
+              "text": "Halogene: 7 und passende Eigenschaft",
+              "punkte": 1
+            },
+            {
+              "text": "Edelgase: volle Aussenschale und reaktionsträge",
+              "punkte": 1
+            },
+            {
+              "text": "A Lithium",
+              "punkte": 1
+            },
+            {
+              "text": "B Natrium",
+              "punkte": 1
+            },
+            {
+              "text": "C Kalium",
+              "punkte": 1
+            },
+            {
+              "text": "Helium 2",
+              "punkte": 1
+            }
+          ],
+          "punkte": 7,
+          "zeilen": 7,
+          "bild": "content/img/prisma/chemie-probe-b/flammen.svg",
+          "bildAlt": "Elementfamilien und Flammenfarben"
         }
       ]
     }

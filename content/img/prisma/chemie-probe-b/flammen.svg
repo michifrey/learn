@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="205" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 205" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="205"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-205)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="105" y="42" width="30" height="26" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,79%,82%); fill-rule: evenodd;"/>
+			<polygon points="120 181, 145 131, 137 90, 120 68, 101 95, 95 129" style="stroke: rgb(69%,14%,25%); stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,14%,25%); fill-rule: evenodd;"/>
+			<text x="111" y="18" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 20px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,36) scale(1,-1)">A</text>
+			<text x="68" y="187" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 16px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,374) scale(1,-1)">karminrot</text>
+			<rect x="345" y="42" width="30" height="26" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,79%,82%); fill-rule: evenodd;"/>
+			<polygon points="360 181, 385 131, 377 90, 360 68, 341 95, 335 129" style="stroke: rgb(94%,78%,18%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,78%,18%); fill-rule: evenodd;"/>
+			<text x="351" y="18" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 20px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,36) scale(1,-1)">B</text>
+			<text x="308" y="187" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 16px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,374) scale(1,-1)">gelb</text>
+			<rect x="585" y="42" width="30" height="26" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,79%,82%); fill-rule: evenodd;"/>
+			<polygon points="600 181, 625 131, 617 90, 600 68, 581 95, 575 129" style="stroke: rgb(60%,45%,73%); stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,45%,73%); fill-rule: evenodd;"/>
+			<text x="591" y="18" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 20px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,36) scale(1,-1)">C</text>
+			<text x="548" y="187" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 16px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,374) scale(1,-1)">violett</text>
+		</g>
+	</g>
+</svg>

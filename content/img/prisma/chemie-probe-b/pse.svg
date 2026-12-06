@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="600" height="210" preserveAspectRatio="xMinYMin meet" viewBox="0 0 600 210" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="600" height="210"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-210)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="170" y="13" width="230" height="185" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,92%); fill-rule: evenodd;"/>
+			<text x="185" y="162" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 26px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,324) scale(1,-1)">16</text>
+			<text x="250" y="103" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 60px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,206) scale(1,-1)">S</text>
+			<text x="225" y="66" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 23px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,132) scale(1,-1)">Schwefel</text>
+			<text x="235" y="29" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 24px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,58) scale(1,-1)">32.06</text>
+			<text x="5" y="135" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,270) scale(1,-1)">Periode 3</text>
+			<text x="427" y="100" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,200) scale(1,-1)">Gruppe 16</text>
+			<text x="427" y="74" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 15px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,148) scale(1,-1)">(Hauptgruppe VI)</text>
+		</g>
+	</g>
+</svg>
