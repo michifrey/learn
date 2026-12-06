@@ -8,8 +8,8 @@ const context={document:{querySelector(s){if(s==='#view')return view;if(s==='#ho
 vm.createContext(context);const code=fs.readFileSync(path.join(root,'assets/app.js'),'utf8').split('/* ---------- Start ---------- */')[0];
 vm.runInContext(code+'\nthis.api={loadTopic,renderHome,tabKarten,deck,grade,maxPunkte,aufgabeHTML,selfCheckHTML,topicMatches,seed:(index,klasse,stufe)=>{INDEX=index;store.set("profile",klasse===null?null:{klasse,stufe});},filter:(f)=>{store.set("homeFilter",f);}};',context);
 (async()=>{
- const a=context.api;a.seed(index,9,'bez');const t=await a.loadTopic('rzg-sonnensystem-erde-9');assert(t);assert.equal(t.klasse,9);assert.equal(t.fach,'rzg');
- const meta=index.themen.find(x=>x.id===t.id);assert(a.topicMatches(meta,9,'bez'));assert(!a.topicMatches(meta,5,'bez'));assert(!a.topicMatches(meta,9,'sek'));
+ const a=context.api;a.seed(index,8,'bez');const t=await a.loadTopic('rzg-sonnensystem-erde-9');assert(t);assert.equal(t.klasse,8);assert.equal(t.fach,'rzg');
+ const meta=index.themen.find(x=>x.id===t.id);assert(a.topicMatches(meta,8,'bez'));assert(!a.topicMatches(meta,5,'bez'));assert(!a.topicMatches(meta,8,'sek'));
  assert.equal(t.lernziele.length,5);assert.equal(t.karten.length,32);assert.equal(t.uebungen.length,20);
  const exam=t.pruefungen[0];assert.equal(exam.aufgaben.reduce((sum,x)=>sum+a.maxPunkte(x),0),60);
  for(const z of t.lernziele){assert(t.karten.some(k=>k.lernziel===z.id));assert(t.uebungen.some(e=>e.lernziel===z.id));assert(exam.aufgaben.some(e=>e.lernziel===z.id));}
@@ -31,11 +31,11 @@ vm.runInContext(code+'\nthis.api={loadTopic,renderHome,tabKarten,deck,grade,maxP
  for(const q of t.quellen)assert(fs.readFileSync(path.join(root,q.datei)).subarray(0,5).equals(Buffer.from('%PDF-')));
  // Highlight must survive another grade, no profile, and restrictive saved subject/progress filters.
  a.filter({fach:'mathe',stand:'angefangen'});
- for(const [grade,level] of [[null,null],[5,null],[8,'sek'],[9,'bez']]){
+ for(const [grade,level] of [[null,null],[5,null],[8,'sek'],[8,'bez'],[9,'bez']]){
   a.seed(index,grade,level);await a.renderHome();
   assert(view.innerHTML.includes('Neu in Learn'));
   assert(view.innerHTML.includes('href="#/t/rzg-sonnensystem-erde-9"'));
-  assert(view.innerHTML.includes('9. Kl. · Bez'));
+  assert(view.innerHTML.includes('8. Kl. · Bez'));
  }
  console.log('✓ Erde9: Bez-only route, five school goals, 32 cards, 20 exercises, 60-point exam; Amélie: 20 visual cards and working filter/flip verified.');
 })().catch(e=>{console.error(e);process.exitCode=1});
