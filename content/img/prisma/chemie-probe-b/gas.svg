@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="170" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 170" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="170"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-170)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="25" y="45" width="300" height="100" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="440" y="45" width="160" height="100" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="55" cy="120" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="140" cy="115" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="260" cy="118" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="80" cy="70" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="180" cy="72" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="290" cy="70" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="465" cy="120" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="510" cy="115" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="570" cy="118" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="475" cy="70" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="530" cy="72" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<circle cx="580" cy="70" r="8" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(52%,72%,81%); fill-rule: evenodd;"/>
+			<text x="120" y="15" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,30) scale(1,-1)">vorher</text>
+			<text x="470" y="15" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,30) scale(1,-1)">nachher</text>
+			<path d="M 352,95 L 410,95 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 397,105 L 410,95 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 397,85 L 410,95 Z" style="stroke: rgb(9%,21%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+		</g>
+	</g>
+</svg>
