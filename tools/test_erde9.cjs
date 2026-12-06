@@ -6,7 +6,7 @@ const empty={innerHTML:'',isConnected:true,addEventListener(){},classList:{remov
 const controls=new Map();
 const context={document:{querySelector(s){if(s==='#view')return view;if(s==='#home-results')return empty;if(s==='#cards-mode'||s==='#card'){if(!controls.has(s))controls.set(s,{addEventListener:(event,cb)=>handlers[s+event]=cb});return controls.get(s)}return empty},querySelectorAll:()=>[],documentElement:{dataset:{}},body:empty,addEventListener(){}},localStorage:{getItem:()=>null,setItem(){}},window:{addEventListener(){}},console,Math,setInterval,clearInterval,fetch:async url=>({ok:fs.existsSync(path.join(root,url)),json:async()=>JSON.parse(fs.readFileSync(path.join(root,url),'utf8'))})};
 vm.createContext(context);const code=fs.readFileSync(path.join(root,'assets/app.js'),'utf8').split('/* ---------- Start ---------- */')[0];
-vm.runInContext(code+'\nthis.api={loadTopic,tabKarten,deck,grade,maxPunkte,aufgabeHTML,selfCheckHTML,topicMatches,seed:(index,klasse,stufe)=>{INDEX=index;store.set("profile",{klasse,stufe});}};',context);
+vm.runInContext(code+'\nthis.api={loadTopic,renderHome,tabKarten,deck,grade,maxPunkte,aufgabeHTML,selfCheckHTML,topicMatches,seed:(index,klasse,stufe)=>{INDEX=index;store.set("profile",klasse===null?null:{klasse,stufe});},filter:(f)=>{store.set("homeFilter",f);}};',context);
 (async()=>{
  const a=context.api;a.seed(index,9,'bez');const t=await a.loadTopic('rzg-sonnensystem-erde-9');assert(t);assert.equal(t.klasse,9);assert.equal(t.fach,'rzg');
  const meta=index.themen.find(x=>x.id===t.id);assert(a.topicMatches(meta,9,'bez'));assert(!a.topicMatches(meta,5,'bez'));assert(!a.topicMatches(meta,9,'sek'));
@@ -29,5 +29,13 @@ vm.runInContext(code+'\nthis.api={loadTopic,tabKarten,deck,grade,maxPunkte,aufga
  handlers['#cards-modeclick']();assert(view.innerHTML.includes('83 digitale Lernkarten'));assert(view.innerHTML.includes('Nur Bildkarten zeigen'));assert(!view.innerHTML.includes('is-flipped'));
  handlers['#cards-modeclick']();assert(view.innerHTML.includes('20 digitale Lernkarten'));
  for(const q of t.quellen)assert(fs.readFileSync(path.join(root,q.datei)).subarray(0,5).equals(Buffer.from('%PDF-')));
+ // Highlight must survive another grade, no profile, and restrictive saved subject/progress filters.
+ a.filter({fach:'mathe',stand:'angefangen'});
+ for(const [grade,level] of [[null,null],[5,null],[8,'sek'],[9,'bez']]){
+  a.seed(index,grade,level);await a.renderHome();
+  assert(view.innerHTML.includes('Neu in Learn'));
+  assert(view.innerHTML.includes('href="#/t/rzg-sonnensystem-erde-9"'));
+  assert(view.innerHTML.includes('9. Kl. · Bez'));
+ }
  console.log('✓ Erde9: Bez-only route, five school goals, 32 cards, 20 exercises, 60-point exam; Amélie: 20 visual cards and working filter/flip verified.');
 })().catch(e=>{console.error(e);process.exitCode=1});

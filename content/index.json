@@ -805,7 +805,8 @@
       "titel": "Sonnensystem und Bewegungen der Erde",
       "untertitel": "Fünf Schulziele: Mond, Gezeiten, Ortszeit und Jahreszeiten",
       "datei": "themen/rzg-sonnensystem-erde-9.json",
-      "lernzielBasis": "schulisch"
+      "lernzielBasis": "schulisch",
+      "startseite": true
     }
   ]
 }
