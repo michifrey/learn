@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="150" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 150" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="150"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-150)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="90" cy="92" r="35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,21%,32%); fill-rule: evenodd;"/>
+			<text x="25" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 14px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">1. __________</text>
+			<circle cx="270" cy="92" r="35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,21%,32%); fill-rule: evenodd;"/>
+			<polygon points="270 127, 272.1977 126.9309, 274.3867 126.724, 276.5583 126.3801, 278.7041 125.9004, 280.8156 125.287, 282.8844 124.5422, 284.9023 123.6689, 286.8614 122.6707, 288.7539 121.5515, 290.5725 120.3156, 292.3098 118.968, 293.9591 117.5139, 295.5139 115.9591, 296.968 114.3098, 298.3156 112.5725, 299.5515 110.7539, 300.6707 108.8614, 301.6689 106.9023, 302.5422 104.8844, 303.287 102.8156, 303.9004 100.7041, 304.3801 98.55835, 304.724 96.38666, 304.9309 94.19767, 305 92, 304.9309 89.80233, 304.724 87.61334, 304.3801 85.44165, 303.9004 83.29585, 303.287 81.18441, 302.5422 79.11564, 301.6689 77.09772, 300.6707 75.13862, 299.5515 73.24606, 298.3156 71.42752, 296.968 69.69016, 295.5139 68.04085, 293.9591 66.4861, 292.3098 65.03204, 290.5725 63.68441, 288.7539 62.44852, 286.8614 61.32927, 284.9023 60.33105, 282.8844 59.45782, 280.8156 58.71302, 278.7041 58.09959, 276.5583 57.61995, 274.3867 57.27599, 272.1977 57.06906, 270 57" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,84%); fill-rule: evenodd;"/>
+			<text x="205" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 14px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">2. __________</text>
+			<circle cx="450" cy="92" r="35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,21%,32%); fill-rule: evenodd;"/>
+			<circle cx="450" cy="92" r="35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,96%,84%); fill-rule: evenodd;"/>
+			<text x="385" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 14px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">3. __________</text>
+			<circle cx="630" cy="92" r="35" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,21%,32%); fill-rule: evenodd;"/>
+			<polygon points="630 57, 627.8023 57.06906, 625.6133 57.27599, 623.4417 57.61995, 621.2959 58.09959, 619.1844 58.71302, 617.1156 59.45782, 615.0977 60.33105, 613.1386 61.32927, 611.2461 62.44852, 609.4275 63.68441, 607.6902 65.03204, 606.0409 66.4861, 604.4861 68.04085, 603.032 69.69016, 601.6844 71.42752, 600.4485 73.24606, 599.3293 75.13862, 598.3311 77.09772, 597.4578 79.11564, 596.713 81.18441, 596.0996 83.29585, 595.6199 85.44165, 595.276 87.61334, 595.0691 89.80233, 595 92, 595.0691 94.19767, 595.276 96.38666, 595.6199 98.55835, 596.0996 100.7041, 596.713 102.8156, 597.4578 104.8844, 598.3311 106.9023, 599.3293 108.8614, 600.4485 110.7539, 601.6844 112.5725, 603.032 114.3098, 604.4861 115.9591, 606.0409 117.5139, 607.6902 118.968, 609.4275 120.3156, 611.2461 121.5515, 613.1386 122.6707, 615.0977 123.6689, 617.1156 124.5422, 619.1844 125.287, 621.2959 125.9004, 623.4417 126.3801, 625.6133 126.724, 627.8023 126.9309, 630 127" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,84%); fill-rule: evenodd;"/>
+			<text x="565" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 14px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">4. __________</text>
+		</g>
+	</g>
+</svg>

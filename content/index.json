@@ -779,6 +779,21 @@
       "angebot": [
         "Geplant"
       ]
+    },
+    {
+      "id": "nmg-mission-weltraum",
+      "fach": "nmg",
+      "klasse": 5,
+      "stufen": [],
+      "titel": "Mission Weltraum",
+      "untertitel": "Die 17 Schulziele: Sonnensystem, Mond, Jahreszeiten, Sterne und Raumfahrt",
+      "datei": "themen/nmg-mission-weltraum.json",
+      "lernzielBasis": "schulisch",
+      "angebot": [
+        "17 Kapitel",
+        "41 Übungen",
+        "1 Prüfung"
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="240" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="240"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-240)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="360" cy="130" r="36" style="stroke: rgb(84%,58%,13%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,83%,39%); fill-rule: evenodd;"/>
+			<text x="333" y="77" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 16px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,154) scale(1,-1)">Sonne</text>
+			<circle cx="115" cy="130" r="47" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(81%,89%,94%); fill-rule: evenodd;"/>
+			<path d="M 93,78 L 137,182 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="140" y="187" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 15px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,374) scale(1,-1)">N</text>
+			<text x="81" y="57" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 15px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,114) scale(1,-1)">S</text>
+			<text x="63" y="25" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,50) scale(1,-1)">A: Sommer</text>
+			<circle cx="605" cy="130" r="47" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(81%,89%,94%); fill-rule: evenodd;"/>
+			<path d="M 583,78 L 627,182 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="630" y="187" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 15px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,374) scale(1,-1)">N</text>
+			<text x="571" y="57" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 15px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,114) scale(1,-1)">S</text>
+			<text x="553" y="25" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,50) scale(1,-1)">B: Winter</text>
+			<path d="M 200,130 L 300,130 Z" style="stroke: rgb(84%,58%,13%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 420,130 L 520,130 Z" style="stroke: rgb(84%,58%,13%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="110" y="215" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 15px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,430) scale(1,-1)">Die Achsen bleiben in dieselbe Richtung geneigt.</text>
+		</g>
+	</g>
+</svg>
