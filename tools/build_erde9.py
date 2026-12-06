@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Original visual cards and grade-9 Earth-system revision, from school goals."""
+"""Original visual cards and grade-8 Earth-system revision, from school goals."""
 import json,math,html,re
 from pathlib import Path
 from reportlab.pdfgen import canvas
@@ -314,10 +314,10 @@ def zoe_topic():
  files=[('Sonnensystem_Erde_Lernkaertchen.pdf','32 Lernkarten','16 Seiten; Frage/Bild vorne, Antwort hinten'),('Sonnensystem_Erde_2_Lernplakate.pdf','Zwei verdichtete Lernplakate','Alle fünf Schulziele; A3 oder auf A4 skalieren'),('Sonnensystem_Erde_Training_Probepruefung.pdf','Üben und Probeprüfung','Lernziele, Zeichnen, Rechnen und neuer60-Punkte-Test'),('Sonnensystem_Erde_Loesungen.pdf','Lösungen und Bewertungsraster','Separater Lösungsteil zum Üben und zur Probeprüfung')]
  d={'quellen':[{'titel':title,'art':kind,'datei':str((OUT/name).relative_to(ROOT))} for name,title,kind in files],
  'referenzen':[{'titel':'Schulisches Dossier','hinweis':'11 Seiten; Lernziele auf Seite1 unverändert übernommen. Persönlicher, korrigierter Scan wird nicht veröffentlicht.'},{'titel':'NOAA: Gezeiten','url':'https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html'},{'titel':'NASA: Mondphasen','url':'https://science.nasa.gov/moon/moon-phases/'},{'titel':'METAS: Schweizer Zeit','url':'https://www.metas.admin.ch/de/schweizer-zeit'},{'titel':'US Naval Observatory: Jahreszeiten','url':'https://aa.usno.navy.mil/faq/seasons_orbit'}],
- 'hinweis':'Fünf originale Schulziele; 9. Klasse Bez. Die Daten21.3.,21.6.,23.9.,22.12. sind Dossier-Merkdaten, nicht für jedes Jahr exakte Termine. Rechenaufgaben nennen die nötigen UTC-Offsets. Handschriftliche Fehler und ungesicherte Länder-Zeitumstellungen werden nicht übernommen.',
+ 'hinweis':'Fünf originale Schulziele; 8. Klasse Bez. Die Daten21.3.,21.6.,23.9.,22.12. sind Dossier-Merkdaten, nicht für jedes Jahr exakte Termine. Rechenaufgaben nennen die nötigen UTC-Offsets. Handschriftliche Fehler und ungesicherte Länder-Zeitumstellungen werden nicht übernommen.',
  'lernziele':goals,'lernen':chapters,'karten':[{'id':f'detail-{i:02}','lernziel':g,'vorne':q,'bild':PATH[im],'bildAlt':q,'hinten':ans} for i,(g,q,im,ans) in enumerate(ZCARDS,1)],'lernkartenHinweis':'32 Karten mit Frage und Bild vorne; Antwort hinten.','lernkartenDatei':str((OUT/files[0][0]).relative_to(ROOT)),'uebungen':training,'pruefungen':[{'id':'probepruefung-60','titel':'Sonnensystem und Bewegungen der Erde - Probeprüfung','richtzeit':60,'hinweis':'60 Punkte. Zeichne und rechne auf Papier. Die zwölf Aufgaben decken alle fünf Schulziele ab. Dossier-Merkdaten benutzen; Zeitangaben genau lesen.','aufgaben':TASKS}]}
  p=ROOT/'content/themen/rzg-sonnensystem-erde-9.json';p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
- index=ROOT/'content/index.json';j=json.loads(index.read_text());item={'id':'rzg-sonnensystem-erde-9','fach':'rzg','klasse':9,'stufen':['bez'],'titel':'Sonnensystem und Bewegungen der Erde','untertitel':'Fünf Schulziele: Mond, Gezeiten, Ortszeit und Jahreszeiten','startseite':True,'datei':'themen/rzg-sonnensystem-erde-9.json','lernzielBasis':'schulisch'}
+ index=ROOT/'content/index.json';j=json.loads(index.read_text());item={'id':'rzg-sonnensystem-erde-9','fach':'rzg','klasse':8,'stufen':['bez'],'titel':'Sonnensystem und Bewegungen der Erde','untertitel':'Fünf Schulziele: Mond, Gezeiten, Ortszeit und Jahreszeiten','startseite':True,'datei':'themen/rzg-sonnensystem-erde-9.json','lernzielBasis':'schulisch'}
  j['themen']=[t for t in j['themen'] if t['id']!=item['id']]+[item];index.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n');return d
 
 GROUPS=[[0,1],[2,3],[4,5,6],[7,8,9],[10,11]]
@@ -340,7 +340,7 @@ def task_page(c,items,title,sub,page,total,solution=False):
  c.showPage()
 def workbooks(d):
  W,H=A4;p=OUT/'Sonnensystem_Erde_Training_Probepruefung.pdf';c=canvas.Canvas(str(p),pagesize=A4,invariant=1);c.setTitle('Sonnensystem und Erde - Training und Probeprüfung')
- head(c,'Deine fünf Schulziele','9. Klasse Bez · Prüfungsvorbereitung nach dem Dossier',1,11,W,H);y=H-110
+ head(c,'Deine fünf Schulziele','8. Klasse Bez · Prüfungsvorbereitung nach dem Dossier',1,11,W,H);y=H-110
  for i,(title,s) in enumerate(GOALS,1):
   txt(c,f'{i}. {title}',35,y,13,'EB');y=para(c,s,35,y-13,W-70,10.5)-9
  y=para(c,'<b>So trainierst du:</b> Erst die Lernkarten laut erklären. Dann die fünf Trainingsseiten bearbeiten. Lösungen separat prüfen. Zum Schluss die Probeprüfung ohne Lösungen lösen:60 Punkte,60 Minuten. Skizzen beschriften, Rechenwege und Einheiten zeigen.',35,y-8,W-70,11)
@@ -363,7 +363,7 @@ def posters():
  W,H=A3;m=34;gap=26;cw=(W-2*m-gap)/2;rx=m+cw+gap
  c=canvas.Canvas(str(OUT/'Sonnensystem_Erde_2_Lernplakate.pdf'),pagesize=A3,invariant=1);c.setTitle('Zwei Lernplakate - alle fünf Schulziele, Sonnensystem und Erde')
  def start(n,title):
-  txt(c,'SONNENSYSTEM UND BEWEGUNGEN DER ERDE',m,H-30,10,'EB',C);txt(c,'9. KLASSE BEZ',W-143,H-30,9,'EB')
+  txt(c,'SONNENSYSTEM UND BEWEGUNGEN DER ERDE',m,H-30,10,'EB',C);txt(c,'8. KLASSE BEZ',W-143,H-30,9,'EB')
   txt(c,title,m,H-72,29,'ES')
   # Format conversion for embedding; original illustrations stay unchanged.
   file=IMG/('header-planeten.jpg' if n==1 else 'header-erde.jpg')
@@ -426,4 +426,4 @@ def posters():
  end(2,'METAS: metas.admin.ch/de/schweizer-zeit · USNO: aa.usno.navy.mil/faq/seasons_orbit');c.save()
 
 if __name__=='__main__':
- amelie();card_pdf(ZCARDS,OUT/'Sonnensystem_Erde_Lernkaertchen.pdf','Erde und Sonnensystem','32 Karten · 9. Klasse Bez · doppelseitig, lange Kante');d=zoe_topic();workbooks(d);posters()
+ amelie();card_pdf(ZCARDS,OUT/'Sonnensystem_Erde_Lernkaertchen.pdf','Erde und Sonnensystem','32 Karten · 8. Klasse Bez · doppelseitig, lange Kante');d=zoe_topic();workbooks(d);posters()
