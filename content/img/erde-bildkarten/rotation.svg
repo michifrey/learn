@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 104.5,135 L 112,135 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 99.877876,117.75 L 106.373067,114 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 87.25,105.122124 L 91,98.626933 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 70,100.5 L 70,93 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 52.75,105.122124 L 49,98.626933 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 40.122124,117.75 L 33.626933,114 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 35.5,135 L 28,135 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 40.122124,152.25 L 33.626933,156 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 52.75,164.877876 L 49,171.373067 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 70,169.5 L 70,177 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 87.25,164.877876 L 91,171.373067 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 99.877876,152.25 L 106.373067,156 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="70" cy="135" r="30" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,77%,35%); fill-rule: evenodd;"/>
+			<circle cx="380" cy="135" r="90" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="380.0" cy="135.0" rx="90.0" ry="20.699999999999996" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 380,237 L 380,33 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="380 225, 380 225, 384.7102 224.8767, 389.4076 224.507, 394.0791 223.892, 398.7121 223.0333, 403.2937 221.9333, 407.8115 220.5951, 412.2531 219.0222, 416.6063 217.2191, 420.8591 215.1906, 425 212.9423, 429.0175 210.4804, 432.9007 207.8115, 436.6388 204.9431, 440.2218 201.883, 443.6396 198.6396, 446.883 195.2218, 449.9431 191.6388, 452.8115 187.9007, 455.4804 184.0175, 457.9423 180, 460.1906 175.8591, 462.2191 171.6063, 464.0222 167.2531, 465.5951 162.8115, 466.9333 158.2937, 468.0333 153.7121, 468.892 149.0791, 469.507 144.4076, 469.8767 139.7102, 470 135, 469.8767 130.2898, 469.507 125.5924, 468.892 120.9209, 468.0333 116.2879, 466.9333 111.7063, 465.5951 107.1885, 464.0222 102.7469, 462.2191 98.3937, 460.1906 94.14086, 457.9423 90, 455.4804 85.98249, 452.8115 82.09933, 449.9431 78.36116, 446.883 74.77825, 443.6396 71.36039, 440.2218 68.11697, 436.6388 65.05686, 432.9007 62.18847, 429.0175 59.51965, 425 57.05771, 420.8591 54.80941, 416.6063 52.78091, 412.2531 50.97776, 407.8115 49.40491, 403.2937 48.06668, 398.7121 46.96672, 394.0791 46.10805, 389.4076 45.49303, 384.7102 45.12334, 380 45" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,20%,29%); fill-rule: evenodd;"/>
+			<text x="270" y="10" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 20px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">12 Uhr</text>
+			<text x="465" y="10" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 20px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">0 Uhr</text>
+			<path d="M 135,140 L 240,140 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 240,140 L 231.224174,135.205745 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 240,140 L 231.224174,144.794255 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+		</g>
+	</g>
+</svg>

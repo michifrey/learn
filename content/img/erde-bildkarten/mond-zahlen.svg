@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="105" cy="145" r="60" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="105.0" cy="145.0" rx="60.0" ry="13.800000000000011" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 105,217 L 105,73 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="580" cy="145" r="28" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="568.8" cy="150.6" r="5.04" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="588.4" cy="135.2" r="6.16" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="591.2" cy="154.8" r="3.36" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="571.6" cy="131.0" r="3.08" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<path d="M 190,145 L 530,145 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="240" y="170" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 26px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,340) scale(1,-1)">384 400 km</text>
+			<text x="430" y="40" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 24px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,80) scale(1,-1)">27.3 Tage</text>
+			<text x="65" y="40" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 25px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,80) scale(1,-1)">1/6</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="55" cy="165" r="34" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,165 L 55,192 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 55,165 L 75,165 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="41" y="105" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,210) scale(1,-1)">6 h</text>
+			<circle cx="170" cy="165" r="34" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 170,165 L 170,192 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 170,165 L 190,165 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="156" y="105" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,210) scale(1,-1)">6 h</text>
+			<circle cx="285" cy="165" r="34" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 285,165 L 285,192 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 285,165 L 305,165 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="271" y="105" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,210) scale(1,-1)">6 h</text>
+			<circle cx="400" cy="165" r="34" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 400,165 L 400,192 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 400,165 L 420,165 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="386" y="105" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,210) scale(1,-1)">6 h</text>
+			<path d="M 485,165 L 545,165 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 545,165 L 536.224174,160.205745 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 545,165 L 536.224174,169.794255 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="565" y="110" width="115" height="110" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="586" y="173" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 34px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,346) scale(1,-1)">29.</text>
+			<text x="579" y="131" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 20px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,262) scale(1,-1)">Februar</text>
+		</g>
+	</g>
+</svg>

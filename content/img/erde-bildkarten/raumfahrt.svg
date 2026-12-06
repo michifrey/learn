@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="116" y="65" width="128" height="75" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,96%); fill-rule: evenodd;"/>
+			<polygon points="102 142, 180 183, 258 142" style="stroke: rgb(85%,90%,93%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,90%,93%); fill-rule: evenodd;"/>
+			<text x="129" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 25px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">NASA</text>
+			<rect x="131" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="158" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="185" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="212" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="456" y="65" width="128" height="75" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,96%); fill-rule: evenodd;"/>
+			<polygon points="442 142, 520 183, 598 142" style="stroke: rgb(85%,90%,93%); stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,90%,93%); fill-rule: evenodd;"/>
+			<text x="469" y="30" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 25px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,60) scale(1,-1)">SpaceX</text>
+			<rect x="471" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="498" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="525" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="552" y="76" width="12" height="54" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,1441 @@
+{
+  "quellen": [
+    {
+      "titel": "32 Lernkarten",
+      "art": "16 Seiten; Frage/Bild vorne, Antwort hinten",
+      "datei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Lernkaertchen.pdf"
+    },
+    {
+      "titel": "Zwei verdichtete Lernplakate",
+      "art": "Alle fünf Schulziele; A3 oder auf A4 skalieren",
+      "datei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_2_Lernplakate.pdf"
+    },
+    {
+      "titel": "Üben und Probeprüfung",
+      "art": "Lernziele, Zeichnen, Rechnen und neuer60-Punkte-Test",
+      "datei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Training_Probepruefung.pdf"
+    },
+    {
+      "titel": "Lösungen und Bewertungsraster",
+      "art": "Separater Lösungsteil zum Üben und zur Probeprüfung",
+      "datei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Loesungen.pdf"
+    }
+  ],
+  "referenzen": [
+    {
+      "titel": "Schulisches Dossier",
+      "hinweis": "11 Seiten; Lernziele auf Seite1 unverändert übernommen. Persönlicher, korrigierter Scan wird nicht veröffentlicht."
+    },
+    {
+      "titel": "NOAA: Gezeiten",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html"
+    },
+    {
+      "titel": "NASA: Mondphasen",
+      "url": "https://science.nasa.gov/moon/moon-phases/"
+    },
+    {
+      "titel": "METAS: Schweizer Zeit",
+      "url": "https://www.metas.admin.ch/de/schweizer-zeit"
+    },
+    {
+      "titel": "US Naval Observatory: Jahreszeiten",
+      "url": "https://aa.usno.navy.mil/faq/seasons_orbit"
+    }
+  ],
+  "hinweis": "Fünf originale Schulziele; 9. Klasse Bez. Die Daten21.3.,21.6.,23.9.,22.12. sind Dossier-Merkdaten, nicht für jedes Jahr exakte Termine. Rechenaufgaben nennen die nötigen UTC-Offsets. Handschriftliche Fehler und ungesicherte Länder-Zeitumstellungen werden nicht übernommen.",
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "gruppe": "Lernziele aus dem Dossier",
+      "kurz": "Sonnensystem",
+      "text": "Sonnensystem: Planeten/Reihenfolge, innere/äussere Planeten, Asteroidengürtel, Sonne/Stern, Mond, Asteroid, Sternschnuppe/Meteor, Meteorit, Komet",
+      "frage": "Sonnensystem: Planeten/Reihenfolge, innere/äussere Planeten, Asteroidengürtel, Sonne/Stern, Mond, Asteroid, Sternschnuppe/Meteor, Meteorit, Komet",
+      "antwort": "Merkur, Venus, Erde, Mars; Asteroidengürtel; Jupiter, Saturn, Uranus, Neptun. Innere: Gesteinsplaneten. Äussere: Riesenplaneten. Stern/Sonne erzeugt Licht; Mond reflektiert. Asteroid: kleiner felsiger Sonnenbegleiter; Meteor: Leuchten in Luft; Meteorit: Bodenrest; Komet: Eis/Staub, oft Schweif."
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "gruppe": "Lernziele aus dem Dossier",
+      "kurz": "Mond und Finsternisse",
+      "text": "Mondphasen (Stellung Erde-Sonne-Mond), Sonnen- und Mondfinsternis erklären/zeichnen",
+      "frage": "Mondphasen (Stellung Erde-Sonne-Mond), Sonnen- und Mondfinsternis erklären/zeichnen",
+      "antwort": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Je nach Stellung sehen wir mehr oder weniger davon. Neumond Sonne-Mond-Erde; Vollmond Sonne-Erde-Mond; Halbmond rechter Winkel an Erde. Phasenzyklus 29.5 Tage. Sonnenfinsternis bei Neumond, Mondfinsternis bei Vollmond und passender Ausrichtung nahe Bahnknoten; Mondbahn etwa 5° geneigt."
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "gruppe": "Lernziele aus dem Dossier",
+      "kurz": "Gezeiten",
+      "text": "Gezeiten: Ursachen, Ablauf/Zeitdauer; Ebbe, Flut, Tide, Tidenhub, Hoch-/ Niedrigwasserstand, Springflut, Nipptide",
+      "frage": "Gezeiten: Ursachen, Ablauf/Zeitdauer; Ebbe, Flut, Tide, Tidenhub, Hoch-/ Niedrigwasserstand, Springflut, Nipptide",
+      "antwort": "Unterschiede der Mondanziehung erzeugen zwei Flutberge; Sonne wirkt mit. Erde/Mond bewegen sich um gemeinsamen Schwerpunkt. Flut steigt, Ebbe fällt; Hoch-/Niedrigwasser sind Stände. Tide etwa 12 h 25, Tidenhub Höhenunterschied. Zwei Hochwasser etwa 24 h 50; täglich rund 50 min später. Spring Neu/Vollmond grosser Hub; Nipp Halbmond kleiner Hub. Lokale Gezeiten weichen ab."
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "gruppe": "Lernziele aus dem Dossier",
+      "kurz": "Erdrotation und Zeit",
+      "text": "Erdrotation: Tag u. Nacht, Zeitverschiebung, Sommerzeit, Datumsgrenze, Mitternachtslinie, Mittagslinie, wahre Ortszeit berechnen → Längengrad/Bogenminute",
+      "frage": "Erdrotation: Tag u. Nacht, Zeitverschiebung, Sommerzeit, Datumsgrenze, Mitternachtslinie, Mittagslinie, wahre Ortszeit berechnen → Längengrad/Bogenminute",
+      "antwort": "Rotation von West nach Ost, rund 24 h. 360°=24 h;15°=1 h;1°=4 min;1′=4 s. Ost addieren, West subtrahieren. Mittagslinie 12 Uhr WOZ; gegenüber Mitternacht 0 Uhr; beide bewegen sich. Festgelegte Datumsgrenze etwa 180°: ostwärts−1 Tag, westwärts+1 Tag. MEZ UTC+1, MESZ UTC+2. Flugzeiten in derselben Zeitbasis berechnen."
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Lernziele aus dem Dossier",
+      "kurz": "Erdrevolution und Jahreszeiten",
+      "text": "Erdrevolution: Zenitstand der Sonne und Daten, nördlicher/südlicher Wendekreis, Äquator, Tagundnachtgleiche, Entstehung der Jahreszeiten, Polartag und Polarnacht (mit Eingrenzung)",
+      "frage": "Erdrevolution: Zenitstand der Sonne und Daten, nördlicher/südlicher Wendekreis, Äquator, Tagundnachtgleiche, Entstehung der Jahreszeiten, Polartag und Polarnacht (mit Eingrenzung)",
+      "antwort": "Revolution rund 365.25 Tage. Erdachse 23.5° gegen Bahnnormale geneigt, Ausrichtung nahezu gleich. Ursache der Jahreszeiten: Sonnenhöhe und Tageslänge. Dossierdaten:21.3./23.9. Zenit Äquator;21.6.23.5°N;22.12.23.5°S. Polartag/-nacht zwischen 66.5° und 90°N/S; Dauer nimmt polwärts zu. Zenit nur zwischen Wendekreisen."
+    }
+  ],
+  "lernen": [
+    {
+      "id": "ziel-1",
+      "titel": "Sonnensystem",
+      "lernziele": [
+        "1"
+      ],
+      "intro": "Sonnensystem: Planeten/Reihenfolge, innere/äussere Planeten, Asteroidengürtel, Sonne/Stern, Mond, Asteroid, Sternschnuppe/Meteor, Meteorit, Komet",
+      "bloecke": [
+        {
+          "t": "h",
+          "text": "Welche Planeten folgen von innen nach aussen?"
+        },
+        {
+          "t": "p",
+          "text": "Merkur, Venus, Erde, Mars | Asteroidengürtel | Jupiter, Saturn, Uranus, Neptun. Innere: vier Gesteinsplaneten. Äussere: vier Riesenplaneten. Pluto ist ein Zwergplanet."
+        },
+        {
+          "t": "h",
+          "text": "Was trennt innere und äussere Planeten?"
+        },
+        {
+          "t": "p",
+          "text": "Der Haupt-Asteroidengürtel zwischen Mars und Jupiter. Die inneren Planeten sind felsig; Jupiter/Saturn Gasriesen und Uranus/Neptun Eisriesen."
+        },
+        {
+          "t": "h",
+          "text": "Sonne, Stern, Planet und Mond: Unterschied?"
+        },
+        {
+          "t": "p",
+          "text": "Die Sonne ist ein Stern: Sie erzeugt durch Kernfusion selbst Licht und Wärme. Ein Planet umkreist einen Stern. Ein natürlicher Mond umkreist einen Planeten; beide reflektieren Sternlicht."
+        },
+        {
+          "t": "h",
+          "text": "Was ist ein Asteroid?"
+        },
+        {
+          "t": "p",
+          "text": "Ein kleiner, meist felsiger oder metallreicher Körper, der die Sonne umkreist. Viele befinden sich im Hauptgürtel zwischen Mars und Jupiter."
+        },
+        {
+          "t": "h",
+          "text": "Meteor oder Meteorit?"
+        },
+        {
+          "t": "p",
+          "text": "Meteor / Sternschnuppe: Leuchterscheinung, wenn ein kleiner Körper in die Atmosphäre eintritt. Meteoroid: der Körper im All. Meteorit: ein Rest, der den Boden erreicht."
+        },
+        {
+          "t": "h",
+          "text": "Woran erkennst du einen Kometen?"
+        },
+        {
+          "t": "p",
+          "text": "Ein Körper aus Eis, Staub und Gestein. Nahe der Sonne entstehen eine Gashülle und oft Schweife. Die Schweife zeigen im Allgemeinen von der Sonne weg."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-bildkarten/planeten.svg",
+          "alt": "Sonnensystem",
+          "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        }
+      ]
+    },
+    {
+      "id": "ziel-2",
+      "titel": "Mond und Finsternisse",
+      "lernziele": [
+        "2"
+      ],
+      "intro": "Mondphasen (Stellung Erde-Sonne-Mond), Sonnen- und Mondfinsternis erklären/zeichnen",
+      "bloecke": [
+        {
+          "t": "h",
+          "text": "Wie entstehen Mondphasen?"
+        },
+        {
+          "t": "p",
+          "text": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Beim Umlauf sehen wir unterschiedlich viel davon. Es ist nicht der Erdschatten! Von Neumond zu Neumond: rund 29.5 Tage."
+        },
+        {
+          "t": "h",
+          "text": "Wo stehen Sonne, Erde und Mond bei Neu- und Vollmond?"
+        },
+        {
+          "t": "p",
+          "text": "Neumond: Sonne - Mond - Erde, ohne zwingend genau auf einer Linie zu stehen. Vollmond: Sonne - Erde - Mond. Beim Halbmond bilden die Richtungen Erde-Sonne und Erde-Mond ungefähr einen rechten Winkel."
+        },
+        {
+          "t": "h",
+          "text": "Zeichne eine Sonnenfinsternis."
+        },
+        {
+          "t": "p",
+          "text": "Sonne - Mond - Erde. Bei Neumond steht der Mond nahe einem Bahnknoten. Sein Kernschatten verursacht eine totale, sein Halbschatten eine partielle Finsternis. Sichtbar nur in einem Teil der Erde."
+        },
+        {
+          "t": "h",
+          "text": "Zeichne eine Mondfinsternis."
+        },
+        {
+          "t": "p",
+          "text": "Sonne - Erde - Mond. Bei Vollmond steht der Mond nahe einem Bahnknoten. Im Kernschatten: total oder teilweise partiell. Eine reine Halbschattenfinsternis ist schwächer."
+        },
+        {
+          "t": "h",
+          "text": "Warum nicht jeden Monat eine Finsternis?"
+        },
+        {
+          "t": "p",
+          "text": "Die Mondbahn ist gegen die Erdbahnebene um etwa 5° geneigt. Meist liegen die Schatten ober- oder unterhalb. Nur nahe den Schnittpunkten (Bahnknoten) passt die Ausrichtung."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-bildkarten/phasen.svg",
+          "alt": "Mond und Finsternisse",
+          "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        }
+      ]
+    },
+    {
+      "id": "ziel-3",
+      "titel": "Gezeiten",
+      "lernziele": [
+        "3"
+      ],
+      "intro": "Gezeiten: Ursachen, Ablauf/Zeitdauer; Ebbe, Flut, Tide, Tidenhub, Hoch-/ Niedrigwasserstand, Springflut, Nipptide",
+      "bloecke": [
+        {
+          "t": "h",
+          "text": "Weshalb entstehen zwei Flutberge?"
+        },
+        {
+          "t": "p",
+          "text": "Der Mond zieht die nahe Erdseite stärker als den Erdmittelpunkt an, die ferne Seite schwächer. Diese Unterschiede erzeugen im Modell zwei Flutberge. Erde und Mond bewegen sich um ihren gemeinsamen Schwerpunkt. Auch die Sonne wirkt mit."
+        },
+        {
+          "t": "h",
+          "text": "Ebbe und Flut: Bewegung oder Wasserstand?"
+        },
+        {
+          "t": "p",
+          "text": "Flut: steigender Wasserstand. Ebbe: fallender Wasserstand. Hochwasser: höchster Stand; Niedrigwasser: tiefster Stand. Nicht verwechseln!"
+        },
+        {
+          "t": "h",
+          "text": "Was sind Tide und Tidenhub?"
+        },
+        {
+          "t": "p",
+          "text": "Tide: vollständiger Gezeitenzyklus, zum Beispiel Hochwasser bis zum nächsten Hochwasser. Tidenhub: Höhenunterschied zwischen Hoch- und Niedrigwasser. Zeit und Höhe auseinanderhalten."
+        },
+        {
+          "t": "h",
+          "text": "Welche Zeitabstände gelten im einfachen Modell?"
+        },
+        {
+          "t": "p",
+          "text": "Zwei Hochwasser in ungefähr 24 h 50 min; Abstand rund 12 h 25 min. Hochwasser bis Niedrigwasser etwa 6 h 12 min. Am Folgetag rund 50 min später. Örtliche Gezeiten können abweichen."
+        },
+        {
+          "t": "h",
+          "text": "Warum kommt das Hochwasser täglich später?"
+        },
+        {
+          "t": "p",
+          "text": "Der Mond wandert während einer Erddrehung auf seiner Bahn weiter. Die Erde muss sich noch etwas weiterdrehen, bis derselbe Ort wieder zum Mond ausgerichtet ist: etwa 24 h 50 min statt 24 h."
+        },
+        {
+          "t": "h",
+          "text": "Springtide und Nipptide: Wann?"
+        },
+        {
+          "t": "p",
+          "text": "Springtide: Neu- oder Vollmond; Sonne, Erde und Mond annähernd in einer Linie; grösserer Tidenhub. Nipptide: Halbmond; Richtungen bilden einen rechten Winkel; kleinerer Tidenhub."
+        },
+        {
+          "t": "h",
+          "text": "Warum ist der Tidenhub nicht überall gleich?"
+        },
+        {
+          "t": "p",
+          "text": "Küstenform, Meerestiefe und Beckenform beeinflussen die Gezeiten. Das Mittelmeer ist fast abgeschlossen und hat meist kleinen Tidenhub. Lokale Resonanzen können ihn andernorts stark vergrössern."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-bildkarten/gezeiten.svg",
+          "alt": "Gezeiten",
+          "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        }
+      ]
+    },
+    {
+      "id": "ziel-4",
+      "titel": "Erdrotation und Zeit",
+      "lernziele": [
+        "4"
+      ],
+      "intro": "Erdrotation: Tag u. Nacht, Zeitverschiebung, Sommerzeit, Datumsgrenze, Mitternachtslinie, Mittagslinie, wahre Ortszeit berechnen → Längengrad/Bogenminute",
+      "bloecke": [
+        {
+          "t": "h",
+          "text": "Warum wechseln Tag und Nacht?"
+        },
+        {
+          "t": "p",
+          "text": "Die Erde dreht sich in rund 24 h von West nach Ost um ihre Achse. Die sonnenzugewandte Seite hat Tag, die abgewandte Nacht. Die Tag-Nacht-Grenze ist nicht die Datumsgrenze."
+        },
+        {
+          "t": "h",
+          "text": "Was sind Mittags- und Mitternachtslinie?"
+        },
+        {
+          "t": "p",
+          "text": "Mittagslinie: Meridian auf der sonnenzugewandten Seite mit 12 Uhr wahrer Ortszeit. Gegenüber: Mitternachtslinie mit 0 / 24 Uhr. Beide wandern über die Erde; sie sind keine festen Zeitzonengrenzen."
+        },
+        {
+          "t": "h",
+          "text": "Länge in Zeit umrechnen: Welche Faktoren?"
+        },
+        {
+          "t": "p",
+          "text": "360° = 24 h; 15° = 1 h; 1° = 4 min; 1′ (Bogenminute) = 4 s. Ein Winkelgrad hat 60′; eine Bogenminute 60″. Bogenminuten sind Winkel, keine Zeitminuten."
+        },
+        {
+          "t": "h",
+          "text": "Ortszeit: Osten oder Westen?"
+        },
+        {
+          "t": "p",
+          "text": "Östlicher gelegene Orte sind in der wahren Ortszeit voraus: Zeitdifferenz addieren. Westlich: subtrahieren. Unterschiedliche Vorzeichen E/W: Winkelabstände addieren."
+        },
+        {
+          "t": "h",
+          "text": "Beispiel: 8°30′ E zu 10° E."
+        },
+        {
+          "t": "p",
+          "text": "Differenz 1°30′ = 1.5°. Zeitdifferenz 1.5 × 4 min = 6 min. Am östlicheren Ort ist es 6 min später. Referenz muss dieselbe Art von Ortszeit sein."
+        },
+        {
+          "t": "h",
+          "text": "MEZ oder MESZ?"
+        },
+        {
+          "t": "p",
+          "text": "Schweizer Normalzeit: MEZ = UTC+1. Sommerzeit: MESZ = UTC+2. Letzter Sonntag im März: Uhr vor; letzter Sonntag im Oktober: zurück. Zeitzonen sind politisch festgelegt, nicht überall genau 15° breit."
+        },
+        {
+          "t": "h",
+          "text": "Wie rechnest du Flugzeiten mit Zeitzonen?"
+        },
+        {
+          "t": "p",
+          "text": "Alle Angaben auf UTC oder eine gemeinsame Zeitzone umrechnen. Ankunft minus Abflug; Datumswechsel beachten. Im September in Zürich MESZ nutzen. Die Aufgabe muss Offsets oder eine gültige Karte nennen."
+        },
+        {
+          "t": "h",
+          "text": "Was geschieht an der Datumsgrenze?"
+        },
+        {
+          "t": "p",
+          "text": "Sie verläuft ungefähr bei 180° durch den Pazifik, mit politischen Ausbuchtungen. Nach Osten: Datum minus 1 Tag. Nach Westen: plus 1 Tag. Sie ist nicht die bewegliche Mitternachtslinie."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-bildkarten/zeit.svg",
+          "alt": "Erdrotation und Zeit",
+          "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        }
+      ]
+    },
+    {
+      "id": "ziel-5",
+      "titel": "Erdrevolution und Jahreszeiten",
+      "lernziele": [
+        "5"
+      ],
+      "intro": "Erdrevolution: Zenitstand der Sonne und Daten, nördlicher/südlicher Wendekreis, Äquator, Tagundnachtgleiche, Entstehung der Jahreszeiten, Polartag und Polarnacht (mit Eingrenzung)",
+      "bloecke": [
+        {
+          "t": "h",
+          "text": "Rotation oder Revolution?"
+        },
+        {
+          "t": "p",
+          "text": "Rotation: Drehung um die eigene Achse, rund 24 h. Revolution: Umlauf um die Sonne, rund 365.25 Tage, auf einer annähernd elliptischen Bahn. Die Achse bleibt nahezu gleich ausgerichtet."
+        },
+        {
+          "t": "h",
+          "text": "Warum entstehen Jahreszeiten?"
+        },
+        {
+          "t": "p",
+          "text": "Die Achse ist um etwa 23.5° gegen die Senkrechte zur Bahnebene geneigt. Zur Sonne geneigt: steilere Strahlen und längere Tage → Sommer. Nord und Süd haben entgegengesetzte Jahreszeiten. Nicht der Sonnenabstand ist die Ursache."
+        },
+        {
+          "t": "h",
+          "text": "Was bedeutet Zenitstand?"
+        },
+        {
+          "t": "p",
+          "text": "Die Sonne steht senkrecht über dem Ort: Sonnenhöhe 90°. Möglich nur zwischen den Wendekreisen. Die Schweiz liegt ausserhalb dieses Bereichs."
+        },
+        {
+          "t": "h",
+          "text": "Wo und wann steht die Sonne im Zenit?"
+        },
+        {
+          "t": "p",
+          "text": "Dossier-Merkdaten: 21.3. Äquator; 21.6. 23.5° N (nördlicher Wendekreis); 23.9. Äquator; 22.12. 23.5° S (südlicher Wendekreis). Tatsächliche Termine können um einen Tag abweichen."
+        },
+        {
+          "t": "h",
+          "text": "Was bedeutet Tagundnachtgleiche?"
+        },
+        {
+          "t": "p",
+          "text": "Im März und September steht die Sonne mittags am Äquator im Zenit. Tag und Nacht sind annähernd je 12 h. Nordhalbkugel: Frühlings- bzw. Herbstbeginn; Südhalbkugel umgekehrt."
+        },
+        {
+          "t": "h",
+          "text": "Wo gibt es Polartag und Polarnacht?"
+        },
+        {
+          "t": "p",
+          "text": "Zwischen Polarkreis (etwa 66.5° N/S) und Pol (90° N/S). Polartag: Sonne mindestens 24 h nicht unter dem Horizont. Polarnacht: mindestens 24 h nicht darüber. Im Schulmodell am Pol ungefähr ein halbes Jahr, am Polarkreis rund ein Tag."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-bildkarten/breiten.svg",
+          "alt": "Erdrevolution und Jahreszeiten",
+          "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "detail-01",
+      "lernziel": "1",
+      "vorne": "Welche Planeten folgen von innen nach aussen?",
+      "bild": "content/img/erde-bildkarten/planeten.svg",
+      "bildAlt": "Welche Planeten folgen von innen nach aussen?",
+      "hinten": "Merkur, Venus, Erde, Mars | Asteroidengürtel | Jupiter, Saturn, Uranus, Neptun. Innere: vier Gesteinsplaneten. Äussere: vier Riesenplaneten. Pluto ist ein Zwergplanet."
+    },
+    {
+      "id": "detail-02",
+      "lernziel": "1",
+      "vorne": "Was trennt innere und äussere Planeten?",
+      "bild": "content/img/erde-bildkarten/planeten.svg",
+      "bildAlt": "Was trennt innere und äussere Planeten?",
+      "hinten": "Der Haupt-Asteroidengürtel zwischen Mars und Jupiter. Die inneren Planeten sind felsig; Jupiter/Saturn Gasriesen und Uranus/Neptun Eisriesen."
+    },
+    {
+      "id": "detail-03",
+      "lernziel": "1",
+      "vorne": "Sonne, Stern, Planet und Mond: Unterschied?",
+      "bild": "content/img/erde-bildkarten/stern-planet.svg",
+      "bildAlt": "Sonne, Stern, Planet und Mond: Unterschied?",
+      "hinten": "Die Sonne ist ein Stern: Sie erzeugt durch Kernfusion selbst Licht und Wärme. Ein Planet umkreist einen Stern. Ein natürlicher Mond umkreist einen Planeten; beide reflektieren Sternlicht."
+    },
+    {
+      "id": "detail-04",
+      "lernziel": "1",
+      "vorne": "Was ist ein Asteroid?",
+      "bild": "content/img/erde-bildkarten/planeten.svg",
+      "bildAlt": "Was ist ein Asteroid?",
+      "hinten": "Ein kleiner, meist felsiger oder metallreicher Körper, der die Sonne umkreist. Viele befinden sich im Hauptgürtel zwischen Mars und Jupiter."
+    },
+    {
+      "id": "detail-05",
+      "lernziel": "1",
+      "vorne": "Meteor oder Meteorit?",
+      "bild": "content/img/erde-bildkarten/luft.svg",
+      "bildAlt": "Meteor oder Meteorit?",
+      "hinten": "Meteor / Sternschnuppe: Leuchterscheinung, wenn ein kleiner Körper in die Atmosphäre eintritt. Meteoroid: der Körper im All. Meteorit: ein Rest, der den Boden erreicht."
+    },
+    {
+      "id": "detail-06",
+      "lernziel": "1",
+      "vorne": "Woran erkennst du einen Kometen?",
+      "bild": "content/img/erde-bildkarten/begriffe.svg",
+      "bildAlt": "Woran erkennst du einen Kometen?",
+      "hinten": "Ein Körper aus Eis, Staub und Gestein. Nahe der Sonne entstehen eine Gashülle und oft Schweife. Die Schweife zeigen im Allgemeinen von der Sonne weg."
+    },
+    {
+      "id": "detail-07",
+      "lernziel": "2",
+      "vorne": "Wie entstehen Mondphasen?",
+      "bild": "content/img/erde-bildkarten/phasen.svg",
+      "bildAlt": "Wie entstehen Mondphasen?",
+      "hinten": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Beim Umlauf sehen wir unterschiedlich viel davon. Es ist nicht der Erdschatten! Von Neumond zu Neumond: rund 29.5 Tage."
+    },
+    {
+      "id": "detail-08",
+      "lernziel": "2",
+      "vorne": "Wo stehen Sonne, Erde und Mond bei Neu- und Vollmond?",
+      "bild": "content/img/erde-bildkarten/sonnenfinsternis.svg",
+      "bildAlt": "Wo stehen Sonne, Erde und Mond bei Neu- und Vollmond?",
+      "hinten": "Neumond: Sonne - Mond - Erde, ohne zwingend genau auf einer Linie zu stehen. Vollmond: Sonne - Erde - Mond. Beim Halbmond bilden die Richtungen Erde-Sonne und Erde-Mond ungefähr einen rechten Winkel."
+    },
+    {
+      "id": "detail-09",
+      "lernziel": "2",
+      "vorne": "Zeichne eine Sonnenfinsternis.",
+      "bild": "content/img/erde-bildkarten/sonnenfinsternis.svg",
+      "bildAlt": "Zeichne eine Sonnenfinsternis.",
+      "hinten": "Sonne - Mond - Erde. Bei Neumond steht der Mond nahe einem Bahnknoten. Sein Kernschatten verursacht eine totale, sein Halbschatten eine partielle Finsternis. Sichtbar nur in einem Teil der Erde."
+    },
+    {
+      "id": "detail-10",
+      "lernziel": "2",
+      "vorne": "Zeichne eine Mondfinsternis.",
+      "bild": "content/img/erde-bildkarten/mondfinsternis.svg",
+      "bildAlt": "Zeichne eine Mondfinsternis.",
+      "hinten": "Sonne - Erde - Mond. Bei Vollmond steht der Mond nahe einem Bahnknoten. Im Kernschatten: total oder teilweise partiell. Eine reine Halbschattenfinsternis ist schwächer."
+    },
+    {
+      "id": "detail-11",
+      "lernziel": "2",
+      "vorne": "Warum nicht jeden Monat eine Finsternis?",
+      "bild": "content/img/erde-bildkarten/weltbilder.svg",
+      "bildAlt": "Warum nicht jeden Monat eine Finsternis?",
+      "hinten": "Die Mondbahn ist gegen die Erdbahnebene um etwa 5° geneigt. Meist liegen die Schatten ober- oder unterhalb. Nur nahe den Schnittpunkten (Bahnknoten) passt die Ausrichtung."
+    },
+    {
+      "id": "detail-12",
+      "lernziel": "3",
+      "vorne": "Weshalb entstehen zwei Flutberge?",
+      "bild": "content/img/erde-bildkarten/gezeiten.svg",
+      "bildAlt": "Weshalb entstehen zwei Flutberge?",
+      "hinten": "Der Mond zieht die nahe Erdseite stärker als den Erdmittelpunkt an, die ferne Seite schwächer. Diese Unterschiede erzeugen im Modell zwei Flutberge. Erde und Mond bewegen sich um ihren gemeinsamen Schwerpunkt. Auch die Sonne wirkt mit."
+    },
+    {
+      "id": "detail-13",
+      "lernziel": "3",
+      "vorne": "Ebbe und Flut: Bewegung oder Wasserstand?",
+      "bild": "content/img/erde-bildkarten/tidenkurve.svg",
+      "bildAlt": "Ebbe und Flut: Bewegung oder Wasserstand?",
+      "hinten": "Flut: steigender Wasserstand. Ebbe: fallender Wasserstand. Hochwasser: höchster Stand; Niedrigwasser: tiefster Stand. Nicht verwechseln!"
+    },
+    {
+      "id": "detail-14",
+      "lernziel": "3",
+      "vorne": "Was sind Tide und Tidenhub?",
+      "bild": "content/img/erde-bildkarten/tidenkurve.svg",
+      "bildAlt": "Was sind Tide und Tidenhub?",
+      "hinten": "Tide: vollständiger Gezeitenzyklus, zum Beispiel Hochwasser bis zum nächsten Hochwasser. Tidenhub: Höhenunterschied zwischen Hoch- und Niedrigwasser. Zeit und Höhe auseinanderhalten."
+    },
+    {
+      "id": "detail-15",
+      "lernziel": "3",
+      "vorne": "Welche Zeitabstände gelten im einfachen Modell?",
+      "bild": "content/img/erde-bildkarten/tidenkurve.svg",
+      "bildAlt": "Welche Zeitabstände gelten im einfachen Modell?",
+      "hinten": "Zwei Hochwasser in ungefähr 24 h 50 min; Abstand rund 12 h 25 min. Hochwasser bis Niedrigwasser etwa 6 h 12 min. Am Folgetag rund 50 min später. Örtliche Gezeiten können abweichen."
+    },
+    {
+      "id": "detail-16",
+      "lernziel": "3",
+      "vorne": "Warum kommt das Hochwasser täglich später?",
+      "bild": "content/img/erde-bildkarten/gezeiten.svg",
+      "bildAlt": "Warum kommt das Hochwasser täglich später?",
+      "hinten": "Der Mond wandert während einer Erddrehung auf seiner Bahn weiter. Die Erde muss sich noch etwas weiterdrehen, bis derselbe Ort wieder zum Mond ausgerichtet ist: etwa 24 h 50 min statt 24 h."
+    },
+    {
+      "id": "detail-17",
+      "lernziel": "3",
+      "vorne": "Springtide und Nipptide: Wann?",
+      "bild": "content/img/erde-bildkarten/spring-nipp.svg",
+      "bildAlt": "Springtide und Nipptide: Wann?",
+      "hinten": "Springtide: Neu- oder Vollmond; Sonne, Erde und Mond annähernd in einer Linie; grösserer Tidenhub. Nipptide: Halbmond; Richtungen bilden einen rechten Winkel; kleinerer Tidenhub."
+    },
+    {
+      "id": "detail-18",
+      "lernziel": "3",
+      "vorne": "Warum ist der Tidenhub nicht überall gleich?",
+      "bild": "content/img/erde-bildkarten/gezeiten.svg",
+      "bildAlt": "Warum ist der Tidenhub nicht überall gleich?",
+      "hinten": "Küstenform, Meerestiefe und Beckenform beeinflussen die Gezeiten. Das Mittelmeer ist fast abgeschlossen und hat meist kleinen Tidenhub. Lokale Resonanzen können ihn andernorts stark vergrössern."
+    },
+    {
+      "id": "detail-19",
+      "lernziel": "4",
+      "vorne": "Warum wechseln Tag und Nacht?",
+      "bild": "content/img/erde-bildkarten/rotation.svg",
+      "bildAlt": "Warum wechseln Tag und Nacht?",
+      "hinten": "Die Erde dreht sich in rund 24 h von West nach Ost um ihre Achse. Die sonnenzugewandte Seite hat Tag, die abgewandte Nacht. Die Tag-Nacht-Grenze ist nicht die Datumsgrenze."
+    },
+    {
+      "id": "detail-20",
+      "lernziel": "4",
+      "vorne": "Was sind Mittags- und Mitternachtslinie?",
+      "bild": "content/img/erde-bildkarten/rotation.svg",
+      "bildAlt": "Was sind Mittags- und Mitternachtslinie?",
+      "hinten": "Mittagslinie: Meridian auf der sonnenzugewandten Seite mit 12 Uhr wahrer Ortszeit. Gegenüber: Mitternachtslinie mit 0 / 24 Uhr. Beide wandern über die Erde; sie sind keine festen Zeitzonengrenzen."
+    },
+    {
+      "id": "detail-21",
+      "lernziel": "4",
+      "vorne": "Länge in Zeit umrechnen: Welche Faktoren?",
+      "bild": "content/img/erde-bildkarten/zeit.svg",
+      "bildAlt": "Länge in Zeit umrechnen: Welche Faktoren?",
+      "hinten": "360° = 24 h; 15° = 1 h; 1° = 4 min; 1′ (Bogenminute) = 4 s. Ein Winkelgrad hat 60′; eine Bogenminute 60″. Bogenminuten sind Winkel, keine Zeitminuten."
+    },
+    {
+      "id": "detail-22",
+      "lernziel": "4",
+      "vorne": "Ortszeit: Osten oder Westen?",
+      "bild": "content/img/erde-bildkarten/zeit.svg",
+      "bildAlt": "Ortszeit: Osten oder Westen?",
+      "hinten": "Östlicher gelegene Orte sind in der wahren Ortszeit voraus: Zeitdifferenz addieren. Westlich: subtrahieren. Unterschiedliche Vorzeichen E/W: Winkelabstände addieren."
+    },
+    {
+      "id": "detail-23",
+      "lernziel": "4",
+      "vorne": "Beispiel: 8°30′ E zu 10° E.",
+      "bild": "content/img/erde-bildkarten/zeit.svg",
+      "bildAlt": "Beispiel: 8°30′ E zu 10° E.",
+      "hinten": "Differenz 1°30′ = 1.5°. Zeitdifferenz 1.5 × 4 min = 6 min. Am östlicheren Ort ist es 6 min später. Referenz muss dieselbe Art von Ortszeit sein."
+    },
+    {
+      "id": "detail-24",
+      "lernziel": "4",
+      "vorne": "MEZ oder MESZ?",
+      "bild": "content/img/erde-bildkarten/zeit.svg",
+      "bildAlt": "MEZ oder MESZ?",
+      "hinten": "Schweizer Normalzeit: MEZ = UTC+1. Sommerzeit: MESZ = UTC+2. Letzter Sonntag im März: Uhr vor; letzter Sonntag im Oktober: zurück. Zeitzonen sind politisch festgelegt, nicht überall genau 15° breit."
+    },
+    {
+      "id": "detail-25",
+      "lernziel": "4",
+      "vorne": "Wie rechnest du Flugzeiten mit Zeitzonen?",
+      "bild": "content/img/erde-bildkarten/zeit.svg",
+      "bildAlt": "Wie rechnest du Flugzeiten mit Zeitzonen?",
+      "hinten": "Alle Angaben auf UTC oder eine gemeinsame Zeitzone umrechnen. Ankunft minus Abflug; Datumswechsel beachten. Im September in Zürich MESZ nutzen. Die Aufgabe muss Offsets oder eine gültige Karte nennen."
+    },
+    {
+      "id": "detail-26",
+      "lernziel": "4",
+      "vorne": "Was geschieht an der Datumsgrenze?",
+      "bild": "content/img/erde-bildkarten/datum.svg",
+      "bildAlt": "Was geschieht an der Datumsgrenze?",
+      "hinten": "Sie verläuft ungefähr bei 180° durch den Pazifik, mit politischen Ausbuchtungen. Nach Osten: Datum minus 1 Tag. Nach Westen: plus 1 Tag. Sie ist nicht die bewegliche Mitternachtslinie."
+    },
+    {
+      "id": "detail-27",
+      "lernziel": "5",
+      "vorne": "Rotation oder Revolution?",
+      "bild": "content/img/erde-bildkarten/jahreszeiten.svg",
+      "bildAlt": "Rotation oder Revolution?",
+      "hinten": "Rotation: Drehung um die eigene Achse, rund 24 h. Revolution: Umlauf um die Sonne, rund 365.25 Tage, auf einer annähernd elliptischen Bahn. Die Achse bleibt nahezu gleich ausgerichtet."
+    },
+    {
+      "id": "detail-28",
+      "lernziel": "5",
+      "vorne": "Warum entstehen Jahreszeiten?",
+      "bild": "content/img/erde-bildkarten/jahreszeiten.svg",
+      "bildAlt": "Warum entstehen Jahreszeiten?",
+      "hinten": "Die Achse ist um etwa 23.5° gegen die Senkrechte zur Bahnebene geneigt. Zur Sonne geneigt: steilere Strahlen und längere Tage → Sommer. Nord und Süd haben entgegengesetzte Jahreszeiten. Nicht der Sonnenabstand ist die Ursache."
+    },
+    {
+      "id": "detail-29",
+      "lernziel": "5",
+      "vorne": "Was bedeutet Zenitstand?",
+      "bild": "content/img/erde-bildkarten/breiten.svg",
+      "bildAlt": "Was bedeutet Zenitstand?",
+      "hinten": "Die Sonne steht senkrecht über dem Ort: Sonnenhöhe 90°. Möglich nur zwischen den Wendekreisen. Die Schweiz liegt ausserhalb dieses Bereichs."
+    },
+    {
+      "id": "detail-30",
+      "lernziel": "5",
+      "vorne": "Wo und wann steht die Sonne im Zenit?",
+      "bild": "content/img/erde-bildkarten/breiten.svg",
+      "bildAlt": "Wo und wann steht die Sonne im Zenit?",
+      "hinten": "Dossier-Merkdaten: 21.3. Äquator; 21.6. 23.5° N (nördlicher Wendekreis); 23.9. Äquator; 22.12. 23.5° S (südlicher Wendekreis). Tatsächliche Termine können um einen Tag abweichen."
+    },
+    {
+      "id": "detail-31",
+      "lernziel": "5",
+      "vorne": "Was bedeutet Tagundnachtgleiche?",
+      "bild": "content/img/erde-bildkarten/breiten.svg",
+      "bildAlt": "Was bedeutet Tagundnachtgleiche?",
+      "hinten": "Im März und September steht die Sonne mittags am Äquator im Zenit. Tag und Nacht sind annähernd je 12 h. Nordhalbkugel: Frühlings- bzw. Herbstbeginn; Südhalbkugel umgekehrt."
+    },
+    {
+      "id": "detail-32",
+      "lernziel": "5",
+      "vorne": "Wo gibt es Polartag und Polarnacht?",
+      "bild": "content/img/erde-bildkarten/breiten.svg",
+      "bildAlt": "Wo gibt es Polartag und Polarnacht?",
+      "hinten": "Zwischen Polarkreis (etwa 66.5° N/S) und Pol (90° N/S). Polartag: Sonne mindestens 24 h nicht unter dem Horizont. Polarnacht: mindestens 24 h nicht darüber. Im Schulmodell am Pol ungefähr ein halbes Jahr, am Polarkreis rund ein Tag."
+    }
+  ],
+  "lernkartenHinweis": "32 Karten mit Frage und Bild vorne; Antwort hinten.",
+  "lernkartenDatei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Lernkaertchen.pdf",
+  "uebungen": [
+    {
+      "id": "training-1",
+      "nr": "1",
+      "typ": "offen",
+      "titel": "Planeten und Gürtel",
+      "frage": "Ordne die acht Planeten von innen nach aussen. Markiere innere und äussere Planeten sowie den Haupt-Asteroidengürtel.",
+      "lernziel": "1",
+      "musterloesung": "Merkur, Venus, Erde, Mars | Asteroidengürtel | Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind die inneren, die letzten vier die äusseren Planeten.",
+      "kriterien": [
+        {
+          "text": "Reihenfolge",
+          "punkte": 2
+        },
+        {
+          "text": "Innere/äussere Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Gürtel zwischen Mars und Jupiter",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/planeten.svg",
+      "bildAlt": "Planeten und Gürtel"
+    },
+    {
+      "id": "training-2",
+      "nr": "2",
+      "typ": "offen",
+      "titel": "Welcher Körper ist gemeint?",
+      "frage": "Definiere Sonne/Stern, Mond, Asteroid, Meteor, Meteorit und Komet. Erkläre dabei Meteor und Meteorit ausdrücklich unterschiedlich.",
+      "lernziel": "1",
+      "musterloesung": "Stern: eigene Energie durch Kernfusion; Sonne ist ein Stern. Mond: natürlicher Planetenbegleiter. Asteroid: kleiner felsiger/metallreicher Sonnenbegleiter. Meteor: Leuchterscheinung in der Atmosphäre. Meteorit: Rest am Boden. Komet: eis- und staubreicher Körper, nahe der Sonne oft mit Koma und Schweif.",
+      "kriterien": [
+        {
+          "text": "Stern/Sonne",
+          "punkte": 1
+        },
+        {
+          "text": "Mond",
+          "punkte": 1
+        },
+        {
+          "text": "Asteroid",
+          "punkte": 1
+        },
+        {
+          "text": "Meteor",
+          "punkte": 1
+        },
+        {
+          "text": "Meteorit",
+          "punkte": 1
+        },
+        {
+          "text": "Komet",
+          "punkte": 1
+        }
+      ],
+      "punkte": 6,
+      "zeilen": 6
+    },
+    {
+      "id": "training-3",
+      "nr": "3",
+      "typ": "offen",
+      "titel": "Mondphase und Stellung",
+      "frage": "Zeichne Sonne, Erde und Mond für Neumond, Vollmond und Halbmond. Beschreibe die Entstehung der Phasen. Ergänze die Zyklusdauer.",
+      "lernziel": "2",
+      "musterloesung": "Neumond: Sonne-Mond-Erde; Vollmond: Sonne-Erde-Mond; Halbmond: Sonne und Mond aus Erdsicht etwa 90° auseinander. Wir sehen verschieden viel der beleuchteten Mondhälfte. Kein Erdschatten. Zyklus rund 29.5 Tage.",
+      "kriterien": [
+        {
+          "text": "Drei richtige Stellungen",
+          "punkte": 3
+        },
+        {
+          "text": "Beleuchtete Hälfte und Sichtwinkel",
+          "punkte": 1
+        },
+        {
+          "text": "29.5 Tage; kein Erdschatten",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 6
+    },
+    {
+      "id": "training-4",
+      "nr": "4",
+      "typ": "offen",
+      "titel": "Finsternisse zeichnen",
+      "frage": "Ergänze in beiden Skizzen Schatten, Namen und Mondphase. Erkläre, warum es nicht jeden Monat eine Finsternis gibt.",
+      "lernziel": "2",
+      "musterloesung": "Sonnenfinsternis: Sonne-Mond-Erde, Neumond, Mondschatten auf Erde. Mondfinsternis: Sonne-Erde-Mond, Vollmond, Erdschatten auf Mond. Mondbahn ist rund 5° geneigt; passende Ausrichtung nur nahe den Bahnknoten.",
+      "kriterien": [
+        {
+          "text": "Sonnenfinsternis: Reihenfolge und Schatten",
+          "punkte": 2
+        },
+        {
+          "text": "Mondfinsternis: Reihenfolge und Schatten",
+          "punkte": 2
+        },
+        {
+          "text": "Mondphasen und geneigte Bahn/Bahnknoten",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 6
+    },
+    {
+      "id": "training-5",
+      "nr": "5",
+      "typ": "offen",
+      "titel": "Warum zwei Flutberge?",
+      "frage": "Zeichne die Flutberge zur Erde und zum Mond. Erkläre beide Berge mit der unterschiedlichen Mondanziehung und ergänze die Rolle von Sonne und Erddrehung.",
+      "lernziel": "3",
+      "musterloesung": "Mondnahe Seite wird stärker angezogen als Erdmittelpunkt; ferne schwächer. Diese Unterschiede bewirken im einfachen Modell zwei Flutberge. Erde/Mond bewegen sich um gemeinsamen Schwerpunkt. Auch Sonne wirkt mit. Ein Ort dreht sich unter den Flutbergen hindurch.",
+      "kriterien": [
+        {
+          "text": "Zwei Berge auf Mondachse",
+          "punkte": 1
+        },
+        {
+          "text": "Stärkere nahe Anziehung",
+          "punkte": 1
+        },
+        {
+          "text": "Schwächere ferne Anziehung relativ zum Mittelpunkt",
+          "punkte": 1
+        },
+        {
+          "text": "Sonne und Erdrotation",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/gezeiten-leer.svg",
+      "bildAlt": "Warum zwei Flutberge?"
+    },
+    {
+      "id": "training-6",
+      "nr": "6",
+      "typ": "offen",
+      "titel": "Gezeitenbegriffe und Uhrzeit",
+      "frage": "Definiere Flut, Ebbe, Hochwasser, Niedrigwasser, Tide und Tidenhub. Heute ist Hochwasser um 06:10. Wann sind im vereinfachten halbtägigen Modell das nächste Niedrigwasser, das nächste Hochwasser und das entsprechende Hochwasser am Folgetag?",
+      "lernziel": "3",
+      "musterloesung": "Flut steigt, Ebbe fällt; Hoch-/Niedrigwasser höchste/tiefste Stände. Tide: kompletter Zyklus; Tidenhub: Höhenunterschied. Mit rund 6 h 12 min: Niedrigwasser ca. 12:22. Hochwasser 18:35. Entsprechendes Hochwasser am Folgetag 07:00. Lokale Werte können abweichen.",
+      "kriterien": [
+        {
+          "text": "Sechs Begriffe",
+          "punkte": 3
+        },
+        {
+          "text": "Drei Zeitangaben mit richtigem Tag",
+          "punkte": 2
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/tidenkurve.svg",
+      "bildAlt": "Gezeitenbegriffe und Uhrzeit"
+    },
+    {
+      "id": "training-7",
+      "nr": "7",
+      "typ": "offen",
+      "titel": "Spring oder Nipp?",
+      "frage": "Zeichne die Ausrichtung bei Springtide und Nipptide. Ordne die Mondphasen zu und vergleiche den Tidenhub.",
+      "lernziel": "3",
+      "musterloesung": "Springtide: Neu-/Vollmond; annähernd eine Linie, grösserer Hub. Nipptide: Halbmond; Richtungen im rechten Winkel, kleinerer Hub.",
+      "kriterien": [
+        {
+          "text": "Spring: Ausrichtung und Phasen",
+          "punkte": 2
+        },
+        {
+          "text": "Nipp: Ausrichtung und Phasen",
+          "punkte": 1
+        },
+        {
+          "text": "Hub richtig verglichen",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/spring-nipp.svg",
+      "bildAlt": "Spring oder Nipp?"
+    },
+    {
+      "id": "training-8",
+      "nr": "8",
+      "typ": "offen",
+      "titel": "Rotation und drei Grenzen",
+      "frage": "Erkläre Tag/Nacht und Drehrichtung. Unterscheide Mittagslinie, Mitternachtslinie und Datumsgrenze. Welche davon liegen nicht fest?",
+      "lernziel": "4",
+      "musterloesung": "Rotation West nach Ost; beleuchtete Seite Tag. Mittagslinie 12 Uhr wahre Ortszeit auf sonnenzugewandtem Meridian; gegenüber Mitternachtslinie 0/24 Uhr. Beide bewegen sich. Datumsgrenze etwa 180° im Pazifik mit Ausbuchtungen, festgelegt.",
+      "kriterien": [
+        {
+          "text": "Rotation/Richtung und Tag/Nacht",
+          "punkte": 1
+        },
+        {
+          "text": "Mittags- und Mitternachtslinie",
+          "punkte": 2
+        },
+        {
+          "text": "Datumsgrenze und beweglich/fest",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/rotation.svg",
+      "bildAlt": "Rotation und drei Grenzen"
+    },
+    {
+      "id": "training-9",
+      "nr": "9",
+      "typ": "offen",
+      "titel": "Wahre Ortszeit rechnen",
+      "frage": "Aarau liegt bei8°03′ E, Zürich bei8°33′ E und Bern bei7°27′ E. In Zürich ist es12:00:00 wahre Ortszeit. Berechne die gleichzeitige wahre Ortszeit in Aarau und Bern. Zeige die Umrechnung von Bogenminuten in Zeit.",
+      "lernziel": "4",
+      "musterloesung": "Aarau30′ westlicher:30×4s=120s=2min →11:58:00. Bern1°06′ westlicher:4min+24s=4min24s →11:55:36. Das sind wahre Ortszeiten am gleichen Zeitpunkt, keine Schweizer Zonenzeiten.",
+      "kriterien": [
+        {
+          "text": "Aarau: Winkel, Zeitdifferenz, Subtraktion",
+          "punkte": 3
+        },
+        {
+          "text": "Bern: Winkel, Zeitdifferenz, Subtraktion",
+          "punkte": 3
+        }
+      ],
+      "punkte": 6,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/zeit.svg",
+      "bildAlt": "Wahre Ortszeit rechnen"
+    },
+    {
+      "id": "training-10",
+      "nr": "10",
+      "typ": "offen",
+      "titel": "Zeitzonen, Flug und Datum",
+      "frage": "Ein Flug startet im Dezember am Montag um12:35 in Zürich (UTC+1). Zielort UTC+5:30; Flugzeit7h10min. Bestimme Ankunftszeit und Wochentag. Erkläre zusätzlich die Datumsgrenze in beiden Richtungen sowie MEZ/MESZ.",
+      "lernziel": "4",
+      "musterloesung": "12:35−1h=11:35 UTC; +7:10=18:45 UTC; +5:30=00:15 am Dienstag. Datumsgrenze ostwärts−1Tag, westwärts+1Tag. MEZ UTC+1; MESZ UTC+2.",
+      "kriterien": [
+        {
+          "text": "Ankunft00:15 Dienstag mit UTC-Rechnung",
+          "punkte": 3
+        },
+        {
+          "text": "Datumsgrenze in beiden Richtungen",
+          "punkte": 2
+        },
+        {
+          "text": "MEZ/MESZ",
+          "punkte": 1
+        }
+      ],
+      "punkte": 6,
+      "zeilen": 6
+    },
+    {
+      "id": "training-11",
+      "nr": "11",
+      "typ": "offen",
+      "titel": "Zenitstand und Jahreszeiten",
+      "frage": "Ergänze die beiden Erden mit parallel ausgerichteter, geneigter Achse. Erkläre Sommer/Winter. Ergänze für die vier Dossier-Merkdaten den Zenit-Breitenkreis und die Jahreszeit auf beiden Halbkugeln.",
+      "lernziel": "5",
+      "musterloesung": "Achse rund 23.5° geneigt, bleibt gleich ausgerichtet. Zugewandte Halbkugel: steilere Strahlen und längere Tage. 21.3.: Äquator, N Frühling/S Herbst. 21.6.:23.5°N, N Sommer/S Winter. 23.9.:Äquator, N Herbst/S Frühling. 22.12.:23.5°S, N Winter/S Sommer. Daten ungefähr; nicht Sonnenabstand als Ursache.",
+      "kriterien": [
+        {
+          "text": "Skizze und Ursache",
+          "punkte": 2
+        },
+        {
+          "text": "Vier Daten mit Zenit und Jahreszeiten",
+          "punkte": 4
+        }
+      ],
+      "punkte": 6,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/jahreszeiten-leer.svg",
+      "bildAlt": "Zenitstand und Jahreszeiten"
+    },
+    {
+      "id": "training-12",
+      "nr": "12",
+      "typ": "offen",
+      "titel": "Polartag, Polarnacht, Sonnenhöhe",
+      "frage": "Definiere Polartag und Polarnacht und grenze ihren Bereich mit Breitenangaben ein. Ordne A-E die wichtigen Breitenkreise zu. Wo sind Polartag und Polarnacht am längsten? Wo kann die Sonne im Zenit stehen? Weshalb nicht in der Schweiz?",
+      "lernziel": "5",
+      "musterloesung": "Polartag: Sonne mindestens 24 h nicht unter Horizont; Polarnacht mindestens 24 h nicht darüber. A:nördlicher Polarkreis 66.5°N; B:nördlicher Wendekreis 23.5°N; C:Äquator 0°; D:südlicher Wendekreis 23.5°S; E:südlicher Polarkreis 66.5°S. Polargebiete von 66.5° bis 90°N/S. Am Pol etwa ein halbes Jahr, am Polarkreis rund ein Tag. Zenit zwischen 23.5°N und 23.5°S; Schweiz liegt nördlich davon.",
+      "kriterien": [
+        {
+          "text": "Beide Definitionen",
+          "punkte": 2
+        },
+        {
+          "text": "Breitenkreise A-E und Polargebiete",
+          "punkte": 1
+        },
+        {
+          "text": "Dauer am Pol/Polarkreis",
+          "punkte": 1
+        },
+        {
+          "text": "Zenitbereich und Schweiz",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 6,
+      "bild": "content/img/erde-bildkarten/breiten-leer.svg",
+      "bildAlt": "Polartag, Polarnacht, Sonnenhöhe"
+    },
+    {
+      "id": "check-1",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "Wo liegt der Haupt-Asteroidengürtel?",
+      "optionen": [
+        "Zwischen Mars und Jupiter",
+        "Zwischen Erde und Mars",
+        "Hinter Neptun"
+      ],
+      "richtig": 0,
+      "erklaerung": "Merkur, Venus, Erde, Mars; Asteroidengürtel; Jupiter, Saturn, Uranus, Neptun. Innere: Gesteinsplaneten. Äussere: Riesenplaneten. Stern/Sonne erzeugt Licht; Mond reflektiert. Asteroid: kleiner felsiger Sonnenbegleiter; Meteor: Leuchten in Luft; Meteorit: Bodenrest; Komet: Eis/Staub, oft Schweif."
+    },
+    {
+      "id": "check-2",
+      "lernziel": "2",
+      "typ": "mc",
+      "frage": "Was verursacht die gewöhnlichen Mondphasen?",
+      "optionen": [
+        "Unser Blick auf die beleuchtete Hälfte",
+        "Der Erdschatten",
+        "Eine wechselnde Leuchtkraft des Mondes"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Je nach Stellung sehen wir mehr oder weniger davon. Neumond Sonne-Mond-Erde; Vollmond Sonne-Erde-Mond; Halbmond rechter Winkel an Erde. Phasenzyklus29.5 Tage. Sonnenfinsternis bei Neumond, Mondfinsternis bei Vollmond und passender Ausrichtung nahe Bahnknoten; Mondbahn etwa5° geneigt."
+    },
+    {
+      "id": "check-3",
+      "lernziel": "3",
+      "typ": "mc",
+      "frage": "Bei welcher Phase ist Nipptide?",
+      "optionen": [
+        "Halbmond",
+        "Neumond",
+        "Vollmond"
+      ],
+      "richtig": 0,
+      "erklaerung": "Unterschiede der Mondanziehung erzeugen zwei Flutberge; Sonne wirkt mit. Erde/Mond bewegen sich um gemeinsamen Schwerpunkt. Flut steigt, Ebbe fällt; Hoch-/Niedrigwasser sind Stände. Tide etwa12h25, Tidenhub Höhenunterschied. Zwei Hochwasser etwa24h50; täglich rund50min später. Spring Neu/Vollmond grosser Hub; Nipp Halbmond kleiner Hub. Lokale Gezeiten weichen ab."
+    },
+    {
+      "id": "check-4",
+      "lernziel": "4",
+      "typ": "mc",
+      "frage": "Beim Überschreiten der Datumsgrenze nach Osten …",
+      "optionen": [
+        "Datum einen Tag zurück",
+        "Datum einen Tag vor",
+        "Datum bleibt immer gleich"
+      ],
+      "richtig": 0,
+      "erklaerung": "Rotation von West nach Ost, rund24h. 360°=24h;15°=1h;1°=4min;1′=4s. Ost addieren, West subtrahieren. Mittagslinie12Uhr WOZ; gegenüber Mitternacht0Uhr; beide bewegen sich. Festgelegte Datumsgrenze etwa180°: ostwärts−1Tag, westwärts+1Tag. MEZ UTC+1, MESZ UTC+2. Flugzeiten in derselben Zeitbasis berechnen."
+    },
+    {
+      "id": "check-5",
+      "lernziel": "5",
+      "typ": "mc",
+      "frage": "Wo steht die Sonne beim Juni-Solstitium im Zenit?",
+      "optionen": [
+        "23.5° N",
+        "23.5° S",
+        "66.5° N"
+      ],
+      "richtig": 0,
+      "erklaerung": "Revolution rund365.25Tage. Erdachse23.5° gegen Bahnnormale geneigt, Ausrichtung nahezu gleich. Ursache der Jahreszeiten: Sonnenhöhe und Tageslänge. Dossierdaten:21.3./23.9. Zenit Äquator;21.6.23.5°N;22.12.23.5°S. Polartag/-nacht zwischen66.5° und90°N/S; Dauer nimmt polwärts zu. Zenit nur zwischen Wendekreisen."
+    },
+    {
+      "id": "bogen",
+      "typ": "zahl",
+      "frage": "Wie vielen Zeitsekunden entsprechen30′ Längenunterschied?",
+      "antwort": 120,
+      "einheit": "s",
+      "lernziel": "4"
+    },
+    {
+      "id": "grad",
+      "typ": "zahl",
+      "frage": "Wie vielen Zeitminuten entsprechen7.5°?",
+      "antwort": 30,
+      "einheit": "min",
+      "lernziel": "4"
+    },
+    {
+      "id": "tide",
+      "typ": "zahl",
+      "frage": "Tidenhub bei Hochwasser3.8m und Niedrigwasser0.6m?",
+      "antwort": 3.2,
+      "einheit": "m",
+      "lernziel": "3"
+    }
+  ],
+  "pruefungen": [
+    {
+      "id": "probepruefung-60",
+      "titel": "Sonnensystem und Bewegungen der Erde - Probeprüfung",
+      "richtzeit": 60,
+      "hinweis": "60 Punkte. Zeichne und rechne auf Papier. Die zwölf Aufgaben decken alle fünf Schulziele ab. Dossier-Merkdaten benutzen; Zeitangaben genau lesen.",
+      "aufgaben": [
+        {
+          "id": "erde9-1",
+          "nr": "1",
+          "typ": "offen",
+          "titel": "Planeten und Gürtel",
+          "frage": "Ordne die acht Planeten von innen nach aussen. Markiere innere und äussere Planeten sowie den Haupt-Asteroidengürtel.",
+          "lernziel": "1",
+          "musterloesung": "Merkur, Venus, Erde, Mars | Asteroidengürtel | Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind die inneren, die letzten vier die äusseren Planeten.",
+          "kriterien": [
+            {
+              "text": "Reihenfolge",
+              "punkte": 2
+            },
+            {
+              "text": "Innere/äussere Zuordnung",
+              "punkte": 1
+            },
+            {
+              "text": "Gürtel zwischen Mars und Jupiter",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/planeten.svg",
+          "bildAlt": "Planeten und Gürtel"
+        },
+        {
+          "id": "erde9-2",
+          "nr": "2",
+          "typ": "offen",
+          "titel": "Welcher Körper ist gemeint?",
+          "frage": "Definiere Sonne/Stern, Mond, Asteroid, Meteor, Meteorit und Komet. Erkläre dabei Meteor und Meteorit ausdrücklich unterschiedlich.",
+          "lernziel": "1",
+          "musterloesung": "Stern: eigene Energie durch Kernfusion; Sonne ist ein Stern. Mond: natürlicher Planetenbegleiter. Asteroid: kleiner felsiger/metallreicher Sonnenbegleiter. Meteor: Leuchterscheinung in der Atmosphäre. Meteorit: Rest am Boden. Komet: eis- und staubreicher Körper, nahe der Sonne oft mit Koma und Schweif.",
+          "kriterien": [
+            {
+              "text": "Stern/Sonne",
+              "punkte": 1
+            },
+            {
+              "text": "Mond",
+              "punkte": 1
+            },
+            {
+              "text": "Asteroid",
+              "punkte": 1
+            },
+            {
+              "text": "Meteor",
+              "punkte": 1
+            },
+            {
+              "text": "Meteorit",
+              "punkte": 1
+            },
+            {
+              "text": "Komet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 6
+        },
+        {
+          "id": "erde9-3",
+          "nr": "3",
+          "typ": "offen",
+          "titel": "Mondphase und Stellung",
+          "frage": "Zeichne Sonne, Erde und Mond für Neumond, Vollmond und Halbmond. Beschreibe die Entstehung der Phasen. Ergänze die Zyklusdauer.",
+          "lernziel": "2",
+          "musterloesung": "Neumond: Sonne-Mond-Erde; Vollmond: Sonne-Erde-Mond; Halbmond: Sonne und Mond aus Erdsicht etwa 90° auseinander. Wir sehen verschieden viel der beleuchteten Mondhälfte. Kein Erdschatten. Zyklus rund 29.5 Tage.",
+          "kriterien": [
+            {
+              "text": "Drei richtige Stellungen",
+              "punkte": 3
+            },
+            {
+              "text": "Beleuchtete Hälfte und Sichtwinkel",
+              "punkte": 1
+            },
+            {
+              "text": "29.5 Tage; kein Erdschatten",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 6
+        },
+        {
+          "id": "erde9-4",
+          "nr": "4",
+          "typ": "offen",
+          "titel": "Finsternisse zeichnen",
+          "frage": "Ergänze in beiden Skizzen Schatten, Namen und Mondphase. Erkläre, warum es nicht jeden Monat eine Finsternis gibt.",
+          "lernziel": "2",
+          "musterloesung": "Sonnenfinsternis: Sonne-Mond-Erde, Neumond, Mondschatten auf Erde. Mondfinsternis: Sonne-Erde-Mond, Vollmond, Erdschatten auf Mond. Mondbahn ist rund 5° geneigt; passende Ausrichtung nur nahe den Bahnknoten.",
+          "kriterien": [
+            {
+              "text": "Sonnenfinsternis: Reihenfolge und Schatten",
+              "punkte": 2
+            },
+            {
+              "text": "Mondfinsternis: Reihenfolge und Schatten",
+              "punkte": 2
+            },
+            {
+              "text": "Mondphasen und geneigte Bahn/Bahnknoten",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 6
+        },
+        {
+          "id": "erde9-5",
+          "nr": "5",
+          "typ": "offen",
+          "titel": "Warum zwei Flutberge?",
+          "frage": "Zeichne die Flutberge zur Erde und zum Mond. Erkläre beide Berge mit der unterschiedlichen Mondanziehung und ergänze die Rolle von Sonne und Erddrehung.",
+          "lernziel": "3",
+          "musterloesung": "Mondnahe Seite wird stärker angezogen als Erdmittelpunkt; ferne schwächer. Diese Unterschiede bewirken im einfachen Modell zwei Flutberge. Erde/Mond bewegen sich um gemeinsamen Schwerpunkt. Auch Sonne wirkt mit. Ein Ort dreht sich unter den Flutbergen hindurch.",
+          "kriterien": [
+            {
+              "text": "Zwei Berge auf Mondachse",
+              "punkte": 1
+            },
+            {
+              "text": "Stärkere nahe Anziehung",
+              "punkte": 1
+            },
+            {
+              "text": "Schwächere ferne Anziehung relativ zum Mittelpunkt",
+              "punkte": 1
+            },
+            {
+              "text": "Sonne und Erdrotation",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/gezeiten-leer.svg",
+          "bildAlt": "Warum zwei Flutberge?"
+        },
+        {
+          "id": "erde9-6",
+          "nr": "6",
+          "typ": "offen",
+          "titel": "Gezeitenbegriffe und Uhrzeit",
+          "frage": "Definiere Flut, Ebbe, Hochwasser, Niedrigwasser, Tide und Tidenhub. Heute ist Hochwasser um 06:10. Wann sind im vereinfachten halbtägigen Modell das nächste Niedrigwasser, das nächste Hochwasser und das entsprechende Hochwasser am Folgetag?",
+          "lernziel": "3",
+          "musterloesung": "Flut steigt, Ebbe fällt; Hoch-/Niedrigwasser höchste/tiefste Stände. Tide: kompletter Zyklus; Tidenhub: Höhenunterschied. Mit rund 6 h 12 min: Niedrigwasser ca. 12:22. Hochwasser 18:35. Entsprechendes Hochwasser am Folgetag 07:00. Lokale Werte können abweichen.",
+          "kriterien": [
+            {
+              "text": "Sechs Begriffe",
+              "punkte": 3
+            },
+            {
+              "text": "Drei Zeitangaben mit richtigem Tag",
+              "punkte": 2
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/tidenkurve.svg",
+          "bildAlt": "Gezeitenbegriffe und Uhrzeit"
+        },
+        {
+          "id": "erde9-7",
+          "nr": "7",
+          "typ": "offen",
+          "titel": "Spring oder Nipp?",
+          "frage": "Zeichne die Ausrichtung bei Springtide und Nipptide. Ordne die Mondphasen zu und vergleiche den Tidenhub.",
+          "lernziel": "3",
+          "musterloesung": "Springtide: Neu-/Vollmond; annähernd eine Linie, grösserer Hub. Nipptide: Halbmond; Richtungen im rechten Winkel, kleinerer Hub.",
+          "kriterien": [
+            {
+              "text": "Spring: Ausrichtung und Phasen",
+              "punkte": 2
+            },
+            {
+              "text": "Nipp: Ausrichtung und Phasen",
+              "punkte": 1
+            },
+            {
+              "text": "Hub richtig verglichen",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/spring-nipp.svg",
+          "bildAlt": "Spring oder Nipp?"
+        },
+        {
+          "id": "erde9-8",
+          "nr": "8",
+          "typ": "offen",
+          "titel": "Rotation und drei Grenzen",
+          "frage": "Erkläre Tag/Nacht und Drehrichtung. Unterscheide Mittagslinie, Mitternachtslinie und Datumsgrenze. Welche davon liegen nicht fest?",
+          "lernziel": "4",
+          "musterloesung": "Rotation West nach Ost; beleuchtete Seite Tag. Mittagslinie 12 Uhr wahre Ortszeit auf sonnenzugewandtem Meridian; gegenüber Mitternachtslinie 0/24 Uhr. Beide bewegen sich. Datumsgrenze etwa 180° im Pazifik mit Ausbuchtungen, festgelegt.",
+          "kriterien": [
+            {
+              "text": "Rotation/Richtung und Tag/Nacht",
+              "punkte": 1
+            },
+            {
+              "text": "Mittags- und Mitternachtslinie",
+              "punkte": 2
+            },
+            {
+              "text": "Datumsgrenze und beweglich/fest",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/rotation.svg",
+          "bildAlt": "Rotation und drei Grenzen"
+        },
+        {
+          "id": "erde9-9",
+          "nr": "9",
+          "typ": "offen",
+          "titel": "Wahre Ortszeit rechnen",
+          "frage": "Am Ort A (8°30′ E) ist es 11:20:00 wahre Ortszeit. Wie spät ist es gleichzeitig an B (12°45′ E) und C (2°15′ W)? Rechenwege mit Grad und Bogenminuten zeigen.",
+          "lernziel": "4",
+          "musterloesung": "B: 12°45′−8°30′=4°15′. 4°=16 min; 15′=60 s=1 min. B liegt östlicher: 11:37:00. C: 8°30′+2°15′=10°45′. 10°=40 min,45′=3 min. C liegt westlicher: 10:37:00.",
+          "kriterien": [
+            {
+              "text": "B: Winkel, Umrechnung, Addition",
+              "punkte": 3
+            },
+            {
+              "text": "C: Winkel, Umrechnung, Subtraktion",
+              "punkte": 3
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/zeit.svg",
+          "bildAlt": "Wahre Ortszeit rechnen"
+        },
+        {
+          "id": "erde9-10",
+          "nr": "10",
+          "typ": "offen",
+          "titel": "Zeitzonen, Flug und Datum",
+          "frage": "a) Zürich hat im September UTC+2, Zielort UTC−4. Abflug Montag 14:20 in Zürich; Flugzeit 8 h 30 min. Nenne örtliche Ankunftszeit und Wochentag. b) Erkläre die Datumsänderung beim Überqueren der Datumsgrenze nach Osten bzw. Westen. c) Nenne MEZ/MESZ als UTC-Offsets.",
+          "lernziel": "4",
+          "musterloesung": "a) 14:20−2=12:20 UTC; +8:30=20:50 UTC; −4=16:50 am Montag. b) Nach Osten −1 Tag; nach Westen +1 Tag. c) MEZ UTC+1; MESZ UTC+2.",
+          "kriterien": [
+            {
+              "text": "Ankunft 16:50 Montag mit Rechnung",
+              "punkte": 3
+            },
+            {
+              "text": "Datumsgrenze in beiden Richtungen",
+              "punkte": 2
+            },
+            {
+              "text": "MEZ/MESZ",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 6
+        },
+        {
+          "id": "erde9-11",
+          "nr": "11",
+          "typ": "offen",
+          "titel": "Zenitstand und Jahreszeiten",
+          "frage": "Ergänze die beiden Erden mit parallel ausgerichteter, geneigter Achse. Erkläre Sommer/Winter. Ergänze für die vier Dossier-Merkdaten den Zenit-Breitenkreis und die Jahreszeit auf beiden Halbkugeln.",
+          "lernziel": "5",
+          "musterloesung": "Achse rund 23.5° geneigt, bleibt gleich ausgerichtet. Zugewandte Halbkugel: steilere Strahlen und längere Tage. 21.3.: Äquator, N Frühling/S Herbst. 21.6.:23.5°N, N Sommer/S Winter. 23.9.:Äquator, N Herbst/S Frühling. 22.12.:23.5°S, N Winter/S Sommer. Daten ungefähr; nicht Sonnenabstand als Ursache.",
+          "kriterien": [
+            {
+              "text": "Skizze und Ursache",
+              "punkte": 2
+            },
+            {
+              "text": "Vier Daten mit Zenit und Jahreszeiten",
+              "punkte": 4
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/jahreszeiten-leer.svg",
+          "bildAlt": "Zenitstand und Jahreszeiten"
+        },
+        {
+          "id": "erde9-12",
+          "nr": "12",
+          "typ": "offen",
+          "titel": "Polartag, Polarnacht, Sonnenhöhe",
+          "frage": "Definiere Polartag und Polarnacht und grenze ihren Bereich mit Breitenangaben ein. Ordne A-E die wichtigen Breitenkreise zu. Wo sind Polartag und Polarnacht am längsten? Wo kann die Sonne im Zenit stehen? Weshalb nicht in der Schweiz?",
+          "lernziel": "5",
+          "musterloesung": "Polartag: Sonne mindestens 24 h nicht unter Horizont; Polarnacht mindestens 24 h nicht darüber. A:nördlicher Polarkreis 66.5°N; B:nördlicher Wendekreis 23.5°N; C:Äquator 0°; D:südlicher Wendekreis 23.5°S; E:südlicher Polarkreis 66.5°S. Polargebiete von 66.5° bis 90°N/S. Am Pol etwa ein halbes Jahr, am Polarkreis rund ein Tag. Zenit zwischen 23.5°N und 23.5°S; Schweiz liegt nördlich davon.",
+          "kriterien": [
+            {
+              "text": "Beide Definitionen",
+              "punkte": 2
+            },
+            {
+              "text": "Breitenkreise A-E und Polargebiete",
+              "punkte": 1
+            },
+            {
+              "text": "Dauer am Pol/Polarkreis",
+              "punkte": 1
+            },
+            {
+              "text": "Zenitbereich und Schweiz",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 6,
+          "bild": "content/img/erde-bildkarten/breiten-leer.svg",
+          "bildAlt": "Polartag, Polarnacht, Sonnenhöhe"
+        }
+      ]
+    }
+  ]
+}

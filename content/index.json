@@ -794,6 +794,18 @@
         "41 Übungen",
         "1 Prüfung"
       ]
+    },
+    {
+      "id": "rzg-sonnensystem-erde-9",
+      "fach": "rzg",
+      "klasse": 9,
+      "stufen": [
+        "bez"
+      ],
+      "titel": "Sonnensystem und Bewegungen der Erde",
+      "untertitel": "Fünf Schulziele: Mond, Gezeiten, Ortszeit und Jahreszeiten",
+      "datei": "themen/rzg-sonnensystem-erde-9.json",
+      "lernzielBasis": "schulisch"
     }
   ]
 }

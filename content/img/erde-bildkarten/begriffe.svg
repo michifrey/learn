@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<ellipse cx="150.0" cy="155.0" rx="90.0" ry="43.0" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,96%); fill-rule: evenodd;"/>
+			<text x="92" y="60" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,120) scale(1,-1)">Ellipse</text>
+			<circle cx="405" cy="160" r="39" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="405.0" cy="160.0" rx="39.0" ry="8.969999999999999" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 405,211 L 405,109 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="500" cy="160" r="15" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,79%,81%); fill-rule: evenodd;"/>
+			<circle cx="494.0" cy="163.0" r="2.6999999999999997" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="504.5" cy="154.75" r="3.3" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="506.0" cy="165.25" r="1.7999999999999998" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<circle cx="495.5" cy="152.5" r="1.65" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,68%,72%); fill-rule: evenodd;"/>
+			<text x="382" y="60" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,120) scale(1,-1)">Trabant</text>
+			<path d="M 550,190 L 690,190 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 690,190 L 681.224174,185.205745 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 690,190 L 681.224174,194.794255 Z" style="stroke: rgb(83%,60%,20%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="552" y="60" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,120) scale(1,-1)">Lichtjahr</text>
+		</g>
+	</g>
+</svg>

@@ -709,7 +709,10 @@ function deck(topic) {
 }
 
 function tabKarten(topic, body) {
-  const cards = deck(topic);
+  const allCards = deck(topic);
+  const pictureCards = allCards.filter((c) => c.bild);
+  let picturesOnly = Boolean(topic.bildkartenStart && pictureCards.length);
+  let cards = picturesOnly ? pictureCards : allCards;
   const prog = getProgress(topic.id);
   // Einfache Leitner-Boxen 0–3: Karten mit tiefer Box kommen zuerst.
   let queue = shuffle(cards).sort((a, b) => (prog.karten[a.id] ?? 0) - (prog.karten[b.id] ?? 0));
@@ -723,16 +726,17 @@ function tabKarten(topic, body) {
     const bx = boxes();
     body.innerHTML = `
       <div class="flash">
-        ${topic.lernkartenDatei ? `<div class="toolbar"><p class="muted">${cards.length} digitale Lernkarten. Im PDF: ${topic.lernziele.length} Schaubilder zu den Lernzielen.</p><a class="btn btn--ghost" href="${esc(topic.lernkartenDatei)}" target="_blank" rel="noopener">${icon("file")} Lernkarten als PDF</a></div>` : ""}
+        ${topic.lernkartenDatei ? `<div class="toolbar"><p class="muted">${cards.length} digitale Lernkarten. ${esc(topic.lernkartenHinweis ?? `Im PDF: ${topic.lernziele.length} Schaubilder zu den Lernzielen.`)}</p><a class="btn btn--ghost" href="${esc(topic.lernkartenDatei)}" target="_blank" rel="noopener">${icon("file")} Lernkarten als PDF</a></div>` : ""}
+        ${pictureCards.length ? `<div class="toolbar"><p class="muted">${picturesOnly ? "Bild anschauen und laut erklären. Dann umdrehen und vergleichen." : "Alle Lernkarten werden gezeigt."}</p><button class="btn btn--ghost" id="cards-mode" type="button" aria-pressed="${picturesOnly}">${picturesOnly ? "Alle Karten zeigen" : "Nur Bildkarten zeigen"}</button></div>` : ""}
         <div class="flash__stats">
           ${["Neu", "Nochmal", "Fast", "Sitzt"].map((l, n) => `<span class="box-stat b${n}"><strong>${bx[n]}</strong> ${l}</span>`).join("")}
         </div>
         ${c ? `
-          <button class="flashcard ${c.bildHinten ? "flashcard--illustrated" : ""} ${flipped ? "is-flipped" : ""}" id="card" type="button" aria-label="Karte umdrehen">
+          <button class="flashcard ${c.bildHinten || c.bild ? "flashcard--illustrated" : ""} ${flipped ? "is-flipped" : ""}" id="card" type="button" aria-label="Karte umdrehen">
             <span class="flashcard__face flashcard__front" aria-hidden="${flipped}">
               <span class="flashcard__hint">Frage · ${i + 1}/${queue.length}</span>
               <span class="flashcard__text">${fmt(c.vorne)}</span>
-              ${c.bild ? `<img src="${esc(c.bild)}" alt="">` : ""}
+              ${c.bild ? `<img class="flashcard__diagram" src="${esc(c.bild)}" alt="${esc(c.bildAlt ?? "Bild zum Beschreiben")}">` : ""}
               <span class="flashcard__tap">Tippen zum Umdrehen</span>
             </span>
             <span class="flashcard__face flashcard__back" aria-hidden="${!flipped}">
@@ -748,6 +752,12 @@ function tabKarten(topic, body) {
           </div>` : `
           <div class="empty card"><h2>Runde geschafft! 🎉</h2><p>Alle Karten einmal durch.</p><button class="btn" id="again">${icon("refresh")} Neue Runde</button></div>`}
       </div>`;
+    $("#cards-mode")?.addEventListener("click", () => {
+      picturesOnly = !picturesOnly;
+      cards = picturesOnly ? pictureCards : allCards;
+      queue = shuffle(cards).sort((a, b) => (getProgress(topic.id).karten[a.id] ?? 0) - (getProgress(topic.id).karten[b.id] ?? 0));
+      i = 0; flipped = false; draw();
+    });
     $("#card")?.addEventListener("click", () => { flipped = !flipped; draw(); });
     $$("[data-r]", body).forEach((b) => b.addEventListener("click", () => {
       const p = getProgress(topic.id);

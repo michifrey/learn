@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="250" cy="140" r="90" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<ellipse cx="250.0" cy="140.0" rx="90.0" ry="20.699999999999996" style="stroke: rgb(25%,55%,70%); stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,68%,81%); fill-rule: evenodd;"/>
+			<path d="M 250,242 L 250,38 Z" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 212.905526,222 L 287.094474,222 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="375" y="215" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,430) scale(1,-1)">66.5° N</text>
+			<path d="M 167.513637,176 L 332.486363,176 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="375" y="169" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,338) scale(1,-1)">23.5° N</text>
+			<path d="M 160,140 L 340,140 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="375" y="133" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,266) scale(1,-1)">0°</text>
+			<path d="M 167.513637,104 L 332.486363,104 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="375" y="97" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,194) scale(1,-1)">23.5° S</text>
+			<path d="M 212.905526,58 L 287.094474,58 Z" style="stroke: rgb(65%,35%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="375" y="51" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 22px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,102) scale(1,-1)">66.5° S</text>
+		</g>
+	</g>
+</svg>

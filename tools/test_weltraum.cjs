@@ -13,7 +13,7 @@ vm.runInContext(app+'\nthis.api={loadTopic,renderHome,deck,aufgabeHTML,grade,max
  const api=context.api;api.seed(index,5);
  const topic=await api.loadTopic('nmg-mission-weltraum');assert(topic);assert.equal(topic.fach,'nmg');assert.equal(topic.klasse,5);
  await api.renderHome();assert(results.innerHTML.includes('Mission Weltraum'));
- assert.equal(topic.lernziele.length,17);assert.equal(api.deck(topic).length,63);
+ assert.equal(topic.lernziele.length,17);assert.equal(api.deck(topic).length,83);
  for(const card of api.deck(topic))if(card.bildHinten)assert(fs.existsSync(path.join(root,card.bildHinten)));
  const goals=new Set(topic.lernziele.map(g=>g.id));
  assert.equal(new Set(topic.lernen.flatMap(c=>c.lernziele)).size,17);
@@ -31,5 +31,5 @@ vm.runInContext(app+'\nthis.api={loadTopic,renderHome,deck,aufgabeHTML,grade,max
  }
  for(const q of topic.quellen)assert(fs.readFileSync(path.join(root,q.datei)).subarray(0,5).equals(Buffer.from('%PDF-')));
  api.seed(index,8);await api.renderHome();assert(!results.innerHTML.includes('Mission Weltraum'));
- console.log('✓ Weltraum: grade-5 NMG route, 17 school goals, 63 cards, 41 exercises and 60-point exam verified.');
+ console.log('✓ Weltraum: grade-5 NMG route, 17 school goals, 83 cards, 41 exercises and 60-point exam verified.');
 })().catch(e=>{console.error(e);process.exitCode=1;});
