@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="800" height="190" preserveAspectRatio="xMinYMin meet" viewBox="0 0 800 190" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="800" height="190"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-190)" style="clip-path: url(#clip)">
+		<g transform="">
+			<circle cx="32" cy="115" r="30" style="stroke: rgb(84%,58%,13%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,79%,33%); fill-rule: evenodd;"/>
+			<text x="6" y="58" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 13px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,116) scale(1,-1)">Sonne</text>
+			<circle cx="105" cy="115" r="9" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(60%,60%,59%); fill-rule: evenodd;"/>
+			<text x="100" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">1</text>
+			<text x="75" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Merkur</text>
+			<circle cx="194" cy="115" r="13" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(91%,84%,63%); fill-rule: evenodd;"/>
+			<text x="189" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">2</text>
+			<text x="164" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Venus</text>
+			<circle cx="283" cy="115" r="13" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(35%,61%,79%); fill-rule: evenodd;"/>
+			<text x="278" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">3</text>
+			<text x="253" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Erde</text>
+			<circle cx="372" cy="115" r="10" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(71%,35%,24%); fill-rule: evenodd;"/>
+			<text x="367" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">4</text>
+			<text x="342" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Mars</text>
+			<circle cx="461" cy="115" r="24" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(80%,65%,46%); fill-rule: evenodd;"/>
+			<text x="456" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">5</text>
+			<text x="431" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Jupiter</text>
+			<ellipse cx="550.0" cy="115.0" rx="32.0" ry="8.0" style="stroke: rgb(84%,58%,13%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,90%,74%); fill-rule: evenodd;"/>
+			<circle cx="550" cy="115" r="20" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(84%,77%,58%); fill-rule: evenodd;"/>
+			<text x="545" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">6</text>
+			<text x="520" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Saturn</text>
+			<circle cx="639" cy="115" r="16" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(61%,81%,85%); fill-rule: evenodd;"/>
+			<text x="634" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">7</text>
+			<text x="609" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Uranus</text>
+			<circle cx="728" cy="115" r="16" style="stroke: rgb(9%,20%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(28%,51%,70%); fill-rule: evenodd;"/>
+			<text x="723" y="68" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 18px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,136) scale(1,-1)">8</text>
+			<text x="698" y="43" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Neptun</text>
+			<text x="80" y="11" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 17px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,22) scale(1,-1)">Abstände, Grössen und Farben sind vereinfacht.</text>
+		</g>
+	</g>
+</svg>

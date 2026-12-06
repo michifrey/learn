@@ -1,0 +1,2368 @@
+{
+  "quellen": [
+    {
+      "titel": "Übungsblätter Mission Weltraum",
+      "art": "24 Aufgaben mit Zeichnungen und Schreibplatz",
+      "seiten": 6,
+      "datei": "material/klasse-5/nmg/mission-weltraum/Mission_Weltraum_Uebungsblaetter.pdf"
+    },
+    {
+      "titel": "Lösungen zu den Übungsblättern",
+      "art": "Separate Musterlösungen",
+      "seiten": 4,
+      "datei": "material/klasse-5/nmg/mission-weltraum/Mission_Weltraum_Uebungsblaetter_Loesungen.pdf"
+    },
+    {
+      "titel": "Probeprüfung zu den 17 Lernzielen",
+      "art": "60 Punkte, mit Bildern zum Beschriften",
+      "seiten": 6,
+      "datei": "material/klasse-5/nmg/mission-weltraum/Mission_Weltraum_Probepruefung.pdf"
+    },
+    {
+      "titel": "Lösungen zur Probeprüfung",
+      "art": "Rechenfreie Erklärungen und Bewertungsraster",
+      "seiten": 5,
+      "datei": "material/klasse-5/nmg/mission-weltraum/Mission_Weltraum_Probepruefung_Loesungen.pdf"
+    }
+  ],
+  "referenzen": [
+    {
+      "titel": "Unterrichtsdossier Mission Weltraum",
+      "hinweis": "17 Lernziele auf PDF-Seite 3. Der korrigierte Scan wird nicht öffentlich bereitgestellt."
+    },
+    {
+      "titel": "NASA: Mondfakten",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "titel": "NASA: Mondphasen",
+      "url": "https://science.nasa.gov/moon/moon-phases/"
+    },
+    {
+      "titel": "NASA: Jahreszeiten",
+      "url": "https://spaceplace.nasa.gov/seasons/en/"
+    },
+    {
+      "titel": "NASA: Sonnenfakten",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "titel": "NASA: Sterne",
+      "url": "https://science.nasa.gov/universe/stars/"
+    },
+    {
+      "titel": "NASA: Apollo-11-Zeittafel",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/ap11events.html"
+    }
+  ],
+  "hinweis": "Die 17 Lernziele folgen dem Dossier wörtlich. Die im Unterricht besprochenen Inhalte (Inputs und Videos) sind ebenfalls prüfungsrelevant. Eigene Erklärungen und Zeichnungen; fachliche Präzisierungen bei Mondwasser, Mondumlauf, Fixsternen und Sternentwicklung.",
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Atmosphäre",
+      "text": "Ich kenne den Aufbau der Erdatmosphäre.",
+      "antwort": "Von unten nach oben: Troposphäre (Wetter), Stratosphäre (Ozonschicht), Mesosphäre (viele Meteore verglühen), Thermosphäre (sehr dünne Luft, u.a. Polarlichter). Darüber liegt die Exosphäre als äusserster Übergangsbereich. Im Dossier werden die ersten vier beschrieben.",
+      "posten": "1"
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Fixstern und Planet",
+      "text": "Ich weiss, was einen Fixstern und einen Planeten ausmacht.",
+      "antwort": "Ein Stern erzeugt selbst Licht und Wärme; unsere Sonne ist ein Stern. Ein Planet erzeugt kein eigenes sichtbares Sternlicht und umkreist einen Stern. Wir sehen ihn vor allem im reflektierten Licht. «Fixstern» bedeutet nur, dass seine Lage im Sternmuster fast unverändert erscheint. Auch Sterne bewegen sich.",
+      "posten": "2"
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Milchstrasse",
+      "text": "Ich kenne die wichtigsten Merkmale der Milchstrasse beziehungsweise unserer Galaxie.",
+      "antwort": "Die Milchstrasse ist unsere Galaxie: eine riesige Ansammlung von Sternen, Gas und Staub mit Spiralarmen. Zu ihren Sternen gehört unsere Sonne. An einem dunklen Himmel sehen wir einen Teil als milchiges Band. Unser Sonnensystem ist nur ein winziger Teil davon.",
+      "posten": "2"
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Sonnensystem",
+      "text": "Ich kenne die wichtigsten Eigenschaften des Sonnensystems.",
+      "antwort": "Die Sonne ist der Stern im Zentrum unseres Sonnensystems. Acht Planeten umkreisen sie; dazu kommen Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne lenkt die Planeten auf ihren Bahnen. Zwischen Mars und Jupiter liegt der Asteroidengürtel. Pluto ist ein Zwergplanet.",
+      "posten": "3"
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Die acht Planeten",
+      "text": "Ich kenne die wichtigsten Eigenschaften und Farben der Planeten sowie ihre Reihenfolge.",
+      "antwort": "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind Gesteinsplaneten. Jupiter und Saturn sind Gasriesen; Uranus und Neptun Eisriesen. Merksatz: Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel.",
+      "posten": "4"
+    },
+    {
+      "id": "6",
+      "nr": "6",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Begriffe erklären",
+      "text": "Ich kann folgende Begriffe einordnen und definieren: Erdachse, Nordpol, Südpol, Äquator, Nordhalbkugel, Südhalbkugel, Lichtjahr, Astronomie, Ellipse und Trabant.",
+      "antwort": "Erdachse: Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht.\nNordpol: Nördlicher Schnittpunkt der Erdachse mit der Erdoberfläche.\nSüdpol: Südlicher Schnittpunkt der Erdachse mit der Erdoberfläche.\nÄquator: Gedachter grösster Breitenkreis; teilt die Erde in Nord- und Südhalbkugel.\nNordhalbkugel: Die Hälfte der Erde nördlich des Äquators.\nSüdhalbkugel: Die Hälfte der Erde südlich des Äquators.\nLichtjahr: Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer.\nAstronomie: Wissenschaft, die Himmelskörper und das Weltall erforscht.\nEllipse: Geschlossene ovale Kurve; die Planetenbahnen sind annähernd Ellipsen.\nTrabant: Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond.",
+      "posten": "5"
+    },
+    {
+      "id": "7",
+      "nr": "7",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Fünf Fakten zur Sonne",
+      "text": "Ich kenne fünf Fakten zur Sonne (u.a. Entfernung zur Erde, Durchmesser, Temperaturen, Bestandteile).",
+      "antwort": "Die Sonne ist rund 150 Millionen Kilometer von der Erde entfernt.\nIhr Durchmesser beträgt ungefähr 1.4 Millionen Kilometer.\nDie sichtbare Oberfläche ist ungefähr 5500 °C heiss.\nIm Kern sind es ungefähr 15 Millionen °C.\nSie besteht vor allem aus Wasserstoff und Helium.",
+      "posten": "7"
+    },
+    {
+      "id": "8",
+      "nr": "8",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Jahreszeiten",
+      "text": "Ich kann erklären und mit einer Zeichnung begründen, weshalb es unterschiedliche Jahreszeiten gibt.",
+      "antwort": "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten.",
+      "posten": "8"
+    },
+    {
+      "id": "9",
+      "nr": "9",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Schaltjahr",
+      "text": "Ich kann die Einführung des Schaltjahres erklären und begründen.",
+      "antwort": "Ein Umlauf um die Sonne dauert ungefähr 365 Tage und 6 Stunden. Ein normales Kalenderjahr hat 365 Tage. Nach ungefähr vier Jahren haben sich die zusätzlichen Stunden zu einem Tag angesammelt. Deshalb hat ein Schaltjahr den 29. Februar und 366 Tage. Meist ist die Jahreszahl durch 4 teilbar; bei vollen Jahrhunderten gilt zusätzlich die 400er-Regel.",
+      "posten": "8"
+    },
+    {
+      "id": "10",
+      "nr": "10",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "15 Merkmale des Mondes",
+      "text": "Ich kenne 15 Merkmale des Mondes.",
+      "antwort": "1. Die Erde hat einen natürlichen Mond.\n2. Er ist ein natürlicher Trabant der Erde.\n3. Er ist ein felsiger Himmelskörper.\n4. Seine Oberfläche trägt eine Schicht aus Staub und Gesteinstrümmern.\n5. Auf seiner Oberfläche liegen viele Einschlagkrater.\n6. Er besitzt auch Gebirge.\n7. Sein Durchmesser ist rund 3475 km; er ist viel kleiner als die Erde.\n8. Sein mittlerer Abstand zur Erde beträgt rund 384 400 km.\n9. Seine Oberflächenschwerkraft beträgt ungefähr ein Sechstel derjenigen der Erde.\n10. Er leuchtet nicht selbst, sondern reflektiert Sonnenlicht.\n11. Er hat nur eine extrem dünne Gashülle und keine Atemluft.\n12. Es ist kein Leben auf dem Mond bekannt.\n13. Die Temperaturen unterscheiden sich sehr stark zwischen Tag und Nacht.\n14. Ein Umlauf und eine Eigendrehung dauern je rund 27.3 Tage; deshalb zeigt er uns nahezu dieselbe Seite.\n15. Seine Anziehungskraft ist wesentlich für Ebbe und Flut auf der Erde.",
+      "posten": "9"
+    },
+    {
+      "id": "11",
+      "nr": "11",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Mondphasen",
+      "text": "Ich verstehe den Wechsel der Mondphasen und kann diese korrekt benennen.",
+      "antwort": "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage.",
+      "posten": "9"
+    },
+    {
+      "id": "12",
+      "nr": "12",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Zwei Weltbilder",
+      "text": "Ich kann das geozentrische und das heliozentrische Weltbild in eigenen Worten erklären.",
+      "antwort": "Geozentrisch: Die Erde steht im Zentrum des historischen Weltbilds; Sonne und Planeten bewegen sich um sie. Heliozentrisch: Die Planeten, auch die Erde, umkreisen die Sonne. Die Sonne ist damit aber nicht der Mittelpunkt des ganzen Universums.",
+      "posten": "10"
+    },
+    {
+      "id": "13",
+      "nr": "13",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Sonnen- und Mondfinsternis",
+      "text": "Ich kann die Sonnen- und Mondfinsternis erklären.",
+      "antwort": "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht zwischen Sonne und Erde; sein Schatten trifft einen Teil der Erde. Mondfinsternis: Sonne - Erde - Mond. Der Mond gerät in den Erdschatten. Die Mondbahn ist geneigt; deshalb gibt es nicht bei jedem Neu- oder Vollmond eine Finsternis.",
+      "posten": "7, 9"
+    },
+    {
+      "id": "14",
+      "nr": "14",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "SpaceX und NASA",
+      "text": "Ich kenne den Gründer von SpaceX und weiss, wie sich das private Raumfahrtunternehmen von der NASA unterscheidet.",
+      "antwort": "Elon Musk gründete SpaceX 2002. SpaceX ist ein privates Raumfahrtunternehmen. NASA ist die staatliche US-Behörde für Luft- und Raumfahrt. NASA betreibt und beauftragt Forschung und Raumfahrtmissionen; Unternehmen wie SpaceX können dafür Leistungen erbringen.",
+      "posten": "11"
+    },
+    {
+      "id": "15",
+      "nr": "15",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Die erste Mondlandung",
+      "text": "Ich lerne alle wichtigen Eckdaten zur ersten Mondlandung kennen (Datum, Personen, Zitat).",
+      "antwort": "Apollo 11 landete am 20. Juli 1969 auf dem Mond. Neil Armstrong betrat ihn als erster Mensch am 21. Juli 1969 nach UTC und Schweizer Zeit; in den USA war noch der 20. Juli. Buzz Aldrin folgte ihm. Michael Collins blieb im Raumschiff in der Mondumlaufbahn. Armstrong sagte sinngemäss: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»",
+      "posten": "11"
+    },
+    {
+      "id": "16",
+      "nr": "16",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Sternbilder",
+      "text": "Ich kann erklären, wie Sternbilder entstanden sind.",
+      "antwort": "Menschen verbanden auffällige Sterne in ihrer Vorstellung zu Figuren und gaben ihnen Namen nach Tieren, Menschen oder Gegenständen. Die Sterne eines Sternbilds können in Wirklichkeit sehr weit voneinander entfernt sein. Sternbilder helfen bei der Orientierung. Verschiedene Kulturen sahen unterschiedliche Figuren.",
+      "posten": "12"
+    },
+    {
+      "id": "17",
+      "nr": "17",
+      "gruppe": "Schulische Lernziele",
+      "kurz": "Ein Sternenleben",
+      "text": "Ich kann das Leben eines Sternes beschreiben.",
+      "antwort": "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch.",
+      "posten": "12"
+    }
+  ],
+  "lernen": [
+    {
+      "id": "lz-1",
+      "titel": "Atmosphäre",
+      "lernziele": [
+        "1"
+      ],
+      "intro": "Ich kenne den Aufbau der Erdatmosphäre.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Von unten nach oben: Troposphäre (Wetter), Stratosphäre (Ozonschicht), Mesosphäre (viele Meteore verglühen), Thermosphäre (sehr dünne Luft, u.a. Polarlichter). Darüber liegt die Exosphäre als äusserster Übergangsbereich. Im Dossier werden die ersten vier beschrieben."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/nmg-weltraum/atmosphaere-loesung.svg",
+          "alt": "Atmosphäre",
+          "caption": "Eigene vereinfachte Lernzeichnung. Grössen und Abstände nicht massstabsgetreu.",
+          "gross": true
+        }
+      ]
+    },
+    {
+      "id": "lz-2",
+      "titel": "Fixstern und Planet",
+      "lernziele": [
+        "2"
+      ],
+      "intro": "Ich weiss, was einen Fixstern und einen Planeten ausmacht.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Ein Stern erzeugt selbst Licht und Wärme; unsere Sonne ist ein Stern. Ein Planet erzeugt kein eigenes sichtbares Sternlicht und umkreist einen Stern. Wir sehen ihn vor allem im reflektierten Licht. «Fixstern» bedeutet nur, dass seine Lage im Sternmuster fast unverändert erscheint. Auch Sterne bewegen sich."
+        }
+      ]
+    },
+    {
+      "id": "lz-3",
+      "titel": "Milchstrasse",
+      "lernziele": [
+        "3"
+      ],
+      "intro": "Ich kenne die wichtigsten Merkmale der Milchstrasse beziehungsweise unserer Galaxie.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Die Milchstrasse ist unsere Galaxie: eine riesige Ansammlung von Sternen, Gas und Staub mit Spiralarmen. Zu ihren Sternen gehört unsere Sonne. An einem dunklen Himmel sehen wir einen Teil als milchiges Band. Unser Sonnensystem ist nur ein winziger Teil davon."
+        }
+      ]
+    },
+    {
+      "id": "lz-4",
+      "titel": "Sonnensystem",
+      "lernziele": [
+        "4"
+      ],
+      "intro": "Ich kenne die wichtigsten Eigenschaften des Sonnensystems.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Die Sonne ist der Stern im Zentrum unseres Sonnensystems. Acht Planeten umkreisen sie; dazu kommen Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne lenkt die Planeten auf ihren Bahnen. Zwischen Mars und Jupiter liegt der Asteroidengürtel. Pluto ist ein Zwergplanet."
+        }
+      ]
+    },
+    {
+      "id": "lz-5",
+      "titel": "Die acht Planeten",
+      "lernziele": [
+        "5"
+      ],
+      "intro": "Ich kenne die wichtigsten Eigenschaften und Farben der Planeten sowie ihre Reihenfolge.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind Gesteinsplaneten. Jupiter und Saturn sind Gasriesen; Uranus und Neptun Eisriesen. Merksatz: Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/nmg-weltraum/planeten-loesung.svg",
+          "alt": "Die acht Planeten",
+          "caption": "Eigene vereinfachte Lernzeichnung. Grössen und Abstände nicht massstabsgetreu.",
+          "gross": true
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Planet",
+            "Typische Farbe",
+            "Merkmal"
+          ],
+          "zeilen": [
+            [
+              "Merkur",
+              "grau",
+              "Kleinster Planet; felsig, viele Krater."
+            ],
+            [
+              "Venus",
+              "hellgelb / weisslich",
+              "Dichte Wolken; heissester Planet."
+            ],
+            [
+              "Erde",
+              "blau, weiss, grün-braun",
+              "Flüssiges Wasser; bekanntes Leben."
+            ],
+            [
+              "Mars",
+              "rostrot",
+              "Felsiger Planet; Eisenoxide färben den Boden."
+            ],
+            [
+              "Jupiter",
+              "beige-braun, gestreift",
+              "Grösster Planet; Gasriese."
+            ],
+            [
+              "Saturn",
+              "blassgelb / beige",
+              "Gasriese mit auffälligen Ringen."
+            ],
+            [
+              "Uranus",
+              "hellblau / türkis",
+              "Eisriese; stark geneigte Drehachse."
+            ],
+            [
+              "Neptun",
+              "blau",
+              "Eisriese; äusserster der acht Planeten."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lz-6",
+      "titel": "Begriffe erklären",
+      "lernziele": [
+        "6"
+      ],
+      "intro": "Ich kann folgende Begriffe einordnen und definieren: Erdachse, Nordpol, Südpol, Äquator, Nordhalbkugel, Südhalbkugel, Lichtjahr, Astronomie, Ellipse und Trabant.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Begriff",
+            "Erklärung"
+          ],
+          "zeilen": [
+            [
+              "Erdachse",
+              "Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht."
+            ],
+            [
+              "Nordpol",
+              "Nördlicher Schnittpunkt der Erdachse mit der Erdoberfläche."
+            ],
+            [
+              "Südpol",
+              "Südlicher Schnittpunkt der Erdachse mit der Erdoberfläche."
+            ],
+            [
+              "Äquator",
+              "Gedachter grösster Breitenkreis; teilt die Erde in Nord- und Südhalbkugel."
+            ],
+            [
+              "Nordhalbkugel",
+              "Die Hälfte der Erde nördlich des Äquators."
+            ],
+            [
+              "Südhalbkugel",
+              "Die Hälfte der Erde südlich des Äquators."
+            ],
+            [
+              "Lichtjahr",
+              "Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer."
+            ],
+            [
+              "Astronomie",
+              "Wissenschaft, die Himmelskörper und das Weltall erforscht."
+            ],
+            [
+              "Ellipse",
+              "Geschlossene ovale Kurve; die Planetenbahnen sind annähernd Ellipsen."
+            ],
+            [
+              "Trabant",
+              "Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond."
+            ]
+          ]
+        },
+        {
+          "t": "bild",
+          "src": "content/img/nmg-weltraum/globus-loesung.svg",
+          "alt": "Begriffe erklären",
+          "caption": "Eigene vereinfachte Lernzeichnung. Grössen und Abstände nicht massstabsgetreu.",
+          "gross": true
+        }
+      ]
+    },
+    {
+      "id": "lz-7",
+      "titel": "Fünf Fakten zur Sonne",
+      "lernziele": [
+        "7"
+      ],
+      "intro": "Ich kenne fünf Fakten zur Sonne (u.a. Entfernung zur Erde, Durchmesser, Temperaturen, Bestandteile).",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Die Sonne ist rund 150 Millionen Kilometer von der Erde entfernt.\nIhr Durchmesser beträgt ungefähr 1.4 Millionen Kilometer.\nDie sichtbare Oberfläche ist ungefähr 5500 °C heiss.\nIm Kern sind es ungefähr 15 Millionen °C.\nSie besteht vor allem aus Wasserstoff und Helium."
+        }
+      ]
+    },
+    {
+      "id": "lz-8",
+      "titel": "Jahreszeiten",
+      "lernziele": [
+        "8"
+      ],
+      "intro": "Ich kann erklären und mit einer Zeichnung begründen, weshalb es unterschiedliche Jahreszeiten gibt.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/nmg-weltraum/jahreszeiten-loesung.svg",
+          "alt": "Jahreszeiten",
+          "caption": "Eigene vereinfachte Lernzeichnung. Grössen und Abstände nicht massstabsgetreu.",
+          "gross": true
+        }
+      ]
+    },
+    {
+      "id": "lz-9",
+      "titel": "Schaltjahr",
+      "lernziele": [
+        "9"
+      ],
+      "intro": "Ich kann die Einführung des Schaltjahres erklären und begründen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Ein Umlauf um die Sonne dauert ungefähr 365 Tage und 6 Stunden. Ein normales Kalenderjahr hat 365 Tage. Nach ungefähr vier Jahren haben sich die zusätzlichen Stunden zu einem Tag angesammelt. Deshalb hat ein Schaltjahr den 29. Februar und 366 Tage. Meist ist die Jahreszahl durch 4 teilbar; bei vollen Jahrhunderten gilt zusätzlich die 400er-Regel."
+        }
+      ]
+    },
+    {
+      "id": "lz-10",
+      "titel": "15 Merkmale des Mondes",
+      "lernziele": [
+        "10"
+      ],
+      "intro": "Ich kenne 15 Merkmale des Mondes.",
+      "bloecke": [
+        {
+          "t": "liste",
+          "items": [
+            "1. Die Erde hat einen natürlichen Mond.",
+            "2. Er ist ein natürlicher Trabant der Erde.",
+            "3. Er ist ein felsiger Himmelskörper.",
+            "4. Seine Oberfläche trägt eine Schicht aus Staub und Gesteinstrümmern.",
+            "5. Auf seiner Oberfläche liegen viele Einschlagkrater.",
+            "6. Er besitzt auch Gebirge.",
+            "7. Sein Durchmesser ist rund 3475 km; er ist viel kleiner als die Erde.",
+            "8. Sein mittlerer Abstand zur Erde beträgt rund 384 400 km.",
+            "9. Seine Oberflächenschwerkraft beträgt ungefähr ein Sechstel derjenigen der Erde.",
+            "10. Er leuchtet nicht selbst, sondern reflektiert Sonnenlicht.",
+            "11. Er hat nur eine extrem dünne Gashülle und keine Atemluft.",
+            "12. Es ist kein Leben auf dem Mond bekannt.",
+            "13. Die Temperaturen unterscheiden sich sehr stark zwischen Tag und Nacht.",
+            "14. Ein Umlauf und eine Eigendrehung dauern je rund 27.3 Tage; deshalb zeigt er uns nahezu dieselbe Seite.",
+            "15. Seine Anziehungskraft ist wesentlich für Ebbe und Flut auf der Erde."
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Präzisierung zum Dossier",
+          "text": "Auf dem Mond gibt es keine Atemluft und keine Seen wie auf der Erde. Die Aussage „kein Wasser“ ist zu pauschal: Es wurde unter anderem Wassereis nahe den Polen nachgewiesen."
+        }
+      ]
+    },
+    {
+      "id": "lz-11",
+      "titel": "Mondphasen",
+      "lernziele": [
+        "11"
+      ],
+      "intro": "Ich verstehe den Wechsel der Mondphasen und kann diese korrekt benennen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/nmg-weltraum/mondphasen-loesung.svg",
+          "alt": "Mondphasen",
+          "caption": "Eigene vereinfachte Lernzeichnung. Grössen und Abstände nicht massstabsgetreu.",
+          "gross": true
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Neumond",
+            "zunehmende Sichel",
+            "zunehmender Halbmond (erstes Viertel)",
+            "zunehmender Dreiviertelmond",
+            "Vollmond",
+            "abnehmender Dreiviertelmond",
+            "abnehmender Halbmond (letztes Viertel)",
+            "abnehmende Sichel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lz-12",
+      "titel": "Zwei Weltbilder",
+      "lernziele": [
+        "12"
+      ],
+      "intro": "Ich kann das geozentrische und das heliozentrische Weltbild in eigenen Worten erklären.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Geozentrisch: Die Erde steht im Zentrum des historischen Weltbilds; Sonne und Planeten bewegen sich um sie. Heliozentrisch: Die Planeten, auch die Erde, umkreisen die Sonne. Die Sonne ist damit aber nicht der Mittelpunkt des ganzen Universums."
+        }
+      ]
+    },
+    {
+      "id": "lz-13",
+      "titel": "Sonnen- und Mondfinsternis",
+      "lernziele": [
+        "13"
+      ],
+      "intro": "Ich kann die Sonnen- und Mondfinsternis erklären.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht zwischen Sonne und Erde; sein Schatten trifft einen Teil der Erde. Mondfinsternis: Sonne - Erde - Mond. Der Mond gerät in den Erdschatten. Die Mondbahn ist geneigt; deshalb gibt es nicht bei jedem Neu- oder Vollmond eine Finsternis."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/nmg-weltraum/finsternisse-loesung.svg",
+          "alt": "Sonnen- und Mondfinsternis",
+          "caption": "Eigene vereinfachte Lernzeichnung. Grössen und Abstände nicht massstabsgetreu.",
+          "gross": true
+        }
+      ]
+    },
+    {
+      "id": "lz-14",
+      "titel": "SpaceX und NASA",
+      "lernziele": [
+        "14"
+      ],
+      "intro": "Ich kenne den Gründer von SpaceX und weiss, wie sich das private Raumfahrtunternehmen von der NASA unterscheidet.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Elon Musk gründete SpaceX 2002. SpaceX ist ein privates Raumfahrtunternehmen. NASA ist die staatliche US-Behörde für Luft- und Raumfahrt. NASA betreibt und beauftragt Forschung und Raumfahrtmissionen; Unternehmen wie SpaceX können dafür Leistungen erbringen."
+        }
+      ]
+    },
+    {
+      "id": "lz-15",
+      "titel": "Die erste Mondlandung",
+      "lernziele": [
+        "15"
+      ],
+      "intro": "Ich lerne alle wichtigen Eckdaten zur ersten Mondlandung kennen (Datum, Personen, Zitat).",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Apollo 11 landete am 20. Juli 1969 auf dem Mond. Neil Armstrong betrat ihn als erster Mensch am 21. Juli 1969 nach UTC und Schweizer Zeit; in den USA war noch der 20. Juli. Buzz Aldrin folgte ihm. Michael Collins blieb im Raumschiff in der Mondumlaufbahn. Armstrong sagte sinngemäss: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»"
+        }
+      ]
+    },
+    {
+      "id": "lz-16",
+      "titel": "Sternbilder",
+      "lernziele": [
+        "16"
+      ],
+      "intro": "Ich kann erklären, wie Sternbilder entstanden sind.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "Menschen verbanden auffällige Sterne in ihrer Vorstellung zu Figuren und gaben ihnen Namen nach Tieren, Menschen oder Gegenständen. Die Sterne eines Sternbilds können in Wirklichkeit sehr weit voneinander entfernt sein. Sternbilder helfen bei der Orientierung. Verschiedene Kulturen sahen unterschiedliche Figuren."
+        }
+      ]
+    },
+    {
+      "id": "lz-17",
+      "titel": "Ein Sternenleben",
+      "lernziele": [
+        "17"
+      ],
+      "intro": "Ich kann das Leben eines Sternes beschreiben.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Kurz erklärt",
+          "text": "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch."
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "detail-1",
+      "lernziel": "1",
+      "vorne": "Wo entsteht unser Wetter?",
+      "hinten": "In der Troposphäre, der untersten Schicht der Atmosphäre.",
+      "bildHinten": "content/img/nmg-weltraum/atmosphaere-loesung.svg",
+      "bildAlt": "Atmosphäre"
+    },
+    {
+      "id": "detail-2",
+      "lernziel": "1",
+      "vorne": "Wo liegt die Ozonschicht?",
+      "hinten": "In der Stratosphäre. Sie nimmt einen grossen Teil der schädlichen UV-Strahlung auf.",
+      "bildHinten": "content/img/nmg-weltraum/atmosphaere-loesung.svg",
+      "bildAlt": "Atmosphäre"
+    },
+    {
+      "id": "detail-3",
+      "lernziel": "2",
+      "vorne": "Stehen Fixsterne wirklich still?",
+      "hinten": "Nein. Sie erscheinen im Sternmuster nahezu unverändert, bewegen sich aber ebenfalls."
+    },
+    {
+      "id": "detail-4",
+      "lernziel": "2",
+      "vorne": "Warum ist die Sonne ein Stern?",
+      "hinten": "Sie erzeugt selbst Licht und Wärme."
+    },
+    {
+      "id": "detail-5",
+      "lernziel": "3",
+      "vorne": "Was ist eine Galaxie?",
+      "hinten": "Eine riesige Ansammlung von Sternen, Gas und Staub."
+    },
+    {
+      "id": "detail-6",
+      "lernziel": "3",
+      "vorne": "Wie heisst unsere Galaxie?",
+      "hinten": "Milchstrasse. Unser Sonnensystem gehört zu ihr."
+    },
+    {
+      "id": "detail-7",
+      "lernziel": "4",
+      "vorne": "Wie viele Planeten hat unser Sonnensystem?",
+      "hinten": "Acht. Pluto gehört zu den Zwergplaneten."
+    },
+    {
+      "id": "detail-8",
+      "lernziel": "4",
+      "vorne": "Wo liegt der Asteroidengürtel?",
+      "hinten": "Zwischen den Umlaufbahnen von Mars und Jupiter."
+    },
+    {
+      "id": "detail-9",
+      "lernziel": "5",
+      "vorne": "Wie lautet die Planetenreihenfolge?",
+      "hinten": "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.",
+      "bildHinten": "content/img/nmg-weltraum/planeten-loesung.svg",
+      "bildAlt": "Die acht Planeten"
+    },
+    {
+      "id": "detail-10",
+      "lernziel": "5",
+      "vorne": "Welche vier Planeten sind Gesteinsplaneten?",
+      "hinten": "Merkur, Venus, Erde und Mars.",
+      "bildHinten": "content/img/nmg-weltraum/planeten-loesung.svg",
+      "bildAlt": "Die acht Planeten"
+    },
+    {
+      "id": "detail-11",
+      "lernziel": "5",
+      "vorne": "Wer ist grösster, heissester und roter Planet?",
+      "hinten": "Grösster: Jupiter. Heissester: Venus. Rostrot: Mars.",
+      "bildHinten": "content/img/nmg-weltraum/planeten-loesung.svg",
+      "bildAlt": "Die acht Planeten"
+    },
+    {
+      "id": "detail-12",
+      "lernziel": "6",
+      "vorne": "Erdachse – was bedeutet das?",
+      "hinten": "Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht.",
+      "bildHinten": "content/img/nmg-weltraum/globus-loesung.svg",
+      "bildAlt": "Begriffe erklären"
+    },
+    {
+      "id": "detail-13",
+      "lernziel": "6",
+      "vorne": "Nordpol – was bedeutet das?",
+      "hinten": "Nördlicher Schnittpunkt der Erdachse mit der Erdoberfläche.",
+      "bildHinten": "content/img/nmg-weltraum/globus-loesung.svg",
+      "bildAlt": "Begriffe erklären"
+    },
+    {
+      "id": "detail-14",
+      "lernziel": "6",
+      "vorne": "Südpol – was bedeutet das?",
+      "hinten": "Südlicher Schnittpunkt der Erdachse mit der Erdoberfläche.",
+      "bildHinten": "content/img/nmg-weltraum/globus-loesung.svg",
+      "bildAlt": "Begriffe erklären"
+    },
+    {
+      "id": "detail-15",
+      "lernziel": "6",
+      "vorne": "Äquator – was bedeutet das?",
+      "hinten": "Gedachter grösster Breitenkreis; teilt die Erde in Nord- und Südhalbkugel.",
+      "bildHinten": "content/img/nmg-weltraum/globus-loesung.svg",
+      "bildAlt": "Begriffe erklären"
+    },
+    {
+      "id": "detail-16",
+      "lernziel": "6",
+      "vorne": "Nordhalbkugel – was bedeutet das?",
+      "hinten": "Die Hälfte der Erde nördlich des Äquators.",
+      "bildHinten": "content/img/nmg-weltraum/globus-loesung.svg",
+      "bildAlt": "Begriffe erklären"
+    },
+    {
+      "id": "detail-17",
+      "lernziel": "6",
+      "vorne": "Südhalbkugel – was bedeutet das?",
+      "hinten": "Die Hälfte der Erde südlich des Äquators.",
+      "bildHinten": "content/img/nmg-weltraum/globus-loesung.svg",
+      "bildAlt": "Begriffe erklären"
+    },
+    {
+      "id": "detail-18",
+      "lernziel": "6",
+      "vorne": "Lichtjahr – was bedeutet das?",
+      "hinten": "Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer."
+    },
+    {
+      "id": "detail-19",
+      "lernziel": "6",
+      "vorne": "Astronomie – was bedeutet das?",
+      "hinten": "Wissenschaft, die Himmelskörper und das Weltall erforscht."
+    },
+    {
+      "id": "detail-20",
+      "lernziel": "6",
+      "vorne": "Ellipse – was bedeutet das?",
+      "hinten": "Geschlossene ovale Kurve; die Planetenbahnen sind annähernd Ellipsen."
+    },
+    {
+      "id": "detail-21",
+      "lernziel": "6",
+      "vorne": "Trabant – was bedeutet das?",
+      "hinten": "Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond."
+    },
+    {
+      "id": "detail-22",
+      "lernziel": "7",
+      "vorne": "Wie weit ist die Sonne von der Erde entfernt?",
+      "hinten": "Im Mittel rund 150 Millionen Kilometer."
+    },
+    {
+      "id": "detail-23",
+      "lernziel": "7",
+      "vorne": "Wie heiss ist die Sonne?",
+      "hinten": "Sichtbare Oberfläche ungefähr 5500 °C; Kern ungefähr 15 Millionen °C."
+    },
+    {
+      "id": "detail-24",
+      "lernziel": "7",
+      "vorne": "Wie gross ist die Sonne und woraus besteht sie?",
+      "hinten": "Durchmesser rund 1.4 Millionen Kilometer. Vor allem Wasserstoff und Helium."
+    },
+    {
+      "id": "detail-25",
+      "lernziel": "8",
+      "vorne": "Was verursacht die Jahreszeiten?",
+      "hinten": "Die Neigung der Erdachse zusammen mit dem Umlauf um die Sonne. Nicht hauptsächlich der Abstand zur Sonne.",
+      "bildHinten": "content/img/nmg-weltraum/jahreszeiten-loesung.svg",
+      "bildAlt": "Jahreszeiten"
+    },
+    {
+      "id": "detail-26",
+      "lernziel": "8",
+      "vorne": "Warum ist der Sommer wärmer?",
+      "hinten": "Auf der betreffenden Halbkugel treffen die Strahlen steiler auf und die Tage sind länger.",
+      "bildHinten": "content/img/nmg-weltraum/jahreszeiten-loesung.svg",
+      "bildAlt": "Jahreszeiten"
+    },
+    {
+      "id": "detail-27",
+      "lernziel": "9",
+      "vorne": "Wozu gibt es den 29. Februar?",
+      "hinten": "Er gleicht die zusätzlichen Stunden des Erdenumlaufs gegenüber einem 365-Tage-Kalender aus."
+    },
+    {
+      "id": "detail-28",
+      "lernziel": "10",
+      "vorne": "Warum sieht man den Mond?",
+      "hinten": "Er reflektiert Sonnenlicht; er erzeugt kein eigenes sichtbares Licht."
+    },
+    {
+      "id": "detail-29",
+      "lernziel": "10",
+      "vorne": "Wie stark zieht der Mond an?",
+      "hinten": "An seiner Oberfläche beträgt die Schwerkraft ungefähr ein Sechstel derjenigen auf der Erde."
+    },
+    {
+      "id": "detail-30",
+      "lernziel": "10",
+      "vorne": "Gibt es auf dem Mond Wasser?",
+      "hinten": "Ja, unter anderem Wassereis in dauerhaft schattigen Gebieten nahe den Polen. Es gibt dort keine Seen wie auf der Erde."
+    },
+    {
+      "id": "detail-31",
+      "lernziel": "11",
+      "vorne": "Umlauf oder Phasenzyklus – wie lange?",
+      "hinten": "Umlauf um die Erde relativ zu den Sternen: rund 27.3 Tage. Von Neumond zu Neumond: rund 29.5 Tage.",
+      "bildHinten": "content/img/nmg-weltraum/mondphasen-loesung.svg",
+      "bildAlt": "Mondphasen"
+    },
+    {
+      "id": "detail-32",
+      "lernziel": "11",
+      "vorne": "Macht der Erdschatten die normalen Mondphasen?",
+      "hinten": "Nein. Wir sehen verschieden viel der von der Sonne beleuchteten Mondhälfte.",
+      "bildHinten": "content/img/nmg-weltraum/mondphasen-loesung.svg",
+      "bildAlt": "Mondphasen"
+    },
+    {
+      "id": "detail-33",
+      "lernziel": "12",
+      "vorne": "Was bedeutet geozentrisch?",
+      "hinten": "Die Erde im Zentrum des historischen Weltbilds."
+    },
+    {
+      "id": "detail-34",
+      "lernziel": "12",
+      "vorne": "Was bedeutet heliozentrisch?",
+      "hinten": "Die Sonne im Zentrum der Planetenbahnen. Die Erde ist einer ihrer Planeten."
+    },
+    {
+      "id": "detail-35",
+      "lernziel": "13",
+      "vorne": "Sonnenfinsternis: Welche Reihenfolge?",
+      "hinten": "Sonne - Mond - Erde. Der Mondschatten trifft einen Teil der Erde.",
+      "bildHinten": "content/img/nmg-weltraum/finsternisse-loesung.svg",
+      "bildAlt": "Sonnen- und Mondfinsternis"
+    },
+    {
+      "id": "detail-36",
+      "lernziel": "13",
+      "vorne": "Mondfinsternis: Welche Reihenfolge?",
+      "hinten": "Sonne - Erde - Mond. Der Mond gerät in den Erdschatten.",
+      "bildHinten": "content/img/nmg-weltraum/finsternisse-loesung.svg",
+      "bildAlt": "Sonnen- und Mondfinsternis"
+    },
+    {
+      "id": "detail-37",
+      "lernziel": "14",
+      "vorne": "Wer gründete SpaceX?",
+      "hinten": "Elon Musk im Jahr 2002."
+    },
+    {
+      "id": "detail-38",
+      "lernziel": "14",
+      "vorne": "Ist NASA eine private Firma?",
+      "hinten": "Nein. NASA ist die staatliche US-Behörde für Luft- und Raumfahrt. SpaceX ist ein privates Unternehmen."
+    },
+    {
+      "id": "detail-39",
+      "lernziel": "15",
+      "vorne": "Apollo 11: Landung oder erster Schritt?",
+      "hinten": "Landung: 20. Juli 1969. Erster Schritt: 21. Juli 1969 nach UTC und Schweizer Zeit, in den USA noch 20. Juli."
+    },
+    {
+      "id": "detail-40",
+      "lernziel": "15",
+      "vorne": "Welche Rollen hatten Armstrong, Aldrin und Collins?",
+      "hinten": "Armstrong zuerst auf dem Mond, Aldrin folgte; Collins blieb in der Mondumlaufbahn."
+    },
+    {
+      "id": "detail-41",
+      "lernziel": "15",
+      "vorne": "Was sagte Armstrong sinngemäss?",
+      "hinten": "Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit."
+    },
+    {
+      "id": "detail-42",
+      "lernziel": "16",
+      "vorne": "Wer erfand die Linien zwischen den Sternen?",
+      "hinten": "Menschen dachten sich Figuren aus und gaben ihnen Namen. Im Weltraum gibt es diese Verbindungslinien nicht."
+    },
+    {
+      "id": "detail-43",
+      "lernziel": "16",
+      "vorne": "Warum sieht man nicht immer dieselben Sternbilder?",
+      "hinten": "Unser Blick in den Nachthimmel ändert sich im Jahreslauf mit der Erdbahn. Auch Ort und Uhrzeit spielen eine Rolle."
+    },
+    {
+      "id": "detail-44",
+      "lernziel": "17",
+      "vorne": "Wie entsteht ein Stern?",
+      "hinten": "Schwerkraft zieht Gas und Staub zusammen. Im heissen Inneren beginnt Kernfusion."
+    },
+    {
+      "id": "detail-45",
+      "lernziel": "17",
+      "vorne": "Wie endet ein Stern wie unsere Sonne?",
+      "hinten": "Er wird Roter Riese, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg."
+    },
+    {
+      "id": "detail-46",
+      "lernziel": "17",
+      "vorne": "Wird jeder Stern zum Schwarzen Loch?",
+      "hinten": "Nein. Nur bestimmte sehr massereiche Sterne können so enden; andere hinterlassen z.B. Weisse Zwerge oder Neutronensterne."
+    }
+  ],
+  "uebungen": [
+    {
+      "id": "w01",
+      "nr": "1",
+      "titel": "Vier Schichten",
+      "typ": "offen",
+      "lernziel": "1",
+      "frage": "Beschrifte die Schichten der Atmosphäre. In welcher spielt sich fast das ganze Wetter ab? Wo liegt die Ozonschicht?",
+      "musterloesung": [
+        "Von unten nach oben: Troposphäre (Wetter), Stratosphäre (Ozonschicht), Mesosphäre (viele Meteore verglühen), Thermosphäre (sehr dünne Luft, u.a. Polarlichter). Darüber liegt die Exosphäre als äusserster Übergangsbereich. Im Dossier werden die ersten vier beschrieben."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5,
+      "bild": "content/img/nmg-weltraum/atmosphaere.svg",
+      "bildAlt": "Vier Schichten",
+      "loesungBild": "content/img/nmg-weltraum/atmosphaere-loesung.svg"
+    },
+    {
+      "id": "w02",
+      "nr": "2",
+      "titel": "Leuchtet selbst oder wird beleuchtet?",
+      "typ": "offen",
+      "lernziel": "2",
+      "frage": "Ordne Sonne, Erde, Mars und Mond zu: Stern, Planet oder natürlicher Trabant. Erkläre, weshalb wir jeden davon sehen können.",
+      "musterloesung": [
+        "Sonne: Stern, erzeugt eigenes Licht. Erde und Mars: Planeten, reflektieren Sonnenlicht. Mond: natürlicher Trabant, reflektiert Sonnenlicht."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w03",
+      "nr": "3",
+      "titel": "Unsere kosmische Adresse",
+      "typ": "offen",
+      "lernziel": "3",
+      "frage": "Ordne vom Kleineren zum Grösseren: Milchstrasse, Erde, Sonnensystem. Beschreibe dann die Milchstrasse.",
+      "musterloesung": [
+        "Erde → Sonnensystem → Milchstrasse.",
+        "Die Milchstrasse ist unsere Galaxie: eine riesige Ansammlung von Sternen, Gas und Staub mit Spiralarmen. Zu ihren Sternen gehört unsere Sonne. An einem dunklen Himmel sehen wir einen Teil als milchiges Band. Unser Sonnensystem ist nur ein winziger Teil davon."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w04",
+      "nr": "4",
+      "titel": "Was gehört zum Sonnensystem?",
+      "typ": "offen",
+      "lernziel": "4",
+      "frage": "Nenne den Stern im Zentrum, die Anzahl der Planeten und zwei weitere Arten von Himmelskörpern. Was hält die Planeten auf ihren Bahnen?",
+      "musterloesung": [
+        "Die Sonne ist der Stern im Zentrum unseres Sonnensystems. Acht Planeten umkreisen sie; dazu kommen Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne lenkt die Planeten auf ihren Bahnen. Zwischen Mars und Jupiter liegt der Asteroidengürtel. Pluto ist ein Zwergplanet."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w05",
+      "nr": "5",
+      "titel": "Acht Planeten in Reihenfolge",
+      "typ": "offen",
+      "lernziel": "5",
+      "frage": "Beschrifte die Planeten von der Sonne aus. Schreibe einen passenden Merksatz dazu.",
+      "musterloesung": [
+        "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind Gesteinsplaneten. Jupiter und Saturn sind Gasriesen; Uranus und Neptun Eisriesen. Merksatz: Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5,
+      "bild": "content/img/nmg-weltraum/planeten.svg",
+      "bildAlt": "Acht Planeten in Reihenfolge",
+      "loesungBild": "content/img/nmg-weltraum/planeten-loesung.svg"
+    },
+    {
+      "id": "w06",
+      "nr": "6",
+      "titel": "Planeten-Steckbriefe",
+      "typ": "offen",
+      "lernziel": "5",
+      "frage": "Welcher Planet passt? a) rostrot, b) grösster Planet, c) auffällige Ringe, d) heissester Planet. Beschreibe zusätzlich Uranus und Neptun mit je einer Farbe.",
+      "musterloesung": [
+        "a) Mars. b) Jupiter. c) Saturn. d) Venus. Uranus: hellblau/türkis. Neptun: blau."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w07",
+      "nr": "7",
+      "titel": "Die Erde beschriften",
+      "typ": "offen",
+      "lernziel": "6",
+      "frage": "Beschrifte die drei nummerierten Stellen. Markiere Nord- und Südhalbkugel. Erkläre Erdachse und Äquator.",
+      "musterloesung": [
+        "Erdachse: Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht.",
+        "Gedachter grösster Breitenkreis; teilt die Erde in Nord- und Südhalbkugel.",
+        "1 Nordpol, 2 Äquator, 3 Südpol."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5,
+      "bild": "content/img/nmg-weltraum/globus.svg",
+      "bildAlt": "Die Erde beschriften",
+      "loesungBild": "content/img/nmg-weltraum/globus-loesung.svg"
+    },
+    {
+      "id": "w08",
+      "nr": "8",
+      "titel": "Begriffe mit eigenen Worten",
+      "typ": "offen",
+      "lernziel": "6",
+      "frage": "Erkläre Lichtjahr, Astronomie, Ellipse und Trabant. Warum ist ein Lichtjahr keine Zeitdauer?",
+      "musterloesung": [
+        "Lichtjahr: Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer.",
+        "Astronomie: Wissenschaft, die Himmelskörper und das Weltall erforscht.",
+        "Ellipse: Geschlossene ovale Kurve; die Planetenbahnen sind annähernd Ellipsen.",
+        "Trabant: Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w09",
+      "nr": "9",
+      "titel": "Die Sonne in Zahlen",
+      "typ": "offen",
+      "lernziel": "7",
+      "frage": "Notiere fünf Fakten zur Sonne: Abstand zur Erde, Durchmesser, Oberflächen- und Kerntemperatur sowie Bestandteile.",
+      "musterloesung": [
+        "Die Sonne ist rund 150 Millionen Kilometer von der Erde entfernt.",
+        "Ihr Durchmesser beträgt ungefähr 1.4 Millionen Kilometer.",
+        "Die sichtbare Oberfläche ist ungefähr 5500 °C heiss.",
+        "Im Kern sind es ungefähr 15 Millionen °C.",
+        "Sie besteht vor allem aus Wasserstoff und Helium."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w10",
+      "nr": "10",
+      "titel": "Wahr oder falsch?",
+      "typ": "offen",
+      "lernziel": "7",
+      "frage": "Verbessere die falschen Aussagen: a) Die Sonne ist ein Planet. b) Sie besteht vor allem aus Wasserstoff und Helium. c) Ihre Energie ist für das Leben auf der Erde wichtig.",
+      "musterloesung": [
+        "a) Falsch: Sie ist ein Stern. b) Richtig. c) Richtig."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w11",
+      "nr": "11",
+      "titel": "Sommer hier, Winter dort",
+      "typ": "offen",
+      "lernziel": "8",
+      "frage": "Beschrifte A und B für die Nordhalbkugel. Erkläre mit Sonnenstrahlen und Tageslänge, warum die Jahreszeiten verschieden sind.",
+      "musterloesung": [
+        "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten.",
+        "A Sommer, B Winter auf der Nordhalbkugel."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5,
+      "bild": "content/img/nmg-weltraum/jahreszeiten.svg",
+      "bildAlt": "Sommer hier, Winter dort",
+      "loesungBild": "content/img/nmg-weltraum/jahreszeiten-loesung.svg"
+    },
+    {
+      "id": "w12",
+      "nr": "12",
+      "titel": "Der Kalender braucht Hilfe",
+      "typ": "offen",
+      "lernziel": "9",
+      "frage": "Erkläre das Schaltjahr. Welcher zusätzliche Tag wird eingefügt? Wie viele Tage hat ein solches Jahr?",
+      "musterloesung": [
+        "Ein Umlauf um die Sonne dauert ungefähr 365 Tage und 6 Stunden. Ein normales Kalenderjahr hat 365 Tage. Nach ungefähr vier Jahren haben sich die zusätzlichen Stunden zu einem Tag angesammelt. Deshalb hat ein Schaltjahr den 29. Februar und 366 Tage. Meist ist die Jahreszahl durch 4 teilbar; bei vollen Jahrhunderten gilt zusätzlich die 400er-Regel."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w13",
+      "nr": "13",
+      "titel": "Mondwissen sammeln",
+      "typ": "offen",
+      "lernziel": "10",
+      "frage": "Schreibe acht unterschiedliche Mondmerkmale auf. Beantworte auch: Warum braucht ein Mensch dort einen Raumanzug?",
+      "musterloesung": [
+        "Die Erde hat einen natürlichen Mond.",
+        "Er ist ein natürlicher Trabant der Erde.",
+        "Er ist ein felsiger Himmelskörper.",
+        "Seine Oberfläche trägt eine Schicht aus Staub und Gesteinstrümmern.",
+        "Auf seiner Oberfläche liegen viele Einschlagkrater.",
+        "Er besitzt auch Gebirge.",
+        "Sein Durchmesser ist rund 3475 km; er ist viel kleiner als die Erde.",
+        "Sein mittlerer Abstand zur Erde beträgt rund 384 400 km.",
+        "Seine Oberflächenschwerkraft beträgt ungefähr ein Sechstel derjenigen der Erde.",
+        "Er leuchtet nicht selbst, sondern reflektiert Sonnenlicht.",
+        "Er hat nur eine extrem dünne Gashülle und keine Atemluft.",
+        "Es ist kein Leben auf dem Mond bekannt.",
+        "Die Temperaturen unterscheiden sich sehr stark zwischen Tag und Nacht.",
+        "Ein Umlauf und eine Eigendrehung dauern je rund 27.3 Tage; deshalb zeigt er uns nahezu dieselbe Seite.",
+        "Seine Anziehungskraft ist wesentlich für Ebbe und Flut auf der Erde.",
+        "Es gibt keine Atemluft und keinen ausreichenden Luftdruck; der Anzug schützt auch vor extremen Temperaturen."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w14",
+      "nr": "14",
+      "titel": "Vier Hauptphasen",
+      "typ": "offen",
+      "lernziel": "11",
+      "frage": "Benenne die vier abgebildeten Mondphasen. Zeichne zusätzlich eine zunehmende und eine abnehmende Sichel.",
+      "musterloesung": [
+        "Neumond, zunehmender Halbmond (erstes Viertel), Vollmond, abnehmender Halbmond (letztes Viertel).",
+        "Auf der Nordhalbkugel ist die zunehmende Sichel rechts hell, die abnehmende links."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5,
+      "bild": "content/img/nmg-weltraum/mondphasen.svg",
+      "bildAlt": "Vier Hauptphasen",
+      "loesungBild": "content/img/nmg-weltraum/mondphasen-loesung.svg"
+    },
+    {
+      "id": "w15",
+      "nr": "15",
+      "titel": "Die Mondphasen erklären",
+      "typ": "offen",
+      "lernziel": "11",
+      "frage": "Warum sehen wir nicht immer die ganze beleuchtete Mondhälfte? Unterscheide einen Phasenzyklus und einen Umlauf des Mondes.",
+      "musterloesung": [
+        "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage.",
+        "Phasenzyklus rund 29.5 Tage; Umlauf relativ zu den Sternen rund 27.3 Tage."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w16",
+      "nr": "16",
+      "titel": "Zwei Arten von Finsternissen",
+      "typ": "offen",
+      "lernziel": "13",
+      "frage": "Beschrifte A und B. Erkläre jeweils die Rolle des Schattens. Weshalb gibt es nicht jeden Monat eine Finsternis?",
+      "musterloesung": [
+        "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht zwischen Sonne und Erde; sein Schatten trifft einen Teil der Erde. Mondfinsternis: Sonne - Erde - Mond. Der Mond gerät in den Erdschatten. Die Mondbahn ist geneigt; deshalb gibt es nicht bei jedem Neu- oder Vollmond eine Finsternis."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5,
+      "bild": "content/img/nmg-weltraum/finsternisse.svg",
+      "bildAlt": "Zwei Arten von Finsternissen",
+      "loesungBild": "content/img/nmg-weltraum/finsternisse-loesung.svg"
+    },
+    {
+      "id": "w17",
+      "nr": "17",
+      "titel": "Erde oder Sonne im Zentrum?",
+      "typ": "offen",
+      "lernziel": "12",
+      "frage": "Zeichne je eine einfache Skizze zum geozentrischen und zum heliozentrischen Weltbild. Beschrifte Erde und Sonne.",
+      "musterloesung": [
+        "Geozentrisch: Die Erde steht im Zentrum des historischen Weltbilds; Sonne und Planeten bewegen sich um sie. Heliozentrisch: Die Planeten, auch die Erde, umkreisen die Sonne. Die Sonne ist damit aber nicht der Mittelpunkt des ganzen Universums."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w18",
+      "nr": "18",
+      "titel": "NASA und SpaceX vergleichen",
+      "typ": "offen",
+      "lernziel": "14",
+      "frage": "Nenne den Gründer von SpaceX. Schreibe einen Satz über SpaceX und einen über NASA. Wie können beide zusammenarbeiten?",
+      "musterloesung": [
+        "Elon Musk gründete SpaceX 2002. SpaceX ist ein privates Raumfahrtunternehmen. NASA ist die staatliche US-Behörde für Luft- und Raumfahrt. NASA betreibt und beauftragt Forschung und Raumfahrtmissionen; Unternehmen wie SpaceX können dafür Leistungen erbringen."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w19",
+      "nr": "19",
+      "titel": "Wer war wo?",
+      "typ": "offen",
+      "lernziel": "15",
+      "frage": "Was taten bei Apollo 11 Neil Armstrong, Buzz Aldrin und Michael Collins? Schreibe zu jeder Person einen Satz.",
+      "musterloesung": [
+        "Armstrong betrat als Erster den Mond. Aldrin folgte und erkundete ebenfalls die Oberfläche. Collins blieb im Kommandomodul in der Mondumlaufbahn."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w20",
+      "nr": "20",
+      "titel": "Zwei Daten und ein Satz",
+      "typ": "offen",
+      "lernziel": "15",
+      "frage": "Nenne Landedatum und Datum des ersten Schritts nach Schweizer Zeit. Schreibe Armstrongs berühmten Satz sinngemäss auf.",
+      "musterloesung": [
+        "Apollo 11 landete am 20. Juli 1969 auf dem Mond. Neil Armstrong betrat ihn als erster Mensch am 21. Juli 1969 nach UTC und Schweizer Zeit; in den USA war noch der 20. Juli. Buzz Aldrin folgte ihm. Michael Collins blieb im Raumschiff in der Mondumlaufbahn. Armstrong sagte sinngemäss: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»"
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w21",
+      "nr": "21",
+      "titel": "Sternbilder sind gedachte Figuren",
+      "typ": "offen",
+      "lernziel": "16",
+      "frage": "Wie entstanden Sternbilder? Nenne zwei bekannte Sternmuster aus dem Dossier und erkläre ihren Nutzen.",
+      "musterloesung": [
+        "Menschen verbanden auffällige Sterne in ihrer Vorstellung zu Figuren und gaben ihnen Namen nach Tieren, Menschen oder Gegenständen. Die Sterne eines Sternbilds können in Wirklichkeit sehr weit voneinander entfernt sein. Sternbilder helfen bei der Orientierung. Verschiedene Kulturen sahen unterschiedliche Figuren.",
+        "Beispiele: Grosser Wagen, Kleiner Wagen, Kassiopeia, Drache. Sie helfen bei der Orientierung. Grosser und Kleiner Wagen sind bekannte Muster innerhalb grösserer Sternbilder."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w22",
+      "nr": "22",
+      "titel": "Ein Sternenleben ordnen",
+      "typ": "offen",
+      "lernziel": "17",
+      "frage": "Ordne für einen Stern wie die Sonne: Weisser Zwerg, Gas- und Staubwolke, Roter Riese, lange leuchtender Stern. Erkläre jeden Übergang kurz.",
+      "musterloesung": [
+        "Gas- und Staubwolke → lange leuchtender Stern → Roter Riese → Weisser Zwerg.",
+        "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w23",
+      "nr": "23",
+      "titel": "Drei typische Denkfehler",
+      "typ": "offen",
+      "lernziel": "8",
+      "frage": "Verbessere: a) Sommer entsteht nur, weil die Erde näher bei der Sonne ist. b) Mondphasen entstehen durch den Erdschatten. c) Alle Sterne werden am Ende Schwarze Löcher.",
+      "musterloesung": [
+        "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten.",
+        "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage.",
+        "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "w24",
+      "nr": "24",
+      "titel": "Kleine Forscherfrage",
+      "typ": "offen",
+      "lernziel": "16",
+      "frage": "Eine Freundin meint: «Die Sterne eines Sternbilds sind Nachbarn und stehen still.» Erkläre, was daran irreführend ist.",
+      "musterloesung": [
+        "Die Sterne können sehr verschieden weit entfernt sein. Die Verbindungslinien sind nur gedacht. Auch Sterne bewegen sich; ihre Muster verändern sich für uns meist erst über sehr lange Zeit."
+      ],
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Passender Ansatz bzw. richtige Zuordnung",
+          "punkte": 1
+        },
+        {
+          "text": "Vollständige Erklärung oder passende Zeichnung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 5
+    },
+    {
+      "id": "check-1",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "Wo liegt die Ozonschicht?",
+      "optionen": [
+        "Troposphäre",
+        "Mesosphäre",
+        "Stratosphäre"
+      ],
+      "richtig": 2,
+      "punkte": 1,
+      "erklaerung": "Von unten nach oben: Troposphäre (Wetter), Stratosphäre (Ozonschicht), Mesosphäre (viele Meteore verglühen), Thermosphäre (sehr dünne Luft, u.a. Polarlichter). Darüber liegt die Exosphäre als äusserster Übergangsbereich. Im Dossier werden die ersten vier beschrieben."
+    },
+    {
+      "id": "check-2",
+      "lernziel": "2",
+      "typ": "mc",
+      "frage": "Welcher Körper erzeugt selbst Sternlicht?",
+      "optionen": [
+        "Mond",
+        "Sonne",
+        "Mars"
+      ],
+      "richtig": 1,
+      "punkte": 1,
+      "erklaerung": "Ein Stern erzeugt selbst Licht und Wärme; unsere Sonne ist ein Stern. Ein Planet erzeugt kein eigenes sichtbares Sternlicht und umkreist einen Stern. Wir sehen ihn vor allem im reflektierten Licht. «Fixstern» bedeutet nur, dass seine Lage im Sternmuster fast unverändert erscheint. Auch Sterne bewegen sich."
+    },
+    {
+      "id": "check-3",
+      "lernziel": "3",
+      "typ": "mc",
+      "frage": "Was ist die Milchstrasse?",
+      "optionen": [
+        "Unsere Galaxie",
+        "Ein einzelner Planet",
+        "Eine Wolke in der Erdatmosphäre"
+      ],
+      "richtig": 0,
+      "punkte": 1,
+      "erklaerung": "Die Milchstrasse ist unsere Galaxie: eine riesige Ansammlung von Sternen, Gas und Staub mit Spiralarmen. Zu ihren Sternen gehört unsere Sonne. An einem dunklen Himmel sehen wir einen Teil als milchiges Band. Unser Sonnensystem ist nur ein winziger Teil davon."
+    },
+    {
+      "id": "check-4",
+      "lernziel": "4",
+      "typ": "mc",
+      "frage": "Wie viele Planeten umkreisen die Sonne?",
+      "optionen": [
+        "Neun",
+        "Sieben",
+        "Acht"
+      ],
+      "richtig": 2,
+      "punkte": 1,
+      "erklaerung": "Die Sonne ist der Stern im Zentrum unseres Sonnensystems. Acht Planeten umkreisen sie; dazu kommen Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne lenkt die Planeten auf ihren Bahnen. Zwischen Mars und Jupiter liegt der Asteroidengürtel. Pluto ist ein Zwergplanet."
+    },
+    {
+      "id": "check-5",
+      "lernziel": "5",
+      "typ": "mc",
+      "frage": "Welcher Planet steht direkt nach der Erde?",
+      "optionen": [
+        "Jupiter",
+        "Mars",
+        "Venus"
+      ],
+      "richtig": 1,
+      "punkte": 1,
+      "erklaerung": "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind Gesteinsplaneten. Jupiter und Saturn sind Gasriesen; Uranus und Neptun Eisriesen. Merksatz: Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel."
+    },
+    {
+      "id": "check-6",
+      "lernziel": "6",
+      "typ": "mc",
+      "frage": "Ein Lichtjahr misst …",
+      "optionen": [
+        "eine Entfernung",
+        "eine Zeitdauer",
+        "eine Temperatur"
+      ],
+      "richtig": 0,
+      "punkte": 1,
+      "erklaerung": "Erdachse: Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht.\nNordpol: Nördlicher Schnittpunkt der Erdachse mit der Erdoberfläche.\nSüdpol: Südlicher Schnittpunkt der Erdachse mit der Erdoberfläche.\nÄquator: Gedachter grösster Breitenkreis; teilt die Erde in Nord- und Südhalbkugel.\nNordhalbkugel: Die Hälfte der Erde nördlich des Äquators.\nSüdhalbkugel: Die Hälfte der Erde südlich des Äquators.\nLichtjahr: Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer.\nAstronomie: Wissenschaft, die Himmelskörper und das Weltall erforscht.\nEllipse: Geschlossene ovale Kurve; die Planetenbahnen sind annähernd Ellipsen.\nTrabant: Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond."
+    },
+    {
+      "id": "check-7",
+      "lernziel": "7",
+      "typ": "mc",
+      "frage": "Die Sonne besteht vor allem aus …",
+      "optionen": [
+        "festem Eisen und Stein",
+        "Sauerstoff und Wasser",
+        "Wasserstoff und Helium"
+      ],
+      "richtig": 2,
+      "punkte": 1,
+      "erklaerung": "Die Sonne ist rund 150 Millionen Kilometer von der Erde entfernt.\nIhr Durchmesser beträgt ungefähr 1.4 Millionen Kilometer.\nDie sichtbare Oberfläche ist ungefähr 5500 °C heiss.\nIm Kern sind es ungefähr 15 Millionen °C.\nSie besteht vor allem aus Wasserstoff und Helium."
+    },
+    {
+      "id": "check-8",
+      "lernziel": "8",
+      "typ": "mc",
+      "frage": "Jahreszeiten entstehen hauptsächlich durch …",
+      "optionen": [
+        "Sonnenfinsternisse",
+        "die geneigte Erdachse und den Umlauf",
+        "den wechselnden Abstand zum Mond"
+      ],
+      "richtig": 1,
+      "punkte": 1,
+      "erklaerung": "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten."
+    },
+    {
+      "id": "check-9",
+      "lernziel": "9",
+      "typ": "mc",
+      "frage": "Wie viele Tage hat ein Schaltjahr?",
+      "optionen": [
+        "366",
+        "365",
+        "364"
+      ],
+      "richtig": 0,
+      "punkte": 1,
+      "erklaerung": "Ein Umlauf um die Sonne dauert ungefähr 365 Tage und 6 Stunden. Ein normales Kalenderjahr hat 365 Tage. Nach ungefähr vier Jahren haben sich die zusätzlichen Stunden zu einem Tag angesammelt. Deshalb hat ein Schaltjahr den 29. Februar und 366 Tage. Meist ist die Jahreszahl durch 4 teilbar; bei vollen Jahrhunderten gilt zusätzlich die 400er-Regel."
+    },
+    {
+      "id": "check-10",
+      "lernziel": "10",
+      "typ": "mc",
+      "frage": "Weshalb leuchtet der Mond für uns?",
+      "optionen": [
+        "Er brennt",
+        "Die Erde erzeugt sein Licht",
+        "Er reflektiert Sonnenlicht"
+      ],
+      "richtig": 2,
+      "punkte": 1,
+      "erklaerung": "1. Die Erde hat einen natürlichen Mond.\n2. Er ist ein natürlicher Trabant der Erde.\n3. Er ist ein felsiger Himmelskörper.\n4. Seine Oberfläche trägt eine Schicht aus Staub und Gesteinstrümmern.\n5. Auf seiner Oberfläche liegen viele Einschlagkrater.\n6. Er besitzt auch Gebirge.\n7. Sein Durchmesser ist rund 3475 km; er ist viel kleiner als die Erde.\n8. Sein mittlerer Abstand zur Erde beträgt rund 384 400 km.\n9. Seine Oberflächenschwerkraft beträgt ungefähr ein Sechstel derjenigen der Erde.\n10. Er leuchtet nicht selbst, sondern reflektiert Sonnenlicht.\n11. Er hat nur eine extrem dünne Gashülle und keine Atemluft.\n12. Es ist kein Leben auf dem Mond bekannt.\n13. Die Temperaturen unterscheiden sich sehr stark zwischen Tag und Nacht.\n14. Ein Umlauf und eine Eigendrehung dauern je rund 27.3 Tage; deshalb zeigt er uns nahezu dieselbe Seite.\n15. Seine Anziehungskraft ist wesentlich für Ebbe und Flut auf der Erde."
+    },
+    {
+      "id": "check-11",
+      "lernziel": "11",
+      "typ": "mc",
+      "frage": "Der vollständige Phasenzyklus dauert ungefähr …",
+      "optionen": [
+        "365 Tage",
+        "29.5 Tage",
+        "24 Stunden"
+      ],
+      "richtig": 1,
+      "punkte": 1,
+      "erklaerung": "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage."
+    },
+    {
+      "id": "check-12",
+      "lernziel": "12",
+      "typ": "mc",
+      "frage": "Heliozentrisch bedeutet …",
+      "optionen": [
+        "Die Planeten umkreisen die Sonne",
+        "Die Erde ist Zentrum des Universums",
+        "Der Mond erzeugt eigenes Licht"
+      ],
+      "richtig": 0,
+      "punkte": 1,
+      "erklaerung": "Geozentrisch: Die Erde steht im Zentrum des historischen Weltbilds; Sonne und Planeten bewegen sich um sie. Heliozentrisch: Die Planeten, auch die Erde, umkreisen die Sonne. Die Sonne ist damit aber nicht der Mittelpunkt des ganzen Universums."
+    },
+    {
+      "id": "check-13",
+      "lernziel": "13",
+      "typ": "mc",
+      "frage": "Bei einer Mondfinsternis steht in der Mitte …",
+      "optionen": [
+        "der Mond",
+        "die Sonne",
+        "die Erde"
+      ],
+      "richtig": 2,
+      "punkte": 1,
+      "erklaerung": "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht zwischen Sonne und Erde; sein Schatten trifft einen Teil der Erde. Mondfinsternis: Sonne - Erde - Mond. Der Mond gerät in den Erdschatten. Die Mondbahn ist geneigt; deshalb gibt es nicht bei jedem Neu- oder Vollmond eine Finsternis."
+    },
+    {
+      "id": "check-14",
+      "lernziel": "14",
+      "typ": "mc",
+      "frage": "SpaceX wurde gegründet von …",
+      "optionen": [
+        "Michael Collins",
+        "Elon Musk",
+        "Neil Armstrong"
+      ],
+      "richtig": 1,
+      "punkte": 1,
+      "erklaerung": "Elon Musk gründete SpaceX 2002. SpaceX ist ein privates Raumfahrtunternehmen. NASA ist die staatliche US-Behörde für Luft- und Raumfahrt. NASA betreibt und beauftragt Forschung und Raumfahrtmissionen; Unternehmen wie SpaceX können dafür Leistungen erbringen."
+    },
+    {
+      "id": "check-15",
+      "lernziel": "15",
+      "typ": "mc",
+      "frage": "Wer blieb bei Apollo 11 in der Mondumlaufbahn?",
+      "optionen": [
+        "Michael Collins",
+        "Neil Armstrong",
+        "Buzz Aldrin"
+      ],
+      "richtig": 0,
+      "punkte": 1,
+      "erklaerung": "Apollo 11 landete am 20. Juli 1969 auf dem Mond. Neil Armstrong betrat ihn als erster Mensch am 21. Juli 1969 nach UTC und Schweizer Zeit; in den USA war noch der 20. Juli. Buzz Aldrin folgte ihm. Michael Collins blieb im Raumschiff in der Mondumlaufbahn. Armstrong sagte sinngemäss: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»"
+    },
+    {
+      "id": "check-16",
+      "lernziel": "16",
+      "typ": "mc",
+      "frage": "Sternbilder sind …",
+      "optionen": [
+        "Sterne mit echten Verbindungslinien",
+        "Planetenbahnen",
+        "gedachte Figuren aus unserer Sicht"
+      ],
+      "richtig": 2,
+      "punkte": 1,
+      "erklaerung": "Menschen verbanden auffällige Sterne in ihrer Vorstellung zu Figuren und gaben ihnen Namen nach Tieren, Menschen oder Gegenständen. Die Sterne eines Sternbilds können in Wirklichkeit sehr weit voneinander entfernt sein. Sternbilder helfen bei der Orientierung. Verschiedene Kulturen sahen unterschiedliche Figuren."
+    },
+    {
+      "id": "check-17",
+      "lernziel": "17",
+      "typ": "mc",
+      "frage": "Ein Stern wie die Sonne hinterlässt später einen …",
+      "optionen": [
+        "grossen Gesteinsmond",
+        "Weissen Zwerg",
+        "neuen Planeten"
+      ],
+      "richtig": 1,
+      "punkte": 1,
+      "erklaerung": "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch."
+    }
+  ],
+  "pruefungen": [
+    {
+      "id": "probe-60",
+      "titel": "Mission Weltraum - Probeprüfung zu allen 17 Lernzielen",
+      "richtzeit": 60,
+      "hinweis": "60 Punkte. Antworte in eigenen Worten, zeichne auf Papier und beschrifte sorgfältig. Bei Bedarf in zwei Lernblöcke aufteilen. Das ist eine Übungsprüfung, keine Vorhersage der echten Prüfung. Lösungen erst nach dem Bearbeiten ansehen.",
+      "aufgaben": [
+        {
+          "id": "w01",
+          "nr": "1",
+          "titel": "Unsere Lufthülle",
+          "typ": "offen",
+          "lernziel": "1",
+          "frage": "Beschrifte die vier im Dossier beschriebenen Schichten von unten nach oben.",
+          "musterloesung": [
+            "Von unten nach oben: Troposphäre (Wetter), Stratosphäre (Ozonschicht), Mesosphäre (viele Meteore verglühen), Thermosphäre (sehr dünne Luft, u.a. Polarlichter). Darüber liegt die Exosphäre als äusserster Übergangsbereich. Im Dossier werden die ersten vier beschrieben."
+          ],
+          "punkte": 4,
+          "kriterien": [
+            {
+              "text": "Troposphäre unten",
+              "punkte": 1
+            },
+            {
+              "text": "Stratosphäre darüber",
+              "punkte": 1
+            },
+            {
+              "text": "Mesosphäre darüber",
+              "punkte": 1
+            },
+            {
+              "text": "Thermosphäre oben",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5,
+          "bild": "content/img/nmg-weltraum/atmosphaere.svg",
+          "bildAlt": "Unsere Lufthülle",
+          "loesungBild": "content/img/nmg-weltraum/atmosphaere-loesung.svg"
+        },
+        {
+          "id": "w02",
+          "nr": "2",
+          "titel": "Stern oder Planet?",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Erkläre den Unterschied zwischen einem Fixstern und einem Planeten. Nenne je ein Beispiel.",
+          "musterloesung": [
+            "Ein Stern erzeugt selbst Licht und Wärme; unsere Sonne ist ein Stern. Ein Planet erzeugt kein eigenes sichtbares Sternlicht und umkreist einen Stern. Wir sehen ihn vor allem im reflektierten Licht. «Fixstern» bedeutet nur, dass seine Lage im Sternmuster fast unverändert erscheint. Auch Sterne bewegen sich."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Stern: eigenes Licht, z.B. Sonne",
+              "punkte": 1
+            },
+            {
+              "text": "Planet: umläuft einen Stern und reflektiert Licht, z.B. Erde",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w03",
+          "nr": "3",
+          "titel": "Unser Platz im All",
+          "typ": "offen",
+          "lernziel": "3",
+          "frage": "Was ist die Milchstrasse? Erkläre, wie unser Sonnensystem zu ihr gehört.",
+          "musterloesung": [
+            "Die Milchstrasse ist unsere Galaxie: eine riesige Ansammlung von Sternen, Gas und Staub mit Spiralarmen. Zu ihren Sternen gehört unsere Sonne. An einem dunklen Himmel sehen wir einen Teil als milchiges Band. Unser Sonnensystem ist nur ein winziger Teil davon."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Galaxie aus sehr vielen Sternen, Gas und Staub",
+              "punkte": 1
+            },
+            {
+              "text": "Sonne und Sonnensystem gehören zu dieser Galaxie",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w04",
+          "nr": "4",
+          "titel": "Das Sonnensystem",
+          "typ": "offen",
+          "lernziel": "4",
+          "frage": "Was steht im Zentrum unseres Sonnensystems? Wie viele Planeten gehören dazu, und warum bleiben sie auf Umlaufbahnen?",
+          "musterloesung": [
+            "Die Sonne ist der Stern im Zentrum unseres Sonnensystems. Acht Planeten umkreisen sie; dazu kommen Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne lenkt die Planeten auf ihren Bahnen. Zwischen Mars und Jupiter liegt der Asteroidengürtel. Pluto ist ein Zwergplanet."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Sonne und acht Planeten genannt",
+              "punkte": 1
+            },
+            {
+              "text": "Schwerkraft lenkt die Bewegung auf Umlaufbahnen",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w05",
+          "nr": "5",
+          "titel": "Die Planetenreise",
+          "typ": "offen",
+          "lernziel": "5",
+          "frage": "Schreibe die acht Planeten von innen nach aussen auf. Nenne dann zwei unterschiedliche Planeten mit je einer typischen Eigenschaft oder Farbe.",
+          "musterloesung": [
+            "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind Gesteinsplaneten. Jupiter und Saturn sind Gasriesen; Uranus und Neptun Eisriesen. Merksatz: Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel.",
+            "Merkur: grau; Kleinster Planet; felsig, viele Krater.",
+            "Venus: hellgelb / weisslich; Dichte Wolken; heissester Planet.",
+            "Erde: blau, weiss, grün-braun; Flüssiges Wasser; bekanntes Leben.",
+            "Mars: rostrot; Felsiger Planet; Eisenoxide färben den Boden.",
+            "Jupiter: beige-braun, gestreift; Grösster Planet; Gasriese.",
+            "Saturn: blassgelb / beige; Gasriese mit auffälligen Ringen.",
+            "Uranus: hellblau / türkis; Eisriese; stark geneigte Drehachse.",
+            "Neptun: blau; Eisriese; äusserster der acht Planeten."
+          ],
+          "punkte": 6,
+          "kriterien": [
+            {
+              "text": "Position 1: Merkur",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 2: Venus",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 3: Erde",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 4: Mars",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 5: Jupiter",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 6: Saturn",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 7: Uranus",
+              "punkte": 0.5
+            },
+            {
+              "text": "Position 8: Neptun",
+              "punkte": 0.5
+            },
+            {
+              "text": "Erster Planet mit passendem Merkmal",
+              "punkte": 1
+            },
+            {
+              "text": "Zweiter Planet mit passendem Merkmal",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5,
+          "bild": "content/img/nmg-weltraum/planeten.svg",
+          "bildAlt": "Die Planetenreise",
+          "loesungBild": "content/img/nmg-weltraum/planeten-loesung.svg"
+        },
+        {
+          "id": "w06",
+          "nr": "6",
+          "titel": "Weltraum-Wörter",
+          "typ": "offen",
+          "lernziel": "6",
+          "frage": "Erkläre in eigenen Worten: Erdachse, Lichtjahr, Astronomie und Trabant.",
+          "musterloesung": [
+            "Erdachse: Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht.",
+            "Lichtjahr: Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer.",
+            "Astronomie: Wissenschaft, die Himmelskörper und das Weltall erforscht.",
+            "Trabant: Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond."
+          ],
+          "punkte": 4,
+          "kriterien": [
+            {
+              "text": "Erdachse korrekt",
+              "punkte": 1
+            },
+            {
+              "text": "Lichtjahr als Entfernung korrekt",
+              "punkte": 1
+            },
+            {
+              "text": "Astronomie korrekt",
+              "punkte": 1
+            },
+            {
+              "text": "Trabant korrekt",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w07",
+          "nr": "7",
+          "titel": "Sonnenwissen",
+          "typ": "offen",
+          "lernziel": "7",
+          "frage": "Schreibe fünf unterschiedliche Fakten zur Sonne auf. Berücksichtige Abstand zur Erde, Durchmesser, Temperaturen und Bestandteile.",
+          "musterloesung": [
+            "Die Sonne ist rund 150 Millionen Kilometer von der Erde entfernt.",
+            "Ihr Durchmesser beträgt ungefähr 1.4 Millionen Kilometer.",
+            "Die sichtbare Oberfläche ist ungefähr 5500 °C heiss.",
+            "Im Kern sind es ungefähr 15 Millionen °C.",
+            "Sie besteht vor allem aus Wasserstoff und Helium."
+          ],
+          "punkte": 5,
+          "kriterien": [
+            {
+              "text": "Abstand rund 150 Mio. km",
+              "punkte": 1
+            },
+            {
+              "text": "Durchmesser rund 1.4 Mio. km",
+              "punkte": 1
+            },
+            {
+              "text": "Oberfläche rund 5500 °C",
+              "punkte": 1
+            },
+            {
+              "text": "Kern rund 15 Mio. °C",
+              "punkte": 1
+            },
+            {
+              "text": "Vor allem Wasserstoff und Helium",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w08",
+          "nr": "8",
+          "titel": "Warum gibt es Jahreszeiten?",
+          "typ": "offen",
+          "lernziel": "8",
+          "frage": "Beschrifte A und B mit der Jahreszeit auf der Nordhalbkugel. Erkläre den Zusammenhang mit Achsneigung, Sonnenstrahlen und Tageslänge. Was ist dann auf der Südhalbkugel?",
+          "musterloesung": [
+            "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten.",
+            "A: Sommer, B: Winter auf der Nordhalbkugel."
+          ],
+          "punkte": 5,
+          "kriterien": [
+            {
+              "text": "A Sommer, B Winter",
+              "punkte": 1
+            },
+            {
+              "text": "Neigung der Erdachse als Ursache",
+              "punkte": 1
+            },
+            {
+              "text": "Steilere Strahlen im Sommer",
+              "punkte": 1
+            },
+            {
+              "text": "Längere Tage im Sommer",
+              "punkte": 1
+            },
+            {
+              "text": "Gegensätzliche Jahreszeiten auf der Südhalbkugel",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5,
+          "bild": "content/img/nmg-weltraum/jahreszeiten.svg",
+          "bildAlt": "Warum gibt es Jahreszeiten?",
+          "loesungBild": "content/img/nmg-weltraum/jahreszeiten-loesung.svg"
+        },
+        {
+          "id": "w09",
+          "nr": "9",
+          "titel": "Ein zusätzlicher Tag",
+          "typ": "offen",
+          "lernziel": "9",
+          "frage": "Warum braucht unser Kalender Schaltjahre? Nenne Datum und Gesamtzahl der Tage eines Schaltjahres.",
+          "musterloesung": [
+            "Ein Umlauf um die Sonne dauert ungefähr 365 Tage und 6 Stunden. Ein normales Kalenderjahr hat 365 Tage. Nach ungefähr vier Jahren haben sich die zusätzlichen Stunden zu einem Tag angesammelt. Deshalb hat ein Schaltjahr den 29. Februar und 366 Tage. Meist ist die Jahreszahl durch 4 teilbar; bei vollen Jahrhunderten gilt zusätzlich die 400er-Regel."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Ungefähr sechs zusätzliche Stunden pro Umlauf sammeln sich an",
+              "punkte": 1
+            },
+            {
+              "text": "29. Februar und 366 Tage",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w10",
+          "nr": "10",
+          "titel": "Fünf aus fünfzehn Mondmerkmalen",
+          "typ": "offen",
+          "lernziel": "10",
+          "frage": "Nenne fünf unterschiedliche, richtige Merkmale unseres Mondes. Schreibe ganze Sätze.",
+          "musterloesung": [
+            "Die Erde hat einen natürlichen Mond.",
+            "Er ist ein natürlicher Trabant der Erde.",
+            "Er ist ein felsiger Himmelskörper.",
+            "Seine Oberfläche trägt eine Schicht aus Staub und Gesteinstrümmern.",
+            "Auf seiner Oberfläche liegen viele Einschlagkrater.",
+            "Er besitzt auch Gebirge.",
+            "Sein Durchmesser ist rund 3475 km; er ist viel kleiner als die Erde.",
+            "Sein mittlerer Abstand zur Erde beträgt rund 384 400 km.",
+            "Seine Oberflächenschwerkraft beträgt ungefähr ein Sechstel derjenigen der Erde.",
+            "Er leuchtet nicht selbst, sondern reflektiert Sonnenlicht.",
+            "Er hat nur eine extrem dünne Gashülle und keine Atemluft.",
+            "Es ist kein Leben auf dem Mond bekannt.",
+            "Die Temperaturen unterscheiden sich sehr stark zwischen Tag und Nacht.",
+            "Ein Umlauf und eine Eigendrehung dauern je rund 27.3 Tage; deshalb zeigt er uns nahezu dieselbe Seite.",
+            "Seine Anziehungskraft ist wesentlich für Ebbe und Flut auf der Erde."
+          ],
+          "punkte": 5,
+          "kriterien": [
+            {
+              "text": "1. unterschiedliches richtiges Mondmerkmal",
+              "punkte": 1
+            },
+            {
+              "text": "2. unterschiedliches richtiges Mondmerkmal",
+              "punkte": 1
+            },
+            {
+              "text": "3. unterschiedliches richtiges Mondmerkmal",
+              "punkte": 1
+            },
+            {
+              "text": "4. unterschiedliches richtiges Mondmerkmal",
+              "punkte": 1
+            },
+            {
+              "text": "5. unterschiedliches richtiges Mondmerkmal",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w11",
+          "nr": "11",
+          "titel": "Die Gestalten des Mondes",
+          "typ": "offen",
+          "lernziel": "11",
+          "frage": "Benenne die vier abgebildeten Hauptphasen. Erkläre, warum sich die sichtbare helle Fläche verändert.",
+          "musterloesung": [
+            "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage."
+          ],
+          "punkte": 4,
+          "kriterien": [
+            {
+              "text": "Neumond",
+              "punkte": 0.5
+            },
+            {
+              "text": "zunehmender Halbmond",
+              "punkte": 0.5
+            },
+            {
+              "text": "Vollmond",
+              "punkte": 0.5
+            },
+            {
+              "text": "abnehmender Halbmond",
+              "punkte": 0.5
+            },
+            {
+              "text": "Sonne beleuchtet ungefähr die Hälfte des Mondes",
+              "punkte": 1
+            },
+            {
+              "text": "Beim Umlauf sehen wir unterschiedlich viel der hellen Hälfte",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5,
+          "bild": "content/img/nmg-weltraum/mondphasen.svg",
+          "bildAlt": "Die Gestalten des Mondes",
+          "loesungBild": "content/img/nmg-weltraum/mondphasen-loesung.svg"
+        },
+        {
+          "id": "w12",
+          "nr": "12",
+          "titel": "Zwei Weltbilder",
+          "typ": "offen",
+          "lernziel": "12",
+          "frage": "Erkläre geozentrisches und heliozentrisches Weltbild. Was steht jeweils im Zentrum?",
+          "musterloesung": [
+            "Geozentrisch: Die Erde steht im Zentrum des historischen Weltbilds; Sonne und Planeten bewegen sich um sie. Heliozentrisch: Die Planeten, auch die Erde, umkreisen die Sonne. Die Sonne ist damit aber nicht der Mittelpunkt des ganzen Universums."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Geozentrisch: Erde im Zentrum",
+              "punkte": 1
+            },
+            {
+              "text": "Heliozentrisch: Planeten umkreisen Sonne",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w13",
+          "nr": "13",
+          "titel": "Wenn ein Schatten trifft",
+          "typ": "offen",
+          "lernziel": "13",
+          "frage": "Welche Finsternis zeigt A, welche B? Erkläre bei beiden, wer wessen Licht abschirmt.",
+          "musterloesung": [
+            "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht zwischen Sonne und Erde; sein Schatten trifft einen Teil der Erde. Mondfinsternis: Sonne - Erde - Mond. Der Mond gerät in den Erdschatten. Die Mondbahn ist geneigt; deshalb gibt es nicht bei jedem Neu- oder Vollmond eine Finsternis."
+          ],
+          "punkte": 4,
+          "kriterien": [
+            {
+              "text": "A Sonnenfinsternis",
+              "punkte": 1
+            },
+            {
+              "text": "Mondschatten trifft Erde",
+              "punkte": 1
+            },
+            {
+              "text": "B Mondfinsternis",
+              "punkte": 1
+            },
+            {
+              "text": "Erdschatten trifft Mond",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5,
+          "bild": "content/img/nmg-weltraum/finsternisse.svg",
+          "bildAlt": "Wenn ein Schatten trifft",
+          "loesungBild": "content/img/nmg-weltraum/finsternisse-loesung.svg"
+        },
+        {
+          "id": "w14",
+          "nr": "14",
+          "titel": "Staatliche Behörde oder Unternehmen?",
+          "typ": "offen",
+          "lernziel": "14",
+          "frage": "Wer gründete SpaceX? Erkläre einen wesentlichen Unterschied zwischen SpaceX und NASA.",
+          "musterloesung": [
+            "Elon Musk gründete SpaceX 2002. SpaceX ist ein privates Raumfahrtunternehmen. NASA ist die staatliche US-Behörde für Luft- und Raumfahrt. NASA betreibt und beauftragt Forschung und Raumfahrtmissionen; Unternehmen wie SpaceX können dafür Leistungen erbringen."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Elon Musk",
+              "punkte": 1
+            },
+            {
+              "text": "SpaceX privat, NASA staatliche US-Raumfahrtbehörde",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w15",
+          "nr": "15",
+          "titel": "Apollo 11",
+          "typ": "offen",
+          "lernziel": "15",
+          "frage": "Nenne das Datum der Landung und den ersten Menschen auf dem Mond. Welche Rollen hatten die beiden anderen Besatzungsmitglieder? Gib den berühmten Satz sinngemäss wieder.",
+          "musterloesung": [
+            "Apollo 11 landete am 20. Juli 1969 auf dem Mond. Neil Armstrong betrat ihn als erster Mensch am 21. Juli 1969 nach UTC und Schweizer Zeit; in den USA war noch der 20. Juli. Buzz Aldrin folgte ihm. Michael Collins blieb im Raumschiff in der Mondumlaufbahn. Armstrong sagte sinngemäss: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»"
+          ],
+          "punkte": 4,
+          "kriterien": [
+            {
+              "text": "Landung 20. Juli 1969",
+              "punkte": 1
+            },
+            {
+              "text": "Neil Armstrong zuerst auf dem Mond",
+              "punkte": 1
+            },
+            {
+              "text": "Aldrin ebenfalls auf Mond, Collins in Mondumlaufbahn",
+              "punkte": 1
+            },
+            {
+              "text": "Kleiner Schritt für einen Menschen, riesiger Sprung für die Menschheit",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w16",
+          "nr": "16",
+          "titel": "Muster am Himmel",
+          "typ": "offen",
+          "lernziel": "16",
+          "frage": "Wie entstanden Sternbilder? Sind die Sterne einer Figur im Weltall wirklich miteinander verbunden?",
+          "musterloesung": [
+            "Menschen verbanden auffällige Sterne in ihrer Vorstellung zu Figuren und gaben ihnen Namen nach Tieren, Menschen oder Gegenständen. Die Sterne eines Sternbilds können in Wirklichkeit sehr weit voneinander entfernt sein. Sternbilder helfen bei der Orientierung. Verschiedene Kulturen sahen unterschiedliche Figuren."
+          ],
+          "punkte": 2,
+          "kriterien": [
+            {
+              "text": "Menschen dachten sich Figuren aus und gaben ihnen Namen",
+              "punkte": 1
+            },
+            {
+              "text": "Sterne sind nicht durch Linien verbunden und können verschieden weit entfernt sein",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        },
+        {
+          "id": "w17",
+          "nr": "17",
+          "titel": "Ein Stern wird geboren und altert",
+          "typ": "offen",
+          "lernziel": "17",
+          "frage": "Beschreibe die Entstehung eines Sternes und das spätere Schicksal eines Sternes wie unserer Sonne. Was kann bei sehr massereichen Sternen anders sein?",
+          "musterloesung": [
+            "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch."
+          ],
+          "punkte": 5,
+          "kriterien": [
+            {
+              "text": "Gas und Staub werden von Schwerkraft zusammengezogen",
+              "punkte": 1
+            },
+            {
+              "text": "Ein Stern beginnt zu leuchten, Energie entsteht im Innern",
+              "punkte": 1
+            },
+            {
+              "text": "Sonnenähnlicher Stern wird Roter Riese",
+              "punkte": 1
+            },
+            {
+              "text": "Hinterlässt nach Abgabe äusserer Schichten einen Weissen Zwerg",
+              "punkte": 1
+            },
+            {
+              "text": "Sehr massereicher Stern: Supernova, Neutronenstern oder Schwarzes Loch",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 5
+        }
+      ]
+    }
+  ]
+}

@@ -31,6 +31,8 @@ jobs:
         run: node tools/test_deutsch_primar.cjs
       - name: Check German grades five and six
         run: node tools/test_deutsch_56.cjs
+      - name: Check grade-five NMG space learning material
+        run: node tools/test_weltraum.cjs
 
   deploy:
     if: github.ref == 'refs/heads/main'
