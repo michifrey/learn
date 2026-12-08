@@ -38,9 +38,12 @@ for(const m of topic.medien){
 // Primary-school videos appear independently of supplemental audio/video uploads.
 const amelie=JSON.parse(fs.readFileSync(path.join(root,'content/themen/nmg-mission-weltraum.json'),'utf8'));
 assert.equal(amelie.lernziele.length,17);
-assert.deepEqual(amelie.lernziele.filter(z=>z.videos?.length).map(z=>z.id),['4','5','8','11','13']);
+// Retain the original core Paxi videos when adding other age-appropriate providers.
+for(const id of ['4','5','8','11','13'])assert(amelie.lernziele.find(z=>z.id===id).videos.some(v=>v.titel.startsWith('Paxi')&&v.anbieter==='ESA'&&!v.ergaenzung));
+for(const id of ['2','3','9','15','16'])assert(amelie.lernziele.find(z=>z.id===id).videos.some(v=>!v.ergaenzung));
 for(const z of amelie.lernziele.filter(z=>z.videos?.length))for(const v of z.videos){
- assert(v.titel.startsWith('Paxi'));assert.equal(v.anbieter,'ESA');assert.equal(v.niveau,'5. Klasse · NMG');assert.equal(v.sprache,'Deutsch');
+ assert(v.titel&&v.anbieter&&v.dauer&&v.hinweis);assert(v.niveau.startsWith('5. Klasse'));assert.equal(v.sprache,'Deutsch');assert(/^https:\/\//.test(v.url));
+ if(v.niveau.includes('Vertiefung'))assert.equal(v.ergaenzung,true);
 }
 assert.equal(amelie.medien,undefined);
 const primaryBody={};ctx.api.tabMaterial(amelie,primaryBody);
