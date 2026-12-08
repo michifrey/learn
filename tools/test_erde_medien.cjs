@@ -35,4 +35,16 @@ for(const m of topic.medien){
   for(const match of guide.matchAll(/<img[^>]+src="([^"]+)"/g))assert(fs.existsSync(path.resolve(path.dirname(p),match[1])),match[1]);
  }else assert.equal(fs.readFileSync(p).subarray(4,8).toString(),'ftyp');
 }
+// Primary-school videos appear independently of supplemental audio/video uploads.
+const amelie=JSON.parse(fs.readFileSync(path.join(root,'content/themen/nmg-mission-weltraum.json'),'utf8'));
+assert.equal(amelie.lernziele.length,17);
+assert.deepEqual(amelie.lernziele.filter(z=>z.videos?.length).map(z=>z.id),['4','5','8','11','13']);
+for(const z of amelie.lernziele.filter(z=>z.videos?.length))for(const v of z.videos){
+ assert(v.titel.startsWith('Paxi'));assert.equal(v.anbieter,'ESA');assert.equal(v.niveau,'5. Klasse · NMG');assert.equal(v.sprache,'Deutsch');
+}
+assert.equal(amelie.medien,undefined);
+const primaryBody={};ctx.api.tabMaterial(amelie,primaryBody);
+assert(primaryBody.innerHTML.includes('Deutschsprachige Erklärvideos'));
+assert(primaryBody.innerHTML.includes('Paxi'));
+assert(!primaryBody.innerHTML.includes('Sek I · 13–14 Jahre'));
 console.log('✓ Earth media: all five goals have German videos; correction-first players, no autoplay, safe file paths, and printable guide dependencies verified.');
