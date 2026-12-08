@@ -500,6 +500,7 @@ const TABS = [
   { id: "lernen", label: "Lernen", icon: "book" },
   { id: "ziele", label: "Lernziele", icon: "target" },
   { id: "karten", label: "Karteikarten", icon: "cards" },
+  { id: "aktiv", label: "Entdecken & üben", icon: "target" },
   { id: "ueben", label: "Üben", icon: "pencil" },
   { id: "spiel", label: "Lernspiel", icon: "target" },
   { id: "pruefung", label: "Testprüfung", icon: "exam" },
@@ -532,6 +533,7 @@ async function renderTopic(id, tab, sub) {
     pruefung: topic.pruefungen.length,
     material: topic.quellen.length,
     spiel: topic.lernspiel?.aufgaben?.length ?? 0,
+    aktiv: topic.aktiv ? 1 : 0,
   };
   view.innerHTML = `
     <div class="topic" style="--h:${f.hue}">
@@ -556,8 +558,18 @@ async function renderTopic(id, tab, sub) {
       <div id="tab-body" class="tab-body"></div>
     </div>`;
   const body = $("#tab-body");
-  const renderers = { lernen: tabLernen, ziele: tabZiele, karten: tabKarten, ueben: tabUeben, pruefung: tabPruefung, material: tabMaterial, spiel: tabLernspiel };
+  const renderers = { lernen: tabLernen, ziele: tabZiele, karten: tabKarten, ueben: tabUeben, pruefung: tabPruefung, material: tabMaterial, spiel: tabLernspiel, aktiv: tabAktiv };
   (renderers[tab] ?? tabLernen)(topic, body, sub);
+}
+
+async function tabAktiv(topic, body, sub) {
+  body.innerHTML = '<p role="status">Übungen werden geladen …</p>';
+  try {
+    const { renderEarthLab } = await import("./erde-aktiv.js");
+    if (body.isConnected) renderEarthLab(topic, body, sub, { esc, fmt, shuffle, aufgabeHTML, grade, feedbackHTML, lockTask });
+  } catch {
+    if (body.isConnected) body.innerHTML = '<p>Die Übungen konnten nicht geladen werden. Lade die Seite neu.</p>';
+  }
 }
 
 /* ----- Lernen ----- */
@@ -686,6 +698,7 @@ function tabZiele(topic, body) {
             </summary>
             <div class="lz__answer">${fmt(lz.antwort)}${videoLinksHTML(lz.videos)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
               <div class="lz__links">
+                ${topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>` : ""}
                 ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}
               </div>

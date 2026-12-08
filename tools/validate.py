@@ -168,6 +168,27 @@ def main():
                     err(w, "lernspiel: unterstützt mc, zahl und reihenfolge")
                 if not a.get("station") or not a.get("erklaerung"):
                     err(w, "lernspiel: Station und Erklärung erforderlich")
+        active = topic.get("aktiv")
+        if active:
+            if not active.get("titel"):
+                err(w, "aktiv: Titel erforderlich")
+            for kind in ("startcheck", "fehler"):
+                active_ids = set()
+                tasks = active.get(kind, [])
+                if not tasks:
+                    err(w, f"aktiv/{kind}: Aufgaben fehlen")
+                for a in tasks:
+                    check_aufgabe(f"{w}/aktiv/{kind}/{a.get('id')}", a, lz_ids)
+                    if a.get("id") in active_ids:
+                        err(w, f"aktiv/{kind}: doppelte Aufgaben-id")
+                    active_ids.add(a.get("id"))
+                    if a.get("typ") not in ("mc", "zahl") or not a.get("erklaerung"):
+                        err(w, f"aktiv/{kind}: mc/zahl mit Erklärung erforderlich")
+            for card in active.get("erklaeren", []):
+                if card.get("lernziel") not in lz_ids or not all(card.get(k) for k in ("id", "szene", "titel", "frage", "woerter", "kriterien", "muster")):
+                    err(w, "aktiv/erklaeren: unvollständige Bildaufgabe")
+                if card.get("szene") not in ("planeten", "mond", "gezeiten", "rotation", "jahreszeiten"):
+                    err(w, "aktiv/erklaeren: unbekannte Szene")
         for ex in topic.get("pruefungen", []):
             pts = 0
             for a in ex.get("aufgaben", []):

@@ -747,3 +747,57 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .game-result { font-size: 1.25rem; font-weight: 700; }
 .learning-game .figure--task img { max-height: 330px; object-fit: contain; }
 @media (max-width: 560px) { .game-stations { gap: 5px; } .game-stations li { font-size: .73rem; padding: 6px 8px; } }
+
+/* Focused, optional Earth picture trainers. */
+.earth-lab { max-width: 1080px; margin: 0 auto; }
+.earth-lab__nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.earth-lab__nav label { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.earth-lab__intro { margin-bottom: 1.2rem; }
+.earth-lab__intro h2 { margin-bottom: 0; }
+.earth-menu { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin: 1rem 0; }
+.earth-menu__card { color: inherit; text-decoration: none; transition: border-color .15s; }
+.earth-menu__card:hover { border-color: var(--accent); }
+.earth-menu__card h3 { margin: .5rem 0; }
+.earth-menu__card p { margin-bottom: 0; }
+.earth-model { margin: 1rem 0; padding: 1rem; }
+.earth-model h3 { margin: .3rem .5rem 1rem; }
+.earth-scene { overflow-x: auto; background: #fff; border-radius: 12px; }
+.earth-scene svg { stroke: none; fill: none; display: block; width: 100%; min-width: 530px; height: auto; }
+.earth-scene svg text { font: 20px Georgia,serif; fill: #1c3046; }
+.earth-scene svg .scene-title { font-weight: bold; }
+.earth-scene svg .small-label { font-size: 17px; }
+.earth-scene svg text[fill="white"] { fill: white; }
+.earth-controls { margin: 1rem 0; }
+.earth-controls > label:not(.earth-switch) { display: block; font-weight: 600; margin: 1rem 0 .4rem; }
+.earth-controls input[type=range] { display: block; width: 100%; padding: 0; min-height: 44px; accent-color: #a96432; cursor: pointer; }
+.earth-controls select, .earth-controls input[type=text], .earth-lab__nav select { max-width: 100%; min-height: 44px; font: inherit; padding: .6rem; border: 1px solid var(--border); border-radius: 8px; color: var(--text); background: var(--surface); }
+.earth-switch { display: flex; align-items: flex-start; gap: .65rem; margin: 1rem 0; }
+.earth-switch input { flex-shrink: 0; width: 20px; height: 20px; margin-top: .15rem; }
+.earth-presets { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; margin: 1rem 0; }
+.earth-controls details, .earth-controls fieldset { margin: 1rem 0; padding: .8rem; border: 1px solid var(--border); border-radius: 8px; }
+.earth-lab summary { cursor: pointer; font-weight: 600; }
+.earth-readings { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
+.earth-readings span { padding: .7rem; border: 1px solid var(--border); border-radius: 8px; }
+.earth-readings strong { display: block; font-size: 1.4rem; margin-top: .4rem; }
+.earth-entry label { display: block; margin: .6rem 0 .3rem; }
+.earth-entry input { width: 15rem; }
+.earth-reference { width: 100%; height: auto; display: block; margin-top: 1rem; }
+.earth-match { display: grid; grid-template-columns: 1fr minmax(140px,.6fr); align-items: center; gap: 1rem; margin: .7rem 0; }
+.planet-order { list-style: none; padding: 0; }
+.planet-order li { display: grid; grid-template-columns: 35px 1fr auto; gap: .7rem; align-items: center; padding: .6rem 0; border-bottom: 1px solid var(--border); }
+.planet-order li > div { display: flex; gap: .5rem; }
+.planet-dot { width: 29px; height: 29px; display: inline-block; border-radius: 50%; box-shadow: inset -7px -3px 9px #0005; background: #a7a3a0; }
+.planet-dot--1 { background:#c4b088; }.planet-dot--2 { background:#428bac; }.planet-dot--3 { background:#b5633c; }.planet-dot--4 { background:repeating-linear-gradient(#c3a482 0 5px,#976e53 5px 8px); }.planet-dot--5 { background:#ccbc92; }.planet-dot--6 { background:#8cc3c9; }.planet-dot--7 { background:#3466a5; }
+@media (max-width: 640px) {
+ .earth-menu { grid-template-columns: 1fr; }
+ .earth-readings { grid-template-columns: 1fr; gap: .5rem; }
+ .earth-readings strong { display: inline; margin-left: .5rem; font-size: 1.15rem; }
+ .earth-model { padding: .6rem; }
+ .earth-match { grid-template-columns: 1fr; gap: .3rem; }
+ .planet-order li { grid-template-columns: 28px 1fr; }
+ .planet-order li > div { grid-column: 2; }
+ .earth-lab__nav select { width: 100%; }
+}
+
+.earth-swipe { display:none; }
+@media(max-width:640px) { .earth-swipe { display:block; margin:.5rem; } }

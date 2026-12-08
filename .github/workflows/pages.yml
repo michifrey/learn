@@ -38,6 +38,9 @@ jobs:
       - name: Check learning-game feedback and restart
         run: node tools/test_lernspiel.cjs
 
+      - name: Check interactive Earth models and training flows
+        run: node tools/test_erde_aktiv.cjs
+
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: validate
