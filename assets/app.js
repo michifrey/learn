@@ -501,6 +501,7 @@ const TABS = [
   { id: "ziele", label: "Lernziele", icon: "target" },
   { id: "karten", label: "Karteikarten", icon: "cards" },
   { id: "ueben", label: "Üben", icon: "pencil" },
+  { id: "spiel", label: "Lernspiel", icon: "target" },
   { id: "pruefung", label: "Testprüfung", icon: "exam" },
   { id: "material", label: "Material", icon: "file" },
 ];
@@ -530,6 +531,7 @@ async function renderTopic(id, tab, sub) {
     ueben: topic.uebungen.length,
     pruefung: topic.pruefungen.length,
     material: topic.quellen.length,
+    spiel: topic.lernspiel?.aufgaben?.length ?? 0,
   };
   view.innerHTML = `
     <div class="topic" style="--h:${f.hue}">
@@ -554,7 +556,7 @@ async function renderTopic(id, tab, sub) {
       <div id="tab-body" class="tab-body"></div>
     </div>`;
   const body = $("#tab-body");
-  const renderers = { lernen: tabLernen, ziele: tabZiele, karten: tabKarten, ueben: tabUeben, pruefung: tabPruefung, material: tabMaterial };
+  const renderers = { lernen: tabLernen, ziele: tabZiele, karten: tabKarten, ueben: tabUeben, pruefung: tabPruefung, material: tabMaterial, spiel: tabLernspiel };
   (renderers[tab] ?? tabLernen)(topic, body, sub);
 }
 
@@ -952,6 +954,57 @@ function selfCheckHTML(a) {
     </div>`;
 }
 const selfPoints = (el) => $$("[data-crit]:checked", el).reduce((s, x) => s + +x.dataset.p, 0);
+
+/* ----- Kurzes Lernspiel mit vorhandener Aufgabenbewertung ----- */
+
+function tabLernspiel(topic, body) {
+  const game = topic.lernspiel;
+  const rounds = game?.aufgaben ?? [];
+  let position = 0;
+  let correct = 0;
+  const repeatGoals = [];
+
+  const draw = () => {
+    const task = rounds[position];
+    const progress = `<ol class="game-stations" aria-label="Spielstationen">${rounds.map((round, index) => `<li class="${index < position ? "is-done" : index === position ? "is-current" : ""}" ${index === position ? 'aria-current="step"' : ""}>${index + 1}. ${esc(round.station)}</li>`).join("")}</ol>`;
+    if (!task) {
+      body.innerHTML = `<section class="learning-game card"><h2>${esc(game?.titel ?? "Lernspiel")}</h2>${progress}
+        <h3>Mission abgeschlossen</h3><p class="game-result">${correct} von ${rounds.length} Stationen richtig gelöst.</p>
+        ${repeatGoals.length ? `<p>Diese Zusammenhänge kannst du nochmals anschauen.</p><ul>${repeatGoals.map(id => { const goal = topic.lernziele.find(item => item.id === id); const chapter = topic.lernen.find(item => item.lernziele?.includes(id)); return `<li><a href="#/t/${topic.id}/lernen/${esc(chapter?.id ?? "lernziele")}">${esc(goal?.kurz ?? id)}</a></li>`; }).join("")}</ul>` : "<p>Du hast alle fünf Zusammenhänge richtig zugeordnet.</p>"}
+        <button class="btn" id="game-restart" type="button">Noch einmal spielen</button></section>`;
+      $("#game-restart", body).addEventListener("click", () => { position = 0; correct = 0; repeatGoals.length = 0; draw(); });
+      return;
+    }
+    body.innerHTML = `<section class="learning-game"><header class="card game-intro"><h2>${esc(game.titel)}</h2><p>${esc(game.hinweis)}</p>${progress}</header>
+      ${aufgabeHTML(task, { nr: position + 1, showPoints: false })}
+      <p id="game-message" role="status" aria-live="polite"></p>
+      <div class="practice__actions"><button class="btn" id="game-check" type="button">Antwort prüfen</button><button class="btn" id="game-next" type="button" hidden>${position === rounds.length - 1 ? "Ergebnis ansehen" : "Nächste Station"}</button></div></section>`;
+    const taskElement = $("[data-task]", body);
+    const check = $("#game-check", body);
+    const next = $("#game-next", body);
+    check.addEventListener("click", () => {
+      if (check.disabled) return;
+      const missing = task.typ === "mc" ? !$$("input:checked", taskElement).length : $$("input, select", taskElement).some(input => !input.value.trim());
+      if (missing || (task.typ === "zahl" && !Number.isFinite(parseNum($("[data-in]", taskElement).value)))) {
+        $("#game-message", body).textContent = task.typ === "reihenfolge" ? "Gib jedem Planeten eine Position von 1 bis 8." : task.typ === "zahl" ? "Gib eine Zahl ein." : "Wähle eine Antwort aus.";
+        return;
+      }
+      const result = grade(task, taskElement);
+      if (result.ok) correct++;
+      else repeatGoals.push(task.lernziel);
+      const feedback = $(".task__fb", taskElement);
+      feedback.innerHTML = feedbackHTML(task, result);
+      feedback.hidden = false;
+      feedback.setAttribute("role", "status");
+      lockTask(taskElement);
+      $("#game-message", body).textContent = "";
+      check.disabled = true;
+      next.hidden = false;
+    });
+    next.addEventListener("click", () => { if (!check.disabled) return; position++; draw(); });
+  };
+  draw();
+}
 
 /* ----- Üben ----- */
 

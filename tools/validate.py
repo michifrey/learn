@@ -158,6 +158,16 @@ def main():
             if a.get("id") in ids:
                 err(w, f"doppelte Aufgaben-id {a.get('id')}")
             ids.add(a.get("id"))
+        game = topic.get("lernspiel")
+        if game:
+            if not game.get("titel") or not game.get("aufgaben"):
+                err(w, "lernspiel: Titel und Aufgaben erforderlich")
+            for a in game.get("aufgaben", []):
+                check_aufgabe(f"{w}/lernspiel/{a.get('id')}", a, lz_ids)
+                if a.get("typ") not in ("mc", "zahl", "reihenfolge"):
+                    err(w, "lernspiel: unterstützt mc, zahl und reihenfolge")
+                if not a.get("station") or not a.get("erklaerung"):
+                    err(w, "lernspiel: Station und Erklärung erforderlich")
         for ex in topic.get("pruefungen", []):
             pts = 0
             for a in ex.get("aufgaben", []):

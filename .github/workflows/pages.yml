@@ -35,6 +35,8 @@ jobs:
         run: node tools/test_weltraum.cjs
       - name: Check Earth-system revision and visual flashcards
         run: node tools/test_erde9.cjs
+      - name: Check learning-game feedback and restart
+        run: node tools/test_lernspiel.cjs
 
   deploy:
     if: github.ref == 'refs/heads/main'
