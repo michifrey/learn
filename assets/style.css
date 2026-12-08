@@ -800,6 +800,53 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 }
 
 .earth-swipe { display:none; }
+/* Interactive time and solar-system models. */
+.tz-model,.ss-model { overflow:hidden; }
+.tz-dashboard { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:1.5rem; align-items:center; }
+.tz-sliders { margin:0; }
+.tz-reference { display:block; font-size:1.15rem; font-weight:700; font-variant-numeric:tabular-nums; margin:.6rem 0; }
+.tz-ticks { display:flex; justify-content:space-between; font-size:.78rem; color:var(--muted); }
+.tz-current { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; }
+.tz-clock { display:flex; flex-direction:column; gap:.35rem; padding:1rem; background:var(--surface); border:1px solid var(--border); border-radius:12px; }
+.tz-clock strong,.tz-city strong { font-size:1.8rem; font-weight:750; letter-spacing:.025em; font-variant-numeric:tabular-nums; }
+.tz-clock small { line-height:1.4; }
+.tz-date { font-size:.8rem; line-height:1.5; }
+.tz-date--shift { color:var(--text); background:#d99e3725; border-radius:5px; padding:.15rem .35rem; }
+.tz-diagram { overflow-x:auto; border:1px solid var(--border); background:white; border-radius:14px; margin-top:1.2rem; }
+.tz-diagram svg { display:block; width:100%; min-width:650px; height:auto; stroke:none; fill:none; }
+.tz-diagram svg text { font:17px system-ui,sans-serif; fill:#21384a; }
+.tz-diagram svg text[fill="white"] { fill:white; }
+.tz-diagram .tz-label-primary { font-weight:750; font-size:21px; }
+.tz-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.65rem; margin:1rem 0; }
+.tz-city { display:flex; flex-direction:column; gap:.4rem; align-items:flex-start; text-align:left; font:inherit; background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:12px; padding:.9rem; cursor:pointer; }
+.tz-city>span:first-child { font-weight:650; }
+.tz-city small { display:block; font-size:.8rem; font-weight:400; }
+.tz-city.is-selected { border:2px solid var(--accent); padding:calc(.9rem - 1px); }
+.tz-model details,.ss-model details { border-top:1px solid var(--border); padding:1rem 0; }
+.tz-model .box,.ss-model .box { margin:1rem 0; }
+.ss-order { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); list-style:none; padding:0; gap:.4rem; margin:1rem 0; }
+.ss-pick { display:flex; flex-direction:column; align-items:center; gap:.45rem; width:100%; min-height:88px; padding:.65rem .25rem; border:1px solid var(--border); border-radius:10px; background:var(--surface); color:var(--text); cursor:pointer; font:inherit; font-size:.85rem; }
+.ss-pick small { display:block; font-size:.7rem; color:var(--muted); }
+.ss-pick.is-selected { outline:2px solid var(--accent); }
+.ss-dot { display:block; width:23px; height:23px; border-radius:50%; background:radial-gradient(circle at 30% 25%,#ffffff70,var(--planet-color) 40%,#000 130%); }
+.ss-after-belt { border-left:3px dotted #af8144; padding-left:.3rem; }
+.ss-diagram { overflow:auto; border-radius:14px; max-height:80vh; background:#09172b; }
+.ss-diagram svg { display:block; width:100%; height:auto; stroke:none; fill:none; }
+.ss-orbits { min-width:700px; }
+.ss-sizes,.ss-distances { max-height:none; }
+.ss-info { margin:1.2rem 0; padding:1.2rem; border:1px solid var(--border); border-radius:12px; }
+.ss-info h3 { margin:.5rem 0 1rem; }
+.ss-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.ss-facts span { font-size:.8rem; }
+.ss-facts strong { display:block; font-size:1.05rem; margin-top:.4rem; }
+@media(max-width:760px) {
+ .tz-dashboard { grid-template-columns:1fr; gap:1rem; }
+ .tz-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .tz-city strong,.tz-clock strong { font-size:1.5rem; }
+ .ss-order { grid-template-columns:repeat(4,minmax(0,1fr)); gap:.5rem; }
+ .ss-facts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .ss-after-belt { border-left:0; padding-left:0; border-top:3px dotted #af8144; padding-top:.3rem; }
+}
 @media(max-width:640px) { .earth-swipe { display:block; margin:.5rem; } }
 
 /* Optional uploaded reading, listening and video material. */

@@ -44,6 +44,9 @@ jobs:
       - name: Check Earth videos and supplemental media
         run: node tools/test_erde_medien.cjs
 
+      - name: Check interactive time and solar-system models
+        run: node tools/test_weltmodelle.cjs
+
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: validate
