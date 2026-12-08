@@ -30,6 +30,23 @@
     {"titel": "Lösungen zur Übungsprüfung - mit Rechenwegen", "art": "Separate Musterlösungen und Bewertungsraster", "seiten": 4, "datei": "material/klasse-8/mathe/pythagoras/Mathematik_Uebungspruefung_Loesungen.pdf"}
   ],
 
+  "aktiv": {
+    "typ": "pythagoras",
+    "titel": "Pythagoras entdecken und üben",
+    "zielRouten": {
+      "1": "dreieck",
+      "2": "thales",
+      "3": "flaechen",
+      "4": "rechnen",
+      "5": "rechnen",
+      "6": "alltag",
+      "7": "alltag",
+      "8": "koordinaten",
+      "9": "alltag",
+      "10": "fehler",
+      "11": "raum"
+    }
+  },
   "lernziele": [
     { "id": "1", "nr": "1", "gruppe": "Grundlagen", "kurz": "Katheten, Hypotenuse, rechter Winkel", "text": "Ich kann im rechtwinkligen Dreieck den rechten Winkel, die Katheten und die Hypotenuse erkennen.", "antwort": "Zuerst den rechten Winkel (90°) suchen. Die zwei Seiten, die den rechten Winkel bilden, sind die **Katheten**. Die Seite gegenüber dem rechten Winkel ist die **Hypotenuse** – sie ist immer die längste Seite. Die Lage auf dem Blatt und die Buchstaben spielen keine Rolle." },
     { "id": "2", "nr": "2", "gruppe": "Grundlagen", "kurz": "Thaleskreis und Winkel", "text": "Ich kann den Thaleskreis nutzen, Winkel berechnen und ein rechtwinkliges Dreieck konstruieren.", "antwort": "**Satz von Thales:** Liegt C auf dem Halbkreis über AB, ist der Winkel bei C ein rechter Winkel. Winkelsumme 180° → α + β = 90°, also β = 90° − α (z. B. α = 63° → β = 27°). Konstruktion: Strecke AB, Mitte M, Halbkreis mit Radius MA, Punkt C wählen, mit A und B verbinden." },

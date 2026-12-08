@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..');
 const topic=JSON.parse(fs.readFileSync(path.join(root,'content/themen/rzg-sonnensystem-erde-9.json'),'utf8'));topic.id='rzg-sonnensystem-erde-9';
 const source=fs.readFileSync(path.join(root,'assets/erde-aktiv.js'),'utf8');
-const mod={console,Math};vm.createContext(mod);vm.runInContext(source.replace(/export /g,'')+'\nthis.api={moonState,tideState,seasonState,longitudeResult,readClock,flightStages,renderEarthLab};',mod);
+const mod={console,Math};vm.createContext(mod);vm.runInContext(source.replace(/export /g,'')+'\nthis.api={moonState,tideState,seasonState,longitudeResult,readClock,flightStages,timePracticeSketch,renderEarthLab};',mod);
 const a=mod.api,close=(x,y)=>assert(Math.abs(x-y)<1e-8,`${x} != ${y}`);
 // Phase fraction, order, waxing/waning, closure of the lunar cycle.
 for(const [d,f] of [[0,0],[90,.5],[180,1],[270,.5],[360,0]])close(a.moonState(d).fraction,f);
@@ -32,6 +32,18 @@ assert.equal(a.readClock('9:05'),32700);assert.equal(a.readClock('13:32:00',true
 assert.equal(JSON.stringify(a.flightStages(1060,60,615,540)),JSON.stringify([{day:0,time:'16:40'},{day:1,time:'02:55'},{day:1,time:'11:55'}]));
 assert.equal(a.flightStages(755,60,430,330)[2].time,'00:15');assert.equal(a.flightStages(755,60,430,330)[2].day,1);
 assert.equal(a.flightStages(120,540,420,60)[0].day,-1);
+// The visual scaffold follows solved steps without revealing the current answer.
+const localSketch={a:555,b:885,base:47400};
+const sketch0=a.timePracticeSketch(localSketch,'ort',0);
+assert(sketch0.includes('Nullmeridian'));assert(sketch0.includes('9°15′ E'));assert(sketch0.includes('14°45′ E'));assert(sketch0.includes('??:??:??'));assert(!sketch0.includes('1320 s'));assert(!sketch0.includes('13:32:00'));
+assert(a.timePracticeSketch(localSketch,'ort',1).includes('330′'));
+assert(a.timePracticeSketch(localSketch,'ort',2).includes('1320 s'));
+assert(a.timePracticeSketch(localSketch,'ort',3).includes('östlicher'));
+assert(a.timePracticeSketch(localSketch,'ort',4,true).includes('13:32:00'));
+const flightSketch={base:755,origin:60,duration:430,target:330};
+assert(a.timePracticeSketch(flightSketch,'zone',0).includes('Tag und Zeit ?'));
+const completedFlight=a.timePracticeSketch(flightSketch,'zone',3,true);
+assert(completedFlight.includes('UTC+5:30'));assert(completedFlight.includes('Dienstag 00:15'));
 // Use the actual site's rendering and grading helpers.
 class El {
  constructor(){this.value='';this.disabled=false;this.hidden=false;this.checked=false;this.dataset={};this.handlers={};this.innerHTML='';this.textContent='';this.classList={toggle(){}};}

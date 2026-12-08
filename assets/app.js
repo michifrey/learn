@@ -565,7 +565,12 @@ async function renderTopic(id, tab, sub) {
 async function tabAktiv(topic, body, sub) {
   body.innerHTML = '<p role="status">Übungen werden geladen …</p>';
   try {
-    const { renderEarthLab } = await import("./erde-aktiv.js?v=zeitmodell-1");
+    if (topic.aktiv?.typ === "pythagoras") {
+      const { renderPythagorasLab } = await import("./pythagoras-labor.js?v=1");
+      if (body.isConnected) renderPythagorasLab(topic, body, sub, { esc });
+      return;
+    }
+    const { renderEarthLab } = await import("./erde-aktiv.js?v=zeittrainer-skizze-2");
     const renderTimeModel = sub === "zeitmodell" ? (await import("./zeitzonen-modell.js?v=2")).renderTimeModel : null;
     const renderSolarSystem = sub === "sonnensystem" ? (await import("./sonnensystem-simulator.js?v=1")).renderSolarSystem : null;
     if (body.isConnected) renderEarthLab(topic, body, sub, { esc, fmt, shuffle, aufgabeHTML, grade, feedbackHTML, lockTask, renderTimeModel, renderSolarSystem });
@@ -700,7 +705,7 @@ function tabZiele(topic, body) {
             </summary>
             <div class="lz__answer">${fmt(lz.antwort)}${videoLinksHTML(lz.videos)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
               <div class="lz__links">
-                ${topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>${lz.id === "4" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/zeitmodell">Zeitzonen-Modell mit Reglern</a>` : lz.id === "1" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/sonnensystem">Sonnensystem-Simulator</a>` : ""}` : ""}
+                ${topic.aktiv?.typ === "pythagoras" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "dreieck")}">Simulator öffnen</a>` : topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>${lz.id === "4" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/zeitmodell">Zeitzonen-Modell mit Reglern</a>` : lz.id === "1" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/sonnensystem">Sonnensystem-Simulator</a>` : ""}` : ""}
                 ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}
               </div>
