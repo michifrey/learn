@@ -1865,5 +1865,361 @@
         "erklaerung": "Bei A ist der Nordpol zur Sonne geneigt. Auf der Nordhalbkugel treffen die Strahlen steiler ein und die Tage sind länger. Bei B ist dort Winter."
       }
     ]
+  },
+  "aktiv": {
+    "titel": "Entdecken & üben",
+    "startcheck": [
+      {
+        "id": "start-1",
+        "lernziel": "1",
+        "typ": "mc",
+        "frage": "Welche Reihenfolge stimmt von der Sonne nach aussen?",
+        "optionen": [
+          "Merkur – Venus – Erde – Mars",
+          "Venus – Merkur – Erde – Mars",
+          "Merkur – Erde – Venus – Mars"
+        ],
+        "richtig": 0,
+        "erklaerung": "Die vier inneren Gesteinsplaneten sind Merkur, Venus, Erde und Mars."
+      },
+      {
+        "id": "start-2",
+        "lernziel": "1",
+        "typ": "mc",
+        "frage": "Ein Gesteinsrest wird nach einem Meteoreintritt am Boden gefunden. Wie heisst dieser Rest?",
+        "optionen": [
+          "Meteor",
+          "Meteorit",
+          "Komet"
+        ],
+        "richtig": 1,
+        "erklaerung": "Meteor bezeichnet die Leuchterscheinung in der Atmosphäre. Der Rest am Boden ist ein Meteorit."
+      },
+      {
+        "id": "start-3",
+        "lernziel": "2",
+        "typ": "mc",
+        "frage": "Die Sonne steht links. An welcher Mondposition sehen wir Vollmond?",
+        "optionen": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "richtig": 2,
+        "erklaerung": "Bei C steht die Erde zwischen Sonne und Mond; wir sehen die beleuchtete Mondhälfte.",
+        "bild": "content/img/erde-realistisch/spiel-mond.webp",
+        "bildAlt": "Vier Mondpositionen A bis D um die Erde, Sonne links"
+      },
+      {
+        "id": "start-4",
+        "lernziel": "2",
+        "typ": "mc",
+        "frage": "Warum gibt es nicht bei jedem Neumond eine Sonnenfinsternis?",
+        "optionen": [
+          "Die Sonne leuchtet nicht immer gleich stark.",
+          "Die Mondbahn ist geneigt; der Schatten verfehlt meist die Erde.",
+          "Der Mond ist bei Neumond immer hinter der Erde."
+        ],
+        "richtig": 1,
+        "erklaerung": "Die Mondbahn ist etwa 5° gegen die Erdbahnebene geneigt. Nur bei passender Ausrichtung trifft der Mondschatten die Erde."
+      },
+      {
+        "id": "start-5",
+        "lernziel": "3",
+        "typ": "mc",
+        "frage": "Der Wasserstand sinkt zwischen Hochwasser und Niedrigwasser. Wie heisst dieser Abschnitt?",
+        "optionen": [
+          "Ebbe",
+          "Flut",
+          "Tidenhub"
+        ],
+        "richtig": 0,
+        "erklaerung": "Ebbe bezeichnet fallenden, Flut steigenden Wasserstand. Hoch- und Niedrigwasser sind die höchsten und tiefsten Stände."
+      },
+      {
+        "id": "start-6",
+        "lernziel": "3",
+        "typ": "zahl",
+        "frage": "Hochwasser: 4.2 m. Niedrigwasser: 0.8 m. Wie gross ist der Tidenhub?",
+        "antwort": 3.4,
+        "toleranz": 0,
+        "einheit": "m",
+        "erklaerung": "Tidenhub = Hochwasserstand minus Niedrigwasserstand: 4.2 − 0.8 = 3.4 m."
+      },
+      {
+        "id": "start-7",
+        "lernziel": "4",
+        "typ": "zahl",
+        "frage": "Wie vielen Zeitminuten entsprechen 1°15′ Längenunterschied?",
+        "antwort": 5,
+        "toleranz": 0,
+        "einheit": "min",
+        "erklaerung": "1° = 4 Minuten. 15′ = 15 × 4 Sekunden = 1 Minute. Zusammen 5 Minuten."
+      },
+      {
+        "id": "start-8",
+        "lernziel": "4",
+        "typ": "mc",
+        "frage": "In A ist es 12:00 wahre Ortszeit. B liegt 15° westlicher. Welche wahre Ortszeit hat B gleichzeitig?",
+        "optionen": [
+          "11:00",
+          "13:00",
+          "12:00"
+        ],
+        "richtig": 0,
+        "erklaerung": "15° entsprechen einer Stunde. Westlich ist die wahre Ortszeit früher: 12:00 − 1:00 = 11:00."
+      },
+      {
+        "id": "start-9",
+        "lernziel": "5",
+        "typ": "mc",
+        "frage": "Im Juni ist die Nordhalbkugel zur Sonne geneigt. Warum ist dort Sommer?",
+        "optionen": [
+          "Weil die Erde viel näher bei der Sonne ist.",
+          "Weil die Strahlen steiler einfallen und die Tage länger sind.",
+          "Weil sich die Erde dann langsamer dreht."
+        ],
+        "richtig": 1,
+        "erklaerung": "Die Achsenneigung verändert Sonnenhöhe und Tageslänge. Die Halbkugeln haben entgegengesetzte Jahreszeiten."
+      },
+      {
+        "id": "start-10",
+        "lernziel": "5",
+        "typ": "mc",
+        "frage": "Wo kann die Sonne im Jahreslauf im Zenit stehen?",
+        "optionen": [
+          "Überall zwischen den Polarkreisen",
+          "Nur auf dem Äquator",
+          "Zwischen den Wendekreisen, einschliesslich ihrer Grenzen"
+        ],
+        "richtig": 2,
+        "erklaerung": "Der Zenitbereich reicht von etwa 23.5° S bis 23.5° N. Die Schweiz liegt ausserhalb."
+      }
+    ],
+    "fehler": [
+      {
+        "id": "fehler-1",
+        "lernziel": "1",
+        "typ": "mc",
+        "frage": "„Die Sonne ist ein Planet, weil sie rund ist.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Die Sonne ist ein Stern und erzeugt selbst Licht.",
+          "Die Sonne ist ein Mond und reflektiert Licht.",
+          "Alle runden Himmelskörper sind Planeten."
+        ],
+        "richtig": 0,
+        "erklaerung": "Die Form allein bestimmt die Art des Himmelskörpers nicht. Die Sonne erzeugt durch Kernfusion Licht und Wärme."
+      },
+      {
+        "id": "fehler-2",
+        "lernziel": "1",
+        "typ": "mc",
+        "frage": "„Eine Sternschnuppe ist ein Stern, der auf die Erde fällt.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Ein kleiner Körper verursacht beim Atmosphäreneintritt eine Leuchterscheinung.",
+          "Ein ganzer Stern fällt durch die Atmosphäre.",
+          "Ein Meteorit ist immer ein leuchtender Stern."
+        ],
+        "richtig": 0,
+        "erklaerung": "Meteor ist die Leuchterscheinung. Ein Körper im All heisst Meteoroid, ein Rest am Boden Meteorit."
+      },
+      {
+        "id": "fehler-3",
+        "lernziel": "2",
+        "typ": "mc",
+        "frage": "„Die gewöhnlichen Mondphasen entstehen durch den Erdschatten.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Wir sehen je nach Stellung unterschiedlich viel der beleuchteten Mondhälfte.",
+          "Der Mond erzeugt jede Woche mehr oder weniger Licht.",
+          "Die Sonne umkreist den Mond."
+        ],
+        "richtig": 0,
+        "erklaerung": "Der Erdschatten ist bei einer Mondfinsternis beteiligt. Die gewöhnlichen Phasen entstehen durch unsere wechselnde Blickrichtung."
+      },
+      {
+        "id": "fehler-4",
+        "lernziel": "2",
+        "typ": "mc",
+        "frage": "„Bei Vollmond gibt es immer eine Mondfinsternis.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Die geneigte Mondbahn führt meist ober- oder unterhalb des Erdschattens vorbei.",
+          "Vollmond und Sonnenfinsternis sind dasselbe.",
+          "Der Mond steht bei Vollmond immer vor der Sonne."
+        ],
+        "richtig": 0,
+        "erklaerung": "Für eine Mondfinsternis sind Vollmond und eine passende Ausrichtung nahe einem Bahnknoten nötig."
+      },
+      {
+        "id": "fehler-5",
+        "lernziel": "3",
+        "typ": "mc",
+        "frage": "„Flut ist der höchste Wasserstand.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Flut ist die Zeit mit steigendem Wasserstand; der höchste Stand heisst Hochwasser.",
+          "Flut ist der Höhenunterschied zwischen zwei Wasserständen.",
+          "Flut bedeutet fallendes Wasser."
+        ],
+        "richtig": 0,
+        "erklaerung": "Bewegung und Zustand unterscheiden: Flut steigt, Ebbe fällt; Hochwasser ist ein Stand."
+      },
+      {
+        "id": "fehler-6",
+        "lernziel": "3",
+        "typ": "mc",
+        "frage": "„Der Mond stösst das Wasser auf der fernen Erdseite ab.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Der Mond zieht dort schwächer als an der Erdmitte; diese Unterschiede tragen zu zwei Flutbergen bei.",
+          "Der Mond zieht nur das Wasser an und nie die Erde.",
+          "Auf der fernen Seite gibt es keine Mondanziehung."
+        ],
+        "richtig": 0,
+        "erklaerung": "Die Mondanziehung ist überall anziehend, aber über die Erde hinweg unterschiedlich stark."
+      },
+      {
+        "id": "fehler-7",
+        "lernziel": "4",
+        "typ": "mc",
+        "frage": "„1° Längenunterschied entspricht einer Zeitminute.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "1° entspricht 4 Zeitminuten, denn 360° entsprechen 24 Stunden.",
+          "1° entspricht 60 Zeitminuten.",
+          "1° und 1′ sind gleich gross."
+        ],
+        "richtig": 0,
+        "erklaerung": "24 Stunden sind 1440 Minuten. 1440 ÷ 360 = 4 Zeitminuten pro Grad. 1′ entspricht 4 Zeitsekunden."
+      },
+      {
+        "id": "fehler-8",
+        "lernziel": "4",
+        "typ": "mc",
+        "frage": "„Wahre Ortszeit und Schweizer Uhrzeit sind dasselbe.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Wahre Ortszeit hängt vom Sonnenstand ab; MEZ und MESZ sind festgelegte Zonenzeiten.",
+          "Jede Schweizer Stadt hat eine andere gesetzliche Zeitzone.",
+          "Sommerzeit ändert die Erdrotation."
+        ],
+        "richtig": 0,
+        "erklaerung": "Für Ortszeitaufgaben zählt die geografische Länge. Für Zonenzeitaufgaben benutzt du die angegebenen UTC-Offsets."
+      },
+      {
+        "id": "fehler-9",
+        "lernziel": "5",
+        "typ": "mc",
+        "frage": "„Im Sommer ist die Erde näher an der Sonne.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Die Achsenneigung verursacht steilere Sonnenstrahlen und längere Tage auf der sommerlichen Halbkugel.",
+          "Die Sonne wird jeden Juni viel heisser.",
+          "Beide Halbkugeln haben immer gleichzeitig Sommer."
+        ],
+        "richtig": 0,
+        "erklaerung": "Der Sonnenabstand verursacht die Jahreszeiten nicht. Nord und Süd haben entgegengesetzte Jahreszeiten."
+      },
+      {
+        "id": "fehler-10",
+        "lernziel": "5",
+        "typ": "mc",
+        "frage": "„In der Schweiz steht die Sonne im Sommer mittags im Zenit.“ Welche Korrektur stimmt?",
+        "optionen": [
+          "Die Schweiz liegt ausserhalb der Wendekreise; die Sonne steht dort nie genau senkrecht.",
+          "Die Sonne steht im Juni überall auf der Erde im Zenit.",
+          "Der Zenit liegt am nördlichen Polarkreis."
+        ],
+        "richtig": 0,
+        "erklaerung": "Zenit bedeutet genau senkrecht über einem Ort. Das ist nur zwischen etwa 23.5° S und 23.5° N möglich."
+      }
+    ],
+    "erklaeren": [
+      {
+        "id": "bild-1",
+        "lernziel": "1",
+        "szene": "planeten",
+        "titel": "Das Sonnensystem erklären",
+        "frage": "Erkläre die Reihenfolge und die Einteilung. Wo gehört der Asteroidengürtel hin?",
+        "woerter": [
+          "Gesteinsplaneten",
+          "Asteroidengürtel",
+          "Riesenplaneten"
+        ],
+        "kriterien": [
+          "Ich nenne alle acht Planeten in der richtigen Reihenfolge.",
+          "Ich unterscheide vier innere und vier äussere Planeten.",
+          "Ich verorte den Haupt-Asteroidengürtel zwischen Mars und Jupiter."
+        ],
+        "muster": "Von der Sonne aus folgen Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun. Die ersten vier sind die inneren Gesteinsplaneten. Zwischen Mars und Jupiter liegt der Haupt-Asteroidengürtel. Danach folgen die vier äusseren Riesenplaneten."
+      },
+      {
+        "id": "bild-2",
+        "lernziel": "2",
+        "szene": "mond",
+        "titel": "Mondphasen erklären",
+        "frage": "Erkläre die Stellungen A, B, C und D. Weshalb sehen wir verschiedene Phasen?",
+        "woerter": [
+          "beleuchtete Hälfte",
+          "Blick von der Erde",
+          "Stellung"
+        ],
+        "kriterien": [
+          "Ich ordne A Neumond, C Vollmond, B/D Halbmond zu.",
+          "Ich erkläre, dass die Sonne ungefähr eine Mondhälfte beleuchtet.",
+          "Ich erkläre den wechselnden sichtbaren Anteil; der Erdschatten verursacht die gewöhnlichen Phasen nicht."
+        ],
+        "muster": "Die Sonne steht links. Bei A ist Neumond, bei C Vollmond, bei B und D Halbmond. Die Sonne beleuchtet etwa eine Mondhälfte. Beim Umlauf sehen wir von der Erde aus unterschiedlich viel davon. Der Erdschatten verursacht die gewöhnlichen Mondphasen nicht."
+      },
+      {
+        "id": "bild-3",
+        "lernziel": "3",
+        "szene": "gezeiten",
+        "titel": "Die zwei Flutberge erklären",
+        "frage": "Beschreibe die Anziehung auf der nahen Seite, in der Mitte und auf der fernen Seite. Was erlebt der markierte Küstenort?",
+        "woerter": [
+          "unterschiedliche Anziehung",
+          "zwei Flutberge",
+          "Erddrehung"
+        ],
+        "kriterien": [
+          "Ich beschreibe: mondnah stärker, mondfern schwächer als an der Erdmitte.",
+          "Ich zeige die beiden gegenüberliegenden Flutberge.",
+          "Ich unterscheide Ebbe/Flut von Hochwasser/Niedrigwasser."
+        ],
+        "muster": "Der Mond zieht die nahe Erdseite stärker und die ferne Seite schwächer als den Erdmittelpunkt an. Diese Unterschiede führen im vereinfachten Modell zu zwei Flutbergen. Ein Küstenort dreht sich relativ zum Mond unter ihnen hindurch. Flut bedeutet steigenden, Ebbe fallenden Wasserstand; Hochwasser und Niedrigwasser sind Stände."
+      },
+      {
+        "id": "bild-4",
+        "lernziel": "4",
+        "szene": "rotation",
+        "titel": "Tag, Nacht und Ortszeit erklären",
+        "frage": "Zeige Tag und Nacht. Erkläre die Rotation und leite ab, wie viel Zeit 15° und 1° entsprechen.",
+        "woerter": [
+          "West nach Ost",
+          "24 Stunden",
+          "360°"
+        ],
+        "kriterien": [
+          "Ich zeige die beleuchtete und die unbeleuchtete Seite.",
+          "Ich nenne West nach Ost und ungefähr 24 Stunden.",
+          "Ich leite 15° = 1 Stunde und 1° = 4 Minuten ab."
+        ],
+        "muster": "Die Sonne beleuchtet die zugewandte Erdseite: Dort ist Tag. Auf der abgewandten Seite ist Nacht. Die Erde rotiert von West nach Ost in rund 24 Stunden. Aus 360° in 24 Stunden folgen 15° pro Stunde, 1° in vier Minuten und 1′ in vier Sekunden."
+      },
+      {
+        "id": "bild-5",
+        "lernziel": "5",
+        "szene": "jahreszeiten",
+        "titel": "Sommer und Winter erklären",
+        "frage": "Auf welcher Erde ist auf der Nordhalbkugel Sommer? Begründe mit Achse, Sonnenstrahlen und Tageslänge.",
+        "woerter": [
+          "Achsenneigung",
+          "Sonnenhöhe",
+          "Tageslänge"
+        ],
+        "kriterien": [
+          "Ich ordne A den Nordsommer und B den Nordwinter zu.",
+          "Ich zeige die parallel ausgerichteten, geneigten Erdachsen.",
+          "Ich begründe Sommer mit steileren Strahlen und längeren Tagen."
+        ],
+        "muster": "Bei A ist der Nordpol zur Sonne geneigt: Auf der Nordhalbkugel ist Sommer. Die Sonnenstrahlen treffen steiler ein und die Tage sind länger. Bei B ist dort Winter. Die Erdachse bleibt räumlich nahezu gleich ausgerichtet. Auf der Südhalbkugel sind die Jahreszeiten jeweils umgekehrt."
+      }
+    ]
   }
 }
