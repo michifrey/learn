@@ -182,7 +182,16 @@ def main():
                 if not a.get("station") or not a.get("erklaerung"):
                     err(w, "lernspiel: Station und Erklärung erforderlich")
         active = topic.get("aktiv")
-        if active:
+        if active and active.get("typ") == "pythagoras":
+            if not active.get("titel"):
+                err(w, "aktiv: Titel erforderlich")
+            routes = active.get("zielRouten", {})
+            supported = {"dreieck", "flaechen", "thales", "rechnen", "alltag", "koordinaten", "raum", "fehler"}
+            if not isinstance(routes, dict) or set(routes) != lz_ids:
+                err(w, "aktiv: Simulator-Zuordnung für jedes Lernziel erforderlich")
+            elif any(route not in supported for route in routes.values()):
+                err(w, "aktiv: unbekannter Pythagoras-Simulator")
+        elif active:
             if not active.get("titel"):
                 err(w, "aktiv: Titel erforderlich")
             for kind in ("startcheck", "fehler"):

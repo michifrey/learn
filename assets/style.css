@@ -829,6 +829,56 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .tz-diagram .tz-map-edge { font-size:11px; }
 .tz-map-zone { cursor:pointer; }
 .tz-map-zone:focus-visible rect { stroke:#0a3b69; stroke-width:4px; }
+/* Interactive geometry: measured SVG drawings with matching side/formula colours. */
+.py-lab { --py-blue:#2266aa; --py-green:#008374; --py-red:#be4c30; }
+.py-lab .card { overflow:hidden; }
+.py-nav-label { display:flex; align-items:center; gap:.7rem; font-size:.9rem; }
+.py-nav-label select { max-width:280px; }
+.py-layout { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(230px,1fr); gap:1.4rem; align-items:start; }
+.py-controls { display:flex; flex-direction:column; gap:.7rem; padding:1rem; background:var(--surface); border:1px solid var(--border); border-radius:14px; min-width:0; }
+.py-controls input[type="range"] { width:100%; min-height:30px; accent-color:var(--accent); }
+.py-controls label { font-weight:650; font-size:.9rem; }
+.py-controls output { font-variant-numeric:tabular-nums; }
+.py-swipe { display:none; }
+.py-scene { background:#fff; border:1px solid var(--border); border-radius:14px; margin:1rem 0; overflow:auto; }
+.py-scene svg { display:block; width:100%; height:auto; stroke:none; fill:none; }
+.py-scene svg text { font:21px system-ui,sans-serif; fill:#253849; paint-order:stroke; stroke:white; stroke-width:3px; stroke-linejoin:round; }
+.py-scene svg text[fill="#2266aa"] { fill:#2266aa; }
+.py-scene svg text[fill="#008374"] { fill:#008374; }
+.py-scene svg text[fill="#be4c30"] { fill:#be4c30; }
+.py-scene svg .py-large { font-size:30px; font-weight:750; }
+.py-scene svg .py-small { font-size:16px; }
+.py-scene svg .py-area { font-size:22px; font-weight:700; }
+.py-scene [data-py-side] { cursor:pointer; }
+.py-scene [data-py-side]:focus-visible { outline:3px solid #2266aa; outline-offset:4px; }
+.py-route-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.5rem 0; }
+.py-route { display:block; color:var(--text); text-decoration:none; border:1px solid var(--border); border-radius:14px; padding:1.3rem; background:var(--surface); }
+.py-route:hover { border-color:var(--accent); }
+.py-route h3 { margin:.4rem 0; }
+.py-route small { color:var(--muted); }
+.py-route-number { display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%; background:#2266aa1a; color:var(--py-blue); font-weight:750; }
+.py-legend,.py-buttons { display:flex; flex-wrap:wrap; gap:.8rem; margin:1rem 0; }
+.py-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.4rem; }
+.py-metric { --py-color:var(--text); padding:.65rem .4rem; border-bottom:3px solid var(--py-color); min-width:0; }
+.py-metric span { display:block; font-size:.8rem; }
+.py-metric strong { color:var(--py-color); font-size:1rem; }
+.py-note { border-left:4px solid var(--accent); background:#b6813820; border-radius:6px; padding:.9rem; line-height:1.7; }
+.py-equation { font-size:1.1rem; font-weight:700; line-height:1.9; overflow-wrap:anywhere; }
+.py-bars>div { display:flex; height:32px; margin:.4rem 0; overflow:hidden; border-radius:6px; }
+.py-bars span { color:white; display:flex; justify-content:center; align-items:center; font-size:.85rem; }
+.py-task,.py-proof { border-top:1px solid var(--border); margin-top:1.2rem; padding-top:1rem; }
+.py-task textarea { width:100%; margin:.6rem 0; }
+.py-switch { display:flex; gap:.5rem; align-items:center; }
+.py-switch input { width:auto; }
+@media(max-width:760px) {
+  .py-layout,.py-route-grid { grid-template-columns:minmax(0,1fr); }
+  .py-nav-label { flex-direction:column; align-items:flex-start; }
+  .py-controls { padding:.8rem; }
+  .py-scene { margin:.5rem 0; }
+  .py-scene svg { min-width:560px; }
+  .py-swipe { display:block; font-size:.85rem; color:var(--muted); }
+  .py-metric strong { font-size:.95rem; }
+}
 .tz-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.65rem; margin:1rem 0; }
 .tz-city { display:flex; flex-direction:column; gap:.4rem; align-items:flex-start; text-align:left; font:inherit; background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:12px; padding:.9rem; cursor:pointer; }
 .tz-city>span:first-child { font-weight:650; }
