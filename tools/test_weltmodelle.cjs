@@ -5,7 +5,22 @@ function moduleAPI(file,names,extra={}){
  const c={console,...extra};vm.createContext(c);
  vm.runInContext(fs.readFileSync(path.join(root,'assets',file),'utf8').replace(/export /g,'')+`\nthis.api={${names.join(',')}};`,c);return c.api;
 }
-const time=moduleAPI('zeitzonen-modell.js',['TIME_PLACES','civilTimeState','solarTimeState','timeOffsetLabel','renderTimeModel']);
+const time=moduleAPI('zeitzonen-modell.js',['TIME_PLACES','civilTimeState','solarTimeState','timeOffsetLabel','renderTimeModel','idealZoneState','idealZoneBands','idealZoneAtLongitude']);
+// Reference meridians are zone centres, not boundaries: UTC±0 spans 7.5° W–7.5° E.
+const bands=time.idealZoneBands(720);
+assert.equal(bands.reduce((sum,b)=>sum+b.east-b.west,0),360);
+assert.equal(bands.length,25); // 23 complete strips and the two halves at the date line.
+assert.equal(bands.filter(b=>b.east-b.west===15).length,23);
+assert.equal(bands[12].west,-7.5);assert.equal(bands[12].east,7.5);
+for(const b of bands)assert.equal(b.center,b.offset*15);
+for(const [lon,offset] of [[0,0],[-.13,0],[7.49,0],[7.5,1],[8.55,1],[-7.51,-1],[-180,-12],[180,12]])assert.equal(time.idealZoneAtLongitude(lon),offset);
+assert.equal(time.idealZoneState(1410,1).time,'00:30');assert.equal(time.idealZoneState(1410,1).day,1);
+assert.equal(time.idealZoneState(0,-1).time,'23:00');assert.equal(time.idealZoneState(0,-1).day,-1);
+assert.equal(time.idealZoneState(720,-12).time,time.idealZoneState(720,12).time);
+assert.equal(time.idealZoneState(720,-12).day+1,time.idealZoneState(720,12).day);
+assert.throws(()=>time.idealZoneState(720,13));assert.throws(()=>time.idealZoneAtLongitude(181));
+const atlas=fs.readFileSync(path.join(root,'content/img/erde-aktiv/weltkarte-natural-earth.svg'),'utf8');
+assert(atlas.includes('viewBox="0 0 1440 720"'));assert((atlas.match(/<path /g)||[]).length>100);assert(atlas.includes('Natural Earth'));
 const zone=(state,id)=>state.places.find(p=>p.id===id);
 const january=time.civilTimeState(720),july=time.civilTimeState(720,'july');
 for(const [id,jan,jul] of [['zurich','13:00','14:00'],['london','12:00','13:00'],['newyork','07:00','08:00'],['delhi','17:30','17:30'],['kathmandu','17:45','17:45'],['tokyo','21:00','21:00'],['honolulu','02:00','02:00'],['kiritimati','02:00','02:00']]){
@@ -47,7 +62,11 @@ class Root {
 }
 const el=new Root(),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;'),shell=(title,body)=>{el.innerHTML=`<h2>${title}</h2>${body}`;},get=id=>el.querySelector('#'+id);
 time.renderTimeModel(el,{shell,esc,topicId:'rzg-sonnensystem-erde-9'});
-assert(get('tz-cards').innerHTML.includes('13:00'));get('tz-season').value='july';get('tz-season').fire('change');assert(get('tz-cards').innerHTML.includes('14:00'));
+assert(get('tz-zone'));assert(get('tz-map').innerHTML.includes('weltkarte-natural-earth.svg'));
+assert.equal((get('tz-map').innerHTML.match(/data-tz-zone=/g)||[]).length,25);
+get('tz-zone').value='-5';get('tz-zone').fire('input');assert(get('tz-current').innerHTML.includes('07:00'));assert(get('tz-rule').textContent.includes('abziehen'));
+get('tz-time').value='0';get('tz-time').fire('input');assert(get('tz-current').innerHTML.includes('Vortag'));
+get('tz-mode-zone').click();get('tz-reset').click();assert(get('tz-cards').innerHTML.includes('13:00'));get('tz-season').value='july';get('tz-season').fire('change');assert(get('tz-cards').innerHTML.includes('14:00'));
 get('tz-time').value='1410';get('tz-time').fire('input');assert(get('tz-current').innerHTML.includes('Folgetag'));
 get('tz-mode-solar').click();get('tz-reset').click();get('tz-longitude').value='-30';get('tz-longitude').fire('input');assert(get('tz-current').innerHTML.includes('10:00:00'));assert(get('tz-rule').textContent.includes('abziehen'));
 get('tz-longitude').value='0';get('tz-longitude').fire('input');assert(get('tz-rule').textContent.includes('kein Zeitunterschied'));

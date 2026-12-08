@@ -817,6 +817,18 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .tz-diagram svg text { font:17px system-ui,sans-serif; fill:#21384a; }
 .tz-diagram svg text[fill="white"] { fill:white; }
 .tz-diagram .tz-label-primary { font-weight:750; font-size:21px; }
+.tz-diagram .tz-world--atlas { min-width:1000px; }
+.tz-diagram .tz-map-offset { font-size:19px; font-weight:700; }
+.tz-diagram .tz-map-time { font-size:20px; font-weight:700; font-variant-numeric:tabular-nums; }
+.tz-diagram .tz-map-day { font-size:14px; }
+.tz-diagram .tz-map-longitude { font-size:16px; }
+.tz-diagram .tz-map-small,.tz-diagram .tz-map-city { font-size:17px; }
+.tz-diagram .tz-map-city { font-weight:650; paint-order:stroke; stroke:#fff; stroke-width:3px; }
+.tz-diagram .tz-map-continent { font-size:22px; font-weight:650; fill:#354a55; paint-order:stroke; stroke:#ffffffa8; stroke-width:3px; }
+.tz-diagram .tz-map-inverse { fill:white; }
+.tz-diagram .tz-map-edge { font-size:11px; }
+.tz-map-zone { cursor:pointer; }
+.tz-map-zone:focus-visible rect { stroke:#0a3b69; stroke-width:4px; }
 .tz-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.65rem; margin:1rem 0; }
 .tz-city { display:flex; flex-direction:column; gap:.4rem; align-items:flex-start; text-align:left; font:inherit; background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:12px; padding:.9rem; cursor:pointer; }
 .tz-city>span:first-child { font-weight:650; }
