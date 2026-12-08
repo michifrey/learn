@@ -578,10 +578,10 @@ function videoLinksHTML(videos = []) {
   const links = videos.filter((v) => v?.titel && typeof v.url === "string" && /^https:\/\//i.test(v.url));
   if (!links.length) return "";
   const linkHTML = (v) => `<a class="video-link" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">
-    ${icon("play")}<span><strong>${esc(v.titel)}</strong><small>${[v.anbieter, v.dauer, v.sprache].filter(Boolean).map(esc).join(" · ")}</small>${v.hinweis ? `<span class="video-link__hint">${esc(v.hinweis)}</span>` : ""}</span></a>`;
+    ${icon("play")}<span><strong>${esc(v.titel)}</strong><small>${[v.anbieter, v.dauer, v.sprache, v.niveau].filter(Boolean).map(esc).join(" · ")}</small>${v.hinweis ? `<span class="video-link__hint">${esc(v.hinweis)}</span>` : ""}</span></a>`;
   const main = links.filter((v) => !v.ergaenzung);
   const extra = links.filter((v) => v.ergaenzung);
-  return `<section class="video-links" aria-label="Erklärvideos"><h4>Kurzes Erklärvideo</h4>${main.map(linkHTML).join("")}${extra.length ? `<details class="video-links__extra"><summary>Ergänzend anschauen</summary>${extra.map(linkHTML).join("")}</details>` : ""}</section>`;
+  return `<section class="video-links" aria-label="Erklärvideos"><h4>${main.length > 1 ? "Kurze Erklärvideos" : "Kurzes Erklärvideo"}</h4>${main.map(linkHTML).join("")}${extra.length ? `<details class="video-links__extra"><summary>Ergänzend anschauen</summary>${extra.map(linkHTML).join("")}</details>` : ""}</section>`;
 }
 
 function blockHTML(b) {

@@ -75,12 +75,13 @@
       "antwort": "Merkur, Venus, Erde, Mars; Asteroidengürtel; Jupiter, Saturn, Uranus, Neptun. Innere: Gesteinsplaneten. Äussere: Riesenplaneten. Stern/Sonne erzeugt Licht; Mond reflektiert. Asteroid: kleiner felsiger Sonnenbegleiter; Meteor: Leuchten in Luft; Meteorit: Bodenrest; Komet: Eis/Staub, oft Schweif.",
       "videos": [
         {
-          "titel": "Paxi – Das Sonnensystem",
-          "url": "https://www.youtube.com/watch?v=N7ezarEYKxk",
-          "anbieter": "ESA",
-          "dauer": "5:21",
+          "titel": "Sonnensystem – Aufbau und Himmelskörper",
+          "url": "https://studyflix.de/physik/sonnensystem-5696/video",
+          "anbieter": "Studyflix",
+          "dauer": "3:21",
           "sprache": "Deutsch",
-          "hinweis": "Einfacher Einstieg: acht Planeten, innere und äussere Planeten, Asteroidengürtel und Kometen. Die genannten Mondzahlen sind der damalige Stand und kein Prüfungsstoff."
+          "niveau": "Sek I · 13–14 Jahre",
+          "hinweis": "Ordne danach die acht Planeten und den Asteroidengürtel in einer Skizze an. Unterscheide Stern, Planet, Mond, Asteroid, Meteor, Meteorit und Komet mit den Lernkarten. Zusatzdetails und Mondzahlen sind kein Prüfungsstoff."
         }
       ]
     },
@@ -94,12 +95,31 @@
       "antwort": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Je nach Stellung sehen wir mehr oder weniger davon. Neumond Sonne-Mond-Erde; Vollmond Sonne-Erde-Mond; Halbmond rechter Winkel an Erde. Phasenzyklus 29.5 Tage. Sonnenfinsternis bei Neumond, Mondfinsternis bei Vollmond und passender Ausrichtung nahe Bahnknoten; Mondbahn etwa 5° geneigt.",
       "videos": [
         {
-          "titel": "Paxi und unser Mond: Phasen und Finsternisse",
-          "url": "https://www.youtube.com/watch?v=RuTuefZC45Q",
-          "anbieter": "ESA",
-          "dauer": "5:00",
+          "titel": "Vollmond – Halbmond – Neumond",
+          "url": "https://www.youtube.com/watch?v=pQw-WhHrEtM",
+          "anbieter": "Lehrerschmidt",
+          "dauer": "3:25",
           "sprache": "Deutsch",
-          "hinweis": "Ab etwa 1:20 geht es um Mondphasen, ab 3:05 um Finsternisse. Für die Prüfung: Ein Phasenzyklus dauert rund 29.5 Tage; eine Finsternis braucht die passende Ausrichtung."
+          "niveau": "Sek I · 13–14 Jahre",
+          "hinweis": "Physik-Erklärung mit einer Zeichnung von oben. Die Sonne beleuchtet stets etwa eine Mondhälfte; wir sehen davon unterschiedlich viel. Ein Phasenzyklus dauert rund 29.5 Tage. Mondphasen entstehen nicht durch den Erdschatten."
+        },
+        {
+          "titel": "Sonnenfinsternis – das Schattenmodell",
+          "url": "https://www.youtube.com/watch?v=I5Ui2mxUvC8",
+          "anbieter": "Lehrerschmidt",
+          "dauer": "1:26",
+          "sprache": "Deutsch",
+          "niveau": "Sek I · 13–14 Jahre",
+          "hinweis": "Zeichne Sonne – Mond – Erde sowie den Mondschatten auf der Erde. Ergänze: Eine Sonnenfinsternis ist nur bei Neumond und passender Ausrichtung der Mondbahn möglich."
+        },
+        {
+          "titel": "Mondfinsternis – Ursachen und Ablauf",
+          "url": "https://studyflix.de/ingenieurwissenschaften/mondfinsternis-3822/video",
+          "anbieter": "Studyflix",
+          "dauer": "3:39",
+          "sprache": "Deutsch",
+          "niveau": "Sek I · 13–14 Jahre",
+          "hinweis": "Vergleiche die Anordnung mit der Sonnenfinsternis: Sonne – Erde – Mond. Erkläre Kern- und Halbschatten sowie die Frage, warum nicht bei jedem Vollmond eine Mondfinsternis auftritt."
         }
       ]
     },
@@ -118,16 +138,8 @@
           "anbieter": "Studyflix",
           "dauer": "4:30",
           "sprache": "Deutsch",
-          "hinweis": "Mit Spring- und Nipptiden ab etwa 2:56. Vereinfachtes Modell: Merke dir die unterschiedliche Mondanziehung auf naher und ferner Erdseite und den Unterschied zwischen Wasserstand und Wasserbewegung."
-        },
-        {
-          "titel": "Gezeiten: Ebbe und Flut",
-          "url": "https://kinder.wdr.de/tv/die-sendung-mit-der-maus/av/video-gezeiten-ebbe-und-flut-100.html",
-          "anbieter": "Die Sendung mit der Maus · WDR",
-          "dauer": "4:43",
-          "sprache": "Deutsch",
-          "hinweis": "Armin beobachtet die Änderung des Wasserstands am Meer. Beschreibe danach, was sich zwischen Hoch- und Niedrigwasser verändert.",
-          "ergaenzung": true
+          "hinweis": "Mit Spring- und Nipptiden ab etwa 2:56. Vereinfachtes Modell: Merke dir die unterschiedliche Mondanziehung auf naher und ferner Erdseite und den Unterschied zwischen Wasserstand und Wasserbewegung.",
+          "niveau": "Sek I · 13–14 Jahre"
         }
       ]
     },
@@ -146,15 +158,17 @@
           "anbieter": "Studyflix",
           "dauer": "3:50",
           "sprache": "Deutsch",
-          "hinweis": "Einstieg zu UTC und Datumsgrenze. 24 gleich breite Zonen sind ein Modell: Tatsächliche Zonen folgen politischen Grenzen und können halbe oder Viertelstunden-Offsets haben. Wahre Ortszeit separat üben."
+          "hinweis": "Einstieg zu UTC und Datumsgrenze. 24 gleich breite Zonen sind ein Modell: Tatsächliche Zonen folgen politischen Grenzen und können halbe oder Viertelstunden-Offsets haben. Wahre Ortszeit separat üben.",
+          "niveau": "Sek I · 13–14 Jahre"
         },
         {
-          "titel": "Paxi – Tag, Nacht und die Jahreszeiten",
-          "url": "https://www.youtube.com/watch?v=8lY9VY_iq6M",
-          "anbieter": "ESA",
-          "dauer": "3:52",
+          "titel": "Erdrotation – Drehung, Tag und Nacht",
+          "url": "https://studyflix.de/erdkunde/wie-schnell-dreht-sich-die-erde-3705/video",
+          "anbieter": "Studyflix",
+          "dauer": "3:40",
           "sprache": "Deutsch",
-          "hinweis": "Anschaulicher Einstieg. Rotation und Beleuchtung ab etwa 1:15, Umlauf und Jahreszeiten ab etwa 1:55.",
+          "niveau": "Sek I · 13–14 Jahre",
+          "hinweis": "Zur Wiederholung von Rotation und Umlauf. Unterscheide Winkelgeschwindigkeit und Bahngeschwindigkeit; für die Prüfungsaufgaben gilt 360° = 24 h, 1° = 4 min und 1′ = 4 s.",
           "ergaenzung": true
         },
         {
@@ -164,7 +178,8 @@
           "dauer": "ca. 7 Min.",
           "sprache": "Deutsch",
           "hinweis": "Ergänzend: Weshalb die Uhrzeit politisch festgelegt ist und von der Sonnenzeit abweicht.",
-          "ergaenzung": true
+          "ergaenzung": true,
+          "niveau": "Sek I · 13–14 Jahre"
         }
       ]
     },
@@ -178,20 +193,22 @@
       "antwort": "Revolution rund 365.25 Tage. Erdachse 23.5° gegen Bahnnormale geneigt, Ausrichtung nahezu gleich. Ursache der Jahreszeiten: Sonnenhöhe und Tageslänge. Dossierdaten:21.3./23.9. Zenit Äquator;21.6.23.5°N;22.12.23.5°S. Polartag/-nacht zwischen 66.5° und 90°N/S; Dauer nimmt polwärts zu. Zenit nur zwischen Wendekreisen.",
       "videos": [
         {
-          "titel": "Paxi – Tag, Nacht und die Jahreszeiten",
-          "url": "https://www.youtube.com/watch?v=8lY9VY_iq6M",
-          "anbieter": "ESA",
-          "dauer": "3:52",
-          "sprache": "Deutsch",
-          "hinweis": "Anschaulicher Einstieg. Rotation und Beleuchtung ab etwa 1:15, Umlauf und Jahreszeiten ab etwa 1:55."
-        },
-        {
           "titel": "Jahreszeiten – Warum gibt es sie?",
           "url": "https://studyflix.de/erdkunde/jahreszeiten-3628/video",
           "anbieter": "Studyflix",
           "dauer": "4:31",
           "sprache": "Deutsch",
           "hinweis": "Vertiefung zu Achsenneigung, Einfallswinkel und Tageslänge. Erkläre danach die entgegengesetzten Jahreszeiten auf Nord- und Südhalbkugel.",
+          "niveau": "Sek I · 13–14 Jahre"
+        },
+        {
+          "titel": "Polartag und Polarnacht",
+          "url": "https://studyflix.de/erdkunde/polarnacht-6708/video",
+          "anbieter": "Studyflix",
+          "dauer": "2:44",
+          "sprache": "Deutsch",
+          "niveau": "Sek I · 13–14 Jahre",
+          "hinweis": "Erkläre mit einer geneigten Erdachse, warum die Sonne nicht auf- oder untergeht. Grenze die Polargebiete bei etwa 66.5° N/S ein. Polarnacht bedeutet nicht ständig völlige Dunkelheit.",
           "ergaenzung": true
         }
       ]

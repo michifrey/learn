@@ -9,7 +9,7 @@ vm.runInContext(fs.readFileSync(path.join(root,'assets/app.js'),'utf8').split('/
 assert.equal(topic.lernziele.length,5);
 for(const z of topic.lernziele){
  assert(z.videos.length>0);
- for(const v of z.videos){assert.equal(v.sprache,'Deutsch');assert(v.dauer);assert(v.anbieter);assert(/^https:\/\//.test(v.url));}
+ for(const v of z.videos){assert.equal(v.sprache,'Deutsch');assert(v.dauer);assert(v.anbieter);assert.equal(v.niveau,'Sek I · 13–14 Jahre');assert(/^https:\/\//.test(v.url));assert(!/Paxi|Sendung mit der Maus|SRF Kids|Woozle|Elefant/i.test(v.titel+' '+v.anbieter));}
 }
 const html=ctx.api.topicMediaHTML(topic.medien);
 assert(html.includes('<audio controls preload="none"'));
@@ -23,6 +23,9 @@ for(const src of ['javascript:alert(1)','material/../private.mp4','https://other
 }
 const body={};ctx.api.tabMaterial(topic,body);
 assert(body.innerHTML.includes('Deutschsprachige Erklärvideos'));
+assert(body.innerHTML.includes('Sek I · 13–14 Jahre'));
+assert(body.innerHTML.includes('Kurze Erklärvideos'));
+for(const keyword of ['Mondfinsternis','Sonnenfinsternis','Polartag'])assert(topic.lernziele.some(z=>z.videos.some(v=>v.titel.includes(keyword))));
 for(const z of topic.lernziele)assert(body.innerHTML.includes(z.videos[0].url.replaceAll('&','&amp;')));
 for(const m of topic.medien){
  const p=path.join(root,m.src);assert(fs.existsSync(p));
