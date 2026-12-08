@@ -79,7 +79,28 @@
       "kurz": "Fixstern und Planet",
       "text": "Ich weiss, was einen Fixstern und einen Planeten ausmacht.",
       "antwort": "Ein Stern erzeugt selbst Licht und Wärme; unsere Sonne ist ein Stern. Ein Planet erzeugt kein eigenes sichtbares Sternlicht und umkreist einen Stern. Wir sehen ihn vor allem im reflektierten Licht. «Fixstern» bedeutet nur, dass seine Lage im Sternmuster fast unverändert erscheint. Auch Sterne bewegen sich.",
-      "posten": "2"
+      "posten": "2",
+      "videos": [
+        {
+          "titel": "Was sind Sternenbilder? – Löwenzahn",
+          "url": "https://www.youtube.com/watch?v=efWR_N5wCMc",
+          "anbieter": "ZDFtivi · Löwenzahn",
+          "dauer": "2:02",
+          "sprache": "Deutsch",
+          "hinweis": "Zeige zuerst einen Stern und einen Planeten: Wer leuchtet selbst? Zeichne danach ein eigenes Sternbild und erkläre, warum Menschen Sterne zu Figuren verbunden haben.",
+          "niveau": "5. Klasse · NMG"
+        },
+        {
+          "titel": "Paxi erkundet Exoplaneten",
+          "url": "https://www.youtube.com/watch?v=DXcirtePMKU",
+          "anbieter": "ESA",
+          "dauer": "4:35",
+          "sprache": "Deutsch",
+          "hinweis": "Zusatz: Auch andere Sterne haben Planeten. Zeichne einen Stern und einen Planeten mit Umlaufbahn. Erkläre dann den Unterschied zwischen beiden; die Suchmethoden für Exoplaneten musst du nicht lernen.",
+          "niveau": "5. Klasse · NMG",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "3",
@@ -88,7 +109,18 @@
       "kurz": "Milchstrasse",
       "text": "Ich kenne die wichtigsten Merkmale der Milchstrasse beziehungsweise unserer Galaxie.",
       "antwort": "Die Milchstrasse ist unsere Galaxie: eine riesige Ansammlung von Sternen, Gas und Staub mit Spiralarmen. Zu ihren Sternen gehört unsere Sonne. An einem dunklen Himmel sehen wir einen Teil als milchiges Band. Unser Sonnensystem ist nur ein winziger Teil davon.",
-      "posten": "2"
+      "posten": "2",
+      "videos": [
+        {
+          "titel": "Was ist die Milchstrasse? – Woozle Goozle",
+          "url": "https://www.youtube.com/watch?v=behxvqk3igY",
+          "anbieter": "TOGGO · Woozle Goozle",
+          "dauer": "4:20",
+          "sprache": "Deutsch",
+          "hinweis": "Nach dem lustigen Einstieg folgt der Sachteil. Zeichne eine Galaxie als Scheibe und markiere unser Sonnensystem. Die Milchstrasse ist unsere Galaxie; das helle Band am Himmel ist unser Blick in ihre Sternenscheibe.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "4",
@@ -137,7 +169,19 @@
       "kurz": "Begriffe erklären",
       "text": "Ich kann folgende Begriffe einordnen und definieren: Erdachse, Nordpol, Südpol, Äquator, Nordhalbkugel, Südhalbkugel, Lichtjahr, Astronomie, Ellipse und Trabant.",
       "antwort": "Erdachse: Gedachte Linie durch Nordpol, Erdmittelpunkt und Südpol, um die sich die Erde dreht.\nNordpol: Nördlicher Schnittpunkt der Erdachse mit der Erdoberfläche.\nSüdpol: Südlicher Schnittpunkt der Erdachse mit der Erdoberfläche.\nÄquator: Gedachter grösster Breitenkreis; teilt die Erde in Nord- und Südhalbkugel.\nNordhalbkugel: Die Hälfte der Erde nördlich des Äquators.\nSüdhalbkugel: Die Hälfte der Erde südlich des Äquators.\nLichtjahr: Eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt, ungefähr 9.5 Billionen Kilometer.\nAstronomie: Wissenschaft, die Himmelskörper und das Weltall erforscht.\nEllipse: Geschlossene ovale Kurve; die Planetenbahnen sind annähernd Ellipsen.\nTrabant: Begleiter eines Planeten; ein natürlicher Trabant ist ein Mond.",
-      "posten": "5"
+      "posten": "5",
+      "videos": [
+        {
+          "titel": "Sonne – Erde: Alexander Gerst erklärt am Modell",
+          "url": "https://www.wdrmaus.de/filme/sachgeschichten/sonne_erde.php5",
+          "anbieter": "WDR · Die Maus",
+          "dauer": "Längeres Modellvideo",
+          "sprache": "Deutsch",
+          "hinweis": "Schau abschnittsweise und pausiere zum Nachbauen: Zeige Erdachse, Pole und die beleuchtete Hälfte. Neige einen Globus und erkläre Sommer und Winter. Die Erdachse bleibt beim Umlauf nahezu gleich ausgerichtet.",
+          "niveau": "5. Klasse · NMG",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "7",
@@ -146,7 +190,19 @@
       "kurz": "Fünf Fakten zur Sonne",
       "text": "Ich kenne fünf Fakten zur Sonne (u.a. Entfernung zur Erde, Durchmesser, Temperaturen, Bestandteile).",
       "antwort": "Die Sonne ist rund 150 Millionen Kilometer von der Erde entfernt.\nIhr Durchmesser beträgt ungefähr 1.4 Millionen Kilometer.\nDie sichtbare Oberfläche ist ungefähr 5500 °C heiss.\nIm Kern sind es ungefähr 15 Millionen °C.\nSie besteht vor allem aus Wasserstoff und Helium.",
-      "posten": "7"
+      "posten": "7",
+      "videos": [
+        {
+          "titel": "Wie die Sonne entstanden ist – und wie sie sterben wird",
+          "url": "https://www.youtube.com/watch?v=BzlHLd1-7qk",
+          "anbieter": "WDR · Quarks",
+          "dauer": "8:48 · Einstieg bis ca. 2:40",
+          "sprache": "Deutsch",
+          "hinweis": "Vertiefung gemeinsam anschauen: Für dieses Lernziel reicht der erste Teil bis etwa 2:40. Zeichne die Sonne mit Kern und Oberfläche und beschrifte Wasserstoff, Helium und die beiden Temperaturen. Entfernung und Durchmesser ergänzt du von deiner Lernkarte.",
+          "niveau": "5. Klasse · Vertiefung mit Begleitung",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "8",
@@ -165,6 +221,16 @@
           "sprache": "Deutsch",
           "hinweis": "Tag und Nacht ab etwa 1:15, Jahreszeiten ab etwa 1:55. Zeige mit einer Zeichnung: Welche Erdhalbkugel ist zur Sonne geneigt?",
           "niveau": "5. Klasse · NMG"
+        },
+        {
+          "titel": "Sonne – Erde: Alexander Gerst erklärt am Modell",
+          "url": "https://www.wdrmaus.de/filme/sachgeschichten/sonne_erde.php5",
+          "anbieter": "WDR · Die Maus",
+          "dauer": "Längeres Modellvideo",
+          "sprache": "Deutsch",
+          "hinweis": "Schau abschnittsweise und pausiere zum Nachbauen: Zeige Erdachse, Pole und die beleuchtete Hälfte. Neige einen Globus und erkläre Sommer und Winter. Die Erdachse bleibt beim Umlauf nahezu gleich ausgerichtet.",
+          "niveau": "5. Klasse · NMG",
+          "ergaenzung": true
         }
       ]
     },
@@ -175,7 +241,18 @@
       "kurz": "Schaltjahr",
       "text": "Ich kann die Einführung des Schaltjahres erklären und begründen.",
       "antwort": "Ein Umlauf um die Sonne dauert ungefähr 365 Tage und 6 Stunden. Ein normales Kalenderjahr hat 365 Tage. Nach ungefähr vier Jahren haben sich die zusätzlichen Stunden zu einem Tag angesammelt. Deshalb hat ein Schaltjahr den 29. Februar und 366 Tage. Meist ist die Jahreszahl durch 4 teilbar; bei vollen Jahrhunderten gilt zusätzlich die 400er-Regel.",
-      "posten": "8"
+      "posten": "8",
+      "videos": [
+        {
+          "titel": "Was ist ein Schaltjahr? – logo! erklärt",
+          "url": "https://www.youtube.com/watch?v=AwrEmf-kJ3M",
+          "anbieter": "ZDFtivi · logo!",
+          "dauer": "1:35",
+          "sprache": "Deutsch",
+          "hinweis": "Lege vier Zettel mit je 6 Stunden nebeneinander: Zusammen sind das 24 Stunden. Erkläre den 29. Februar und weshalb der Kalender ohne Schalttag verrutschen würde. Die Jahrhundert-Ausnahmen stehen auf deiner Lernkarte.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "10",
@@ -184,7 +261,19 @@
       "kurz": "15 Merkmale des Mondes",
       "text": "Ich kenne 15 Merkmale des Mondes.",
       "antwort": "1. Die Erde hat einen natürlichen Mond.\n2. Er ist ein natürlicher Trabant der Erde.\n3. Er ist ein felsiger Himmelskörper.\n4. Seine Oberfläche trägt eine Schicht aus Staub und Gesteinstrümmern.\n5. Auf seiner Oberfläche liegen viele Einschlagkrater.\n6. Er besitzt auch Gebirge.\n7. Sein Durchmesser ist rund 3475 km; er ist viel kleiner als die Erde.\n8. Sein mittlerer Abstand zur Erde beträgt rund 384 400 km.\n9. Seine Oberflächenschwerkraft beträgt ungefähr ein Sechstel derjenigen der Erde.\n10. Er leuchtet nicht selbst, sondern reflektiert Sonnenlicht.\n11. Er hat nur eine extrem dünne Gashülle und keine Atemluft.\n12. Es ist kein Leben auf dem Mond bekannt.\n13. Die Temperaturen unterscheiden sich sehr stark zwischen Tag und Nacht.\n14. Ein Umlauf und eine Eigendrehung dauern je rund 27.3 Tage; deshalb zeigt er uns nahezu dieselbe Seite.\n15. Seine Anziehungskraft ist wesentlich für Ebbe und Flut auf der Erde.",
-      "posten": "9"
+      "posten": "9",
+      "videos": [
+        {
+          "titel": "Mond – Erde: Alexander Gerst erklärt am Modell",
+          "url": "https://www.wdrmaus.de/filme/sachgeschichten/mond_erde.php5",
+          "anbieter": "WDR · Die Maus",
+          "dauer": "Längeres Modellvideo",
+          "sprache": "Deutsch",
+          "hinweis": "Pause drücken und mit Lampe und Ball nachstellen: Der Mond leuchtet durch Sonnenlicht. Zeige Neumond, Halbmond und Vollmond. Erkläre, warum die Mondphasen nicht durch den Erdschatten entstehen.",
+          "niveau": "5. Klasse · NMG",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "11",
@@ -203,6 +292,16 @@
           "sprache": "Deutsch",
           "hinweis": "Mondphasen ab etwa 1:20. Zeichne Neumond, zunehmenden Halbmond, Vollmond und abnehmenden Halbmond. Ein ganzer Phasenwechsel dauert rund 29.5 Tage.",
           "niveau": "5. Klasse · NMG"
+        },
+        {
+          "titel": "Mond – Erde: Alexander Gerst erklärt am Modell",
+          "url": "https://www.wdrmaus.de/filme/sachgeschichten/mond_erde.php5",
+          "anbieter": "WDR · Die Maus",
+          "dauer": "Längeres Modellvideo",
+          "sprache": "Deutsch",
+          "hinweis": "Pause drücken und mit Lampe und Ball nachstellen: Der Mond leuchtet durch Sonnenlicht. Zeige Neumond, Halbmond und Vollmond. Erkläre, warum die Mondphasen nicht durch den Erdschatten entstehen.",
+          "niveau": "5. Klasse · NMG",
+          "ergaenzung": true
         }
       ]
     },
@@ -251,7 +350,18 @@
       "kurz": "Die erste Mondlandung",
       "text": "Ich lerne alle wichtigen Eckdaten zur ersten Mondlandung kennen (Datum, Personen, Zitat).",
       "antwort": "Apollo 11 landete am 20. Juli 1969 auf dem Mond. Neil Armstrong betrat ihn als erster Mensch am 21. Juli 1969 nach UTC und Schweizer Zeit; in den USA war noch der 20. Juli. Buzz Aldrin folgte ihm. Michael Collins blieb im Raumschiff in der Mondumlaufbahn. Armstrong sagte sinngemäss: «Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.»",
-      "posten": "11"
+      "posten": "11",
+      "videos": [
+        {
+          "titel": "Wettrennen zum Mond – logo! erklärt",
+          "url": "https://www.youtube.com/watch?v=FtTrTx4WcIE",
+          "anbieter": "ZDF · logo!",
+          "dauer": "1:45",
+          "sprache": "Deutsch",
+          "hinweis": "Nenne die drei Astronauten und zeige: Wer landete, wer blieb im Raumschiff? Ergänze die genauen Daten von deiner Lernkarte: Landung am 20. Juli 1969; erster Schritt am 21. Juli nach UTC und Schweizer Zeit.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "16",
@@ -260,7 +370,18 @@
       "kurz": "Sternbilder",
       "text": "Ich kann erklären, wie Sternbilder entstanden sind.",
       "antwort": "Menschen verbanden auffällige Sterne in ihrer Vorstellung zu Figuren und gaben ihnen Namen nach Tieren, Menschen oder Gegenständen. Die Sterne eines Sternbilds können in Wirklichkeit sehr weit voneinander entfernt sein. Sternbilder helfen bei der Orientierung. Verschiedene Kulturen sahen unterschiedliche Figuren.",
-      "posten": "12"
+      "posten": "12",
+      "videos": [
+        {
+          "titel": "Was sind Sternenbilder? – Löwenzahn",
+          "url": "https://www.youtube.com/watch?v=efWR_N5wCMc",
+          "anbieter": "ZDFtivi · Löwenzahn",
+          "dauer": "2:02",
+          "sprache": "Deutsch",
+          "hinweis": "Zeige zuerst einen Stern und einen Planeten: Wer leuchtet selbst? Zeichne danach ein eigenes Sternbild und erkläre, warum Menschen Sterne zu Figuren verbunden haben.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "17",
@@ -269,7 +390,19 @@
       "kurz": "Ein Sternenleben",
       "text": "Ich kann das Leben eines Sternes beschreiben.",
       "antwort": "In einer Wolke aus Gas und Staub zieht die Schwerkraft Materie zusammen. Im heissen Inneren beginnt schliesslich Kernfusion: Ein Stern leuchtet lange Zeit. Ein Stern wie unsere Sonne wird später zum Roten Riesen, gibt seine äusseren Schichten ab und hinterlässt einen Weissen Zwerg. Sehr massereiche Sterne können als Supernova enden; zurück bleibt ein Neutronenstern oder ein Schwarzes Loch. Nicht jeder Stern wird ein Schwarzes Loch.",
-      "posten": "12"
+      "posten": "12",
+      "videos": [
+        {
+          "titel": "Wie die Sonne entstanden ist – und wie sie sterben wird",
+          "url": "https://www.youtube.com/watch?v=BzlHLd1-7qk",
+          "anbieter": "WDR · Quarks",
+          "dauer": "8:48 · zwei kurze Ausschnitte",
+          "sprache": "Deutsch",
+          "hinweis": "Gemeinsam anschauen: Geburt am Anfang bis etwa 1:40, Lebensende ab etwa 6:05. Zeichne Gaswolke → Stern → Roter Riese → Weisser Zwerg. Das dauert Milliarden Jahre. Der Film zeigt das Leben unserer Sonne; sehr massereiche Sterne können anders enden. Die ältere Altersangabe im Film ist nur gerundet: Die Sonne ist rund 4.6 Milliarden Jahre alt.",
+          "niveau": "5. Klasse · Vertiefung mit Begleitung",
+          "ergaenzung": true
+        }
+      ]
     }
   ],
   "lernen": [
