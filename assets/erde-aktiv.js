@@ -2,9 +2,11 @@
 const ROUTES = [
   ['startcheck','Startcheck','10 kurze Aufgaben · gezielt weiterüben','Alle fünf Lernziele'],
   ['planeten','Sonnensystem ordnen','Planeten verschieben und Begriffe unterscheiden','Lernziel 1'],
+  ['sonnensystem','Sonnensystem-Simulator','Reihenfolge, echte Grössen und Abstände vergleichen','Lernziel 1'],
   ['mond','Mond bewegen','Stellung und Anblick von der Erde verbinden','Lernziel 2'],
   ['gezeiten','Gezeiten entdecken','Küstenort und Wasserstand gleichzeitig verfolgen','Lernziel 3'],
   ['zeit','Zeittrainer','Ortszeit und Zeitzonen Schritt für Schritt','Lernziel 4'],
+  ['zeitmodell','Zeitzonen-Modell','Uhrzeiten und Längengrade mit Reglern verändern','Lernziel 4'],
   ['jahreszeiten','Jahreszeiten entdecken','Achse, Sonnenhöhe und Tageslänge vergleichen','Lernziel 5'],
   ['erklaeren','Erkläre das Bild','Erst selbst beschreiben, dann vergleichen','Alle fünf Lernziele'],
   ['fehler','Fehler finden','Eine falsche Erklärung richtigstellen','Alle fünf Lernziele'],
@@ -147,6 +149,12 @@ export function renderEarthLab(topic,root,sub,api) {
   const toggleLabels=callback=>{const el=$('#earth-labels');if(el)el.addEventListener('change',()=>callback(el.checked));};
   const labelsControl='<label class="earth-switch"><input type="checkbox" id="earth-labels" checked> Beschriftungen und Erklärung zeigen</label>';
   const modelNote='<p class="small muted">Vereinfachtes Lernmodell. Grössen und Abstände sind nicht massstabsgetreu.</p>';
+  if(route==='zeitmodell') {
+    api.renderTimeModel(root,{shell,esc,topicId:topic.id});return;
+  }
+  if(route==='sonnensystem') {
+    api.renderSolarSystem(root,{shell,esc,topicId:topic.id});return;
+  }
   if(!route) {
     shell('Entdecken & üben',`<p class="lead">Erst beobachten, dann selbst erklären. Starte mit dem kurzen Lerncheck oder wähle einen Bildtrainer.</p><div class="earth-menu">${ROUTES.map(([id,name,desc,goal])=>`<a class="card earth-menu__card" href="${link(id)}"><span class="eyebrow">${goal}</span><h3>${name}</h3><p>${desc}</p></a>`).join('')}</div><div class="box box--merke"><strong>10 Minuten üben</strong><p>Ein Bild ohne Beschriftung erklären. Eine passende Aufgabe lösen. Den Zusammenhang am nächsten Tag nochmals aus dem Kopf erklären.</p></div>`);return;
   }
