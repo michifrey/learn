@@ -152,6 +152,19 @@ def main():
             for l in k.get("lernziele", []):
                 if l not in lz_ids:
                     err(f"{w}/lernen/{k['id']}", f"lernziel {l!r} existiert nicht")
+        for medium in topic.get("medien", []):
+            src = medium.get("src", "")
+            typ = medium.get("typ")
+            extensions = {"lesen": ".html", "audio": ".m4a", "video": ".mp4"}
+            if not medium.get("titel") or typ not in extensions:
+                err(w, "medien: Titel und unterstützter Typ erforderlich")
+            if not isinstance(src, str) or not re.fullmatch(r"material/[a-zA-Z0-9_./-]+", src) or ".." in src.split("/") or not exists(src):
+                err(w, "medien: vorhandene lokale Materialdatei erforderlich")
+            elif typ in extensions and not src.endswith(extensions[typ]):
+                err(w, "medien: Dateityp passt nicht zur Wiedergabe")
+            for l in medium.get("lernziele", []):
+                if l not in lz_ids:
+                    err(w, f"medien: unbekanntes Lernziel {l}")
         ids = set()
         for a in topic.get("uebungen", []):
             check_aufgabe(f"{w}/uebungen/{a.get('id')}", a, lz_ids)

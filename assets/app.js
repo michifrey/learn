@@ -1306,13 +1306,28 @@ function printExam(topic, ex, withSol) {
 
 /* ----- Material ----- */
 
+// Native players fetch uploaded media only when the learner chooses to play it.
+function topicMediaHTML(items = []) {
+  const valid = items.filter(m => m?.titel && ["lesen", "audio", "video"].includes(m.typ) && typeof m.src === "string" && /^material\/[a-zA-Z0-9_./-]+$/.test(m.src) && !m.src.split("/").includes(".."));
+  if (!valid.length) return "";
+  return `<section class="topic-media"><h2>Ergänzende Lernmaterialien</h2>${valid.map(m => `<article class="card topic-media__item">
+    <h3>${esc(m.titel)}</h3>${m.dauer ? `<p class="small muted">${m.typ === "audio" ? "Hörmaterial" : "Video"} · ${esc(m.dauer)}</p>` : ""}
+    ${m.hinweis ? `<p>${fmt(m.hinweis)}</p>` : ""}
+    ${m.korrekturen?.length ? `<div class="box box--achtung"><strong class="box__title">Vor dem Anschauen: fachliche Korrekturen</strong><ul>${m.korrekturen.map(k => `<li>${fmt(k)}</li>`).join("")}</ul></div>` : ""}
+    ${m.typ === "lesen" ? `<a class="btn" href="${esc(m.src)}" target="_blank" rel="noopener">Lernleitfaden lesen oder drucken</a>` : m.typ === "audio" ? `<audio controls preload="none" aria-label="${esc(m.titel)}"><source src="${esc(m.src)}" type="audio/mp4">Dein Browser unterstützt die Audiowiedergabe nicht.</audio>` : `<details class="topic-media__video"><summary>Zusätzliches Video mit den Hinweisen anschauen</summary><video controls playsinline preload="none" aria-label="${esc(m.titel)}"><source src="${esc(m.src)}" type="video/mp4">Dein Browser unterstützt die Videowiedergabe nicht.</video></details>`}
+    ${m.typ !== "lesen" ? `<p><a class="link" href="${esc(m.src)}" target="_blank" rel="noopener">${m.typ === "audio" ? "Audiodatei" : "Videodatei"} separat öffnen</a></p>` : ""}
+  </article>`).join("")}</section>`;
+}
+
 function tabMaterial(topic, body) {
   body.innerHTML = `
     <div class="card">
       <h2>Unterlagen zu diesem Thema</h2>
       <p class="muted">Aus diesen Dateien wurden die Lerninhalte, Übungen und Prüfungen erstellt.</p>
       <ul class="files">${topic.quellen.map((q) => `<li><a class="file" href="${esc(q.datei)}" target="_blank" rel="noopener">${icon("file")}<span><strong>${esc(q.titel)}</strong><small>${esc(q.art ?? "")}${q.seiten ? ` · ${q.seiten} Seiten` : ""}</small></span></a></li>`).join("")}</ul>
-    </div>`;
+    </div>
+    ${topic.medien?.length ? `<section class="card topic-media__videos"><h2>Deutschsprachige Erklärvideos</h2><p>Wähle zuerst das Video zum Lernziel. Decke danach die Erklärung zu und beschreibe den Zusammenhang selbst.</p>${topic.lernziele.filter(lz => lz.videos?.length).map(lz => `<h3>${esc(lz.nr ?? lz.id)}. ${esc(lz.kurz ?? lz.text)}</h3>${videoLinksHTML(lz.videos)}`).join("")}</section>` : ""}
+    ${topicMediaHTML(topic.medien)}`;
 }
 
 async function renderMaterial() {
