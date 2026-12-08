@@ -566,7 +566,7 @@ async function tabAktiv(topic, body, sub) {
   body.innerHTML = '<p role="status">Übungen werden geladen …</p>';
   try {
     const { renderEarthLab } = await import("./erde-aktiv.js?v=zeitmodell-1");
-    const renderTimeModel = sub === "zeitmodell" ? (await import("./zeitzonen-modell.js?v=1")).renderTimeModel : null;
+    const renderTimeModel = sub === "zeitmodell" ? (await import("./zeitzonen-modell.js?v=2")).renderTimeModel : null;
     const renderSolarSystem = sub === "sonnensystem" ? (await import("./sonnensystem-simulator.js?v=1")).renderSolarSystem : null;
     if (body.isConnected) renderEarthLab(topic, body, sub, { esc, fmt, shuffle, aufgabeHTML, grade, feedbackHTML, lockTask, renderTimeModel, renderSolarSystem });
   } catch {
