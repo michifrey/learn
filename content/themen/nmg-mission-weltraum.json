@@ -97,7 +97,18 @@
       "kurz": "Sonnensystem",
       "text": "Ich kenne die wichtigsten Eigenschaften des Sonnensystems.",
       "antwort": "Die Sonne ist der Stern im Zentrum unseres Sonnensystems. Acht Planeten umkreisen sie; dazu kommen Monde, Zwergplaneten, Asteroiden und Kometen. Die Schwerkraft der Sonne lenkt die Planeten auf ihren Bahnen. Zwischen Mars und Jupiter liegt der Asteroidengürtel. Pluto ist ein Zwergplanet.",
-      "posten": "3"
+      "posten": "3",
+      "videos": [
+        {
+          "titel": "Paxi – Das Sonnensystem",
+          "url": "https://www.youtube.com/watch?v=N7ezarEYKxk",
+          "anbieter": "ESA",
+          "dauer": "5:21",
+          "sprache": "Deutsch",
+          "hinweis": "Zeige nach dem Video die Sonne, die acht Planeten und den Asteroidengürtel auf deinem Bild. Die genannten Mondzahlen sind ältere Angaben und kein Lernstoff.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "5",
@@ -106,7 +117,18 @@
       "kurz": "Die acht Planeten",
       "text": "Ich kenne die wichtigsten Eigenschaften und Farben der Planeten sowie ihre Reihenfolge.",
       "antwort": "Reihenfolge von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun. Die ersten vier sind Gesteinsplaneten. Jupiter und Saturn sind Gasriesen; Uranus und Neptun Eisriesen. Merksatz: Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel.",
-      "posten": "4"
+      "posten": "4",
+      "videos": [
+        {
+          "titel": "Paxi – Das Sonnensystem",
+          "url": "https://www.youtube.com/watch?v=N7ezarEYKxk",
+          "anbieter": "ESA",
+          "dauer": "5:21",
+          "sprache": "Deutsch",
+          "hinweis": "Zeige die Planeten von innen nach aussen und beschreibe ihre Farben. Die genauen Grössenvergleiche stehen auf deinen Lernkarten.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "6",
@@ -133,7 +155,18 @@
       "kurz": "Jahreszeiten",
       "text": "Ich kann erklären und mit einer Zeichnung begründen, weshalb es unterschiedliche Jahreszeiten gibt.",
       "antwort": "Die Erdachse ist gegenüber der Senkrechten zur Umlaufbahnebene um etwa 23.5° geneigt. Während des Umlaufs bleibt sie nahezu gleich ausgerichtet. Ist die Nordhalbkugel zur Sonne geneigt, treffen Sonnenstrahlen steiler auf und die Tage sind länger: bei uns ist Sommer. Auf der Südhalbkugel ist gleichzeitig Winter. Der Abstand zur Sonne ist nicht die Ursache der Jahreszeiten.",
-      "posten": "8"
+      "posten": "8",
+      "videos": [
+        {
+          "titel": "Paxi – Tag, Nacht und die Jahreszeiten",
+          "url": "https://www.youtube.com/watch?v=8lY9VY_iq6M",
+          "anbieter": "ESA",
+          "dauer": "3:52",
+          "sprache": "Deutsch",
+          "hinweis": "Tag und Nacht ab etwa 1:15, Jahreszeiten ab etwa 1:55. Zeige mit einer Zeichnung: Welche Erdhalbkugel ist zur Sonne geneigt?",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "9",
@@ -160,7 +193,18 @@
       "kurz": "Mondphasen",
       "text": "Ich verstehe den Wechsel der Mondphasen und kann diese korrekt benennen.",
       "antwort": "Die Sonne beleuchtet immer ungefähr eine Hälfte des Mondes. Beim Umlauf um die Erde sehen wir unterschiedlich viel von dieser hellen Hälfte. So entstehen Mondphasen, nicht durch den Erdschatten. Reihenfolge: Neumond, zunehmende Sichel, zunehmender Halbmond (erstes Viertel), zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, abnehmender Halbmond (letztes Viertel), abnehmende Sichel. Ein vollständiger Phasenzyklus dauert ungefähr 29.5 Tage.",
-      "posten": "9"
+      "posten": "9",
+      "videos": [
+        {
+          "titel": "Paxi und unser Mond: Phasen und Finsternisse",
+          "url": "https://www.youtube.com/watch?v=RuTuefZC45Q",
+          "anbieter": "ESA",
+          "dauer": "5:00",
+          "sprache": "Deutsch",
+          "hinweis": "Mondphasen ab etwa 1:20. Zeichne Neumond, zunehmenden Halbmond, Vollmond und abnehmenden Halbmond. Ein ganzer Phasenwechsel dauert rund 29.5 Tage.",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "12",
@@ -178,7 +222,18 @@
       "kurz": "Sonnen- und Mondfinsternis",
       "text": "Ich kann die Sonnen- und Mondfinsternis erklären.",
       "antwort": "Sonnenfinsternis: Sonne - Mond - Erde. Der Mond steht zwischen Sonne und Erde; sein Schatten trifft einen Teil der Erde. Mondfinsternis: Sonne - Erde - Mond. Der Mond gerät in den Erdschatten. Die Mondbahn ist geneigt; deshalb gibt es nicht bei jedem Neu- oder Vollmond eine Finsternis.",
-      "posten": "7, 9"
+      "posten": "7, 9",
+      "videos": [
+        {
+          "titel": "Paxi und unser Mond: Phasen und Finsternisse",
+          "url": "https://www.youtube.com/watch?v=RuTuefZC45Q",
+          "anbieter": "ESA",
+          "dauer": "5:00",
+          "sprache": "Deutsch",
+          "hinweis": "Finsternisse ab etwa 3:05. Lege Sonne, Erde und Mond mit drei Gegenständen: Wer steht bei welcher Finsternis in der Mitte?",
+          "niveau": "5. Klasse · NMG"
+        }
+      ]
     },
     {
       "id": "14",

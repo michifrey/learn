@@ -1326,7 +1326,7 @@ function tabMaterial(topic, body) {
       <p class="muted">Aus diesen Dateien wurden die Lerninhalte, Übungen und Prüfungen erstellt.</p>
       <ul class="files">${topic.quellen.map((q) => `<li><a class="file" href="${esc(q.datei)}" target="_blank" rel="noopener">${icon("file")}<span><strong>${esc(q.titel)}</strong><small>${esc(q.art ?? "")}${q.seiten ? ` · ${q.seiten} Seiten` : ""}</small></span></a></li>`).join("")}</ul>
     </div>
-    ${topic.medien?.length ? `<section class="card topic-media__videos"><h2>Deutschsprachige Erklärvideos</h2><p>Wähle zuerst das Video zum Lernziel. Decke danach die Erklärung zu und beschreibe den Zusammenhang selbst.</p>${topic.lernziele.filter(lz => lz.videos?.length).map(lz => `<h3>${esc(lz.nr ?? lz.id)}. ${esc(lz.kurz ?? lz.text)}</h3>${videoLinksHTML(lz.videos)}`).join("")}</section>` : ""}
+    ${topic.lernziele?.some(lz => lz.videos?.length) ? `<section class="card topic-media__videos"><h2>Deutschsprachige Erklärvideos</h2><p>Wähle zuerst das Video zum Lernziel. Decke danach die Erklärung zu und beschreibe den Zusammenhang selbst.</p>${topic.lernziele.filter(lz => lz.videos?.length).map(lz => `<h3>${esc(lz.nr ?? lz.id)}. ${esc(lz.kurz ?? lz.text)}</h3>${videoLinksHTML(lz.videos)}`).join("")}</section>` : ""}
     ${topicMediaHTML(topic.medien)}`;
 }
 
