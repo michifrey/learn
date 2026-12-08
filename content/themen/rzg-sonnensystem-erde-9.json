@@ -72,7 +72,17 @@
       "kurz": "Sonnensystem",
       "text": "Sonnensystem: Planeten/Reihenfolge, innere/äussere Planeten, Asteroidengürtel, Sonne/Stern, Mond, Asteroid, Sternschnuppe/Meteor, Meteorit, Komet",
       "frage": "Sonnensystem: Planeten/Reihenfolge, innere/äussere Planeten, Asteroidengürtel, Sonne/Stern, Mond, Asteroid, Sternschnuppe/Meteor, Meteorit, Komet",
-      "antwort": "Merkur, Venus, Erde, Mars; Asteroidengürtel; Jupiter, Saturn, Uranus, Neptun. Innere: Gesteinsplaneten. Äussere: Riesenplaneten. Stern/Sonne erzeugt Licht; Mond reflektiert. Asteroid: kleiner felsiger Sonnenbegleiter; Meteor: Leuchten in Luft; Meteorit: Bodenrest; Komet: Eis/Staub, oft Schweif."
+      "antwort": "Merkur, Venus, Erde, Mars; Asteroidengürtel; Jupiter, Saturn, Uranus, Neptun. Innere: Gesteinsplaneten. Äussere: Riesenplaneten. Stern/Sonne erzeugt Licht; Mond reflektiert. Asteroid: kleiner felsiger Sonnenbegleiter; Meteor: Leuchten in Luft; Meteorit: Bodenrest; Komet: Eis/Staub, oft Schweif.",
+      "videos": [
+        {
+          "titel": "Paxi – Das Sonnensystem",
+          "url": "https://www.youtube.com/watch?v=N7ezarEYKxk",
+          "anbieter": "ESA",
+          "dauer": "5:21",
+          "sprache": "Deutsch",
+          "hinweis": "Einfacher Einstieg: acht Planeten, innere und äussere Planeten, Asteroidengürtel und Kometen. Die genannten Mondzahlen sind der damalige Stand und kein Prüfungsstoff."
+        }
+      ]
     },
     {
       "id": "2",
@@ -81,7 +91,17 @@
       "kurz": "Mond und Finsternisse",
       "text": "Mondphasen (Stellung Erde-Sonne-Mond), Sonnen- und Mondfinsternis erklären/zeichnen",
       "frage": "Mondphasen (Stellung Erde-Sonne-Mond), Sonnen- und Mondfinsternis erklären/zeichnen",
-      "antwort": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Je nach Stellung sehen wir mehr oder weniger davon. Neumond Sonne-Mond-Erde; Vollmond Sonne-Erde-Mond; Halbmond rechter Winkel an Erde. Phasenzyklus 29.5 Tage. Sonnenfinsternis bei Neumond, Mondfinsternis bei Vollmond und passender Ausrichtung nahe Bahnknoten; Mondbahn etwa 5° geneigt."
+      "antwort": "Die Sonne beleuchtet ungefähr eine Mondhälfte. Je nach Stellung sehen wir mehr oder weniger davon. Neumond Sonne-Mond-Erde; Vollmond Sonne-Erde-Mond; Halbmond rechter Winkel an Erde. Phasenzyklus 29.5 Tage. Sonnenfinsternis bei Neumond, Mondfinsternis bei Vollmond und passender Ausrichtung nahe Bahnknoten; Mondbahn etwa 5° geneigt.",
+      "videos": [
+        {
+          "titel": "Paxi und unser Mond: Phasen und Finsternisse",
+          "url": "https://www.youtube.com/watch?v=RuTuefZC45Q",
+          "anbieter": "ESA",
+          "dauer": "5:00",
+          "sprache": "Deutsch",
+          "hinweis": "Ab etwa 1:20 geht es um Mondphasen, ab 3:05 um Finsternisse. Für die Prüfung: Ein Phasenzyklus dauert rund 29.5 Tage; eine Finsternis braucht die passende Ausrichtung."
+        }
+      ]
     },
     {
       "id": "3",
@@ -90,7 +110,26 @@
       "kurz": "Gezeiten",
       "text": "Gezeiten: Ursachen, Ablauf/Zeitdauer; Ebbe, Flut, Tide, Tidenhub, Hoch-/ Niedrigwasserstand, Springflut, Nipptide",
       "frage": "Gezeiten: Ursachen, Ablauf/Zeitdauer; Ebbe, Flut, Tide, Tidenhub, Hoch-/ Niedrigwasserstand, Springflut, Nipptide",
-      "antwort": "Unterschiede der Mondanziehung erzeugen zwei Flutberge; Sonne wirkt mit. Erde/Mond bewegen sich um gemeinsamen Schwerpunkt. Flut steigt, Ebbe fällt; Hoch-/Niedrigwasser sind Stände. Tide etwa 12 h 25, Tidenhub Höhenunterschied. Zwei Hochwasser etwa 24 h 50; täglich rund 50 min später. Spring Neu/Vollmond grosser Hub; Nipp Halbmond kleiner Hub. Lokale Gezeiten weichen ab."
+      "antwort": "Unterschiede der Mondanziehung erzeugen zwei Flutberge; Sonne wirkt mit. Erde/Mond bewegen sich um gemeinsamen Schwerpunkt. Flut steigt, Ebbe fällt; Hoch-/Niedrigwasser sind Stände. Tide etwa 12 h 25, Tidenhub Höhenunterschied. Zwei Hochwasser etwa 24 h 50; täglich rund 50 min später. Spring Neu/Vollmond grosser Hub; Nipp Halbmond kleiner Hub. Lokale Gezeiten weichen ab.",
+      "videos": [
+        {
+          "titel": "Ebbe und Flut – Wie entstehen die Gezeiten?",
+          "url": "https://studyflix.de/erdkunde/ebbe-und-flut-3778/video",
+          "anbieter": "Studyflix",
+          "dauer": "4:30",
+          "sprache": "Deutsch",
+          "hinweis": "Mit Spring- und Nipptiden ab etwa 2:56. Vereinfachtes Modell: Merke dir die unterschiedliche Mondanziehung auf naher und ferner Erdseite und den Unterschied zwischen Wasserstand und Wasserbewegung."
+        },
+        {
+          "titel": "Gezeiten: Ebbe und Flut",
+          "url": "https://kinder.wdr.de/tv/die-sendung-mit-der-maus/av/video-gezeiten-ebbe-und-flut-100.html",
+          "anbieter": "Die Sendung mit der Maus · WDR",
+          "dauer": "4:43",
+          "sprache": "Deutsch",
+          "hinweis": "Armin beobachtet die Änderung des Wasserstands am Meer. Beschreibe danach, was sich zwischen Hoch- und Niedrigwasser verändert.",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "4",
@@ -99,7 +138,35 @@
       "kurz": "Erdrotation und Zeit",
       "text": "Erdrotation: Tag u. Nacht, Zeitverschiebung, Sommerzeit, Datumsgrenze, Mitternachtslinie, Mittagslinie, wahre Ortszeit berechnen → Längengrad/Bogenminute",
       "frage": "Erdrotation: Tag u. Nacht, Zeitverschiebung, Sommerzeit, Datumsgrenze, Mitternachtslinie, Mittagslinie, wahre Ortszeit berechnen → Längengrad/Bogenminute",
-      "antwort": "Rotation von West nach Ost, rund 24 h. 360°=24 h;15°=1 h;1°=4 min;1′=4 s. Ost addieren, West subtrahieren. Mittagslinie 12 Uhr WOZ; gegenüber Mitternacht 0 Uhr; beide bewegen sich. Festgelegte Datumsgrenze etwa 180°: ostwärts−1 Tag, westwärts+1 Tag. MEZ UTC+1, MESZ UTC+2. Flugzeiten in derselben Zeitbasis berechnen."
+      "antwort": "Rotation von West nach Ost, rund 24 h. 360°=24 h;15°=1 h;1°=4 min;1′=4 s. Ost addieren, West subtrahieren. Mittagslinie 12 Uhr WOZ; gegenüber Mitternacht 0 Uhr; beide bewegen sich. Festgelegte Datumsgrenze etwa 180°: ostwärts−1 Tag, westwärts+1 Tag. MEZ UTC+1, MESZ UTC+2. Flugzeiten in derselben Zeitbasis berechnen.",
+      "videos": [
+        {
+          "titel": "Zeitzonen der Erde – einfach erklärt",
+          "url": "https://www.youtube.com/watch?v=jXe-rUp5hw8",
+          "anbieter": "Studyflix",
+          "dauer": "3:50",
+          "sprache": "Deutsch",
+          "hinweis": "Einstieg zu UTC und Datumsgrenze. 24 gleich breite Zonen sind ein Modell: Tatsächliche Zonen folgen politischen Grenzen und können halbe oder Viertelstunden-Offsets haben. Wahre Ortszeit separat üben."
+        },
+        {
+          "titel": "Paxi – Tag, Nacht und die Jahreszeiten",
+          "url": "https://www.youtube.com/watch?v=8lY9VY_iq6M",
+          "anbieter": "ESA",
+          "dauer": "3:52",
+          "sprache": "Deutsch",
+          "hinweis": "Anschaulicher Einstieg. Rotation und Beleuchtung ab etwa 1:15, Umlauf und Jahreszeiten ab etwa 1:55.",
+          "ergaenzung": true
+        },
+        {
+          "titel": "Zeitzonen der Welt",
+          "url": "https://schule.zdf.de/video/plus-schule-zeitzonen-100",
+          "anbieter": "Terra X plus Schule · ZDF",
+          "dauer": "ca. 7 Min.",
+          "sprache": "Deutsch",
+          "hinweis": "Ergänzend: Weshalb die Uhrzeit politisch festgelegt ist und von der Sonnenzeit abweicht.",
+          "ergaenzung": true
+        }
+      ]
     },
     {
       "id": "5",
@@ -108,7 +175,26 @@
       "kurz": "Erdrevolution und Jahreszeiten",
       "text": "Erdrevolution: Zenitstand der Sonne und Daten, nördlicher/südlicher Wendekreis, Äquator, Tagundnachtgleiche, Entstehung der Jahreszeiten, Polartag und Polarnacht (mit Eingrenzung)",
       "frage": "Erdrevolution: Zenitstand der Sonne und Daten, nördlicher/südlicher Wendekreis, Äquator, Tagundnachtgleiche, Entstehung der Jahreszeiten, Polartag und Polarnacht (mit Eingrenzung)",
-      "antwort": "Revolution rund 365.25 Tage. Erdachse 23.5° gegen Bahnnormale geneigt, Ausrichtung nahezu gleich. Ursache der Jahreszeiten: Sonnenhöhe und Tageslänge. Dossierdaten:21.3./23.9. Zenit Äquator;21.6.23.5°N;22.12.23.5°S. Polartag/-nacht zwischen 66.5° und 90°N/S; Dauer nimmt polwärts zu. Zenit nur zwischen Wendekreisen."
+      "antwort": "Revolution rund 365.25 Tage. Erdachse 23.5° gegen Bahnnormale geneigt, Ausrichtung nahezu gleich. Ursache der Jahreszeiten: Sonnenhöhe und Tageslänge. Dossierdaten:21.3./23.9. Zenit Äquator;21.6.23.5°N;22.12.23.5°S. Polartag/-nacht zwischen 66.5° und 90°N/S; Dauer nimmt polwärts zu. Zenit nur zwischen Wendekreisen.",
+      "videos": [
+        {
+          "titel": "Paxi – Tag, Nacht und die Jahreszeiten",
+          "url": "https://www.youtube.com/watch?v=8lY9VY_iq6M",
+          "anbieter": "ESA",
+          "dauer": "3:52",
+          "sprache": "Deutsch",
+          "hinweis": "Anschaulicher Einstieg. Rotation und Beleuchtung ab etwa 1:15, Umlauf und Jahreszeiten ab etwa 1:55."
+        },
+        {
+          "titel": "Jahreszeiten – Warum gibt es sie?",
+          "url": "https://studyflix.de/erdkunde/jahreszeiten-3628/video",
+          "anbieter": "Studyflix",
+          "dauer": "4:31",
+          "sprache": "Deutsch",
+          "hinweis": "Vertiefung zu Achsenneigung, Einfallswinkel und Tageslänge. Erkläre danach die entgegengesetzten Jahreszeiten auf Nord- und Südhalbkugel.",
+          "ergaenzung": true
+        }
+      ]
     }
   ],
   "lernen": [
@@ -120,6 +206,11 @@
       ],
       "intro": "Sonnensystem: Planeten/Reihenfolge, innere/äussere Planeten, Asteroidengürtel, Sonne/Stern, Mond, Asteroid, Sternschnuppe/Meteor, Meteorit, Komet",
       "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Nach dem Video – ohne Vorlage erklären",
+          "text": "Nenne die acht Planeten von innen nach aussen. Zwischen welchen Planeten liegt der Haupt-Asteroidengürtel?"
+        },
         {
           "t": "h",
           "text": "Welche Planeten folgen von innen nach aussen?"
@@ -185,6 +276,11 @@
       "intro": "Mondphasen (Stellung Erde-Sonne-Mond), Sonnen- und Mondfinsternis erklären/zeichnen",
       "bloecke": [
         {
+          "t": "merke",
+          "titel": "Nach dem Video – ohne Vorlage erklären",
+          "text": "Zeichne Sonne, Erde und Mond bei Neu- und Vollmond. Weshalb gibt es nicht jeden Monat eine Finsternis?"
+        },
+        {
           "t": "h",
           "text": "Wie entstehen Mondphasen?"
         },
@@ -240,6 +336,11 @@
       ],
       "intro": "Gezeiten: Ursachen, Ablauf/Zeitdauer; Ebbe, Flut, Tide, Tidenhub, Hoch-/ Niedrigwasserstand, Springflut, Nipptide",
       "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Nach dem Video – ohne Vorlage erklären",
+          "text": "Erkläre die zwei Flutberge. Unterscheide dann Ebbe, Flut, Hochwasser und Niedrigwasser. Wann ist Springtide?"
+        },
         {
           "t": "h",
           "text": "Weshalb entstehen zwei Flutberge?"
@@ -313,6 +414,11 @@
       "intro": "Erdrotation: Tag u. Nacht, Zeitverschiebung, Sommerzeit, Datumsgrenze, Mitternachtslinie, Mittagslinie, wahre Ortszeit berechnen → Längengrad/Bogenminute",
       "bloecke": [
         {
+          "t": "merke",
+          "titel": "Nach dem Video – ohne Vorlage erklären",
+          "text": "Erkläre den Unterschied zwischen wahrer Ortszeit und Zonenzeit. Rechne: Wie viel Zeit entsprechen 1°15′?"
+        },
+        {
           "t": "h",
           "text": "Warum wechseln Tag und Nacht?"
         },
@@ -381,6 +487,84 @@
           "src": "content/img/erde-bildkarten/zeit.svg",
           "alt": "Erdrotation und Zeit",
           "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        },
+        {
+          "t": "h",
+          "text": "Sonnenhöchststand ist nicht Zenitstand"
+        },
+        {
+          "t": "p",
+          "text": "Um 12 Uhr wahrer Ortszeit steht die Sonne am örtlichen Meridian. In der Schweiz ist das ihr täglicher Höchststand. Zenit bedeutet dagegen: genau senkrecht über dem Kopf, also 90° über dem Horizont. Das erreicht die Sonne in der Schweiz nie. Eine Uhr mit MEZ oder MESZ zeigt beim Sonnenhöchststand nicht unbedingt 12:00."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-realistisch/karte-20.webp",
+          "alt": "Beschriftetes Schaubild zur Erdrotation und Sonnenzeit",
+          "caption": "Die Sonnenzeit hängt vom Längengrad ab. Die Zonenzeit ist gemeinsam festgelegt."
+        },
+        {
+          "t": "h",
+          "text": "Ein Zeitpunkt – drei wahre Ortszeiten"
+        },
+        {
+          "t": "p",
+          "text": "An allen drei Orten betrachten wir denselben Zeitpunkt. Vorgegebene Längen: Zürich 8°33′ E, Aarau 8°03′ E, Bern 7°27′ E. In Zürich ist es 12:00:00 wahre Ortszeit."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Ort",
+            "Westlich von Zürich",
+            "Zeitunterschied",
+            "Wahre Ortszeit"
+          ],
+          "zeilen": [
+            [
+              "Zürich",
+              "0′",
+              "0 s",
+              "12:00:00"
+            ],
+            [
+              "Aarau",
+              "30′",
+              "30 × 4 s = 2 min",
+              "11:58:00"
+            ],
+            [
+              "Bern",
+              "1°06′ = 66′",
+              "66 × 4 s = 4 min 24 s",
+              "11:55:36"
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Gleichzeitige Ortszeit und Sonnenaufgang unterscheiden",
+          "text": "Westlich ist die wahre Ortszeit am selben Zeitpunkt früher. Ein Sonnenaufgang kann dort auf einer gemeinsamen Zonen-Uhr später stattfinden. Genaue Aufgangszeiten folgen aber nicht allein aus dem Längengrad: Auch Datum, Breitengrad und örtlicher Horizont spielen mit. Die Schweizer Stadtbeispiele sind deshalb Ortszeitaufgaben, keine exakten Sonnenaufgangsprognosen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Rechenweg zum Nachmachen",
+          "aufgabe": "Ort A liegt bei 9°15′ E, Ort B bei 1°30′ W. In A ist es 13:10:00 wahre Ortszeit.",
+          "zeilen": [
+            "Verschiedene Seiten des Nullmeridians: 9°15′ + 1°30′ = 10°45′.",
+            "10° × 4 min + 45′ × 4 s = 43 min.",
+            "B liegt westlicher: 13:10:00 − 00:43:00 = 12:27:00."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Was bedeuten die 24 Stunden im Schulmodell?"
+        },
+        {
+          "t": "p",
+          "text": "Für Tag-Nacht- und Ortszeitaufgaben rechnen wir mit einem mittleren Sonnentag von 24 Stunden. Gegenüber fernen Sternen dauert eine Erddrehung nur etwa 23 Stunden 56 Minuten; durch den gleichzeitigen Erdumlauf kommt noch ein kleines Stück Drehung bis zum nächsten Sonnenmittag dazu. Für die Prüfungsrechnungen gilt weiterhin: 360° entsprechen 24 Stunden."
+        },
+        {
+          "t": "p",
+          "text": "Zusatzwissen: Alle Orte drehen sich mit derselben Winkelgeschwindigkeit. Die zurückgelegte Strecke ist am Äquator am grössten und nimmt zum Pol ab. Direkt am geografischen Pol ist die Bahngeschwindigkeit um die Erdachse 0 km/h. Für die Ortszeit ist der Drehwinkel entscheidend."
         }
       ]
     },
@@ -392,6 +576,11 @@
       ],
       "intro": "Erdrevolution: Zenitstand der Sonne und Daten, nördlicher/südlicher Wendekreis, Äquator, Tagundnachtgleiche, Entstehung der Jahreszeiten, Polartag und Polarnacht (mit Eingrenzung)",
       "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Nach dem Video – ohne Vorlage erklären",
+          "text": "Erkläre mit Achsenneigung, Sonnenhöhe und Tageslänge, warum im Juni auf der Nordhalbkugel Sommer ist."
+        },
         {
           "t": "h",
           "text": "Rotation oder Revolution?"
@@ -445,6 +634,80 @@
           "src": "content/img/erde-bildkarten/breiten.svg",
           "alt": "Erdrevolution und Jahreszeiten",
           "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        },
+        {
+          "t": "h",
+          "text": "Die Neigung braucht eine Bezugslinie"
+        },
+        {
+          "t": "p",
+          "text": "Die Erdachse ist rund 23.5° gegen die Senkrechte auf der Erdbahnebene geneigt. Zur Bahnebene selbst sind es somit 66.5°. Während eines Jahres bleibt ihre Richtung im Raum nahezu gleich. Deshalb ist einmal die Nordhalbkugel, ein halbes Jahr später die Südhalbkugel stärker zur Sonne geneigt."
+        },
+        {
+          "t": "merke",
+          "titel": "Zwei Gründe für mehr Wärme im Sommer",
+          "text": "Steilere Sonnenstrahlen verteilen dieselbe Strahlungsenergie auf eine kleinere Bodenfläche. Längere Tage bedeuten zusätzlich mehr Zeit für die Einstrahlung. Beides zusammen erklärt den Sommer auf der zur Sonne geneigten Halbkugel."
+        },
+        {
+          "t": "h",
+          "text": "Vier Merktermine – zwei Halbkugeln"
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Ungefähres Merkdatum",
+            "Zenitstand",
+            "Nordhalbkugel",
+            "Südhalbkugel"
+          ],
+          "zeilen": [
+            [
+              "21. März",
+              "Äquator · 0°",
+              "Frühlingsbeginn",
+              "Herbstbeginn"
+            ],
+            [
+              "21. Juni",
+              "Nördlicher Wendekreis · 23.5° N",
+              "Sommerbeginn",
+              "Winterbeginn"
+            ],
+            [
+              "23. September",
+              "Äquator · 0°",
+              "Herbstbeginn",
+              "Frühlingsbeginn"
+            ],
+            [
+              "22. Dezember",
+              "Südlicher Wendekreis · 23.5° S",
+              "Winterbeginn",
+              "Sommerbeginn"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Das sind die Merktermine des Dossiers. Die tatsächlichen Kalenderdaten schwanken leicht von Jahr zu Jahr. Bei der Tagundnachtgleiche sind Tag und Nacht im geometrischen Schulmodell ungefähr gleich lang; wirkliche Aufgangs- und Untergangszeiten werden auch durch die Atmosphäre und den sichtbaren Sonnenrand beeinflusst."
+        },
+        {
+          "t": "achtung",
+          "titel": "Sonnenwende und Sonnenabstand nicht verwechseln",
+          "text": "Den kleinsten Abstand zur Sonne erreicht die Erde Anfang Januar mit rund 147 Millionen km. Den grössten erreicht sie Anfang Juli mit rund 152 Millionen km. Das sind andere Termine als die Sonnenwenden. Die Jahreszeiten entstehen durch Achsenneigung, Sonnenhöhe und Tageslänge."
+        },
+        {
+          "t": "h",
+          "text": "Polartag und Polarnacht räumlich eingrenzen"
+        },
+        {
+          "t": "p",
+          "text": "Die Polargebiete liegen zwischen etwa 66.5° und 90° nördlicher beziehungsweise südlicher Breite. Beim Polartag geht die Sonne mindestens 24 Stunden nicht unter. Bei der Polarnacht steigt sie mindestens 24 Stunden nicht über den Horizont. Im vereinfachten Modell ist es am Polarkreis etwa ein Tag; zum Pol hin wird die Dauer länger und beträgt dort ungefähr ein halbes Jahr. Das bedeutet nicht ein halbes Jahr völlige Finsternis: Es gibt auch Dämmerung."
+        },
+        {
+          "t": "merke",
+          "titel": "Zenitbereich und Polargebiete sind verschieden",
+          "text": "Zenitstand: nur zwischen den Wendekreisen, von 23.5° S bis 23.5° N. Polartag und Polarnacht: in den Polargebieten jenseits etwa 66.5° N/S. Die Schweiz liegt in keinem dieser beiden Bereiche."
         }
       ]
     }
@@ -2221,5 +2484,40 @@
         "muster": "Bei A ist der Nordpol zur Sonne geneigt: Auf der Nordhalbkugel ist Sommer. Die Sonnenstrahlen treffen steiler ein und die Tage sind länger. Bei B ist dort Winter. Die Erdachse bleibt räumlich nahezu gleich ausgerichtet. Auf der Südhalbkugel sind die Jahreszeiten jeweils umgekehrt."
       }
     ]
-  }
+  },
+  "medien": [
+    {
+      "typ": "lesen",
+      "titel": "Bewegungen der Erde – korrigierter Lernleitfaden",
+      "src": "material/klasse-8-bez/rzg/sonnensystem-erde/Bewegungen_der_Erde_korrigiert.html",
+      "lernziele": [
+        "4",
+        "5"
+      ],
+      "hinweis": "Kurze Erklärungen, Rechenbeispiele und Merksätze zu Rotation, Ortszeit und Jahreszeiten. Auch zum Ausdrucken."
+    },
+    {
+      "typ": "audio",
+      "titel": "Ist das Sonnensystem ein kosmisches Uhrwerk?",
+      "src": "material/klasse-8-bez/rzg/sonnensystem-erde/medien/Sonnensystem_Hoermaterial.m4a",
+      "dauer": "21:47",
+      "hinweis": "Ergänzendes Hörmaterial aus dem Upload. Nicht vollständig fachlich geprüft: Vergleiche Aussagen mit den Lernzielen und dem korrigierten Lernleitfaden."
+    },
+    {
+      "typ": "video",
+      "titel": "Wie Ebbe und Flut wirklich entstehen – mit Korrekturhinweisen",
+      "src": "material/klasse-8-bez/rzg/sonnensystem-erde/medien/Gezeiten_mit_Korrekturhinweisen.mp4",
+      "dauer": "1:17",
+      "lernziele": [
+        "3"
+      ],
+      "hinweis": "Zusätzliches Video aus dem Upload. Lies die Korrekturhinweise vor dem Anschauen. Die empfohlenen Schulvideos findest du direkt bei Lernziel 3.",
+      "korrekturen": [
+        "Bei etwa 0:30: Auch auf der fernen Erdseite zieht der Mond deutlich an. Die Anziehung ist dort schwächer als an der Erdmitte; dieser Unterschied trägt zum zweiten Flutberg bei.",
+        "Die zwei Flutberge sind ein vereinfachtes Gezeitenmodell. Sie sind nicht wörtlich dauerhaft an einem festen Ort im All; der Mond bewegt sich weiter. Küstenform und Meerestiefe prägen die wirklichen Gezeiten.",
+        "Ab etwa 1:05: Das Wasser bewegt sich tatsächlich. Gezeiten gehen auch mit Strömungen und einer Verlagerung der Wasserlinie einher.",
+        "Beschriftung: Hochwasser/Niedrigwasser sind Wasserstände. Flut/Ebbe sind die Phasen mit steigendem/fallendem Wasserstand."
+      ]
+    }
+  ]
 }

@@ -801,3 +801,11 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 .earth-swipe { display:none; }
 @media(max-width:640px) { .earth-swipe { display:block; margin:.5rem; } }
+
+/* Optional uploaded reading, listening and video material. */
+.topic-media { margin-top: 2rem; }
+.topic-media__item, .topic-media__videos { margin: 1rem 0; }
+.topic-media__item audio { display: block; width: 100%; max-width: 680px; margin: 1rem 0; }
+.topic-media__item video { display: block; width: 100%; max-width: 460px; max-height: 75vh; margin: 1rem auto; background: #111; border-radius: 10px; }
+.topic-media__video summary { cursor: pointer; font-weight: 600; padding: .8rem 0; }
+.topic-media__item li + li { margin-top: .65rem; }
