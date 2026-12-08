@@ -98,7 +98,7 @@ function seasonDiagram(degrees,latitude,labels=true) {
   if(h>0){
     const spacing=Math.min(150,28/Math.sin(angle));
     for(const offset of [0,spacing,spacing*2])body+=arrow(gx+offset-135*Math.cos(angle),gy-135*Math.sin(angle),gx+offset,gy,'#c49b38');
-    body+=`<path d="M${gx+55} ${gy} A55 55 0 0 0 ${gx+55*Math.cos(angle)} ${gy-55*Math.sin(angle)}" fill="none" stroke="#ac672e" stroke-width="2"/>`+
+    body+=`<path d="M${gx-55} ${gy} A55 55 0 0 1 ${gx-55*Math.cos(angle)} ${gy-55*Math.sin(angle)}" fill="none" stroke="#ac672e" stroke-width="2"/>`+
       text(535,515,`${rounded(h)}° über Horizont`);
   } else body+=text(400,475,'Die Sonne bleibt unter dem Horizont.','text-anchor="middle"');
   body+=text(400,605,'Sonnenhöhe und Tageslänge ändern sich gemeinsam. Nicht massstabsgetreu.','text-anchor="middle" class="small-label"');
