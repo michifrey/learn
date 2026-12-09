@@ -178,8 +178,17 @@ def main():
             packs = game.get("pakete", [])
             if not packs:
                 err(w, "lernspiel: Wortpakete fehlen")
+            unit_ids = set()
+            for unit in game.get("units", []):
+                if not unit.get("id") or unit["id"] in unit_ids or not all(unit.get(k) for k in ("nummer", "titel", "thema", "beschreibung")):
+                    err(w, "lernspiel: eindeutige Unit-ID, Nummer, Titel und Themenbeschreibung erforderlich")
+                unit_ids.add(unit.get("id"))
+            if unit_ids and not game.get("unitQuelle", {}).get("url", "").startswith("https://"):
+                err(w, "lernspiel: Quelle der Unit-Übersicht fehlt")
             pack_ids = set()
             for pack in packs:
+                if any(unit_id not in unit_ids for unit_id in pack.get("unitIds", [])):
+                    err(w, "lernspiel: Wortpaket verweist auf unbekannte Unit")
                 if not pack.get("id") or pack.get("id") in pack_ids or not pack.get("title"):
                     err(w, "lernspiel: eindeutige Paket-ID und Titel erforderlich")
                 pack_ids.add(pack.get("id"))
@@ -245,7 +254,7 @@ def main():
         ]
         if game and game.get("typ") == "wortschatz":
             packs = game.get("pakete", [])
-            angebot = [f"{sum(len(p.get('words', [])) for p in packs)} Wörter", f"{len(packs)} Wortpakete", "4 Spielarten"]
+            angebot = ([f"{len(game['units'])} Units"] if game.get("units") else []) + [f"{sum(len(p.get('words', [])) for p in packs)} Wörter", f"{len(packs)} Wortpakete", "4 Spielarten"]
         if fix:
             t["angebot"] = angebot
         total["themen"] += 1

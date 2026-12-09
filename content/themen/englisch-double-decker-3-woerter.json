@@ -4,12 +4,8 @@
   "quellen": [],
   "referenzen": [
     {
-      "titel": "Kanton Aargau: Lehrmittel und Stoffpläne Englisch",
-      "url": "https://www.schulen-aargau.ch/regelschule/unterricht/lehrplan-lehrmittel"
-    },
-    {
-      "titel": "dis donc! – offizieller Wortschatztrainer",
-      "url": "https://www.lmvz.ch/lehrmittel/dis-donc/wortschatztrainer"
+      "titel": "Kanton Aargau / PH FHNW: Jahresplanung Double Decker 3",
+      "url": "https://www.schulen-aargau.ch/media/schulen-aargau/unterricht/lehrplan-lehrmittel/bksvs-stoffplan-doubledecker-3.pdf"
     }
   ],
   "lernziele": [
@@ -68,6 +64,60 @@
         {
           "t": "merke",
           "text": "Eine Runde mit sechs Wörtern reicht für den Anfang. Lieber später nochmals kurz üben."
+        }
+      ]
+    },
+    {
+      "id": "units",
+      "titel": "Deine Units im Überblick",
+      "lernziele": [
+        "1"
+      ],
+      "intro": "Im Lernspiel findest du jetzt das Gerüst für das ganze Schuljahr.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Unit",
+            "Buchtitel",
+            "Thema"
+          ],
+          "zeilen": [
+            [
+              "1",
+              "Amazing animals",
+              "Tiere und ihre Eigenschaften"
+            ],
+            [
+              "2",
+              "Music",
+              "Musik"
+            ],
+            [
+              "3",
+              "Sports",
+              "Sport"
+            ],
+            [
+              "4",
+              "Jobs and inventions",
+              "Berufe und Erfindungen"
+            ],
+            [
+              "5",
+              "Castles and knights",
+              "Burgen und Ritter"
+            ],
+            [
+              "6",
+              "Stars and planets",
+              "Sterne und Planeten"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Wähle im Lernspiel eine Unit und ergänze ihre Schulwortliste. Eigene Themenpakete sind Übungshilfen und ersetzen die Schulliste nicht."
         }
       ]
     },
@@ -385,7 +435,7 @@
     "titel": "Wörterreise – Englisch",
     "sprache": "en",
     "lehrmittel": "Double Decker 3",
-    "hinweis": "Eigene Trainingswörter für die 5. Klasse; keine offizielle Unit-Lernwortliste.",
+    "hinweis": "Eigene Trainingswörter; keine offizielle Unit-Lernwortliste. Die Verknüpfung zur Unit ist eine thematische Übungshilfe.",
     "pakete": [
       {
         "id": "en-animals",
@@ -464,6 +514,9 @@
             "foreign": "small",
             "emoji": "🐭"
           }
+        ],
+        "unitIds": [
+          "en-u1"
         ]
       },
       {
@@ -543,6 +596,9 @@
             "foreign": "a hobby",
             "emoji": "🎨"
           }
+        ],
+        "unitIds": [
+          "en-u3"
         ]
       },
       {
@@ -622,8 +678,71 @@
             "foreign": "the schoolbag",
             "emoji": "🎒"
           }
-        ]
+        ],
+        "unitIds": []
       }
+    ],
+    "units": [
+      {
+        "id": "en-u1",
+        "nummer": 1,
+        "titel": "Amazing animals",
+        "thema": "Tiere und ihre Eigenschaften",
+        "emoji": "🐘",
+        "beschreibung": "Tiere benennen und mit passenden Eigenschaften beschreiben."
+      },
+      {
+        "id": "en-u2",
+        "nummer": 2,
+        "titel": "Music",
+        "thema": "Musik",
+        "emoji": "🎵",
+        "beschreibung": "Über Musik und Instrumente sprechen."
+      },
+      {
+        "id": "en-u3",
+        "nummer": 3,
+        "titel": "Sports",
+        "thema": "Sport",
+        "emoji": "⚽",
+        "beschreibung": "Sportarten benennen und über sportliche Aktivitäten sprechen."
+      },
+      {
+        "id": "en-u4",
+        "nummer": 4,
+        "titel": "Jobs and inventions",
+        "thema": "Berufe und Erfindungen",
+        "emoji": "🛠️",
+        "beschreibung": "Berufe, Tätigkeiten und Erfindungen als Wortfelder sammeln."
+      },
+      {
+        "id": "en-u5",
+        "nummer": 5,
+        "titel": "Castles and knights",
+        "thema": "Burgen und Ritter",
+        "emoji": "🏰",
+        "beschreibung": "Wörter rund um Burgen und das Ritterleben sammeln."
+      },
+      {
+        "id": "en-u6",
+        "nummer": 6,
+        "titel": "Stars and planets",
+        "thema": "Sterne und Planeten",
+        "emoji": "🪐",
+        "beschreibung": "Himmelskörper benennen und einfache Beschreibungen üben."
+      }
+    ],
+    "unitQuelle": {
+      "titel": "Kanton Aargau / PH FHNW: Jahresplanung Double Decker 3",
+      "url": "https://www.schulen-aargau.ch/media/schulen-aargau/unterricht/lehrplan-lehrmittel/bksvs-stoffplan-doubledecker-3.pdf"
+    },
+    "unitHinweis": "Unit-Titel und Reihenfolge sind anhand der Jahresplanung geprüft. Die Themenhinweise sind eigene Zusammenfassungen. Die Schulwortlisten sind noch offen.",
+    "ergaenzungen": [
+      "Sprachenfest: europäische Sprachen entdecken",
+      "Musikprojekt: eine Band erfinden und ein Plakat gestalten",
+      "Buchfest: Bücher entdecken",
+      "Berufsprojekt: ein Heft zum Traumberuf gestalten",
+      "Burgenprojekt: einen Ausflug planen"
     ]
   }
 }

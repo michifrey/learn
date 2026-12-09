@@ -4,8 +4,8 @@
   "quellen": [],
   "referenzen": [
     {
-      "titel": "Kanton Aargau: Lehrmittel und Stoffpläne Englisch",
-      "url": "https://www.schulen-aargau.ch/regelschule/unterricht/lehrplan-lehrmittel"
+      "titel": "Jahresplanung dis donc! 5 (bei der PH Luzern)",
+      "url": "https://www.phlu.ch/_Resources/Persistent/d/2/1/2/d21229ea7915c41b351053a4a900e4191cdd8e64/jahresplanung_dis_donc_5_mit_3_lektionen.pdf"
     },
     {
       "titel": "dis donc! – offizieller Wortschatztrainer",
@@ -68,6 +68,60 @@
         {
           "t": "merke",
           "text": "Eine Runde mit sechs Wörtern reicht für den Anfang. Lieber später nochmals kurz üben."
+        }
+      ]
+    },
+    {
+      "id": "units",
+      "titel": "Deine Units im Überblick",
+      "lernziele": [
+        "1"
+      ],
+      "intro": "Im Lernspiel findest du jetzt das Gerüst für das ganze Schuljahr.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Unité",
+            "Buchtitel",
+            "Thema"
+          ],
+          "zeilen": [
+            [
+              "1",
+              "C’est la rentrée scolaire!",
+              "Schulanfang"
+            ],
+            [
+              "2",
+              "Drôle de famille",
+              "Familie"
+            ],
+            [
+              "3",
+              "Les loisirs",
+              "Freizeit"
+            ],
+            [
+              "4",
+              "Les aliments dans tous les sens",
+              "Lebensmittel und Sinne"
+            ],
+            [
+              "5",
+              "L’univers des animaux",
+              "Die Tierwelt"
+            ],
+            [
+              "6",
+              "Drôles d’images!",
+              "Bilder und Kleidung"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Wähle im Lernspiel eine Unit und ergänze ihre Schulwortliste. Eigene Themenpakete sind Übungshilfen und ersetzen die Schulliste nicht."
         }
       ]
     },
@@ -385,7 +439,7 @@
     "titel": "Wörterreise – Französisch",
     "sprache": "fr",
     "lehrmittel": "dis donc! 5",
-    "hinweis": "Eigene Trainingswörter für die 5. Klasse; keine offizielle Unit-Lernwortliste.",
+    "hinweis": "Eigene Trainingswörter; keine offizielle Unit-Lernwortliste. Die Verknüpfung zur Unit ist eine thematische Übungshilfe.",
     "pakete": [
       {
         "id": "fr-school",
@@ -464,6 +518,9 @@
             "foreign": "l’école",
             "emoji": "🏫"
           }
+        ],
+        "unitIds": [
+          "fr-u1"
         ]
       },
       {
@@ -543,6 +600,9 @@
             "foreign": "le fils",
             "emoji": "👦"
           }
+        ],
+        "unitIds": [
+          "fr-u2"
         ]
       },
       {
@@ -622,8 +682,70 @@
             "foreign": "j’ai onze ans",
             "emoji": "🎂"
           }
+        ],
+        "unitIds": [
+          "fr-u3"
         ]
       }
+    ],
+    "units": [
+      {
+        "id": "fr-u1",
+        "nummer": 1,
+        "titel": "C’est la rentrée scolaire!",
+        "thema": "Schulanfang",
+        "emoji": "🎒",
+        "beschreibung": "Schulsachen, Schulfächer und Wochentage als Wortfelder sammeln."
+      },
+      {
+        "id": "fr-u2",
+        "nummer": 2,
+        "titel": "Drôle de famille",
+        "thema": "Familie",
+        "emoji": "👪",
+        "beschreibung": "Familienmitglieder benennen und Personen vorstellen."
+      },
+      {
+        "id": "fr-u3",
+        "nummer": 3,
+        "titel": "Les loisirs",
+        "thema": "Freizeit",
+        "emoji": "🎨",
+        "beschreibung": "Freizeitbeschäftigungen, Vorlieben und Zahlen bis 30 üben."
+      },
+      {
+        "id": "fr-u4",
+        "nummer": 4,
+        "titel": "Les aliments dans tous les sens",
+        "thema": "Lebensmittel und Sinne",
+        "emoji": "🥕",
+        "beschreibung": "Lebensmittel benennen und einfache Beschreibungen üben."
+      },
+      {
+        "id": "fr-u5",
+        "nummer": 5,
+        "titel": "L’univers des animaux",
+        "thema": "Die Tierwelt",
+        "emoji": "🐾",
+        "beschreibung": "Tiere benennen und Informationen über sie sammeln."
+      },
+      {
+        "id": "fr-u6",
+        "nummer": 6,
+        "titel": "Drôles d’images!",
+        "thema": "Bilder und Kleidung",
+        "emoji": "👕",
+        "beschreibung": "Wörter zu Kleidung und zum Beschreiben von Bildern sammeln."
+      }
+    ],
+    "unitQuelle": {
+      "titel": "Jahresplanung dis donc! 5 (bei der PH Luzern)",
+      "url": "https://www.phlu.ch/_Resources/Persistent/d/2/1/2/d21229ea7915c41b351053a4a900e4191cdd8e64/jahresplanung_dis_donc_5_mit_3_lektionen.pdf"
+    },
+    "unitHinweis": "Unit-Titel und Reihenfolge sind anhand der Jahresplanung geprüft. Die Themenhinweise sind eigene Zusammenfassungen. Die Schulwortlisten sind noch offen.",
+    "ergaenzungen": [
+      "Entrée: Einstieg und Begrüssungen",
+      "Tour d’horizon 5: Wiederholung"
     ]
   }
 }
