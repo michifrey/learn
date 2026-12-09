@@ -73,7 +73,7 @@
       "lernziele": [
         "1"
       ],
-      "intro": "Im Lernspiel findest du jetzt das Gerüst für das ganze Schuljahr.",
+      "intro": "Das ganze Schuljahr ist vorbereitet: Wähle eine Unit im Lernspiel und starte mit 24 eigenen Trainingswörtern.",
       "bloecke": [
         {
           "t": "tabelle",
@@ -117,7 +117,7 @@
         },
         {
           "t": "merke",
-          "text": "Wähle im Lernspiel eine Unit und ergänze ihre Schulwortliste. Eigene Themenpakete sind Übungshilfen und ersetzen die Schulliste nicht."
+          "text": "Jede Unit hat ein eigenes Trainingspaket. Die Auswahl ersetzt die Schulliste nicht. Eure Prüfungswörter kannst du zusätzlich der passenden Unit zuordnen."
         }
       ]
     },
@@ -139,8 +139,788 @@
       ]
     },
     {
+      "id": "en-u1-training",
+      "titel": "Unit 1: Tiere und ihre Eigenschaften",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Tiere benennen und mit passenden Eigenschaften beschreiben.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Englisch"
+          ],
+          "zeilen": [
+            [
+              "ein Löwe",
+              "a lion"
+            ],
+            [
+              "ein Tiger",
+              "a tiger"
+            ],
+            [
+              "ein Elefant",
+              "an elephant"
+            ],
+            [
+              "eine Giraffe",
+              "a giraffe"
+            ],
+            [
+              "ein Affe",
+              "a monkey"
+            ],
+            [
+              "ein Delfin",
+              "a dolphin"
+            ],
+            [
+              "ein Wal",
+              "a whale"
+            ],
+            [
+              "ein Krokodil",
+              "a crocodile"
+            ],
+            [
+              "ein Pinguin",
+              "a penguin"
+            ],
+            [
+              "ein Adler",
+              "an eagle"
+            ],
+            [
+              "ein Bär",
+              "a bear"
+            ],
+            [
+              "ein Fuchs",
+              "a fox"
+            ],
+            [
+              "die Flügel",
+              "the wings"
+            ],
+            [
+              "die Federn",
+              "the feathers"
+            ],
+            [
+              "der Schwanz",
+              "the tail"
+            ],
+            [
+              "das Fell",
+              "the fur"
+            ],
+            [
+              "gefährlich",
+              "dangerous"
+            ],
+            [
+              "stark",
+              "strong"
+            ],
+            [
+              "schnell",
+              "fast"
+            ],
+            [
+              "langsam",
+              "slow"
+            ],
+            [
+              "Es hat vier Beine.",
+              "It has four legs."
+            ],
+            [
+              "Es kann schwimmen.",
+              "It can swim."
+            ],
+            [
+              "Es kann nicht fliegen.",
+              "It cannot fly."
+            ],
+            [
+              "Es lebt in Afrika.",
+              "It lives in Africa."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u2-training",
+      "titel": "Unit 2: Musik",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Über Musik und Instrumente sprechen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Englisch"
+          ],
+          "zeilen": [
+            [
+              "ein Lied",
+              "a song"
+            ],
+            [
+              "eine Band",
+              "a band"
+            ],
+            [
+              "ein Konzert",
+              "a concert"
+            ],
+            [
+              "eine Gitarre",
+              "a guitar"
+            ],
+            [
+              "ein Klavier",
+              "a piano"
+            ],
+            [
+              "eine Geige",
+              "a violin"
+            ],
+            [
+              "eine Trompete",
+              "a trumpet"
+            ],
+            [
+              "eine Flöte",
+              "a flute"
+            ],
+            [
+              "das Schlagzeug",
+              "the drums"
+            ],
+            [
+              "eine Sängerin",
+              "a singer"
+            ],
+            [
+              "ein Musiker",
+              "a musician"
+            ],
+            [
+              "ein Instrument",
+              "an instrument"
+            ],
+            [
+              "singen",
+              "to sing"
+            ],
+            [
+              "tanzen",
+              "to dance"
+            ],
+            [
+              "zuhören",
+              "to listen"
+            ],
+            [
+              "üben",
+              "to practise"
+            ],
+            [
+              "laut",
+              "loud"
+            ],
+            [
+              "leise",
+              "quiet"
+            ],
+            [
+              "schnell",
+              "fast"
+            ],
+            [
+              "langsam",
+              "slow"
+            ],
+            [
+              "Ich spiele Gitarre.",
+              "I play the guitar."
+            ],
+            [
+              "Ich mag Musik.",
+              "I like music."
+            ],
+            [
+              "Mein Lieblingslied",
+              "my favourite song"
+            ],
+            [
+              "Wir singen zusammen.",
+              "We sing together."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u3-training",
+      "titel": "Unit 3: Sport",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Sportarten benennen und über sportliche Aktivitäten sprechen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Englisch"
+          ],
+          "zeilen": [
+            [
+              "Fussball",
+              "football"
+            ],
+            [
+              "Basketball",
+              "basketball"
+            ],
+            [
+              "Tennis",
+              "tennis"
+            ],
+            [
+              "Volleyball",
+              "volleyball"
+            ],
+            [
+              "Schwimmen",
+              "swimming"
+            ],
+            [
+              "Skifahren",
+              "skiing"
+            ],
+            [
+              "Radfahren",
+              "cycling"
+            ],
+            [
+              "Laufen",
+              "running"
+            ],
+            [
+              "Klettern",
+              "climbing"
+            ],
+            [
+              "Turnen",
+              "gymnastics"
+            ],
+            [
+              "eine Mannschaft",
+              "a team"
+            ],
+            [
+              "ein Spieler",
+              "a player"
+            ],
+            [
+              "ein Ball",
+              "a ball"
+            ],
+            [
+              "ein Tor",
+              "a goal"
+            ],
+            [
+              "ein Rennen",
+              "a race"
+            ],
+            [
+              "ein Schwimmbad",
+              "a swimming pool"
+            ],
+            [
+              "gewinnen",
+              "to win"
+            ],
+            [
+              "verlieren",
+              "to lose"
+            ],
+            [
+              "werfen",
+              "to throw"
+            ],
+            [
+              "fangen",
+              "to catch"
+            ],
+            [
+              "Ich spiele Tennis.",
+              "I play tennis."
+            ],
+            [
+              "Sie kann schnell laufen.",
+              "She can run fast."
+            ],
+            [
+              "Wir trainieren am Montag.",
+              "We train on Monday."
+            ],
+            [
+              "Was ist dein Lieblingssport?",
+              "What is your favourite sport?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u4-training",
+      "titel": "Unit 4: Berufe und Erfindungen",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Berufe, Tätigkeiten und Erfindungen als Wortfelder sammeln.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Englisch"
+          ],
+          "zeilen": [
+            [
+              "eine Lehrerin",
+              "a teacher"
+            ],
+            [
+              "ein Arzt",
+              "a doctor"
+            ],
+            [
+              "eine Pflegefachperson",
+              "a nurse"
+            ],
+            [
+              "ein Feuerwehrmann",
+              "a firefighter"
+            ],
+            [
+              "eine Polizistin",
+              "a police officer"
+            ],
+            [
+              "ein Bäcker",
+              "a baker"
+            ],
+            [
+              "eine Köchin",
+              "a cook"
+            ],
+            [
+              "ein Bauer",
+              "a farmer"
+            ],
+            [
+              "eine Tierärztin",
+              "a vet"
+            ],
+            [
+              "ein Erfinder",
+              "an inventor"
+            ],
+            [
+              "ein Beruf",
+              "a job"
+            ],
+            [
+              "eine Erfindung",
+              "an invention"
+            ],
+            [
+              "ein Krankenhaus",
+              "a hospital"
+            ],
+            [
+              "eine Schule",
+              "a school"
+            ],
+            [
+              "eine Maschine",
+              "a machine"
+            ],
+            [
+              "ein Werkzeug",
+              "a tool"
+            ],
+            [
+              "arbeiten",
+              "to work"
+            ],
+            [
+              "helfen",
+              "to help"
+            ],
+            [
+              "bauen",
+              "to build"
+            ],
+            [
+              "reparieren",
+              "to repair"
+            ],
+            [
+              "Ich möchte Ärztin werden.",
+              "I want to be a doctor."
+            ],
+            [
+              "Er arbeitet in einer Schule.",
+              "He works in a school."
+            ],
+            [
+              "Sie hilft Menschen.",
+              "She helps people."
+            ],
+            [
+              "Mein Traumberuf",
+              "my dream job"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u5-training",
+      "titel": "Unit 5: Burgen und Ritter",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Wörter rund um Burgen und das Ritterleben sammeln.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Englisch"
+          ],
+          "zeilen": [
+            [
+              "eine Burg",
+              "a castle"
+            ],
+            [
+              "ein Ritter",
+              "a knight"
+            ],
+            [
+              "ein König",
+              "a king"
+            ],
+            [
+              "eine Königin",
+              "a queen"
+            ],
+            [
+              "ein Prinz",
+              "a prince"
+            ],
+            [
+              "eine Prinzessin",
+              "a princess"
+            ],
+            [
+              "ein Turm",
+              "a tower"
+            ],
+            [
+              "eine Mauer",
+              "a wall"
+            ],
+            [
+              "ein Tor",
+              "a gate"
+            ],
+            [
+              "eine Zugbrücke",
+              "a drawbridge"
+            ],
+            [
+              "ein Burggraben",
+              "a moat"
+            ],
+            [
+              "ein Hof",
+              "a courtyard"
+            ],
+            [
+              "ein Schwert",
+              "a sword"
+            ],
+            [
+              "ein Schild",
+              "a shield"
+            ],
+            [
+              "ein Helm",
+              "a helmet"
+            ],
+            [
+              "eine Rüstung",
+              "a suit of armour"
+            ],
+            [
+              "ein Pferd",
+              "a horse"
+            ],
+            [
+              "eine Fahne",
+              "a flag"
+            ],
+            [
+              "alt",
+              "old"
+            ],
+            [
+              "mutig",
+              "brave"
+            ],
+            [
+              "Die Burg hat zwei Türme.",
+              "The castle has two towers."
+            ],
+            [
+              "Der Ritter reitet ein Pferd.",
+              "The knight rides a horse."
+            ],
+            [
+              "Der König lebt in einer Burg.",
+              "The king lives in a castle."
+            ],
+            [
+              "Die Brücke ist aus Holz.",
+              "The bridge is made of wood."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u6-training",
+      "titel": "Unit 6: Sterne und Planeten",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Himmelskörper benennen und einfache Beschreibungen üben.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Englisch"
+          ],
+          "zeilen": [
+            [
+              "die Sonne",
+              "the Sun"
+            ],
+            [
+              "der Mond",
+              "the Moon"
+            ],
+            [
+              "die Erde",
+              "the Earth"
+            ],
+            [
+              "ein Stern",
+              "a star"
+            ],
+            [
+              "ein Planet",
+              "a planet"
+            ],
+            [
+              "der Weltraum",
+              "space"
+            ],
+            [
+              "das Sonnensystem",
+              "the solar system"
+            ],
+            [
+              "eine Umlaufbahn",
+              "an orbit"
+            ],
+            [
+              "eine Rakete",
+              "a rocket"
+            ],
+            [
+              "ein Astronaut",
+              "an astronaut"
+            ],
+            [
+              "ein Teleskop",
+              "a telescope"
+            ],
+            [
+              "die Schwerkraft",
+              "gravity"
+            ],
+            [
+              "Merkur",
+              "Mercury"
+            ],
+            [
+              "Venus",
+              "Venus"
+            ],
+            [
+              "Mars",
+              "Mars"
+            ],
+            [
+              "Jupiter",
+              "Jupiter"
+            ],
+            [
+              "Saturn",
+              "Saturn"
+            ],
+            [
+              "heiss",
+              "hot"
+            ],
+            [
+              "kalt",
+              "cold"
+            ],
+            [
+              "weit weg",
+              "far away"
+            ],
+            [
+              "Die Erde ist ein Planet.",
+              "The Earth is a planet."
+            ],
+            [
+              "Die Sonne ist ein Stern.",
+              "The Sun is a star."
+            ],
+            [
+              "Der Mond umkreist die Erde.",
+              "The Moon orbits the Earth."
+            ],
+            [
+              "Ich sehe drei Sterne.",
+              "I can see three stars."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "eigene-woerter",
-      "titel": "Die eigene Unit hinzufügen",
+      "titel": "Eigene Schulwörter ergänzen",
       "lernziele": [
         "4"
       ],
@@ -340,6 +1120,726 @@
     {
       "vorne": "🎒 die Schultasche",
       "hinten": "the schoolbag",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦁 ein Löwe",
+      "hinten": "a lion",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐅 ein Tiger",
+      "hinten": "a tiger",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐘 ein Elefant",
+      "hinten": "an elephant",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦒 eine Giraffe",
+      "hinten": "a giraffe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐒 ein Affe",
+      "hinten": "a monkey",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐬 ein Delfin",
+      "hinten": "a dolphin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐋 ein Wal",
+      "hinten": "a whale",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐊 ein Krokodil",
+      "hinten": "a crocodile",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐧 ein Pinguin",
+      "hinten": "a penguin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦅 ein Adler",
+      "hinten": "an eagle",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐻 ein Bär",
+      "hinten": "a bear",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦊 ein Fuchs",
+      "hinten": "a fox",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪽 die Flügel",
+      "hinten": "the wings",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪶 die Federn",
+      "hinten": "the feathers",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐒 der Schwanz",
+      "hinten": "the tail",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐻 das Fell",
+      "hinten": "the fur",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚠️ gefährlich",
+      "hinten": "dangerous",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💪 stark",
+      "hinten": "strong",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💨 schnell",
+      "hinten": "fast",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐢 langsam",
+      "hinten": "slow",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐘 Es hat vier Beine.",
+      "hinten": "It has four legs.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐬 Es kann schwimmen.",
+      "hinten": "It can swim.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐧 Es kann nicht fliegen.",
+      "hinten": "It cannot fly.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌍 Es lebt in Afrika.",
+      "hinten": "It lives in Africa.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎵 ein Lied",
+      "hinten": "a song",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎸 eine Band",
+      "hinten": "a band",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎤 ein Konzert",
+      "hinten": "a concert",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎸 eine Gitarre",
+      "hinten": "a guitar",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎹 ein Klavier",
+      "hinten": "a piano",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎻 eine Geige",
+      "hinten": "a violin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎺 eine Trompete",
+      "hinten": "a trumpet",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪈 eine Flöte",
+      "hinten": "a flute",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🥁 das Schlagzeug",
+      "hinten": "the drums",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎤 eine Sängerin",
+      "hinten": "a singer",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎶 ein Musiker",
+      "hinten": "a musician",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎷 ein Instrument",
+      "hinten": "an instrument",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎤 singen",
+      "hinten": "to sing",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💃 tanzen",
+      "hinten": "to dance",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👂 zuhören",
+      "hinten": "to listen",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔁 üben",
+      "hinten": "to practise",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📢 laut",
+      "hinten": "loud",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤫 leise",
+      "hinten": "quiet",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚡ schnell",
+      "hinten": "fast",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐢 langsam",
+      "hinten": "slow",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎸 Ich spiele Gitarre.",
+      "hinten": "I play the guitar.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎶 Ich mag Musik.",
+      "hinten": "I like music.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⭐ Mein Lieblingslied",
+      "hinten": "my favourite song",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👫 Wir singen zusammen.",
+      "hinten": "We sing together.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚽ Fussball",
+      "hinten": "football",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏀 Basketball",
+      "hinten": "basketball",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎾 Tennis",
+      "hinten": "tennis",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏐 Volleyball",
+      "hinten": "volleyball",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏊 Schwimmen",
+      "hinten": "swimming",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⛷️ Skifahren",
+      "hinten": "skiing",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚴 Radfahren",
+      "hinten": "cycling",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏃 Laufen",
+      "hinten": "running",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧗 Klettern",
+      "hinten": "climbing",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤸 Turnen",
+      "hinten": "gymnastics",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👥 eine Mannschaft",
+      "hinten": "a team",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏃 ein Spieler",
+      "hinten": "a player",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚽ ein Ball",
+      "hinten": "a ball",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🥅 ein Tor",
+      "hinten": "a goal",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏁 ein Rennen",
+      "hinten": "a race",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏊 ein Schwimmbad",
+      "hinten": "a swimming pool",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏆 gewinnen",
+      "hinten": "to win",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🥈 verlieren",
+      "hinten": "to lose",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤾 werfen",
+      "hinten": "to throw",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🙌 fangen",
+      "hinten": "to catch",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎾 Ich spiele Tennis.",
+      "hinten": "I play tennis.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏃‍♀️ Sie kann schnell laufen.",
+      "hinten": "She can run fast.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Wir trainieren am Montag.",
+      "hinten": "We train on Monday.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "❓ Was ist dein Lieblingssport?",
+      "hinten": "What is your favourite sport?",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🏫 eine Lehrerin",
+      "hinten": "a teacher",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍⚕️ ein Arzt",
+      "hinten": "a doctor",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍⚕️ eine Pflegefachperson",
+      "hinten": "a nurse",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🚒 ein Feuerwehrmann",
+      "hinten": "a firefighter",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👮 eine Polizistin",
+      "hinten": "a police officer",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🍳 ein Bäcker",
+      "hinten": "a baker",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🍳 eine Köchin",
+      "hinten": "a cook",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🌾 ein Bauer",
+      "hinten": "a farmer",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐾 eine Tierärztin",
+      "hinten": "a vet",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💡 ein Erfinder",
+      "hinten": "an inventor",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧰 ein Beruf",
+      "hinten": "a job",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💡 eine Erfindung",
+      "hinten": "an invention",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏥 ein Krankenhaus",
+      "hinten": "a hospital",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏫 eine Schule",
+      "hinten": "a school",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚙️ eine Maschine",
+      "hinten": "a machine",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔧 ein Werkzeug",
+      "hinten": "a tool",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🛠️ arbeiten",
+      "hinten": "to work",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤝 helfen",
+      "hinten": "to help",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧱 bauen",
+      "hinten": "to build",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔧 reparieren",
+      "hinten": "to repair",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍⚕️ Ich möchte Ärztin werden.",
+      "hinten": "I want to be a doctor.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏫 Er arbeitet in einer Schule.",
+      "hinten": "He works in a school.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤝 Sie hilft Menschen.",
+      "hinten": "She helps people.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⭐ Mein Traumberuf",
+      "hinten": "my dream job",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏰 eine Burg",
+      "hinten": "a castle",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🛡️ ein Ritter",
+      "hinten": "a knight",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👑 ein König",
+      "hinten": "a king",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👑 eine Königin",
+      "hinten": "a queen",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤴 ein Prinz",
+      "hinten": "a prince",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👸 eine Prinzessin",
+      "hinten": "a princess",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏰 ein Turm",
+      "hinten": "a tower",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧱 eine Mauer",
+      "hinten": "a wall",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚪 ein Tor",
+      "hinten": "a gate",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌉 eine Zugbrücke",
+      "hinten": "a drawbridge",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌊 ein Burggraben",
+      "hinten": "a moat",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏰 ein Hof",
+      "hinten": "a courtyard",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚔️ ein Schwert",
+      "hinten": "a sword",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🛡️ ein Schild",
+      "hinten": "a shield",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪖 ein Helm",
+      "hinten": "a helmet",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🛡️ eine Rüstung",
+      "hinten": "a suit of armour",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐎 ein Pferd",
+      "hinten": "a horse",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚩 eine Fahne",
+      "hinten": "a flag",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⌛ alt",
+      "hinten": "old",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦁 mutig",
+      "hinten": "brave",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏰 Die Burg hat zwei Türme.",
+      "hinten": "The castle has two towers.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐎 Der Ritter reitet ein Pferd.",
+      "hinten": "The knight rides a horse.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👑 Der König lebt in einer Burg.",
+      "hinten": "The king lives in a castle.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌉 Die Brücke ist aus Holz.",
+      "hinten": "The bridge is made of wood.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "☀️ die Sonne",
+      "hinten": "the Sun",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌙 der Mond",
+      "hinten": "the Moon",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌍 die Erde",
+      "hinten": "the Earth",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⭐ ein Stern",
+      "hinten": "a star",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪐 ein Planet",
+      "hinten": "a planet",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌌 der Weltraum",
+      "hinten": "space",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "☀️ das Sonnensystem",
+      "hinten": "the solar system",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔄 eine Umlaufbahn",
+      "hinten": "an orbit",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚀 eine Rakete",
+      "hinten": "a rocket",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🚀 ein Astronaut",
+      "hinten": "an astronaut",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔭 ein Teleskop",
+      "hinten": "a telescope",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⬇️ die Schwerkraft",
+      "hinten": "gravity",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪨 Merkur",
+      "hinten": "Mercury",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🟡 Venus",
+      "hinten": "Venus",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔴 Mars",
+      "hinten": "Mars",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🟠 Jupiter",
+      "hinten": "Jupiter",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪐 Saturn",
+      "hinten": "Saturn",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔥 heiss",
+      "hinten": "hot",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "❄️ kalt",
+      "hinten": "cold",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌌 weit weg",
+      "hinten": "far away",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌍 Die Erde ist ein Planet.",
+      "hinten": "The Earth is a planet.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "☀️ Die Sonne ist ein Stern.",
+      "hinten": "The Sun is a star.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌙 Der Mond umkreist die Erde.",
+      "hinten": "The Moon orbits the Earth.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⭐⭐⭐ Ich sehe drei Sterne.",
+      "hinten": "I can see three stars.",
       "lernziel": "1"
     }
   ],
@@ -680,6 +2180,1112 @@
           }
         ],
         "unitIds": []
+      },
+      {
+        "id": "en-u1-training",
+        "title": "🐘 Unit 1 · Tiere und ihre Eigenschaften",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "en-u1"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "en-u1-training-01",
+            "de": "ein Löwe",
+            "foreign": "a lion",
+            "alternatives": [],
+            "emoji": "🦁"
+          },
+          {
+            "id": "en-u1-training-02",
+            "de": "ein Tiger",
+            "foreign": "a tiger",
+            "alternatives": [],
+            "emoji": "🐅"
+          },
+          {
+            "id": "en-u1-training-03",
+            "de": "ein Elefant",
+            "foreign": "an elephant",
+            "alternatives": [],
+            "emoji": "🐘"
+          },
+          {
+            "id": "en-u1-training-04",
+            "de": "eine Giraffe",
+            "foreign": "a giraffe",
+            "alternatives": [],
+            "emoji": "🦒"
+          },
+          {
+            "id": "en-u1-training-05",
+            "de": "ein Affe",
+            "foreign": "a monkey",
+            "alternatives": [],
+            "emoji": "🐒"
+          },
+          {
+            "id": "en-u1-training-06",
+            "de": "ein Delfin",
+            "foreign": "a dolphin",
+            "alternatives": [],
+            "emoji": "🐬"
+          },
+          {
+            "id": "en-u1-training-07",
+            "de": "ein Wal",
+            "foreign": "a whale",
+            "alternatives": [],
+            "emoji": "🐋"
+          },
+          {
+            "id": "en-u1-training-08",
+            "de": "ein Krokodil",
+            "foreign": "a crocodile",
+            "alternatives": [],
+            "emoji": "🐊"
+          },
+          {
+            "id": "en-u1-training-09",
+            "de": "ein Pinguin",
+            "foreign": "a penguin",
+            "alternatives": [],
+            "emoji": "🐧"
+          },
+          {
+            "id": "en-u1-training-10",
+            "de": "ein Adler",
+            "foreign": "an eagle",
+            "alternatives": [],
+            "emoji": "🦅"
+          },
+          {
+            "id": "en-u1-training-11",
+            "de": "ein Bär",
+            "foreign": "a bear",
+            "alternatives": [],
+            "emoji": "🐻"
+          },
+          {
+            "id": "en-u1-training-12",
+            "de": "ein Fuchs",
+            "foreign": "a fox",
+            "alternatives": [],
+            "emoji": "🦊"
+          },
+          {
+            "id": "en-u1-training-13",
+            "de": "die Flügel",
+            "foreign": "the wings",
+            "alternatives": [],
+            "emoji": "🪽"
+          },
+          {
+            "id": "en-u1-training-14",
+            "de": "die Federn",
+            "foreign": "the feathers",
+            "alternatives": [],
+            "emoji": "🪶"
+          },
+          {
+            "id": "en-u1-training-15",
+            "de": "der Schwanz",
+            "foreign": "the tail",
+            "alternatives": [],
+            "emoji": "🐒"
+          },
+          {
+            "id": "en-u1-training-16",
+            "de": "das Fell",
+            "foreign": "the fur",
+            "alternatives": [],
+            "emoji": "🐻"
+          },
+          {
+            "id": "en-u1-training-17",
+            "de": "gefährlich",
+            "foreign": "dangerous",
+            "alternatives": [],
+            "emoji": "⚠️"
+          },
+          {
+            "id": "en-u1-training-18",
+            "de": "stark",
+            "foreign": "strong",
+            "alternatives": [],
+            "emoji": "💪"
+          },
+          {
+            "id": "en-u1-training-19",
+            "de": "schnell",
+            "foreign": "fast",
+            "alternatives": [],
+            "emoji": "💨"
+          },
+          {
+            "id": "en-u1-training-20",
+            "de": "langsam",
+            "foreign": "slow",
+            "alternatives": [],
+            "emoji": "🐢"
+          },
+          {
+            "id": "en-u1-training-21",
+            "de": "Es hat vier Beine.",
+            "foreign": "It has four legs.",
+            "alternatives": [],
+            "emoji": "🐘"
+          },
+          {
+            "id": "en-u1-training-22",
+            "de": "Es kann schwimmen.",
+            "foreign": "It can swim.",
+            "alternatives": [],
+            "emoji": "🐬"
+          },
+          {
+            "id": "en-u1-training-23",
+            "de": "Es kann nicht fliegen.",
+            "foreign": "It cannot fly.",
+            "alternatives": [
+              "It can't fly."
+            ],
+            "emoji": "🐧"
+          },
+          {
+            "id": "en-u1-training-24",
+            "de": "Es lebt in Afrika.",
+            "foreign": "It lives in Africa.",
+            "alternatives": [],
+            "emoji": "🌍"
+          }
+        ]
+      },
+      {
+        "id": "en-u2-training",
+        "title": "🎵 Unit 2 · Musik",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "en-u2"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "en-u2-training-01",
+            "de": "ein Lied",
+            "foreign": "a song",
+            "alternatives": [],
+            "emoji": "🎵"
+          },
+          {
+            "id": "en-u2-training-02",
+            "de": "eine Band",
+            "foreign": "a band",
+            "alternatives": [],
+            "emoji": "🎸"
+          },
+          {
+            "id": "en-u2-training-03",
+            "de": "ein Konzert",
+            "foreign": "a concert",
+            "alternatives": [],
+            "emoji": "🎤"
+          },
+          {
+            "id": "en-u2-training-04",
+            "de": "eine Gitarre",
+            "foreign": "a guitar",
+            "alternatives": [],
+            "emoji": "🎸"
+          },
+          {
+            "id": "en-u2-training-05",
+            "de": "ein Klavier",
+            "foreign": "a piano",
+            "alternatives": [],
+            "emoji": "🎹"
+          },
+          {
+            "id": "en-u2-training-06",
+            "de": "eine Geige",
+            "foreign": "a violin",
+            "alternatives": [],
+            "emoji": "🎻"
+          },
+          {
+            "id": "en-u2-training-07",
+            "de": "eine Trompete",
+            "foreign": "a trumpet",
+            "alternatives": [],
+            "emoji": "🎺"
+          },
+          {
+            "id": "en-u2-training-08",
+            "de": "eine Flöte",
+            "foreign": "a flute",
+            "alternatives": [],
+            "emoji": "🪈"
+          },
+          {
+            "id": "en-u2-training-09",
+            "de": "das Schlagzeug",
+            "foreign": "the drums",
+            "alternatives": [],
+            "emoji": "🥁"
+          },
+          {
+            "id": "en-u2-training-10",
+            "de": "eine Sängerin",
+            "foreign": "a singer",
+            "alternatives": [],
+            "emoji": "🎤"
+          },
+          {
+            "id": "en-u2-training-11",
+            "de": "ein Musiker",
+            "foreign": "a musician",
+            "alternatives": [],
+            "emoji": "🎶"
+          },
+          {
+            "id": "en-u2-training-12",
+            "de": "ein Instrument",
+            "foreign": "an instrument",
+            "alternatives": [],
+            "emoji": "🎷"
+          },
+          {
+            "id": "en-u2-training-13",
+            "de": "singen",
+            "foreign": "to sing",
+            "alternatives": [],
+            "emoji": "🎤"
+          },
+          {
+            "id": "en-u2-training-14",
+            "de": "tanzen",
+            "foreign": "to dance",
+            "alternatives": [],
+            "emoji": "💃"
+          },
+          {
+            "id": "en-u2-training-15",
+            "de": "zuhören",
+            "foreign": "to listen",
+            "alternatives": [],
+            "emoji": "👂"
+          },
+          {
+            "id": "en-u2-training-16",
+            "de": "üben",
+            "foreign": "to practise",
+            "alternatives": [
+              "to practice"
+            ],
+            "emoji": "🔁"
+          },
+          {
+            "id": "en-u2-training-17",
+            "de": "laut",
+            "foreign": "loud",
+            "alternatives": [],
+            "emoji": "📢"
+          },
+          {
+            "id": "en-u2-training-18",
+            "de": "leise",
+            "foreign": "quiet",
+            "alternatives": [],
+            "emoji": "🤫"
+          },
+          {
+            "id": "en-u2-training-19",
+            "de": "schnell",
+            "foreign": "fast",
+            "alternatives": [],
+            "emoji": "⚡"
+          },
+          {
+            "id": "en-u2-training-20",
+            "de": "langsam",
+            "foreign": "slow",
+            "alternatives": [],
+            "emoji": "🐢"
+          },
+          {
+            "id": "en-u2-training-21",
+            "de": "Ich spiele Gitarre.",
+            "foreign": "I play the guitar.",
+            "alternatives": [
+              "I play guitar."
+            ],
+            "emoji": "🎸"
+          },
+          {
+            "id": "en-u2-training-22",
+            "de": "Ich mag Musik.",
+            "foreign": "I like music.",
+            "alternatives": [],
+            "emoji": "🎶"
+          },
+          {
+            "id": "en-u2-training-23",
+            "de": "Mein Lieblingslied",
+            "foreign": "my favourite song",
+            "alternatives": [
+              "my favorite song"
+            ],
+            "emoji": "⭐"
+          },
+          {
+            "id": "en-u2-training-24",
+            "de": "Wir singen zusammen.",
+            "foreign": "We sing together.",
+            "alternatives": [],
+            "emoji": "👫"
+          }
+        ]
+      },
+      {
+        "id": "en-u3-training",
+        "title": "⚽ Unit 3 · Sport",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "en-u3"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "en-u3-training-01",
+            "de": "Fussball",
+            "foreign": "football",
+            "alternatives": [
+              "soccer"
+            ],
+            "emoji": "⚽"
+          },
+          {
+            "id": "en-u3-training-02",
+            "de": "Basketball",
+            "foreign": "basketball",
+            "alternatives": [],
+            "emoji": "🏀"
+          },
+          {
+            "id": "en-u3-training-03",
+            "de": "Tennis",
+            "foreign": "tennis",
+            "alternatives": [],
+            "emoji": "🎾"
+          },
+          {
+            "id": "en-u3-training-04",
+            "de": "Volleyball",
+            "foreign": "volleyball",
+            "alternatives": [],
+            "emoji": "🏐"
+          },
+          {
+            "id": "en-u3-training-05",
+            "de": "Schwimmen",
+            "foreign": "swimming",
+            "alternatives": [],
+            "emoji": "🏊"
+          },
+          {
+            "id": "en-u3-training-06",
+            "de": "Skifahren",
+            "foreign": "skiing",
+            "alternatives": [],
+            "emoji": "⛷️"
+          },
+          {
+            "id": "en-u3-training-07",
+            "de": "Radfahren",
+            "foreign": "cycling",
+            "alternatives": [],
+            "emoji": "🚴"
+          },
+          {
+            "id": "en-u3-training-08",
+            "de": "Laufen",
+            "foreign": "running",
+            "alternatives": [],
+            "emoji": "🏃"
+          },
+          {
+            "id": "en-u3-training-09",
+            "de": "Klettern",
+            "foreign": "climbing",
+            "alternatives": [],
+            "emoji": "🧗"
+          },
+          {
+            "id": "en-u3-training-10",
+            "de": "Turnen",
+            "foreign": "gymnastics",
+            "alternatives": [],
+            "emoji": "🤸"
+          },
+          {
+            "id": "en-u3-training-11",
+            "de": "eine Mannschaft",
+            "foreign": "a team",
+            "alternatives": [],
+            "emoji": "👥"
+          },
+          {
+            "id": "en-u3-training-12",
+            "de": "ein Spieler",
+            "foreign": "a player",
+            "alternatives": [],
+            "emoji": "🏃"
+          },
+          {
+            "id": "en-u3-training-13",
+            "de": "ein Ball",
+            "foreign": "a ball",
+            "alternatives": [],
+            "emoji": "⚽"
+          },
+          {
+            "id": "en-u3-training-14",
+            "de": "ein Tor",
+            "foreign": "a goal",
+            "alternatives": [],
+            "emoji": "🥅"
+          },
+          {
+            "id": "en-u3-training-15",
+            "de": "ein Rennen",
+            "foreign": "a race",
+            "alternatives": [],
+            "emoji": "🏁"
+          },
+          {
+            "id": "en-u3-training-16",
+            "de": "ein Schwimmbad",
+            "foreign": "a swimming pool",
+            "alternatives": [],
+            "emoji": "🏊"
+          },
+          {
+            "id": "en-u3-training-17",
+            "de": "gewinnen",
+            "foreign": "to win",
+            "alternatives": [],
+            "emoji": "🏆"
+          },
+          {
+            "id": "en-u3-training-18",
+            "de": "verlieren",
+            "foreign": "to lose",
+            "alternatives": [],
+            "emoji": "🥈"
+          },
+          {
+            "id": "en-u3-training-19",
+            "de": "werfen",
+            "foreign": "to throw",
+            "alternatives": [],
+            "emoji": "🤾"
+          },
+          {
+            "id": "en-u3-training-20",
+            "de": "fangen",
+            "foreign": "to catch",
+            "alternatives": [],
+            "emoji": "🙌"
+          },
+          {
+            "id": "en-u3-training-21",
+            "de": "Ich spiele Tennis.",
+            "foreign": "I play tennis.",
+            "alternatives": [],
+            "emoji": "🎾"
+          },
+          {
+            "id": "en-u3-training-22",
+            "de": "Sie kann schnell laufen.",
+            "foreign": "She can run fast.",
+            "alternatives": [],
+            "emoji": "🏃‍♀️"
+          },
+          {
+            "id": "en-u3-training-23",
+            "de": "Wir trainieren am Montag.",
+            "foreign": "We train on Monday.",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "en-u3-training-24",
+            "de": "Was ist dein Lieblingssport?",
+            "foreign": "What is your favourite sport?",
+            "alternatives": [
+              "What is your favorite sport?"
+            ],
+            "emoji": "❓"
+          }
+        ]
+      },
+      {
+        "id": "en-u4-training",
+        "title": "🛠️ Unit 4 · Berufe und Erfindungen",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "en-u4"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "en-u4-training-01",
+            "de": "eine Lehrerin",
+            "foreign": "a teacher",
+            "alternatives": [],
+            "emoji": "🧑‍🏫"
+          },
+          {
+            "id": "en-u4-training-02",
+            "de": "ein Arzt",
+            "foreign": "a doctor",
+            "alternatives": [],
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "id": "en-u4-training-03",
+            "de": "eine Pflegefachperson",
+            "foreign": "a nurse",
+            "alternatives": [],
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "id": "en-u4-training-04",
+            "de": "ein Feuerwehrmann",
+            "foreign": "a firefighter",
+            "alternatives": [
+              "a fireman"
+            ],
+            "emoji": "🧑‍🚒"
+          },
+          {
+            "id": "en-u4-training-05",
+            "de": "eine Polizistin",
+            "foreign": "a police officer",
+            "alternatives": [
+              "a policewoman"
+            ],
+            "emoji": "👮"
+          },
+          {
+            "id": "en-u4-training-06",
+            "de": "ein Bäcker",
+            "foreign": "a baker",
+            "alternatives": [],
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "id": "en-u4-training-07",
+            "de": "eine Köchin",
+            "foreign": "a cook",
+            "alternatives": [
+              "a chef"
+            ],
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "id": "en-u4-training-08",
+            "de": "ein Bauer",
+            "foreign": "a farmer",
+            "alternatives": [],
+            "emoji": "🧑‍🌾"
+          },
+          {
+            "id": "en-u4-training-09",
+            "de": "eine Tierärztin",
+            "foreign": "a vet",
+            "alternatives": [
+              "a veterinarian"
+            ],
+            "emoji": "🐾"
+          },
+          {
+            "id": "en-u4-training-10",
+            "de": "ein Erfinder",
+            "foreign": "an inventor",
+            "alternatives": [],
+            "emoji": "💡"
+          },
+          {
+            "id": "en-u4-training-11",
+            "de": "ein Beruf",
+            "foreign": "a job",
+            "alternatives": [],
+            "emoji": "🧰"
+          },
+          {
+            "id": "en-u4-training-12",
+            "de": "eine Erfindung",
+            "foreign": "an invention",
+            "alternatives": [],
+            "emoji": "💡"
+          },
+          {
+            "id": "en-u4-training-13",
+            "de": "ein Krankenhaus",
+            "foreign": "a hospital",
+            "alternatives": [],
+            "emoji": "🏥"
+          },
+          {
+            "id": "en-u4-training-14",
+            "de": "eine Schule",
+            "foreign": "a school",
+            "alternatives": [],
+            "emoji": "🏫"
+          },
+          {
+            "id": "en-u4-training-15",
+            "de": "eine Maschine",
+            "foreign": "a machine",
+            "alternatives": [],
+            "emoji": "⚙️"
+          },
+          {
+            "id": "en-u4-training-16",
+            "de": "ein Werkzeug",
+            "foreign": "a tool",
+            "alternatives": [],
+            "emoji": "🔧"
+          },
+          {
+            "id": "en-u4-training-17",
+            "de": "arbeiten",
+            "foreign": "to work",
+            "alternatives": [],
+            "emoji": "🛠️"
+          },
+          {
+            "id": "en-u4-training-18",
+            "de": "helfen",
+            "foreign": "to help",
+            "alternatives": [],
+            "emoji": "🤝"
+          },
+          {
+            "id": "en-u4-training-19",
+            "de": "bauen",
+            "foreign": "to build",
+            "alternatives": [],
+            "emoji": "🧱"
+          },
+          {
+            "id": "en-u4-training-20",
+            "de": "reparieren",
+            "foreign": "to repair",
+            "alternatives": [
+              "to fix"
+            ],
+            "emoji": "🔧"
+          },
+          {
+            "id": "en-u4-training-21",
+            "de": "Ich möchte Ärztin werden.",
+            "foreign": "I want to be a doctor.",
+            "alternatives": [],
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "id": "en-u4-training-22",
+            "de": "Er arbeitet in einer Schule.",
+            "foreign": "He works in a school.",
+            "alternatives": [],
+            "emoji": "🏫"
+          },
+          {
+            "id": "en-u4-training-23",
+            "de": "Sie hilft Menschen.",
+            "foreign": "She helps people.",
+            "alternatives": [],
+            "emoji": "🤝"
+          },
+          {
+            "id": "en-u4-training-24",
+            "de": "Mein Traumberuf",
+            "foreign": "my dream job",
+            "alternatives": [],
+            "emoji": "⭐"
+          }
+        ]
+      },
+      {
+        "id": "en-u5-training",
+        "title": "🏰 Unit 5 · Burgen und Ritter",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "en-u5"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "en-u5-training-01",
+            "de": "eine Burg",
+            "foreign": "a castle",
+            "alternatives": [],
+            "emoji": "🏰"
+          },
+          {
+            "id": "en-u5-training-02",
+            "de": "ein Ritter",
+            "foreign": "a knight",
+            "alternatives": [],
+            "emoji": "🛡️"
+          },
+          {
+            "id": "en-u5-training-03",
+            "de": "ein König",
+            "foreign": "a king",
+            "alternatives": [],
+            "emoji": "👑"
+          },
+          {
+            "id": "en-u5-training-04",
+            "de": "eine Königin",
+            "foreign": "a queen",
+            "alternatives": [],
+            "emoji": "👑"
+          },
+          {
+            "id": "en-u5-training-05",
+            "de": "ein Prinz",
+            "foreign": "a prince",
+            "alternatives": [],
+            "emoji": "🤴"
+          },
+          {
+            "id": "en-u5-training-06",
+            "de": "eine Prinzessin",
+            "foreign": "a princess",
+            "alternatives": [],
+            "emoji": "👸"
+          },
+          {
+            "id": "en-u5-training-07",
+            "de": "ein Turm",
+            "foreign": "a tower",
+            "alternatives": [],
+            "emoji": "🏰"
+          },
+          {
+            "id": "en-u5-training-08",
+            "de": "eine Mauer",
+            "foreign": "a wall",
+            "alternatives": [],
+            "emoji": "🧱"
+          },
+          {
+            "id": "en-u5-training-09",
+            "de": "ein Tor",
+            "foreign": "a gate",
+            "alternatives": [],
+            "emoji": "🚪"
+          },
+          {
+            "id": "en-u5-training-10",
+            "de": "eine Zugbrücke",
+            "foreign": "a drawbridge",
+            "alternatives": [],
+            "emoji": "🌉"
+          },
+          {
+            "id": "en-u5-training-11",
+            "de": "ein Burggraben",
+            "foreign": "a moat",
+            "alternatives": [],
+            "emoji": "🌊"
+          },
+          {
+            "id": "en-u5-training-12",
+            "de": "ein Hof",
+            "foreign": "a courtyard",
+            "alternatives": [],
+            "emoji": "🏰"
+          },
+          {
+            "id": "en-u5-training-13",
+            "de": "ein Schwert",
+            "foreign": "a sword",
+            "alternatives": [],
+            "emoji": "⚔️"
+          },
+          {
+            "id": "en-u5-training-14",
+            "de": "ein Schild",
+            "foreign": "a shield",
+            "alternatives": [],
+            "emoji": "🛡️"
+          },
+          {
+            "id": "en-u5-training-15",
+            "de": "ein Helm",
+            "foreign": "a helmet",
+            "alternatives": [],
+            "emoji": "🪖"
+          },
+          {
+            "id": "en-u5-training-16",
+            "de": "eine Rüstung",
+            "foreign": "a suit of armour",
+            "alternatives": [
+              "a suit of armor"
+            ],
+            "emoji": "🛡️"
+          },
+          {
+            "id": "en-u5-training-17",
+            "de": "ein Pferd",
+            "foreign": "a horse",
+            "alternatives": [],
+            "emoji": "🐎"
+          },
+          {
+            "id": "en-u5-training-18",
+            "de": "eine Fahne",
+            "foreign": "a flag",
+            "alternatives": [],
+            "emoji": "🚩"
+          },
+          {
+            "id": "en-u5-training-19",
+            "de": "alt",
+            "foreign": "old",
+            "alternatives": [],
+            "emoji": "⌛"
+          },
+          {
+            "id": "en-u5-training-20",
+            "de": "mutig",
+            "foreign": "brave",
+            "alternatives": [],
+            "emoji": "🦁"
+          },
+          {
+            "id": "en-u5-training-21",
+            "de": "Die Burg hat zwei Türme.",
+            "foreign": "The castle has two towers.",
+            "alternatives": [],
+            "emoji": "🏰"
+          },
+          {
+            "id": "en-u5-training-22",
+            "de": "Der Ritter reitet ein Pferd.",
+            "foreign": "The knight rides a horse.",
+            "alternatives": [],
+            "emoji": "🐎"
+          },
+          {
+            "id": "en-u5-training-23",
+            "de": "Der König lebt in einer Burg.",
+            "foreign": "The king lives in a castle.",
+            "alternatives": [],
+            "emoji": "👑"
+          },
+          {
+            "id": "en-u5-training-24",
+            "de": "Die Brücke ist aus Holz.",
+            "foreign": "The bridge is made of wood.",
+            "alternatives": [],
+            "emoji": "🌉"
+          }
+        ]
+      },
+      {
+        "id": "en-u6-training",
+        "title": "🪐 Unit 6 · Sterne und Planeten",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "en-u6"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "en-u6-training-01",
+            "de": "die Sonne",
+            "foreign": "the Sun",
+            "alternatives": [
+              "the sun"
+            ],
+            "emoji": "☀️"
+          },
+          {
+            "id": "en-u6-training-02",
+            "de": "der Mond",
+            "foreign": "the Moon",
+            "alternatives": [
+              "the moon"
+            ],
+            "emoji": "🌙"
+          },
+          {
+            "id": "en-u6-training-03",
+            "de": "die Erde",
+            "foreign": "the Earth",
+            "alternatives": [
+              "the earth"
+            ],
+            "emoji": "🌍"
+          },
+          {
+            "id": "en-u6-training-04",
+            "de": "ein Stern",
+            "foreign": "a star",
+            "alternatives": [],
+            "emoji": "⭐"
+          },
+          {
+            "id": "en-u6-training-05",
+            "de": "ein Planet",
+            "foreign": "a planet",
+            "alternatives": [],
+            "emoji": "🪐"
+          },
+          {
+            "id": "en-u6-training-06",
+            "de": "der Weltraum",
+            "foreign": "space",
+            "alternatives": [],
+            "emoji": "🌌"
+          },
+          {
+            "id": "en-u6-training-07",
+            "de": "das Sonnensystem",
+            "foreign": "the solar system",
+            "alternatives": [],
+            "emoji": "☀️"
+          },
+          {
+            "id": "en-u6-training-08",
+            "de": "eine Umlaufbahn",
+            "foreign": "an orbit",
+            "alternatives": [],
+            "emoji": "🔄"
+          },
+          {
+            "id": "en-u6-training-09",
+            "de": "eine Rakete",
+            "foreign": "a rocket",
+            "alternatives": [],
+            "emoji": "🚀"
+          },
+          {
+            "id": "en-u6-training-10",
+            "de": "ein Astronaut",
+            "foreign": "an astronaut",
+            "alternatives": [],
+            "emoji": "🧑‍🚀"
+          },
+          {
+            "id": "en-u6-training-11",
+            "de": "ein Teleskop",
+            "foreign": "a telescope",
+            "alternatives": [],
+            "emoji": "🔭"
+          },
+          {
+            "id": "en-u6-training-12",
+            "de": "die Schwerkraft",
+            "foreign": "gravity",
+            "alternatives": [],
+            "emoji": "⬇️"
+          },
+          {
+            "id": "en-u6-training-13",
+            "de": "Merkur",
+            "foreign": "Mercury",
+            "alternatives": [],
+            "emoji": "🪨"
+          },
+          {
+            "id": "en-u6-training-14",
+            "de": "Venus",
+            "foreign": "Venus",
+            "alternatives": [],
+            "emoji": "🟡"
+          },
+          {
+            "id": "en-u6-training-15",
+            "de": "Mars",
+            "foreign": "Mars",
+            "alternatives": [],
+            "emoji": "🔴"
+          },
+          {
+            "id": "en-u6-training-16",
+            "de": "Jupiter",
+            "foreign": "Jupiter",
+            "alternatives": [],
+            "emoji": "🟠"
+          },
+          {
+            "id": "en-u6-training-17",
+            "de": "Saturn",
+            "foreign": "Saturn",
+            "alternatives": [],
+            "emoji": "🪐"
+          },
+          {
+            "id": "en-u6-training-18",
+            "de": "heiss",
+            "foreign": "hot",
+            "alternatives": [],
+            "emoji": "🔥"
+          },
+          {
+            "id": "en-u6-training-19",
+            "de": "kalt",
+            "foreign": "cold",
+            "alternatives": [],
+            "emoji": "❄️"
+          },
+          {
+            "id": "en-u6-training-20",
+            "de": "weit weg",
+            "foreign": "far away",
+            "alternatives": [],
+            "emoji": "🌌"
+          },
+          {
+            "id": "en-u6-training-21",
+            "de": "Die Erde ist ein Planet.",
+            "foreign": "The Earth is a planet.",
+            "alternatives": [],
+            "emoji": "🌍"
+          },
+          {
+            "id": "en-u6-training-22",
+            "de": "Die Sonne ist ein Stern.",
+            "foreign": "The Sun is a star.",
+            "alternatives": [],
+            "emoji": "☀️"
+          },
+          {
+            "id": "en-u6-training-23",
+            "de": "Der Mond umkreist die Erde.",
+            "foreign": "The Moon orbits the Earth.",
+            "alternatives": [],
+            "emoji": "🌙"
+          },
+          {
+            "id": "en-u6-training-24",
+            "de": "Ich sehe drei Sterne.",
+            "foreign": "I can see three stars.",
+            "alternatives": [
+              "I see three stars."
+            ],
+            "emoji": "⭐⭐⭐"
+          }
+        ]
       }
     ],
     "units": [
@@ -736,7 +3342,7 @@
       "titel": "Kanton Aargau / PH FHNW: Jahresplanung Double Decker 3",
       "url": "https://www.schulen-aargau.ch/media/schulen-aargau/unterricht/lehrplan-lehrmittel/bksvs-stoffplan-doubledecker-3.pdf"
     },
-    "unitHinweis": "Unit-Titel und Reihenfolge sind anhand der Jahresplanung geprüft. Die Themenhinweise sind eigene Zusammenfassungen. Die Schulwortlisten sind noch offen.",
+    "unitHinweis": "Unit-Titel und Reihenfolge sind anhand der Jahresplanung geprüft. Jede Unit enthält 24 eigene Trainingswörter und Wendungen. Die Auswahl ist keine offizielle Unit-Lernwortliste; Schulwörter kannst du ergänzen.",
     "ergaenzungen": [
       "Sprachenfest: europäische Sprachen entdecken",
       "Musikprojekt: eine Band erfinden und ein Plakat gestalten",

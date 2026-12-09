@@ -77,7 +77,7 @@
       "lernziele": [
         "1"
       ],
-      "intro": "Im Lernspiel findest du jetzt das Gerüst für das ganze Schuljahr.",
+      "intro": "Das ganze Schuljahr ist vorbereitet: Wähle eine Unit im Lernspiel und starte mit 24 eigenen Trainingswörtern.",
       "bloecke": [
         {
           "t": "tabelle",
@@ -121,7 +121,7 @@
         },
         {
           "t": "merke",
-          "text": "Wähle im Lernspiel eine Unit und ergänze ihre Schulwortliste. Eigene Themenpakete sind Übungshilfen und ersetzen die Schulliste nicht."
+          "text": "Jede Unit hat ein eigenes Trainingspaket. Die Auswahl ersetzt die Schulliste nicht. Eure Prüfungswörter kannst du zusätzlich der passenden Unit zuordnen."
         }
       ]
     },
@@ -143,8 +143,788 @@
       ]
     },
     {
+      "id": "fr-u1-training",
+      "titel": "Unité 1: Schulanfang",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Schulsachen, Schulfächer und Wochentage als Wortfelder sammeln.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Französisch"
+          ],
+          "zeilen": [
+            [
+              "das Buch",
+              "le livre"
+            ],
+            [
+              "das Heft",
+              "le cahier"
+            ],
+            [
+              "der Bleistift",
+              "le crayon"
+            ],
+            [
+              "der Kugelschreiber",
+              "le stylo"
+            ],
+            [
+              "der Radiergummi",
+              "la gomme"
+            ],
+            [
+              "das Lineal",
+              "la règle"
+            ],
+            [
+              "das Etui",
+              "la trousse"
+            ],
+            [
+              "der Schulthek",
+              "le cartable"
+            ],
+            [
+              "die Schule",
+              "l’école"
+            ],
+            [
+              "die Pause",
+              "la récréation"
+            ],
+            [
+              "Montag",
+              "lundi"
+            ],
+            [
+              "Dienstag",
+              "mardi"
+            ],
+            [
+              "Mittwoch",
+              "mercredi"
+            ],
+            [
+              "Donnerstag",
+              "jeudi"
+            ],
+            [
+              "Freitag",
+              "vendredi"
+            ],
+            [
+              "Samstag",
+              "samedi"
+            ],
+            [
+              "Sonntag",
+              "dimanche"
+            ],
+            [
+              "Französisch",
+              "le français"
+            ],
+            [
+              "Mathematik",
+              "les mathématiques"
+            ],
+            [
+              "Musik",
+              "la musique"
+            ],
+            [
+              "Ich lese.",
+              "Je lis."
+            ],
+            [
+              "Ich schreibe.",
+              "J’écris."
+            ],
+            [
+              "Ich zeichne.",
+              "Je dessine."
+            ],
+            [
+              "Öffne dein Buch!",
+              "Ouvre ton livre!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-u2-training",
+      "titel": "Unité 2: Familie",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Familienmitglieder benennen und Personen vorstellen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Französisch"
+          ],
+          "zeilen": [
+            [
+              "die Mutter",
+              "la mère"
+            ],
+            [
+              "der Vater",
+              "le père"
+            ],
+            [
+              "die Eltern",
+              "les parents"
+            ],
+            [
+              "die Schwester",
+              "la sœur"
+            ],
+            [
+              "der Bruder",
+              "le frère"
+            ],
+            [
+              "die Grossmutter",
+              "la grand-mère"
+            ],
+            [
+              "der Grossvater",
+              "le grand-père"
+            ],
+            [
+              "die Grosseltern",
+              "les grands-parents"
+            ],
+            [
+              "die Tante",
+              "la tante"
+            ],
+            [
+              "der Onkel",
+              "l’oncle"
+            ],
+            [
+              "die Cousine",
+              "la cousine"
+            ],
+            [
+              "der Cousin",
+              "le cousin"
+            ],
+            [
+              "die Tochter",
+              "la fille"
+            ],
+            [
+              "der Sohn",
+              "le fils"
+            ],
+            [
+              "die Familie",
+              "la famille"
+            ],
+            [
+              "ein Kind",
+              "un enfant"
+            ],
+            [
+              "der Vorname",
+              "le prénom"
+            ],
+            [
+              "der Familienname",
+              "le nom de famille"
+            ],
+            [
+              "Ich heisse Amélie.",
+              "Je m’appelle Amélie."
+            ],
+            [
+              "Ich bin elf Jahre alt.",
+              "J’ai onze ans."
+            ],
+            [
+              "Ich habe zwei Schwestern.",
+              "J’ai deux sœurs."
+            ],
+            [
+              "Das ist mein Bruder.",
+              "C’est mon frère."
+            ],
+            [
+              "Sie heisst Léa.",
+              "Elle s’appelle Léa."
+            ],
+            [
+              "Wie heisst du?",
+              "Comment tu t’appelles?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-u3-training",
+      "titel": "Unité 3: Freizeit",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Freizeitbeschäftigungen, Vorlieben und Zahlen bis 30 üben.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Französisch"
+          ],
+          "zeilen": [
+            [
+              "spielen",
+              "jouer"
+            ],
+            [
+              "lesen",
+              "lire"
+            ],
+            [
+              "zeichnen",
+              "dessiner"
+            ],
+            [
+              "singen",
+              "chanter"
+            ],
+            [
+              "tanzen",
+              "danser"
+            ],
+            [
+              "schwimmen",
+              "nager"
+            ],
+            [
+              "Fussball spielen",
+              "jouer au football"
+            ],
+            [
+              "Velo fahren",
+              "faire du vélo"
+            ],
+            [
+              "Musik hören",
+              "écouter de la musique"
+            ],
+            [
+              "Ski fahren",
+              "faire du ski"
+            ],
+            [
+              "zehn",
+              "dix"
+            ],
+            [
+              "elf",
+              "onze"
+            ],
+            [
+              "zwölf",
+              "douze"
+            ],
+            [
+              "dreizehn",
+              "treize"
+            ],
+            [
+              "vierzehn",
+              "quatorze"
+            ],
+            [
+              "fünfzehn",
+              "quinze"
+            ],
+            [
+              "sechzehn",
+              "seize"
+            ],
+            [
+              "zwanzig",
+              "vingt"
+            ],
+            [
+              "einundzwanzig",
+              "vingt et un"
+            ],
+            [
+              "dreissig",
+              "trente"
+            ],
+            [
+              "Ich spiele Fussball.",
+              "Je joue au football."
+            ],
+            [
+              "Ich schwimme gern.",
+              "J’aime nager."
+            ],
+            [
+              "Ich tanze nicht gern.",
+              "Je n’aime pas danser."
+            ],
+            [
+              "Was machst du gern?",
+              "Qu’est-ce que tu aimes faire?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-u4-training",
+      "titel": "Unité 4: Lebensmittel und Sinne",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Lebensmittel benennen und einfache Beschreibungen üben.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Französisch"
+          ],
+          "zeilen": [
+            [
+              "der Apfel",
+              "la pomme"
+            ],
+            [
+              "die Birne",
+              "la poire"
+            ],
+            [
+              "die Banane",
+              "la banane"
+            ],
+            [
+              "die Orange",
+              "l’orange"
+            ],
+            [
+              "die Erdbeere",
+              "la fraise"
+            ],
+            [
+              "die Karotte",
+              "la carotte"
+            ],
+            [
+              "die Tomate",
+              "la tomate"
+            ],
+            [
+              "die Kartoffel",
+              "la pomme de terre"
+            ],
+            [
+              "das Brot",
+              "le pain"
+            ],
+            [
+              "der Käse",
+              "le fromage"
+            ],
+            [
+              "die Milch",
+              "le lait"
+            ],
+            [
+              "das Wasser",
+              "l’eau"
+            ],
+            [
+              "der Zucker",
+              "le sucre"
+            ],
+            [
+              "das Salz",
+              "le sel"
+            ],
+            [
+              "süss",
+              "sucré"
+            ],
+            [
+              "salzig",
+              "salé"
+            ],
+            [
+              "sauer",
+              "acide"
+            ],
+            [
+              "riechen",
+              "sentir"
+            ],
+            [
+              "probieren",
+              "goûter"
+            ],
+            [
+              "sehen",
+              "voir"
+            ],
+            [
+              "Ich mag Äpfel.",
+              "J’aime les pommes."
+            ],
+            [
+              "Ich habe Hunger.",
+              "J’ai faim."
+            ],
+            [
+              "Ich habe Durst.",
+              "J’ai soif."
+            ],
+            [
+              "Das ist lecker.",
+              "C’est délicieux."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-u5-training",
+      "titel": "Unité 5: Die Tierwelt",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Tiere benennen und Informationen über sie sammeln.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Französisch"
+          ],
+          "zeilen": [
+            [
+              "der Hund",
+              "le chien"
+            ],
+            [
+              "die Katze",
+              "le chat"
+            ],
+            [
+              "das Pferd",
+              "le cheval"
+            ],
+            [
+              "das Kaninchen",
+              "le lapin"
+            ],
+            [
+              "der Vogel",
+              "l’oiseau"
+            ],
+            [
+              "der Fisch",
+              "le poisson"
+            ],
+            [
+              "die Maus",
+              "la souris"
+            ],
+            [
+              "der Löwe",
+              "le lion"
+            ],
+            [
+              "der Elefant",
+              "l’éléphant"
+            ],
+            [
+              "die Giraffe",
+              "la girafe"
+            ],
+            [
+              "der Affe",
+              "le singe"
+            ],
+            [
+              "die Schildkröte",
+              "la tortue"
+            ],
+            [
+              "der Wald",
+              "la forêt"
+            ],
+            [
+              "das Meer",
+              "la mer"
+            ],
+            [
+              "die Savanne",
+              "la savane"
+            ],
+            [
+              "die Pfote",
+              "la patte"
+            ],
+            [
+              "der Schwanz",
+              "la queue"
+            ],
+            [
+              "die Flügel",
+              "les ailes"
+            ],
+            [
+              "fressen",
+              "manger"
+            ],
+            [
+              "fliegen",
+              "voler"
+            ],
+            [
+              "Die Katze hat vier Pfoten.",
+              "Le chat a quatre pattes."
+            ],
+            [
+              "Der Fisch lebt im Wasser.",
+              "Le poisson vit dans l’eau."
+            ],
+            [
+              "Der Vogel kann fliegen.",
+              "L’oiseau peut voler."
+            ],
+            [
+              "Mein Lieblingstier",
+              "mon animal préféré"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-u6-training",
+      "titel": "Unité 6: Bilder und Kleidung",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "intro": "Wörter zu Kleidung und zum Beschreiben von Bildern sammeln.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "text": "24 eigene Trainingswörter und kurze Wendungen stehen im Lernspiel bereit. Das ist eine passende Übungsauswahl, keine vollständige oder bestätigte Schulwortliste."
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Wähle diese Unit im Lernspiel.",
+            "Entdecke die Wörter und sprich sie nach.",
+            "Verbinde die Paare. Schreibe danach sechs Wörter aus dem Kopf.",
+            "Wiederhole die schwierigen Wörter."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Deutsch",
+            "Französisch"
+          ],
+          "zeilen": [
+            [
+              "der Hut",
+              "le chapeau"
+            ],
+            [
+              "die Mütze",
+              "le bonnet"
+            ],
+            [
+              "das T-Shirt",
+              "le t-shirt"
+            ],
+            [
+              "das Hemd",
+              "la chemise"
+            ],
+            [
+              "der Pullover",
+              "le pull"
+            ],
+            [
+              "die Jacke",
+              "la veste"
+            ],
+            [
+              "der Mantel",
+              "le manteau"
+            ],
+            [
+              "die Hose",
+              "le pantalon"
+            ],
+            [
+              "der Rock",
+              "la jupe"
+            ],
+            [
+              "das Kleid",
+              "la robe"
+            ],
+            [
+              "die Schuhe",
+              "les chaussures"
+            ],
+            [
+              "die Socken",
+              "les chaussettes"
+            ],
+            [
+              "der Schal",
+              "l’écharpe"
+            ],
+            [
+              "die Handschuhe",
+              "les gants"
+            ],
+            [
+              "rot",
+              "rouge"
+            ],
+            [
+              "blau",
+              "bleu"
+            ],
+            [
+              "grün",
+              "vert"
+            ],
+            [
+              "gelb",
+              "jaune"
+            ],
+            [
+              "ein Denkmal",
+              "un monument"
+            ],
+            [
+              "ein Bild",
+              "une image"
+            ],
+            [
+              "Ich trage eine blaue Hose.",
+              "Je porte un pantalon bleu."
+            ],
+            [
+              "Sie trägt einen roten Rock.",
+              "Elle porte une jupe rouge."
+            ],
+            [
+              "Der Hut ist gelb.",
+              "Le chapeau est jaune."
+            ],
+            [
+              "Welche Farbe hat der Pullover?",
+              "De quelle couleur est le pull?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "eigene-woerter",
-      "titel": "Die eigene Unit hinzufügen",
+      "titel": "Eigene Schulwörter ergänzen",
       "lernziele": [
         "4"
       ],
@@ -344,6 +1124,726 @@
     {
       "vorne": "🎂 ich bin elf Jahre alt",
       "hinten": "j’ai onze ans",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📖 das Buch",
+      "hinten": "le livre",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📓 das Heft",
+      "hinten": "le cahier",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "✏️ der Bleistift",
+      "hinten": "le crayon",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🖊️ der Kugelschreiber",
+      "hinten": "le stylo",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧽 der Radiergummi",
+      "hinten": "la gomme",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📏 das Lineal",
+      "hinten": "la règle",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👝 das Etui",
+      "hinten": "la trousse",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎒 der Schulthek",
+      "hinten": "le cartable",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏫 die Schule",
+      "hinten": "l’école",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🛝 die Pause",
+      "hinten": "la récréation",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Montag",
+      "hinten": "lundi",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Dienstag",
+      "hinten": "mardi",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Mittwoch",
+      "hinten": "mercredi",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Donnerstag",
+      "hinten": "jeudi",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Freitag",
+      "hinten": "vendredi",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Samstag",
+      "hinten": "samedi",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Sonntag",
+      "hinten": "dimanche",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🇫🇷 Französisch",
+      "hinten": "le français",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 Mathematik",
+      "hinten": "les mathématiques",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎵 Musik",
+      "hinten": "la musique",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📖 Ich lese.",
+      "hinten": "Je lis.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "✍️ Ich schreibe.",
+      "hinten": "J’écris.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎨 Ich zeichne.",
+      "hinten": "Je dessine.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📖 Öffne dein Buch!",
+      "hinten": "Ouvre ton livre!",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👩 die Mutter",
+      "hinten": "la mère",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👨 der Vater",
+      "hinten": "le père",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👪 die Eltern",
+      "hinten": "les parents",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧 die Schwester",
+      "hinten": "la sœur",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 der Bruder",
+      "hinten": "le frère",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👵 die Grossmutter",
+      "hinten": "la grand-mère",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👴 der Grossvater",
+      "hinten": "le grand-père",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👵👴 die Grosseltern",
+      "hinten": "les grands-parents",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👩 die Tante",
+      "hinten": "la tante",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👨 der Onkel",
+      "hinten": "l’oncle",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧 die Cousine",
+      "hinten": "la cousine",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 der Cousin",
+      "hinten": "le cousin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧 die Tochter",
+      "hinten": "la fille",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 der Sohn",
+      "hinten": "le fils",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👪 die Familie",
+      "hinten": "la famille",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧒 ein Kind",
+      "hinten": "un enfant",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏷️ der Vorname",
+      "hinten": "le prénom",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏷️ der Familienname",
+      "hinten": "le nom de famille",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🙋‍♀️ Ich heisse Amélie.",
+      "hinten": "Je m’appelle Amélie.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎂 Ich bin elf Jahre alt.",
+      "hinten": "J’ai onze ans.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧👧 Ich habe zwei Schwestern.",
+      "hinten": "J’ai deux sœurs.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 Das ist mein Bruder.",
+      "hinten": "C’est mon frère.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧 Sie heisst Léa.",
+      "hinten": "Elle s’appelle Léa.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "❓ Wie heisst du?",
+      "hinten": "Comment tu t’appelles?",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎲 spielen",
+      "hinten": "jouer",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📖 lesen",
+      "hinten": "lire",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎨 zeichnen",
+      "hinten": "dessiner",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎤 singen",
+      "hinten": "chanter",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💃 tanzen",
+      "hinten": "danser",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏊 schwimmen",
+      "hinten": "nager",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚽ Fussball spielen",
+      "hinten": "jouer au football",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚲 Velo fahren",
+      "hinten": "faire du vélo",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎧 Musik hören",
+      "hinten": "écouter de la musique",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⛷️ Ski fahren",
+      "hinten": "faire du ski",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔟 zehn",
+      "hinten": "dix",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 elf",
+      "hinten": "onze",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 zwölf",
+      "hinten": "douze",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 dreizehn",
+      "hinten": "treize",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 vierzehn",
+      "hinten": "quatorze",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 fünfzehn",
+      "hinten": "quinze",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 sechzehn",
+      "hinten": "seize",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 zwanzig",
+      "hinten": "vingt",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 einundzwanzig",
+      "hinten": "vingt et un",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔢 dreissig",
+      "hinten": "trente",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚽ Ich spiele Fussball.",
+      "hinten": "Je joue au football.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏊 Ich schwimme gern.",
+      "hinten": "J’aime nager.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💃 Ich tanze nicht gern.",
+      "hinten": "Je n’aime pas danser.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "❓ Was machst du gern?",
+      "hinten": "Qu’est-ce que tu aimes faire?",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍎 der Apfel",
+      "hinten": "la pomme",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍐 die Birne",
+      "hinten": "la poire",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍌 die Banane",
+      "hinten": "la banane",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍊 die Orange",
+      "hinten": "l’orange",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍓 die Erdbeere",
+      "hinten": "la fraise",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🥕 die Karotte",
+      "hinten": "la carotte",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍅 die Tomate",
+      "hinten": "la tomate",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🥔 die Kartoffel",
+      "hinten": "la pomme de terre",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍞 das Brot",
+      "hinten": "le pain",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧀 der Käse",
+      "hinten": "le fromage",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🥛 die Milch",
+      "hinten": "le lait",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💧 das Wasser",
+      "hinten": "l’eau",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍬 der Zucker",
+      "hinten": "le sucre",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧂 das Salz",
+      "hinten": "le sel",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍯 süss",
+      "hinten": "sucré",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧂 salzig",
+      "hinten": "salé",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍋 sauer",
+      "hinten": "acide",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👃 riechen",
+      "hinten": "sentir",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👅 probieren",
+      "hinten": "goûter",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👁️ sehen",
+      "hinten": "voir",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍎 Ich mag Äpfel.",
+      "hinten": "J’aime les pommes.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🍽️ Ich habe Hunger.",
+      "hinten": "J’ai faim.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💧 Ich habe Durst.",
+      "hinten": "J’ai soif.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "😋 Das ist lecker.",
+      "hinten": "C’est délicieux.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐕 der Hund",
+      "hinten": "le chien",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐈 die Katze",
+      "hinten": "le chat",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐎 das Pferd",
+      "hinten": "le cheval",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐇 das Kaninchen",
+      "hinten": "le lapin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐦 der Vogel",
+      "hinten": "l’oiseau",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐟 der Fisch",
+      "hinten": "le poisson",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐁 die Maus",
+      "hinten": "la souris",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦁 der Löwe",
+      "hinten": "le lion",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐘 der Elefant",
+      "hinten": "l’éléphant",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦒 die Giraffe",
+      "hinten": "la girafe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐒 der Affe",
+      "hinten": "le singe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐢 die Schildkröte",
+      "hinten": "la tortue",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌳 der Wald",
+      "hinten": "la forêt",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌊 das Meer",
+      "hinten": "la mer",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌾 die Savanne",
+      "hinten": "la savane",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐾 die Pfote",
+      "hinten": "la patte",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐈 der Schwanz",
+      "hinten": "la queue",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪽 die Flügel",
+      "hinten": "les ailes",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🌿 fressen",
+      "hinten": "manger",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦅 fliegen",
+      "hinten": "voler",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐈 Die Katze hat vier Pfoten.",
+      "hinten": "Le chat a quatre pattes.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐟 Der Fisch lebt im Wasser.",
+      "hinten": "Le poisson vit dans l’eau.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐦 Der Vogel kann fliegen.",
+      "hinten": "L’oiseau peut voler.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⭐ Mein Lieblingstier",
+      "hinten": "mon animal préféré",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎩 der Hut",
+      "hinten": "le chapeau",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧢 die Mütze",
+      "hinten": "le bonnet",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👕 das T-Shirt",
+      "hinten": "le t-shirt",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👔 das Hemd",
+      "hinten": "la chemise",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧶 der Pullover",
+      "hinten": "le pull",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧥 die Jacke",
+      "hinten": "la veste",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧥 der Mantel",
+      "hinten": "le manteau",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👖 die Hose",
+      "hinten": "le pantalon",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👗 der Rock",
+      "hinten": "la jupe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👗 das Kleid",
+      "hinten": "la robe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👟 die Schuhe",
+      "hinten": "les chaussures",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧦 die Socken",
+      "hinten": "les chaussettes",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧣 der Schal",
+      "hinten": "l’écharpe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧤 die Handschuhe",
+      "hinten": "les gants",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔴 rot",
+      "hinten": "rouge",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🔵 blau",
+      "hinten": "bleu",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🟢 grün",
+      "hinten": "vert",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🟡 gelb",
+      "hinten": "jaune",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🗽 ein Denkmal",
+      "hinten": "un monument",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🖼️ ein Bild",
+      "hinten": "une image",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👖 Ich trage eine blaue Hose.",
+      "hinten": "Je porte un pantalon bleu.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👗 Sie trägt einen roten Rock.",
+      "hinten": "Elle porte une jupe rouge.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎩 Der Hut ist gelb.",
+      "hinten": "Le chapeau est jaune.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "❓ Welche Farbe hat der Pullover?",
+      "hinten": "De quelle couleur est le pull?",
       "lernziel": "1"
     }
   ],
@@ -686,6 +2186,1100 @@
         "unitIds": [
           "fr-u3"
         ]
+      },
+      {
+        "id": "fr-u1-training",
+        "title": "🎒 Unité 1 · Schulanfang",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "fr-u1"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "fr-u1-training-01",
+            "de": "das Buch",
+            "foreign": "le livre",
+            "alternatives": [],
+            "emoji": "📖"
+          },
+          {
+            "id": "fr-u1-training-02",
+            "de": "das Heft",
+            "foreign": "le cahier",
+            "alternatives": [],
+            "emoji": "📓"
+          },
+          {
+            "id": "fr-u1-training-03",
+            "de": "der Bleistift",
+            "foreign": "le crayon",
+            "alternatives": [],
+            "emoji": "✏️"
+          },
+          {
+            "id": "fr-u1-training-04",
+            "de": "der Kugelschreiber",
+            "foreign": "le stylo",
+            "alternatives": [],
+            "emoji": "🖊️"
+          },
+          {
+            "id": "fr-u1-training-05",
+            "de": "der Radiergummi",
+            "foreign": "la gomme",
+            "alternatives": [],
+            "emoji": "🧽"
+          },
+          {
+            "id": "fr-u1-training-06",
+            "de": "das Lineal",
+            "foreign": "la règle",
+            "alternatives": [],
+            "emoji": "📏"
+          },
+          {
+            "id": "fr-u1-training-07",
+            "de": "das Etui",
+            "foreign": "la trousse",
+            "alternatives": [],
+            "emoji": "👝"
+          },
+          {
+            "id": "fr-u1-training-08",
+            "de": "der Schulthek",
+            "foreign": "le cartable",
+            "alternatives": [],
+            "emoji": "🎒"
+          },
+          {
+            "id": "fr-u1-training-09",
+            "de": "die Schule",
+            "foreign": "l’école",
+            "alternatives": [],
+            "emoji": "🏫"
+          },
+          {
+            "id": "fr-u1-training-10",
+            "de": "die Pause",
+            "foreign": "la récréation",
+            "alternatives": [],
+            "emoji": "🛝"
+          },
+          {
+            "id": "fr-u1-training-11",
+            "de": "Montag",
+            "foreign": "lundi",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-12",
+            "de": "Dienstag",
+            "foreign": "mardi",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-13",
+            "de": "Mittwoch",
+            "foreign": "mercredi",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-14",
+            "de": "Donnerstag",
+            "foreign": "jeudi",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-15",
+            "de": "Freitag",
+            "foreign": "vendredi",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-16",
+            "de": "Samstag",
+            "foreign": "samedi",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-17",
+            "de": "Sonntag",
+            "foreign": "dimanche",
+            "alternatives": [],
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-u1-training-18",
+            "de": "Französisch",
+            "foreign": "le français",
+            "alternatives": [],
+            "emoji": "🇫🇷"
+          },
+          {
+            "id": "fr-u1-training-19",
+            "de": "Mathematik",
+            "foreign": "les mathématiques",
+            "alternatives": [
+              "les maths"
+            ],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u1-training-20",
+            "de": "Musik",
+            "foreign": "la musique",
+            "alternatives": [],
+            "emoji": "🎵"
+          },
+          {
+            "id": "fr-u1-training-21",
+            "de": "Ich lese.",
+            "foreign": "Je lis.",
+            "alternatives": [],
+            "emoji": "📖"
+          },
+          {
+            "id": "fr-u1-training-22",
+            "de": "Ich schreibe.",
+            "foreign": "J’écris.",
+            "alternatives": [],
+            "emoji": "✍️"
+          },
+          {
+            "id": "fr-u1-training-23",
+            "de": "Ich zeichne.",
+            "foreign": "Je dessine.",
+            "alternatives": [],
+            "emoji": "🎨"
+          },
+          {
+            "id": "fr-u1-training-24",
+            "de": "Öffne dein Buch!",
+            "foreign": "Ouvre ton livre!",
+            "alternatives": [],
+            "emoji": "📖"
+          }
+        ]
+      },
+      {
+        "id": "fr-u2-training",
+        "title": "👪 Unité 2 · Familie",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "fr-u2"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "fr-u2-training-01",
+            "de": "die Mutter",
+            "foreign": "la mère",
+            "alternatives": [],
+            "emoji": "👩"
+          },
+          {
+            "id": "fr-u2-training-02",
+            "de": "der Vater",
+            "foreign": "le père",
+            "alternatives": [],
+            "emoji": "👨"
+          },
+          {
+            "id": "fr-u2-training-03",
+            "de": "die Eltern",
+            "foreign": "les parents",
+            "alternatives": [],
+            "emoji": "👪"
+          },
+          {
+            "id": "fr-u2-training-04",
+            "de": "die Schwester",
+            "foreign": "la sœur",
+            "alternatives": [],
+            "emoji": "👧"
+          },
+          {
+            "id": "fr-u2-training-05",
+            "de": "der Bruder",
+            "foreign": "le frère",
+            "alternatives": [],
+            "emoji": "👦"
+          },
+          {
+            "id": "fr-u2-training-06",
+            "de": "die Grossmutter",
+            "foreign": "la grand-mère",
+            "alternatives": [],
+            "emoji": "👵"
+          },
+          {
+            "id": "fr-u2-training-07",
+            "de": "der Grossvater",
+            "foreign": "le grand-père",
+            "alternatives": [],
+            "emoji": "👴"
+          },
+          {
+            "id": "fr-u2-training-08",
+            "de": "die Grosseltern",
+            "foreign": "les grands-parents",
+            "alternatives": [],
+            "emoji": "👵👴"
+          },
+          {
+            "id": "fr-u2-training-09",
+            "de": "die Tante",
+            "foreign": "la tante",
+            "alternatives": [],
+            "emoji": "👩"
+          },
+          {
+            "id": "fr-u2-training-10",
+            "de": "der Onkel",
+            "foreign": "l’oncle",
+            "alternatives": [],
+            "emoji": "👨"
+          },
+          {
+            "id": "fr-u2-training-11",
+            "de": "die Cousine",
+            "foreign": "la cousine",
+            "alternatives": [],
+            "emoji": "👧"
+          },
+          {
+            "id": "fr-u2-training-12",
+            "de": "der Cousin",
+            "foreign": "le cousin",
+            "alternatives": [],
+            "emoji": "👦"
+          },
+          {
+            "id": "fr-u2-training-13",
+            "de": "die Tochter",
+            "foreign": "la fille",
+            "alternatives": [],
+            "emoji": "👧"
+          },
+          {
+            "id": "fr-u2-training-14",
+            "de": "der Sohn",
+            "foreign": "le fils",
+            "alternatives": [],
+            "emoji": "👦"
+          },
+          {
+            "id": "fr-u2-training-15",
+            "de": "die Familie",
+            "foreign": "la famille",
+            "alternatives": [],
+            "emoji": "👪"
+          },
+          {
+            "id": "fr-u2-training-16",
+            "de": "ein Kind",
+            "foreign": "un enfant",
+            "alternatives": [],
+            "emoji": "🧒"
+          },
+          {
+            "id": "fr-u2-training-17",
+            "de": "der Vorname",
+            "foreign": "le prénom",
+            "alternatives": [],
+            "emoji": "🏷️"
+          },
+          {
+            "id": "fr-u2-training-18",
+            "de": "der Familienname",
+            "foreign": "le nom de famille",
+            "alternatives": [],
+            "emoji": "🏷️"
+          },
+          {
+            "id": "fr-u2-training-19",
+            "de": "Ich heisse Amélie.",
+            "foreign": "Je m’appelle Amélie.",
+            "alternatives": [],
+            "emoji": "🙋‍♀️"
+          },
+          {
+            "id": "fr-u2-training-20",
+            "de": "Ich bin elf Jahre alt.",
+            "foreign": "J’ai onze ans.",
+            "alternatives": [],
+            "emoji": "🎂"
+          },
+          {
+            "id": "fr-u2-training-21",
+            "de": "Ich habe zwei Schwestern.",
+            "foreign": "J’ai deux sœurs.",
+            "alternatives": [],
+            "emoji": "👧👧"
+          },
+          {
+            "id": "fr-u2-training-22",
+            "de": "Das ist mein Bruder.",
+            "foreign": "C’est mon frère.",
+            "alternatives": [],
+            "emoji": "👦"
+          },
+          {
+            "id": "fr-u2-training-23",
+            "de": "Sie heisst Léa.",
+            "foreign": "Elle s’appelle Léa.",
+            "alternatives": [],
+            "emoji": "👧"
+          },
+          {
+            "id": "fr-u2-training-24",
+            "de": "Wie heisst du?",
+            "foreign": "Comment tu t’appelles?",
+            "alternatives": [
+              "Comment t’appelles-tu?"
+            ],
+            "emoji": "❓"
+          }
+        ]
+      },
+      {
+        "id": "fr-u3-training",
+        "title": "🎨 Unité 3 · Freizeit",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "fr-u3"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "fr-u3-training-01",
+            "de": "spielen",
+            "foreign": "jouer",
+            "alternatives": [],
+            "emoji": "🎲"
+          },
+          {
+            "id": "fr-u3-training-02",
+            "de": "lesen",
+            "foreign": "lire",
+            "alternatives": [],
+            "emoji": "📖"
+          },
+          {
+            "id": "fr-u3-training-03",
+            "de": "zeichnen",
+            "foreign": "dessiner",
+            "alternatives": [],
+            "emoji": "🎨"
+          },
+          {
+            "id": "fr-u3-training-04",
+            "de": "singen",
+            "foreign": "chanter",
+            "alternatives": [],
+            "emoji": "🎤"
+          },
+          {
+            "id": "fr-u3-training-05",
+            "de": "tanzen",
+            "foreign": "danser",
+            "alternatives": [],
+            "emoji": "💃"
+          },
+          {
+            "id": "fr-u3-training-06",
+            "de": "schwimmen",
+            "foreign": "nager",
+            "alternatives": [],
+            "emoji": "🏊"
+          },
+          {
+            "id": "fr-u3-training-07",
+            "de": "Fussball spielen",
+            "foreign": "jouer au football",
+            "alternatives": [
+              "jouer au foot"
+            ],
+            "emoji": "⚽"
+          },
+          {
+            "id": "fr-u3-training-08",
+            "de": "Velo fahren",
+            "foreign": "faire du vélo",
+            "alternatives": [],
+            "emoji": "🚲"
+          },
+          {
+            "id": "fr-u3-training-09",
+            "de": "Musik hören",
+            "foreign": "écouter de la musique",
+            "alternatives": [],
+            "emoji": "🎧"
+          },
+          {
+            "id": "fr-u3-training-10",
+            "de": "Ski fahren",
+            "foreign": "faire du ski",
+            "alternatives": [],
+            "emoji": "⛷️"
+          },
+          {
+            "id": "fr-u3-training-11",
+            "de": "zehn",
+            "foreign": "dix",
+            "alternatives": [],
+            "emoji": "🔟"
+          },
+          {
+            "id": "fr-u3-training-12",
+            "de": "elf",
+            "foreign": "onze",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-13",
+            "de": "zwölf",
+            "foreign": "douze",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-14",
+            "de": "dreizehn",
+            "foreign": "treize",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-15",
+            "de": "vierzehn",
+            "foreign": "quatorze",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-16",
+            "de": "fünfzehn",
+            "foreign": "quinze",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-17",
+            "de": "sechzehn",
+            "foreign": "seize",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-18",
+            "de": "zwanzig",
+            "foreign": "vingt",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-19",
+            "de": "einundzwanzig",
+            "foreign": "vingt et un",
+            "alternatives": [
+              "vingt-et-un"
+            ],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-20",
+            "de": "dreissig",
+            "foreign": "trente",
+            "alternatives": [],
+            "emoji": "🔢"
+          },
+          {
+            "id": "fr-u3-training-21",
+            "de": "Ich spiele Fussball.",
+            "foreign": "Je joue au football.",
+            "alternatives": [
+              "Je joue au foot."
+            ],
+            "emoji": "⚽"
+          },
+          {
+            "id": "fr-u3-training-22",
+            "de": "Ich schwimme gern.",
+            "foreign": "J’aime nager.",
+            "alternatives": [],
+            "emoji": "🏊"
+          },
+          {
+            "id": "fr-u3-training-23",
+            "de": "Ich tanze nicht gern.",
+            "foreign": "Je n’aime pas danser.",
+            "alternatives": [],
+            "emoji": "💃"
+          },
+          {
+            "id": "fr-u3-training-24",
+            "de": "Was machst du gern?",
+            "foreign": "Qu’est-ce que tu aimes faire?",
+            "alternatives": [],
+            "emoji": "❓"
+          }
+        ]
+      },
+      {
+        "id": "fr-u4-training",
+        "title": "🥕 Unité 4 · Lebensmittel und Sinne",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "fr-u4"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "fr-u4-training-01",
+            "de": "der Apfel",
+            "foreign": "la pomme",
+            "alternatives": [],
+            "emoji": "🍎"
+          },
+          {
+            "id": "fr-u4-training-02",
+            "de": "die Birne",
+            "foreign": "la poire",
+            "alternatives": [],
+            "emoji": "🍐"
+          },
+          {
+            "id": "fr-u4-training-03",
+            "de": "die Banane",
+            "foreign": "la banane",
+            "alternatives": [],
+            "emoji": "🍌"
+          },
+          {
+            "id": "fr-u4-training-04",
+            "de": "die Orange",
+            "foreign": "l’orange",
+            "alternatives": [],
+            "emoji": "🍊"
+          },
+          {
+            "id": "fr-u4-training-05",
+            "de": "die Erdbeere",
+            "foreign": "la fraise",
+            "alternatives": [],
+            "emoji": "🍓"
+          },
+          {
+            "id": "fr-u4-training-06",
+            "de": "die Karotte",
+            "foreign": "la carotte",
+            "alternatives": [],
+            "emoji": "🥕"
+          },
+          {
+            "id": "fr-u4-training-07",
+            "de": "die Tomate",
+            "foreign": "la tomate",
+            "alternatives": [],
+            "emoji": "🍅"
+          },
+          {
+            "id": "fr-u4-training-08",
+            "de": "die Kartoffel",
+            "foreign": "la pomme de terre",
+            "alternatives": [],
+            "emoji": "🥔"
+          },
+          {
+            "id": "fr-u4-training-09",
+            "de": "das Brot",
+            "foreign": "le pain",
+            "alternatives": [],
+            "emoji": "🍞"
+          },
+          {
+            "id": "fr-u4-training-10",
+            "de": "der Käse",
+            "foreign": "le fromage",
+            "alternatives": [],
+            "emoji": "🧀"
+          },
+          {
+            "id": "fr-u4-training-11",
+            "de": "die Milch",
+            "foreign": "le lait",
+            "alternatives": [],
+            "emoji": "🥛"
+          },
+          {
+            "id": "fr-u4-training-12",
+            "de": "das Wasser",
+            "foreign": "l’eau",
+            "alternatives": [],
+            "emoji": "💧"
+          },
+          {
+            "id": "fr-u4-training-13",
+            "de": "der Zucker",
+            "foreign": "le sucre",
+            "alternatives": [],
+            "emoji": "🍬"
+          },
+          {
+            "id": "fr-u4-training-14",
+            "de": "das Salz",
+            "foreign": "le sel",
+            "alternatives": [],
+            "emoji": "🧂"
+          },
+          {
+            "id": "fr-u4-training-15",
+            "de": "süss",
+            "foreign": "sucré",
+            "alternatives": [],
+            "emoji": "🍯"
+          },
+          {
+            "id": "fr-u4-training-16",
+            "de": "salzig",
+            "foreign": "salé",
+            "alternatives": [],
+            "emoji": "🧂"
+          },
+          {
+            "id": "fr-u4-training-17",
+            "de": "sauer",
+            "foreign": "acide",
+            "alternatives": [],
+            "emoji": "🍋"
+          },
+          {
+            "id": "fr-u4-training-18",
+            "de": "riechen",
+            "foreign": "sentir",
+            "alternatives": [],
+            "emoji": "👃"
+          },
+          {
+            "id": "fr-u4-training-19",
+            "de": "probieren",
+            "foreign": "goûter",
+            "alternatives": [],
+            "emoji": "👅"
+          },
+          {
+            "id": "fr-u4-training-20",
+            "de": "sehen",
+            "foreign": "voir",
+            "alternatives": [],
+            "emoji": "👁️"
+          },
+          {
+            "id": "fr-u4-training-21",
+            "de": "Ich mag Äpfel.",
+            "foreign": "J’aime les pommes.",
+            "alternatives": [],
+            "emoji": "🍎"
+          },
+          {
+            "id": "fr-u4-training-22",
+            "de": "Ich habe Hunger.",
+            "foreign": "J’ai faim.",
+            "alternatives": [],
+            "emoji": "🍽️"
+          },
+          {
+            "id": "fr-u4-training-23",
+            "de": "Ich habe Durst.",
+            "foreign": "J’ai soif.",
+            "alternatives": [],
+            "emoji": "💧"
+          },
+          {
+            "id": "fr-u4-training-24",
+            "de": "Das ist lecker.",
+            "foreign": "C’est délicieux.",
+            "alternatives": [
+              "C’est bon."
+            ],
+            "emoji": "😋"
+          }
+        ]
+      },
+      {
+        "id": "fr-u5-training",
+        "title": "🐾 Unité 5 · Die Tierwelt",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "fr-u5"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "fr-u5-training-01",
+            "de": "der Hund",
+            "foreign": "le chien",
+            "alternatives": [],
+            "emoji": "🐕"
+          },
+          {
+            "id": "fr-u5-training-02",
+            "de": "die Katze",
+            "foreign": "le chat",
+            "alternatives": [],
+            "emoji": "🐈"
+          },
+          {
+            "id": "fr-u5-training-03",
+            "de": "das Pferd",
+            "foreign": "le cheval",
+            "alternatives": [],
+            "emoji": "🐎"
+          },
+          {
+            "id": "fr-u5-training-04",
+            "de": "das Kaninchen",
+            "foreign": "le lapin",
+            "alternatives": [],
+            "emoji": "🐇"
+          },
+          {
+            "id": "fr-u5-training-05",
+            "de": "der Vogel",
+            "foreign": "l’oiseau",
+            "alternatives": [],
+            "emoji": "🐦"
+          },
+          {
+            "id": "fr-u5-training-06",
+            "de": "der Fisch",
+            "foreign": "le poisson",
+            "alternatives": [],
+            "emoji": "🐟"
+          },
+          {
+            "id": "fr-u5-training-07",
+            "de": "die Maus",
+            "foreign": "la souris",
+            "alternatives": [],
+            "emoji": "🐁"
+          },
+          {
+            "id": "fr-u5-training-08",
+            "de": "der Löwe",
+            "foreign": "le lion",
+            "alternatives": [],
+            "emoji": "🦁"
+          },
+          {
+            "id": "fr-u5-training-09",
+            "de": "der Elefant",
+            "foreign": "l’éléphant",
+            "alternatives": [],
+            "emoji": "🐘"
+          },
+          {
+            "id": "fr-u5-training-10",
+            "de": "die Giraffe",
+            "foreign": "la girafe",
+            "alternatives": [],
+            "emoji": "🦒"
+          },
+          {
+            "id": "fr-u5-training-11",
+            "de": "der Affe",
+            "foreign": "le singe",
+            "alternatives": [],
+            "emoji": "🐒"
+          },
+          {
+            "id": "fr-u5-training-12",
+            "de": "die Schildkröte",
+            "foreign": "la tortue",
+            "alternatives": [],
+            "emoji": "🐢"
+          },
+          {
+            "id": "fr-u5-training-13",
+            "de": "der Wald",
+            "foreign": "la forêt",
+            "alternatives": [],
+            "emoji": "🌳"
+          },
+          {
+            "id": "fr-u5-training-14",
+            "de": "das Meer",
+            "foreign": "la mer",
+            "alternatives": [],
+            "emoji": "🌊"
+          },
+          {
+            "id": "fr-u5-training-15",
+            "de": "die Savanne",
+            "foreign": "la savane",
+            "alternatives": [],
+            "emoji": "🌾"
+          },
+          {
+            "id": "fr-u5-training-16",
+            "de": "die Pfote",
+            "foreign": "la patte",
+            "alternatives": [],
+            "emoji": "🐾"
+          },
+          {
+            "id": "fr-u5-training-17",
+            "de": "der Schwanz",
+            "foreign": "la queue",
+            "alternatives": [],
+            "emoji": "🐈"
+          },
+          {
+            "id": "fr-u5-training-18",
+            "de": "die Flügel",
+            "foreign": "les ailes",
+            "alternatives": [],
+            "emoji": "🪽"
+          },
+          {
+            "id": "fr-u5-training-19",
+            "de": "fressen",
+            "foreign": "manger",
+            "alternatives": [],
+            "emoji": "🌿"
+          },
+          {
+            "id": "fr-u5-training-20",
+            "de": "fliegen",
+            "foreign": "voler",
+            "alternatives": [],
+            "emoji": "🦅"
+          },
+          {
+            "id": "fr-u5-training-21",
+            "de": "Die Katze hat vier Pfoten.",
+            "foreign": "Le chat a quatre pattes.",
+            "alternatives": [],
+            "emoji": "🐈"
+          },
+          {
+            "id": "fr-u5-training-22",
+            "de": "Der Fisch lebt im Wasser.",
+            "foreign": "Le poisson vit dans l’eau.",
+            "alternatives": [],
+            "emoji": "🐟"
+          },
+          {
+            "id": "fr-u5-training-23",
+            "de": "Der Vogel kann fliegen.",
+            "foreign": "L’oiseau peut voler.",
+            "alternatives": [],
+            "emoji": "🐦"
+          },
+          {
+            "id": "fr-u5-training-24",
+            "de": "Mein Lieblingstier",
+            "foreign": "mon animal préféré",
+            "alternatives": [],
+            "emoji": "⭐"
+          }
+        ]
+      },
+      {
+        "id": "fr-u6-training",
+        "title": "👕 Unité 6 · Bilder und Kleidung",
+        "unit": "Eigenes Unit-Training",
+        "unitIds": [
+          "fr-u6"
+        ],
+        "unitTraining": true,
+        "words": [
+          {
+            "id": "fr-u6-training-01",
+            "de": "der Hut",
+            "foreign": "le chapeau",
+            "alternatives": [],
+            "emoji": "🎩"
+          },
+          {
+            "id": "fr-u6-training-02",
+            "de": "die Mütze",
+            "foreign": "le bonnet",
+            "alternatives": [],
+            "emoji": "🧢"
+          },
+          {
+            "id": "fr-u6-training-03",
+            "de": "das T-Shirt",
+            "foreign": "le t-shirt",
+            "alternatives": [
+              "le tee-shirt"
+            ],
+            "emoji": "👕"
+          },
+          {
+            "id": "fr-u6-training-04",
+            "de": "das Hemd",
+            "foreign": "la chemise",
+            "alternatives": [],
+            "emoji": "👔"
+          },
+          {
+            "id": "fr-u6-training-05",
+            "de": "der Pullover",
+            "foreign": "le pull",
+            "alternatives": [
+              "le pullover"
+            ],
+            "emoji": "🧶"
+          },
+          {
+            "id": "fr-u6-training-06",
+            "de": "die Jacke",
+            "foreign": "la veste",
+            "alternatives": [],
+            "emoji": "🧥"
+          },
+          {
+            "id": "fr-u6-training-07",
+            "de": "der Mantel",
+            "foreign": "le manteau",
+            "alternatives": [],
+            "emoji": "🧥"
+          },
+          {
+            "id": "fr-u6-training-08",
+            "de": "die Hose",
+            "foreign": "le pantalon",
+            "alternatives": [],
+            "emoji": "👖"
+          },
+          {
+            "id": "fr-u6-training-09",
+            "de": "der Rock",
+            "foreign": "la jupe",
+            "alternatives": [],
+            "emoji": "👗"
+          },
+          {
+            "id": "fr-u6-training-10",
+            "de": "das Kleid",
+            "foreign": "la robe",
+            "alternatives": [],
+            "emoji": "👗"
+          },
+          {
+            "id": "fr-u6-training-11",
+            "de": "die Schuhe",
+            "foreign": "les chaussures",
+            "alternatives": [],
+            "emoji": "👟"
+          },
+          {
+            "id": "fr-u6-training-12",
+            "de": "die Socken",
+            "foreign": "les chaussettes",
+            "alternatives": [],
+            "emoji": "🧦"
+          },
+          {
+            "id": "fr-u6-training-13",
+            "de": "der Schal",
+            "foreign": "l’écharpe",
+            "alternatives": [],
+            "emoji": "🧣"
+          },
+          {
+            "id": "fr-u6-training-14",
+            "de": "die Handschuhe",
+            "foreign": "les gants",
+            "alternatives": [],
+            "emoji": "🧤"
+          },
+          {
+            "id": "fr-u6-training-15",
+            "de": "rot",
+            "foreign": "rouge",
+            "alternatives": [],
+            "emoji": "🔴"
+          },
+          {
+            "id": "fr-u6-training-16",
+            "de": "blau",
+            "foreign": "bleu",
+            "alternatives": [
+              "bleue"
+            ],
+            "emoji": "🔵"
+          },
+          {
+            "id": "fr-u6-training-17",
+            "de": "grün",
+            "foreign": "vert",
+            "alternatives": [
+              "verte"
+            ],
+            "emoji": "🟢"
+          },
+          {
+            "id": "fr-u6-training-18",
+            "de": "gelb",
+            "foreign": "jaune",
+            "alternatives": [],
+            "emoji": "🟡"
+          },
+          {
+            "id": "fr-u6-training-19",
+            "de": "ein Denkmal",
+            "foreign": "un monument",
+            "alternatives": [],
+            "emoji": "🗽"
+          },
+          {
+            "id": "fr-u6-training-20",
+            "de": "ein Bild",
+            "foreign": "une image",
+            "alternatives": [],
+            "emoji": "🖼️"
+          },
+          {
+            "id": "fr-u6-training-21",
+            "de": "Ich trage eine blaue Hose.",
+            "foreign": "Je porte un pantalon bleu.",
+            "alternatives": [],
+            "emoji": "👖"
+          },
+          {
+            "id": "fr-u6-training-22",
+            "de": "Sie trägt einen roten Rock.",
+            "foreign": "Elle porte une jupe rouge.",
+            "alternatives": [],
+            "emoji": "👗"
+          },
+          {
+            "id": "fr-u6-training-23",
+            "de": "Der Hut ist gelb.",
+            "foreign": "Le chapeau est jaune.",
+            "alternatives": [],
+            "emoji": "🎩"
+          },
+          {
+            "id": "fr-u6-training-24",
+            "de": "Welche Farbe hat der Pullover?",
+            "foreign": "De quelle couleur est le pull?",
+            "alternatives": [],
+            "emoji": "❓"
+          }
+        ]
       }
     ],
     "units": [
@@ -695,7 +3289,11 @@
         "titel": "C’est la rentrée scolaire!",
         "thema": "Schulanfang",
         "emoji": "🎒",
-        "beschreibung": "Schulsachen, Schulfächer und Wochentage als Wortfelder sammeln."
+        "beschreibung": "Schulsachen, Schulfächer und Wochentage als Wortfelder sammeln.",
+        "wortschatzLink": {
+          "titel": "Offizielles Vocabulaire bei LMVZ",
+          "url": "https://004.lmvz.ch/wortschatztrainer/set/6017e783cebfef00107895a6"
+        }
       },
       {
         "id": "fr-u2",
@@ -703,7 +3301,11 @@
         "titel": "Drôle de famille",
         "thema": "Familie",
         "emoji": "👪",
-        "beschreibung": "Familienmitglieder benennen und Personen vorstellen."
+        "beschreibung": "Familienmitglieder benennen und Personen vorstellen.",
+        "wortschatzLink": {
+          "titel": "Offizielles Vocabulaire bei LMVZ",
+          "url": "https://004.lmvz.ch/wortschatztrainer/set/6017e98dcebfef001078960b"
+        }
       },
       {
         "id": "fr-u3",
@@ -711,7 +3313,11 @@
         "titel": "Les loisirs",
         "thema": "Freizeit",
         "emoji": "🎨",
-        "beschreibung": "Freizeitbeschäftigungen, Vorlieben und Zahlen bis 30 üben."
+        "beschreibung": "Freizeitbeschäftigungen, Vorlieben und Zahlen bis 30 üben.",
+        "wortschatzLink": {
+          "titel": "Offizielles Vocabulaire bei LMVZ",
+          "url": "https://004.lmvz.ch/wortschatztrainer/set/6017fdeecebfef00107896a7"
+        }
       },
       {
         "id": "fr-u4",
@@ -719,7 +3325,11 @@
         "titel": "Les aliments dans tous les sens",
         "thema": "Lebensmittel und Sinne",
         "emoji": "🥕",
-        "beschreibung": "Lebensmittel benennen und einfache Beschreibungen üben."
+        "beschreibung": "Lebensmittel benennen und einfache Beschreibungen üben.",
+        "wortschatzLink": {
+          "titel": "Offizielles Vocabulaire bei LMVZ",
+          "url": "https://004.lmvz.ch/wortschatztrainer/set/6017fee9cebfef001078970b"
+        }
       },
       {
         "id": "fr-u5",
@@ -727,7 +3337,11 @@
         "titel": "L’univers des animaux",
         "thema": "Die Tierwelt",
         "emoji": "🐾",
-        "beschreibung": "Tiere benennen und Informationen über sie sammeln."
+        "beschreibung": "Tiere benennen und Informationen über sie sammeln.",
+        "wortschatzLink": {
+          "titel": "Offizielles Vocabulaire bei LMVZ",
+          "url": "https://004.lmvz.ch/wortschatztrainer/set/60180affcebfef00107897f2"
+        }
       },
       {
         "id": "fr-u6",
@@ -735,14 +3349,18 @@
         "titel": "Drôles d’images!",
         "thema": "Bilder und Kleidung",
         "emoji": "👕",
-        "beschreibung": "Wörter zu Kleidung und zum Beschreiben von Bildern sammeln."
+        "beschreibung": "Wörter zu Kleidung und zum Beschreiben von Bildern sammeln.",
+        "wortschatzLink": {
+          "titel": "Offizielles Vocabulaire bei LMVZ",
+          "url": "https://004.lmvz.ch/wortschatztrainer/set/60180c72cebfef000f497c7a"
+        }
       }
     ],
     "unitQuelle": {
       "titel": "Jahresplanung dis donc! 5 (bei der PH Luzern)",
       "url": "https://www.phlu.ch/_Resources/Persistent/d/2/1/2/d21229ea7915c41b351053a4a900e4191cdd8e64/jahresplanung_dis_donc_5_mit_3_lektionen.pdf"
     },
-    "unitHinweis": "Unit-Titel und Reihenfolge sind anhand der Jahresplanung geprüft. Die Themenhinweise sind eigene Zusammenfassungen. Die Schulwortlisten sind noch offen.",
+    "unitHinweis": "Unit-Titel und Reihenfolge sind anhand der Jahresplanung geprüft. Jede Unit enthält 24 eigene Trainingswörter und Wendungen. Die Auswahl ist keine offizielle Unit-Lernwortliste; Schulwörter kannst du ergänzen.",
     "ergaenzungen": [
       "Entrée: Einstieg und Begrüssungen",
       "Tour d’horizon 5: Wiederholung"
