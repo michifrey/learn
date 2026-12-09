@@ -29,7 +29,7 @@ const speech={getVoices:()=>voices,cancel(){},speak:u=>spoken.push(u),addEventLi
 const env={storage,speech,Utterance};
 const en=JSON.parse(fs.readFileSync(path.join(root,'content/themen/englisch-double-decker-3-woerter.json'),'utf8')),fr=JSON.parse(fs.readFileSync(path.join(root,'content/themen/franz-dis-donc-5-woerter.json'),'utf8'));
 const el=new Root(),get=id=>el.querySelector('#'+id),mode=k=>el.querySelectorAll('[data-words-mode]').find(e=>e.dataset.wordsMode===k).click();
-a.renderWordGame(en,el,{},env);assert.equal(spoken.length,0);assert(get('words-start'));assert.equal(en.lernspiel.pakete.length,3);get('words-start').click();get('words-check').click();assert(get('words-feedback').textContent.includes('zuerst'));get('words-answer').value='an elephant';get('words-check').click();assert(get('words-next').hidden===false);get('words-check').handlers.click();assert.equal(JSON.parse(memory.get('learn:words:v1:en')).progress['en-animals:write:forward:en-animals-1'].correct,1);get('words-next').click();get('words-hint').click();get('words-answer').value='a giraffe';get('words-check').click();assert(get('words-feedback').textContent.includes('noch einmal'));get('words-home').click();
+a.renderWordGame(en,el,{},env);assert.equal(spoken.length,0);assert(get('words-start'));assert.equal(en.lernspiel.pakete.length,9);get('words-start').click();get('words-check').click();assert(get('words-feedback').textContent.includes('zuerst'));get('words-answer').value='an elephant';get('words-check').click();assert(get('words-next').hidden===false);get('words-check').handlers.click();assert.equal(JSON.parse(memory.get('learn:words:v1:en')).progress['en-animals:write:forward:en-animals-1'].correct,1);get('words-next').click();get('words-hint').click();get('words-answer').value='a giraffe';get('words-check').click();assert(get('words-feedback').textContent.includes('noch einmal'));get('words-home').click();
 mode('cards');get('words-start').click();get('words-flip').click();assert(!get('words-card-back').hidden);get('words-home').click();
 mode('match');get('words-start').click();const left=el.querySelectorAll('[data-pair-left]')[0].dataset.pairLeft,right=el.querySelectorAll('[data-pair-right]')[1].dataset.pairRight;
 el.querySelectorAll('[data-pair-left]').find(e=>e.dataset.pairLeft===left).click();el.querySelectorAll('[data-pair-right]').find(e=>e.dataset.pairRight===right).click();assert(get('words-feedback').textContent.includes('noch nicht'));
@@ -41,7 +41,7 @@ a.renderWordGame(fr,el,{},env);get('words-deck').value='fr-family';get('words-de
 const silent=new Root();a.renderWordGame(fr,silent,{}, {storage,speech:{getVoices:()=>[],cancel(){},addEventListener(){}}});assert(silent.querySelectorAll('[data-words-mode]').find(e=>e.dataset.wordsMode==='listen').disabled);assert(silent.innerHTML.includes('keine passende Stimme'));
 assert(memory.has('learn:words:v1:fr'));assert.equal(JSON.parse(memory.get('learn:words:v1:fr')).decks.length,0);
 const index=JSON.parse(fs.readFileSync(path.join(root,'content/index.json'),'utf8'));
-for(const [id,topic] of [['englisch-double-decker-3-woerter',en],['franz-dis-donc-5-woerter',fr]]){const t=index.themen.find(t=>t.id===id);assert.equal(t.klasse,5);assert.equal(t.startTab,'spiel');assert.equal(topic.lernzielBasis,'selbst-formuliert');assert.equal(topic.lernspiel.pakete.flatMap(p=>p.words).length,36);assert(topic.lernspiel.hinweis.includes('keine offizielle'));}
+for(const [id,topic] of [['englisch-double-decker-3-woerter',en],['franz-dis-donc-5-woerter',fr]]){const t=index.themen.find(t=>t.id===id);assert.equal(t.klasse,5);assert.equal(t.startTab,'spiel');assert.equal(topic.lernzielBasis,'selbst-formuliert');assert.equal(topic.lernspiel.pakete.flatMap(p=>p.words).length,180);assert(topic.lernspiel.hinweis.includes('keine offizielle'));}
 console.log('✓ Word games: accents/articles, Unicode, import validation, alternatives, local persistence, separate languages, retrieval scheduling, failed/hinted answers, matching, audio language/no autoplay, no-voice fallback and safe HTML.');
 
 // Unit scaffolds never pretend an empty unit is a playable word list.
@@ -53,18 +53,41 @@ for(const topic of [en,fr]){
 }
 assert.equal(en.lernspiel.units[5].titel,'Stars and planets');
 assert.equal(fr.lernspiel.units[5].titel,'Drôles d’images!');
-assert.equal(a.decksForUnit(en.lernspiel.pakete,'en-u2').length,0);
-assert.equal(a.decksForUnit(fr.lernspiel.pakete,'fr-u2')[0].id,'fr-family');
-a.renderWordGame(fr,el,{},env);
+assert.equal(a.decksForUnit(en.lernspiel.pakete,'en-u2')[0].id,'en-u2-training');
+assert.equal(a.decksForUnit(fr.lernspiel.pakete,'fr-u2')[0].id,'fr-u2-training');
+const emptyFr=JSON.parse(JSON.stringify(fr));emptyFr.lernspiel.pakete=emptyFr.lernspiel.pakete.filter(p=>!p.unitTraining);
+a.renderWordGame(emptyFr,el,{},env);
 el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u6').click();
 assert(get('words-start').disabled);assert(el.innerHTML.includes('Hier fehlt noch die Schulwortliste'));assert.equal(get('words-unit-id').value,'fr-u6');
 get('words-title').value='Kleidung';get('words-import').value='der Hut; le chapeau; 🎩\nder Rock; la jupe; 👗';get('words-save-list').click();
-assert(!get('words-start').disabled);assert(el.innerHTML.includes('2 Schulwörter'));assert.equal(JSON.parse(memory.get('learn:words:v1:fr')).decks[0].unitId,'fr-u6');
+assert(!get('words-start').disabled);assert(el.innerHTML.includes('2 eigene Schulwörter'));assert.equal(JSON.parse(memory.get('learn:words:v1:fr')).decks[0].unitId,'fr-u6');
 get('words-start').click();assert(el.innerHTML.includes('Kleidung'));get('words-home').click();
 el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u4').click();assert(get('words-start').disabled);assert(!el.innerHTML.includes('Kleidung (2)'));
 get('words-all-units').click();assert(el.innerHTML.includes('Kleidung (2)'));assert(!get('words-start').disabled);
-const unitRestored=new Root();a.renderWordGame(fr,unitRestored,{},env);unitRestored.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u6').click();assert(!unitRestored.querySelector('#words-start').disabled);assert(unitRestored.innerHTML.includes('2 Schulwörter'));
+const unitRestored=new Root();a.renderWordGame(fr,unitRestored,{},env);unitRestored.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u6').click();assert(!unitRestored.querySelector('#words-start').disabled);assert(unitRestored.innerHTML.includes('2 eigene Schulwörter'));
 // Legacy custom lists without unitId remain available in the all-pack view.
 assert(a.decksForUnit([{custom:true,id:'legacy',words:[]}],'').length===1);
 assert(a.decksForUnit([{custom:true,id:'legacy',words:[]}],'fr-u1').length===0);
 console.log('✓ Unit scaffold: six ordered units per book, source references, thematic packs, empty-unit guard, assigned import, restore and legacy packs.');
+
+// Every published unit has its own playable practice pack and working alternatives.
+for(const topic of [en,fr]){
+ const game=topic.lernspiel;
+ for(const unit of game.units){
+  const pack=game.pakete.find(p=>p.unitTraining&&p.unitIds.includes(unit.id));
+  assert(pack,unit.id);assert.equal(pack.words.length,24);assert.equal(a.matchingWords(pack.words).length,24);
+  const unique=new Set();
+  for(const word of pack.words){
+   assert(!unique.has(word.id));unique.add(word.id);assert(word.emoji);assert(a.checkWord(word.foreign,word).ok);assert(a.checkWord(word.de,word,'reverse').ok);
+   for(const alt of word.alternatives)assert(a.checkWord(alt,word).ok);
+  }
+  a.renderWordGame(topic,el,{},env);el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit===unit.id).click();
+  assert(!get('words-start').disabled);assert(el.innerHTML.includes('24 eigene Trainingswörter'));
+  assert.equal(get('words-deck').value,unit.id==='fr-u6'?JSON.parse(memory.get('learn:words:v1:fr')).decks[0].id:pack.id);
+  get('words-start').click();assert(get('words-answer'));get('words-home').click();
+ }
+}
+const frUnit6=fr.lernspiel.pakete.find(p=>p.id==='fr-u6-training');assert(a.checkWord('le tee-shirt',frUnit6.words.find(w=>w.foreign==='le t-shirt')).ok);
+const enUnit3=en.lernspiel.pakete.find(p=>p.id==='en-u3-training');assert(a.checkWord('soccer',enUnit3.words.find(w=>w.foreign==='football')).ok);
+const enUnit2=en.lernspiel.pakete.find(p=>p.id==='en-u2-training');assert(a.checkWord('to practice',enUnit2.words.find(w=>w.foreign==='to practise')).ok);
+console.log('✓ Filled units: 12 playable packs × 24 words, unique pairs, accepted alternatives, preserved custom-list priority and legacy progress.');
