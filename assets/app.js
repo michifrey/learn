@@ -1052,7 +1052,7 @@ async function tabLernspiel(topic, body) {
   if (game?.typ === "wortschatz") {
     body.innerHTML = '<p role="status">Wörtchenspiel wird geladen …</p>';
     try {
-      const { renderWordGame } = await import("./woertchenspiel.js?v=3");
+      const { renderWordGame } = await import("./woertchenspiel.js?v=4");
       if (body.isConnected) renderWordGame(topic, body, { esc });
     } catch {
       if (body.isConnected) body.innerHTML = '<p>Das Wörtchenspiel konnte nicht geladen werden. Lade die Seite neu.</p>';
