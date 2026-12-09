@@ -1,6 +1,24 @@
 {
   "quellen": [
     {
+      "titel": "Ergänzte Frankreich-Lerndokumentation",
+      "art": "Lerndossier",
+      "seiten": 3,
+      "datei": "material/klasse-8/rzg/absolutismus-aufklaerung-revolution/Frankreich_Lerndoku_Erklaeren_und_Begruenden.pdf"
+    },
+    {
+      "titel": "Neue Frankreich-Probeprüfung · 41 Punkte",
+      "art": "Probeprüfung",
+      "seiten": 3,
+      "datei": "material/klasse-8/rzg/absolutismus-aufklaerung-revolution/Frankreich_Probepruefung_41_Punkte.pdf"
+    },
+    {
+      "titel": "Musterlösungen zur 41-Punkte-Prüfung",
+      "art": "Lösungen",
+      "seiten": 3,
+      "datei": "material/klasse-8/rzg/absolutismus-aufklaerung-revolution/Frankreich_Probepruefung_41_Loesungen.pdf"
+    },
+    {
       "titel": "24 Testfragen mit Platz zum Schreiben",
       "art": "Übungsblatt",
       "seiten": 7,
@@ -679,6 +697,82 @@
           "t": "merke",
           "titel": "Das kannst du jetzt üben",
           "text": "Beantworte die passenden Testfragen ohne Unterlagen. Decke die Musterlösung erst danach auf und bewerte deine Antwort mit dem Punkteraster."
+        }
+      ]
+    },
+    {
+      "id": "pruefung-nacharbeit",
+      "titel": "Prüfungswerkstatt: vollständig erklären und begründen",
+      "lernziele": [
+        "7",
+        "8",
+        "9",
+        "11",
+        "12",
+        "15",
+        "16"
+      ],
+      "intro": "Trainiere gezielt: Teilaufträge erkennen, Fachbegriffe sauber zuordnen, Belege nennen und Ursachen von Folgen trennen.",
+      "bloecke": [
+        {
+          "t": "schritte",
+          "titel": "Die 4-Schritte-Antwort",
+          "items": [
+            "Auftragswörter markieren: nennen, beschreiben, erklären, vergleichen, begründen.",
+            "Teilaufträge zählen und für jeden eine eigene Zeile planen.",
+            "Begriff → Erklärung → konkretes Beispiel oder Beleg schreiben.",
+            "Am Schluss prüfen: alle Teile, Fachbegriffe, Datum und geforderte Anzahl erfüllt?"
+          ]
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/merkantilismus.svg",
+          "alt": "Vier beschriftete Felder zeigen Rohstoffimport, Manufakturen, Fertigwarenexport und Schutzzoll.",
+          "caption": "Zeichne vier Pfeile mit Warenart und Richtung. Eine «Zollmauer» allein erklärt das System noch nicht."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Aufklärung vollständig erklären",
+          "zeilen": [
+            "Begriff: geistige Bewegung im 17./18. Jahrhundert.",
+            "Kernaussage: Menschen sollen selbst vernünftig denken und Aussagen prüfen.",
+            "Folgen: Forderungen nach Menschenrechten, Gewaltentrennung und Mitsprache.",
+            "Einordnung: Ideen beeinflussen die Revolution; wirtschaftliche Not und politische Konflikte wirken ebenfalls."
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Ursachen",
+            "Ereignis",
+            "Folgen"
+          ],
+          "zeilen": [
+            [
+              "Staatsschulden; Steuerprivilegien; Hunger; fehlende Mitsprache; Ideen der Aufklärung",
+              "Sturm auf die Bastille: 14. Juli 1789",
+              "Abbau der Privilegien; Menschen- und Bürgerrechte; später Republik und auch Terror"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Bundesebene: drei Organe sauber trennen",
+          "text": "Legislative = Nationalrat + Ständerat. Exekutive = Bundesrat mit Verwaltung. Judikative = eidgenössische Gerichte, insbesondere Bundesgericht. Zweck: Macht begrenzen und unabhängige Rechtsprechung sichern."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Vergleichen mit Belegen",
+          "zeilen": [
+            "Gemeinsamkeit: wirtschaftlich Abhängige tragen hohe Belastungen.",
+            "Beleg aus dem Fall: gefährliche Arbeit ohne andere Erwerbsmöglichkeit.",
+            "Unterschied: historische Standesprivilegien waren rechtlich an Geburt gebunden; der heutige Fall belegt das nicht.",
+            "Urteil: Vergleich erklärt eine Ähnlichkeit, macht beide Systeme aber nicht identisch."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Ludwig XIV. starb 1715. In der Revolution regierte Ludwig XVI. Er wurde 1793 hingerichtet. Der Sturm auf die Bastille und die Hinrichtung sind verschiedene Ereignisse."
         }
       ]
     }
@@ -1417,9 +1511,560 @@
       "zeilen": 13,
       "bild": "content/img/rzg-absolutismus-aufklaerung-revolution/ludwig-xiv.jpg",
       "bildAlt": "Herrschaftsporträt Ludwigs XIV. aus dem Unterrichtsdossier"
+    },
+    {
+      "id": "nacharbeit-aufklaerung",
+      "lernziel": "8",
+      "typ": "mc",
+      "frage": "Welche Erklärung trifft Aufklärung am besten?",
+      "optionen": [
+        "Eine Bewegung, die Vernunft, eigenes Prüfen und das Hinterfragen von Autoritäten fordert.",
+        "Menschen sollen alles glauben, was der König sagt.",
+        "Jede Religion wurde sofort abgeschafft."
+      ],
+      "richtig": 0,
+      "erklaerung": "Nenne Bewegung, Vernunft und das Prüfen von Behauptungen. Aus Kritik an Autoritäten folgt nicht automatisch die Abschaffung jeder Religion."
+    },
+    {
+      "id": "nacharbeit-kant",
+      "lernziel": "9",
+      "typ": "offen",
+      "frage": "Erkläre Kants Motto. Nenne die Bewegung und zwei politische Folgen ihrer Ideen. Trenne die drei Teilaufträge.",
+      "musterloesung": "Das Motto fordert, selbst zu denken und Aussagen zu prüfen. Es gehört zur Aufklärung. Ihre Ideen stärken Forderungen nach Menschenrechten und Gewaltentrennung. Sie beeinflussen Revolutionen; diese haben weitere wirtschaftliche und politische Ursachen.",
+      "kriterien": [
+        {
+          "text": "Motto als eigenständiges Prüfen erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Aufklärung als Bewegung benannt",
+          "punkte": 1
+        },
+        {
+          "text": "Eine konkrete politische Folge erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Zweite eigenständige Folge erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "nacharbeit-revolution-sortieren",
+      "lernziel": "12",
+      "typ": "zuordnen",
+      "frage": "Trenne Ursache, Schlüsselereignis und Folge.",
+      "paare": [
+        [
+          "Ungleiche Steuerlast und Privilegien",
+          "Ursache"
+        ],
+        [
+          "14. Juli 1789: Bastille",
+          "Schlüsselereignis"
+        ],
+        [
+          "Abschaffung der Standesprivilegien",
+          "Folge"
+        ],
+        [
+          "Erklärung der Menschen- und Bürgerrechte",
+          "Folge"
+        ]
+      ],
+      "erklaerung": "Ursachen erklären, warum etwas beginnt. Das Ereignis geschieht im Verlauf. Folgen beschreiben, was sich dadurch verändert."
+    },
+    {
+      "id": "nacharbeit-revolution",
+      "lernziel": "12",
+      "typ": "offen",
+      "frage": "Nenne zwei Ursachen, das Schlüsselereignis mit genauem Datum und zwei unterschiedliche Folgen der Revolution.",
+      "musterloesung": "Ursachen: ungleiche Steuerlast sowie hohe Brotpreise und Hunger. Schlüsselereignis: Sturm auf die Bastille am 14. Juli 1789. Folgen: Abbau der Standesprivilegien und Erklärung der Menschen- und Bürgerrechte. Andere zutreffende Ursachen und Folgen gelten ebenfalls.",
+      "kriterien": [
+        {
+          "text": "Erste Ursache",
+          "punkte": 1
+        },
+        {
+          "text": "Zweite Ursache",
+          "punkte": 1
+        },
+        {
+          "text": "Bastille mit vollständigem Datum",
+          "punkte": 1
+        },
+        {
+          "text": "Erste Folge",
+          "punkte": 1
+        },
+        {
+          "text": "Zweite Folge",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "nacharbeit-gewalten",
+      "lernziel": "11",
+      "typ": "zuordnen",
+      "frage": "Ordne die Bundesorgane zu.",
+      "paare": [
+        [
+          "Legislative",
+          "Nationalrat und Ständerat"
+        ],
+        [
+          "Exekutive",
+          "Bundesrat und Bundesverwaltung"
+        ],
+        [
+          "Judikative",
+          "Eidgenössische Gerichte / Bundesgericht"
+        ]
+      ],
+      "erklaerung": "Parlament und Bundesrat gehören zu verschiedenen Gewalten. Die Gewaltentrennung begrenzt Machtmissbrauch."
+    },
+    {
+      "id": "nacharbeit-parlament",
+      "lernziel": "11",
+      "typ": "mc",
+      "frage": "Welcher Satz ist fachlich richtig?",
+      "optionen": [
+        "Der Bundesrat bildet zusammen mit dem Nationalrat das Parlament.",
+        "Nationalrat und Ständerat bilden die Bundesversammlung.",
+        "Das Bundesgericht führt die Regierung."
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Bundesversammlung besteht aus zwei Räten: Nationalrat und Ständerat. Der Bundesrat ist die Regierung."
+    },
+    {
+      "id": "nacharbeit-merkantilismus",
+      "lernziel": "7",
+      "typ": "offen",
+      "frage": "Erkläre die Skizze: Was wird importiert, was exportiert, wozu dienen Zölle und welches Staatsziel steht dahinter?",
+      "musterloesung": "Frankreich kauft Rohstoffe günstig ein, verarbeitet sie in Manufakturen und verkauft Fertigwaren ins Ausland. Zölle verteuern eingeführte Fertigwaren und schützen heimische Hersteller. Der Staat will Einnahmen und Reichtum vermehren, um unter anderem Hof und Heer zu finanzieren.",
+      "kriterien": [
+        {
+          "text": "Rohstoffimport",
+          "punkte": 1
+        },
+        {
+          "text": "Verarbeitung im Inland",
+          "punkte": 1
+        },
+        {
+          "text": "Fertigwarenexport",
+          "punkte": 1
+        },
+        {
+          "text": "Wirkung des Schutzzolls",
+          "punkte": 1
+        },
+        {
+          "text": "Staatsziel mit Finanzierung erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+      "bild": "content/img/rzg-napoleon/merkantilismus.svg"
+    },
+    {
+      "id": "nacharbeit-vergleich",
+      "lernziel": "16",
+      "typ": "offen",
+      "frage": "Ein heutiger Bericht beschreibt Menschen, die mangels anderer Arbeit unter gefährlichen Bedingungen Rohstoffe abbauen. Vergleiche mit dem dritten Stand: zwei Gemeinsamkeiten und ein Unterschied. Begründe mit dem Fall.",
+      "musterloesung": "Gemeinsamkeiten: Arme Menschen stehen unter wirtschaftlichem Druck; andere profitieren stärker vom Ertrag ihrer Arbeit. Der Fall belegt den Druck durch fehlende Alternativen und gefährliche Arbeit. Unterschied: Die historische Ständeordnung legte Vorrechte nach Geburt fest; aus dem heutigen Bericht lässt sich eine solche rechtliche Ständeordnung nicht ableiten. Nicht jede Ungleichheit ist dieselbe Herrschaftsform.",
+      "kriterien": [
+        {
+          "text": "Erste Gemeinsamkeit konkret",
+          "punkte": 1
+        },
+        {
+          "text": "Zweite Gemeinsamkeit konkret",
+          "punkte": 1
+        },
+        {
+          "text": "Fallbeleg statt bloss allgemeiner Behauptung",
+          "punkte": 1
+        },
+        {
+          "text": "Historisch zutreffender Unterschied",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "nacharbeit-bild",
+      "lernziel": "15",
+      "typ": "offen",
+      "frage": "Unterscheide bei einer Ständekarikatur Beschreibung und Deutung. Verwende je zwei Sätze.",
+      "musterloesung": "Beschreibung: Eine gebeugte Person trägt zwei andere auf dem Rücken. Die getragene Figur mit kirchlichen Zeichen unterscheidet sich von der Figur mit adligen Zeichen. Deutung: Die tragende Person steht für den dritten Stand, die anderen für Klerus und Adel. Die Last kritisiert Abgaben und Privilegien. Die Karikatur zeigt eine zugespitzte politische Aussage, keine neutrale Alltagsszene.",
+      "kriterien": [
+        {
+          "text": "Sichtbares Merkmal ohne Deutung",
+          "punkte": 1
+        },
+        {
+          "text": "Zweites sichtbares Merkmal",
+          "punkte": 1
+        },
+        {
+          "text": "Zeichen den drei Ständen zugeordnet",
+          "punkte": 1
+        },
+        {
+          "text": "Last als Kritik an Abgaben und Privilegien erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "nacharbeit-teilauftraege",
+      "lernziel": "12",
+      "typ": "mc",
+      "frage": "Die Frage verlangt «Ursachen und Folgen; Schlüsselereignis inklusive Datum». Welche Antwortstruktur ist vollständig?",
+      "optionen": [
+        "Nur die Bastille mit Datum nennen.",
+        "Ursachen → Ereignis mit Datum → Folgen.",
+        "Nur den Verlauf der Revolution erzählen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Viele Punkte entstehen aus mehreren Teilaufträgen. Ein richtiges Datum ersetzt die gefragten Ursachen und Folgen nicht."
     }
   ],
   "pruefungen": [
+    {
+      "id": "frankreich-schulstil-41",
+      "titel": "Frankreich: Probeprüfung im Schulstil · 41 Punkte",
+      "richtzeit": 45,
+      "hinweis": "Eigene neue Aufgaben im Aufbau des zurückgegebenen Tests; keine Vorhersage einer Schulprüfung. Ohne Unterlagen lösen. Bei Bild- und Vergleichsaufgaben Beschreibung, Beleg und Deutung trennen. Offene Antworten anhand der Teilpunkte selbst bewerten.",
+      "aufgaben": [
+        {
+          "id": "fr41-1",
+          "lernziel": "1",
+          "typ": "offen",
+          "frage": "Erkläre Absolutismus und Willkürherrschaft. Erkläre anschliessend Ludwigs XIV. Sonnensymbol.",
+          "musterloesung": "Absolutismus bündelt die Staatsgewalt weitgehend beim König. Willkür bedeutet Entscheidungen nach persönlichem Willen mit wenig verlässlichem Rechtsschutz. Die Sonne inszeniert den König als Mittelpunkt des Staates.",
+          "kriterien": [
+            {
+              "text": "Absolutismus erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Willkür erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Sonnensymbol erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "1"
+        },
+        {
+          "id": "fr41-2",
+          "lernziel": "2",
+          "typ": "offen",
+          "frage": "Wie veränderte sich die Machtverteilung vom Mittelalter zum Absolutismus?",
+          "musterloesung": "Der König zentralisierte Verwaltung, Heer und Einnahmen; der Adel wurde stärker von ihm abhängig.",
+          "kriterien": [
+            {
+              "text": "Zentralisierung gegenüber stärker verteilter mittelalterlicher Macht erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 1,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "2"
+        },
+        {
+          "id": "fr41-3",
+          "lernziel": "15",
+          "typ": "offen",
+          "frage": "Betrachte die eigene schematische Skizze. a) Beschreibe zwei sichtbare Merkmale. b) Deute Figuren, Last und politische Aussage im Zusammenhang mit der Ständeordnung.",
+          "musterloesung": "a) Eine gebeugte Person trägt zwei andere. Die beiden oben tragen unterschiedliche Zeichen für Kirche und Adel. b) Unten steht der dritte Stand, oben Klerus und Adel. Die Last steht für Abgaben und Leistungen zugunsten privilegierter Stände. Die Skizze kritisiert diese Ungleichheit.",
+          "kriterien": [
+            {
+              "text": "Erstes sichtbares Merkmal",
+              "punkte": 1
+            },
+            {
+              "text": "Zweites sichtbares Merkmal",
+              "punkte": 1
+            },
+            {
+              "text": "Dritter Stand zugeordnet",
+              "punkte": 1
+            },
+            {
+              "text": "Klerus und Adel zugeordnet",
+              "punkte": 1
+            },
+            {
+              "text": "Last als Abgaben/Leistungen erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Kritik an Privilegien begründet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "bild": "content/img/rzg-napoleon/staende-aufgabe.svg",
+          "nr": "3"
+        },
+        {
+          "id": "fr41-4",
+          "lernziel": "4",
+          "typ": "offen",
+          "frage": "Was ist Versailles? Nenne zwei Fakten zum Schloss und zwei zum Leben am Hof.",
+          "musterloesung": "Versailles ist die Schlossanlage bei Paris und ab 1682 Hof- und Regierungssitz Ludwigs XIV. Zum Schloss gehören etwa Spiegelsaal und grosser Park. Am Hof gab es strenge Etikette und öffentliches Aufstehen; Nähe zum König bedeutete Einfluss.",
+          "kriterien": [
+            {
+              "text": "Versailles richtig eingeordnet",
+              "punkte": 1
+            },
+            {
+              "text": "Zwei eigenständige Schlossfakten",
+              "punkte": 1
+            },
+            {
+              "text": "Zwei eigenständige Hoffakten",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "4"
+        },
+        {
+          "id": "fr41-5",
+          "lernziel": "7",
+          "typ": "offen",
+          "frage": "Erkläre und skizziere Merkantilismus. Beschrifte Rohstoffimport, Herstellung, Fertigwarenexport und Zölle. Warum wollte der König dieses System?",
+          "musterloesung": "Rohstoffe werden günstig eingeführt, im Inland zu Fertigwaren verarbeitet und exportiert. Einfuhrzölle verteuern ausländische Fertigwaren. Ziel sind Einnahmen und Reichtum für den Staat, um Hof und Heer zu finanzieren.",
+          "kriterien": [
+            {
+              "text": "Rohstoffimport mit Richtung",
+              "punkte": 1
+            },
+            {
+              "text": "Herstellung im Inland",
+              "punkte": 1
+            },
+            {
+              "text": "Fertigwarenexport mit Richtung",
+              "punkte": 1
+            },
+            {
+              "text": "Zoll mit Wirkung",
+              "punkte": 1
+            },
+            {
+              "text": "Staatsziel erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "skizze": true,
+          "nr": "5"
+        },
+        {
+          "id": "fr41-6",
+          "lernziel": "9",
+          "typ": "offen",
+          "frage": "«Habe Mut, dich deines eigenen Verstandes zu bedienen!» Erkläre das Motto, nenne die Bewegung und zwei politische Folgen ihrer Ideen.",
+          "musterloesung": "Selbst prüfen und vernünftig denken statt Autoritäten ungeprüft folgen: das Motto der Aufklärung. Folgen ihrer Ideen waren Forderungen nach Menschenrechten und nach Gewaltentrennung.",
+          "kriterien": [
+            {
+              "text": "Motto erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Aufklärung benannt",
+              "punkte": 1
+            },
+            {
+              "text": "Erste Folge",
+              "punkte": 1
+            },
+            {
+              "text": "Zweite eigenständige Folge",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "6"
+        },
+        {
+          "id": "fr41-7",
+          "lernziel": "10",
+          "typ": "offen",
+          "frage": "Wähle Locke, Montesquieu oder Rousseau. Nenne ihn, erkläre eine zentrale Idee und zeige, welche Herrschaftspraxis sie infrage stellte.",
+          "musterloesung": "Montesquieu forderte die Trennung der Staatsgewalt in Legislative, Exekutive und Judikative. Dadurch sollte Machtmissbrauch verhindert werden. Die Bündelung aller Macht bei einer Person wird infrage gestellt. Auch korrekt erklärte Beiträge Lockes oder Rousseaus gelten.",
+          "kriterien": [
+            {
+              "text": "Person richtig benannt",
+              "punkte": 1
+            },
+            {
+              "text": "Zentrale Idee richtig erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Bedeutung für Herrschaft erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "7"
+        },
+        {
+          "id": "fr41-8",
+          "lernziel": "11",
+          "typ": "offen",
+          "frage": "Erkläre Legislative, Exekutive und Judikative mit den zuständigen Schweizer Bundesorganen. Welchen Nutzen hat die Trennung für die Bevölkerung?",
+          "musterloesung": "Legislative: Nationalrat und Ständerat beschliessen Gesetze. Exekutive: Bundesrat und Verwaltung führen sie aus. Judikative: eidgenössische Gerichte sprechen Recht. Die Aufteilung begrenzt Machtmissbrauch und schützt unabhängige Rechtsprechung.",
+          "kriterien": [
+            {
+              "text": "Legislative: Aufgabe und Organ",
+              "punkte": 1
+            },
+            {
+              "text": "Exekutive: Aufgabe und Organ",
+              "punkte": 1
+            },
+            {
+              "text": "Judikative: Aufgabe und Organ",
+              "punkte": 1
+            },
+            {
+              "text": "Schutzwirkung begründet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "8"
+        },
+        {
+          "id": "fr41-9",
+          "lernziel": "13",
+          "typ": "offen",
+          "frage": "Erkläre Menschenrechte und nenne zwei unterschiedliche Beispiele.",
+          "musterloesung": "Grundlegende Rechte stehen jedem Menschen zu, unabhängig etwa von Herkunft oder Vermögen. Beispiele sind Recht auf Leben und Meinungsfreiheit.",
+          "kriterien": [
+            {
+              "text": "Allgemeine Geltung erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Erstes Recht",
+              "punkte": 1
+            },
+            {
+              "text": "Zweites eigenständiges Recht",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "9"
+        },
+        {
+          "id": "fr41-10",
+          "lernziel": "12",
+          "typ": "offen",
+          "frage": "Nenne zwei Ursachen und zwei Folgen der Französischen Revolution. Nenne das Schlüsselereignis mit vollständigem Datum. Gliedere deine Antwort.",
+          "musterloesung": "Ursachen: Hunger durch hohe Brotpreise sowie ungleiche Steuerlast und Privilegien. Ereignis: Sturm auf die Bastille am 14. Juli 1789. Folgen: Abbau der Standesprivilegien und Erklärung der Menschen- und Bürgerrechte.",
+          "kriterien": [
+            {
+              "text": "Erste Ursache",
+              "punkte": 1
+            },
+            {
+              "text": "Zweite Ursache",
+              "punkte": 1
+            },
+            {
+              "text": "Bastille und genaues Datum",
+              "punkte": 1
+            },
+            {
+              "text": "Erste Folge",
+              "punkte": 1
+            },
+            {
+              "text": "Zweite Folge",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "10"
+        },
+        {
+          "id": "fr41-11",
+          "lernziel": "16",
+          "typ": "offen",
+          "frage": "Neuer Fall: Auf einer Plantage arbeiten Familien für sehr wenig Geld. Sie können keine andere Arbeit finden. Der Besitzer verdient viel mehr und bestimmt Arbeitszeiten und Löhne. Vergleiche mit der Ständeordnung: zwei Gemeinsamkeiten, ein Beleg aus dem Fall und ein begründeter Unterschied.",
+          "musterloesung": "Gemeinsamkeiten: wirtschaftliche Abhängigkeit und sehr ungleiche Verteilung des Ertrags. Beleg: fehlende andere Arbeit sowie vom Besitzer bestimmte Arbeitsbedingungen. Unterschied: historische Standesprivilegien waren rechtlich an Geburt gebunden. Eine solche rechtliche Ordnung wird im heutigen Fall nicht belegt.",
+          "kriterien": [
+            {
+              "text": "Erste Gemeinsamkeit",
+              "punkte": 1
+            },
+            {
+              "text": "Zweite Gemeinsamkeit",
+              "punkte": 1
+            },
+            {
+              "text": "Konkreter Fallbeleg",
+              "punkte": 1
+            },
+            {
+              "text": "Unterschied historisch begründet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "11"
+        }
+      ]
+    },
     {
       "id": "koenig-hof-wirtschaft",
       "titel": "Teil 1: König, Hof und Wirtschaft",

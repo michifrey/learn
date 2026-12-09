@@ -840,13 +840,14 @@
       "klasse": 8,
       "stufen": [],
       "titel": "Absolutismus, Aufklärung und Revolution",
-      "untertitel": "Ludwig XIV., Versailles, Merkantilismus, Menschenrechte und die 16 Schulziele",
+      "untertitel": "16 Schulziele mit Prüfungswerkstatt, Bildanalyse und neuer 41-Punkte-Probeprüfung",
       "datei": "themen/rzg-absolutismus-aufklaerung-revolution.json",
       "angebot": [
-        "16 Kapitel",
-        "24 Übungen",
-        "2 Prüfungen"
-      ]
+        "17 Kapitel",
+        "34 Übungen",
+        "3 Prüfungen"
+      ],
+      "startseite": true
     },
     {
       "id": "prisma-vernetzte-lebensraeume",
@@ -1015,6 +1016,24 @@
         "180 Wörter",
         "9 Wortpakete",
         "4 Spielarten"
+      ]
+    },
+    {
+      "id": "rzg-napoleon",
+      "fach": "rzg",
+      "klasse": 8,
+      "stufen": [
+        "bez"
+      ],
+      "titel": "Napoleon: Aufstieg, Herrschaft und Ende",
+      "untertitel": "Vom Konsulat zum Kaiserreich: Reformen, Kriege und Kontinentalsperre",
+      "datei": "themen/rzg-napoleon.json",
+      "lernzielBasis": "selbst-formuliert",
+      "startseite": true,
+      "angebot": [
+        "13 Kapitel",
+        "28 Übungen",
+        "1 Prüfung"
       ]
     }
   ],
