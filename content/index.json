@@ -812,6 +812,50 @@
         "20 Übungen",
         "2 Prüfungen"
       ]
+    },
+    {
+      "id": "englisch-double-decker-3-woerter",
+      "fach": "englisch",
+      "klasse": 5,
+      "stufen": [],
+      "titel": "Wörtchenspiel · Double Decker 3",
+      "untertitel": "Bilder, Paare, Schreiben und Hörtraining · eigene Schulwortlisten",
+      "datei": "themen/englisch-double-decker-3-woerter.json",
+      "lernzielBasis": "selbst-formuliert",
+      "startTab": "spiel",
+      "tags": [
+        "Wörter",
+        "Vokabeln",
+        "Double Decker 3",
+        "Amélie"
+      ],
+      "angebot": [
+        "36 Wörter",
+        "3 Wortpakete",
+        "4 Spielarten"
+      ]
+    },
+    {
+      "id": "franz-dis-donc-5-woerter",
+      "fach": "franz",
+      "klasse": 5,
+      "stufen": [],
+      "titel": "Wörtchenspiel · dis donc! 5",
+      "untertitel": "Bilder, Paare, Schreiben und Hörtraining · eigene Schulwortlisten",
+      "datei": "themen/franz-dis-donc-5-woerter.json",
+      "lernzielBasis": "selbst-formuliert",
+      "startTab": "spiel",
+      "tags": [
+        "Wörter",
+        "Vokabeln",
+        "dis donc! 5",
+        "Amélie"
+      ],
+      "angebot": [
+        "36 Wörter",
+        "3 Wortpakete",
+        "4 Spielarten"
+      ]
     }
   ]
 }

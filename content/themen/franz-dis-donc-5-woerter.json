@@ -1,0 +1,629 @@
+{
+  "lernzielBasis": "selbst-formuliert",
+  "hinweis": "Eigene Trainingsauswahl für die 5. Klasse. Die Wörter sind keine vollständige oder verbindliche Lernwortliste einer Lehrmittel-Unit. Aktuelle Schulwörter können als eigene Pakete ergänzt werden.",
+  "quellen": [],
+  "referenzen": [
+    {
+      "titel": "Kanton Aargau: Lehrmittel und Stoffpläne Englisch",
+      "url": "https://www.schulen-aargau.ch/regelschule/unterricht/lehrplan-lehrmittel"
+    },
+    {
+      "titel": "dis donc! – offizieller Wortschatztrainer",
+      "url": "https://www.lmvz.ch/lehrmittel/dis-donc/wortschatztrainer"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "kurz": "Wörter verstehen",
+      "text": "Ich kann Wörter mithilfe von Bildern verstehen und passende Übersetzungen zuordnen.",
+      "antwort": "Schau das Bild an, lies das deutsche Wort und suche die passende Übersetzung.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "kurz": "Aus dem Kopf schreiben",
+      "text": "Ich kann geübte Wörter aus dem Kopf in der anderen Sprache schreiben.",
+      "antwort": "Decke das fremdsprachige Wort zu. Schreibe es aus dem Kopf und vergleiche danach.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "kurz": "Genau hinschauen und zuhören",
+      "text": "Ich achte auf Artikel, besondere Buchstaben und die Aussprache.",
+      "antwort": "Lerne die Artikel mit. Bei französischen Wörtern zählen die Akzente. œ und oe werden im Spiel beide akzeptiert. Höre das Wort an und sprich es nach, wenn dein Gerät eine passende Sprachstimme hat.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "kurz": "Schwierige Wörter wiederholen",
+      "text": "Ich kann schwierige Wörter erkennen und in kurzen Runden wiederholen.",
+      "antwort": "Nach einer falschen Antwort oder einem Tipp wird das Wort nochmals zum Üben vorgeschlagen. Wiederhole später ohne Vorlage.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    }
+  ],
+  "lernen": [
+    {
+      "id": "start",
+      "titel": "So spielst du die Wörterreise",
+      "lernziele": [
+        "1",
+        "2"
+      ],
+      "intro": "Öffne den Reiter «Lernspiel». Dort kannst du sofort mit einem Wortpaket starten.",
+      "bloecke": [
+        {
+          "t": "liste",
+          "items": [
+            "Entdecken: Bild, Wort und Übersetzung anschauen.",
+            "Paare finden: Zwei passende Wörter antippen.",
+            "Schreiben: Übersetzung aus dem Kopf eingeben.",
+            "Hören & schreiben: Wort anhören und aufschreiben, falls eine Sprachstimme vorhanden ist."
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Eine Runde mit sechs Wörtern reicht für den Anfang. Lieber später nochmals kurz üben."
+        }
+      ]
+    },
+    {
+      "id": "genau",
+      "titel": "Artikel, Aussprache und Schreibweise",
+      "lernziele": [
+        "3"
+      ],
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Lerne die Artikel mit. Bei französischen Wörtern zählen die Akzente. œ und oe werden im Spiel beide akzeptiert. Höre das Wort an und sprich es nach, wenn dein Gerät eine passende Sprachstimme hat."
+        },
+        {
+          "t": "merke",
+          "text": "Im Spiel werden Gross- und Kleinschreibung nicht bewertet. In der Schule schreibst du Wörter mit der richtigen Gross- und Kleinschreibung."
+        }
+      ]
+    },
+    {
+      "id": "eigene-woerter",
+      "titel": "Die eigene Unit hinzufügen",
+      "lernziele": [
+        "4"
+      ],
+      "bloecke": [
+        {
+          "t": "schritte",
+          "titel": "Eigene Schulwörter",
+          "items": [
+            "Im Lernspiel «Eigene Schulwörter hinzufügen oder sichern» öffnen.",
+            "Name und Unit eingeben. Pro Zeile ein Wortpaar: Deutsch; Fremdsprache.",
+            "Paket speichern, auswählen und eine kurze Runde starten."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Eigene Listen und Spielstände bleiben in diesem Browser. Zum Übertragen auf ein anderes Gerät die Wortliste als Text anzeigen, kopieren und dort neu einfügen."
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "vorne": "📖 das Buch",
+      "hinten": "le livre",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📓 das Heft",
+      "hinten": "le cahier",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "✏️ der Bleistift",
+      "hinten": "le crayon",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🖊️ der Kugelschreiber",
+      "hinten": "le stylo",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧽 der Radiergummi",
+      "hinten": "la gomme",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📏 das Lineal",
+      "hinten": "la règle",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👝 das Etui",
+      "hinten": "la trousse",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎒 die Schultasche",
+      "hinten": "le cartable",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪑 der Tisch",
+      "hinten": "la table",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🪑 der Stuhl",
+      "hinten": "la chaise",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "✂️ die Schere",
+      "hinten": "les ciseaux",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏫 die Schule",
+      "hinten": "l’école",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👩 die Mutter",
+      "hinten": "la mère",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👨 der Vater",
+      "hinten": "le père",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧 die Schwester",
+      "hinten": "la sœur",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 der Bruder",
+      "hinten": "le frère",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👵 die Grossmutter",
+      "hinten": "la grand-mère",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👴 der Grossvater",
+      "hinten": "le grand-père",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👩 die Tante",
+      "hinten": "la tante",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👨 der Onkel",
+      "hinten": "l’oncle",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👧 die Cousine",
+      "hinten": "la cousine",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 der Cousin",
+      "hinten": "le cousin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👪 die Eltern",
+      "hinten": "les parents",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "👦 der Sohn",
+      "hinten": "le fils",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎲 spielen",
+      "hinten": "jouer",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📖 lesen",
+      "hinten": "lire",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "✏️ zeichnen",
+      "hinten": "dessiner",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎤 singen",
+      "hinten": "chanter",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏊 schwimmen",
+      "hinten": "nager",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💃 tanzen",
+      "hinten": "danser",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚽ der Fussball (Sport)",
+      "hinten": "le football",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚲 das Velo",
+      "hinten": "le vélo",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎵 die Musik",
+      "hinten": "la musique",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 das Wochenende",
+      "hinten": "le week-end",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "❤️ ich mag",
+      "hinten": "j’aime",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎂 ich bin elf Jahre alt",
+      "hinten": "j’ai onze ans",
+      "lernziel": "1"
+    }
+  ],
+  "uebungen": [
+    {
+      "id": "fr-zuordnen-0-0",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "📖 Was bedeutet «das Buch» auf Französisch?",
+      "optionen": [
+        "le livre",
+        "le cahier",
+        "le crayon",
+        "le stylo"
+      ],
+      "richtig": 0,
+      "erklaerung": "das Buch = le livre"
+    },
+    {
+      "id": "fr-zuordnen-0-3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🖊️ Was bedeutet «der Kugelschreiber» auf Französisch?",
+      "optionen": [
+        "le stylo",
+        "le livre",
+        "le cahier",
+        "le crayon"
+      ],
+      "richtig": 0,
+      "erklaerung": "der Kugelschreiber = le stylo"
+    },
+    {
+      "id": "fr-zuordnen-1-0",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "👩 Was bedeutet «die Mutter» auf Französisch?",
+      "optionen": [
+        "la mère",
+        "le père",
+        "la sœur",
+        "le frère"
+      ],
+      "richtig": 0,
+      "erklaerung": "die Mutter = la mère"
+    },
+    {
+      "id": "fr-zuordnen-1-3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "👦 Was bedeutet «der Bruder» auf Französisch?",
+      "optionen": [
+        "le frère",
+        "la mère",
+        "le père",
+        "la sœur"
+      ],
+      "richtig": 0,
+      "erklaerung": "der Bruder = le frère"
+    },
+    {
+      "id": "fr-zuordnen-2-0",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🎲 Was bedeutet «spielen» auf Französisch?",
+      "optionen": [
+        "jouer",
+        "lire",
+        "dessiner",
+        "chanter"
+      ],
+      "richtig": 0,
+      "erklaerung": "spielen = jouer"
+    },
+    {
+      "id": "fr-zuordnen-2-3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🎤 Was bedeutet «singen» auf Französisch?",
+      "optionen": [
+        "chanter",
+        "jouer",
+        "lire",
+        "dessiner"
+      ],
+      "richtig": 0,
+      "erklaerung": "singen = chanter"
+    }
+  ],
+  "pruefungen": [],
+  "lernspiel": {
+    "typ": "wortschatz",
+    "titel": "Wörterreise – Französisch",
+    "sprache": "fr",
+    "lehrmittel": "dis donc! 5",
+    "hinweis": "Eigene Trainingswörter für die 5. Klasse; keine offizielle Unit-Lernwortliste.",
+    "pakete": [
+      {
+        "id": "fr-school",
+        "title": "🎒 Schule und Schulsachen",
+        "unit": "Eigenes Training",
+        "words": [
+          {
+            "id": "fr-school-1",
+            "de": "das Buch",
+            "foreign": "le livre",
+            "emoji": "📖"
+          },
+          {
+            "id": "fr-school-2",
+            "de": "das Heft",
+            "foreign": "le cahier",
+            "emoji": "📓"
+          },
+          {
+            "id": "fr-school-3",
+            "de": "der Bleistift",
+            "foreign": "le crayon",
+            "emoji": "✏️"
+          },
+          {
+            "id": "fr-school-4",
+            "de": "der Kugelschreiber",
+            "foreign": "le stylo",
+            "emoji": "🖊️"
+          },
+          {
+            "id": "fr-school-5",
+            "de": "der Radiergummi",
+            "foreign": "la gomme",
+            "emoji": "🧽"
+          },
+          {
+            "id": "fr-school-6",
+            "de": "das Lineal",
+            "foreign": "la règle",
+            "emoji": "📏"
+          },
+          {
+            "id": "fr-school-7",
+            "de": "das Etui",
+            "foreign": "la trousse",
+            "emoji": "👝"
+          },
+          {
+            "id": "fr-school-8",
+            "de": "die Schultasche",
+            "foreign": "le cartable",
+            "emoji": "🎒"
+          },
+          {
+            "id": "fr-school-9",
+            "de": "der Tisch",
+            "foreign": "la table",
+            "emoji": "🪑"
+          },
+          {
+            "id": "fr-school-10",
+            "de": "der Stuhl",
+            "foreign": "la chaise",
+            "emoji": "🪑"
+          },
+          {
+            "id": "fr-school-11",
+            "de": "die Schere",
+            "foreign": "les ciseaux",
+            "emoji": "✂️"
+          },
+          {
+            "id": "fr-school-12",
+            "de": "die Schule",
+            "foreign": "l’école",
+            "emoji": "🏫"
+          }
+        ]
+      },
+      {
+        "id": "fr-family",
+        "title": "👪 Familie",
+        "unit": "Eigenes Training",
+        "words": [
+          {
+            "id": "fr-family-1",
+            "de": "die Mutter",
+            "foreign": "la mère",
+            "emoji": "👩"
+          },
+          {
+            "id": "fr-family-2",
+            "de": "der Vater",
+            "foreign": "le père",
+            "emoji": "👨"
+          },
+          {
+            "id": "fr-family-3",
+            "de": "die Schwester",
+            "foreign": "la sœur",
+            "emoji": "👧"
+          },
+          {
+            "id": "fr-family-4",
+            "de": "der Bruder",
+            "foreign": "le frère",
+            "emoji": "👦"
+          },
+          {
+            "id": "fr-family-5",
+            "de": "die Grossmutter",
+            "foreign": "la grand-mère",
+            "emoji": "👵"
+          },
+          {
+            "id": "fr-family-6",
+            "de": "der Grossvater",
+            "foreign": "le grand-père",
+            "emoji": "👴"
+          },
+          {
+            "id": "fr-family-7",
+            "de": "die Tante",
+            "foreign": "la tante",
+            "emoji": "👩"
+          },
+          {
+            "id": "fr-family-8",
+            "de": "der Onkel",
+            "foreign": "l’oncle",
+            "emoji": "👨"
+          },
+          {
+            "id": "fr-family-9",
+            "de": "die Cousine",
+            "foreign": "la cousine",
+            "emoji": "👧"
+          },
+          {
+            "id": "fr-family-10",
+            "de": "der Cousin",
+            "foreign": "le cousin",
+            "emoji": "👦"
+          },
+          {
+            "id": "fr-family-11",
+            "de": "die Eltern",
+            "foreign": "les parents",
+            "emoji": "👪"
+          },
+          {
+            "id": "fr-family-12",
+            "de": "der Sohn",
+            "foreign": "le fils",
+            "emoji": "👦"
+          }
+        ]
+      },
+      {
+        "id": "fr-free-time",
+        "title": "🎨 Freizeit und über mich sprechen",
+        "unit": "Eigenes Training",
+        "words": [
+          {
+            "id": "fr-free-time-1",
+            "de": "spielen",
+            "foreign": "jouer",
+            "emoji": "🎲"
+          },
+          {
+            "id": "fr-free-time-2",
+            "de": "lesen",
+            "foreign": "lire",
+            "emoji": "📖"
+          },
+          {
+            "id": "fr-free-time-3",
+            "de": "zeichnen",
+            "foreign": "dessiner",
+            "emoji": "✏️"
+          },
+          {
+            "id": "fr-free-time-4",
+            "de": "singen",
+            "foreign": "chanter",
+            "emoji": "🎤"
+          },
+          {
+            "id": "fr-free-time-5",
+            "de": "schwimmen",
+            "foreign": "nager",
+            "emoji": "🏊"
+          },
+          {
+            "id": "fr-free-time-6",
+            "de": "tanzen",
+            "foreign": "danser",
+            "emoji": "💃"
+          },
+          {
+            "id": "fr-free-time-7",
+            "de": "der Fussball (Sport)",
+            "foreign": "le football",
+            "emoji": "⚽"
+          },
+          {
+            "id": "fr-free-time-8",
+            "de": "das Velo",
+            "foreign": "le vélo",
+            "emoji": "🚲"
+          },
+          {
+            "id": "fr-free-time-9",
+            "de": "die Musik",
+            "foreign": "la musique",
+            "emoji": "🎵"
+          },
+          {
+            "id": "fr-free-time-10",
+            "de": "das Wochenende",
+            "foreign": "le week-end",
+            "emoji": "📅"
+          },
+          {
+            "id": "fr-free-time-11",
+            "de": "ich mag",
+            "foreign": "j’aime",
+            "emoji": "❤️"
+          },
+          {
+            "id": "fr-free-time-12",
+            "de": "ich bin elf Jahre alt",
+            "foreign": "j’ai onze ans",
+            "emoji": "🎂"
+          }
+        ]
+      }
+    ]
+  }
+}

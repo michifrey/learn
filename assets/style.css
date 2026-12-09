@@ -870,6 +870,54 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .py-task textarea { width:100%; margin:.6rem 0; }
 .py-switch { display:flex; gap:.5rem; align-items:center; }
 .py-switch input { width:auto; }
+.words-game { max-width:1000px; margin:auto; }
+.words-game .card { margin:1rem 0; }
+.words-head { display:flex; justify-content:space-between; align-items:center; gap:1rem; background:linear-gradient(115deg,var(--surface),#77b2dc1f); }
+.words-head h2 { margin:.3rem 0; }
+.words-mascot { font-size:3.7rem; }
+.words-game select,.words-game input[type="text"],.words-game textarea { width:100%; padding:.8rem; border:1px solid var(--border); border-radius:10px; background:var(--surface); color:var(--text); font:inherit; margin:.4rem 0 1rem; }
+.words-game label { display:block; font-weight:650; }
+.words-start { font-size:1.2rem; font-weight:650; }
+.words-origin { padding:.7rem; background:#cf9b2220; border-radius:8px; }
+.words-modes { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.7rem; margin:1.4rem 0; }
+.words-mode { display:flex; flex-direction:column; gap:.5rem; padding:1rem .7rem; border:2px solid var(--border); border-radius:14px; text-align:center; font:inherit; background:var(--surface); color:var(--text); cursor:pointer; }
+.words-mode>span { font-size:2rem; }
+.words-mode.is-on { border-color:var(--accent); background:#3977c912; }
+.words-mode small { font-size:.85rem; line-height:1.5; }
+.words-mode:disabled { opacity:.55; cursor:not-allowed; }
+.words-settings { display:grid; grid-template-columns:1fr 1fr; gap:.5rem 1rem; }
+.words-game .words-switch { display:flex; gap:.5rem; align-items:center; font-size:.9rem; }
+.words-switch input { width:auto; }
+.words-start-btn { min-width:200px; font-size:1.1rem; padding:1rem; margin:.8rem 0; }
+.words-local-stat { padding:.8rem; border:1px solid var(--border); border-radius:8px; }
+.words-editor summary { font-weight:650; cursor:pointer; }
+.words-editor p { line-height:1.7; }
+.words-roundbar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.7rem; }
+.words-game progress { width:100%; height:12px; accent-color:var(--accent); margin:1rem 0; }
+.words-challenge,.words-flash,.words-finish { text-align:center; }
+.words-picture { display:block; font-size:5rem; line-height:1.3; margin:1.2rem 0; }
+.words-challenge h3,.words-flash h3 { font-size:1.9rem; margin:1rem 0; }
+.words-challenge .eyebrow { font-size:.9rem; }
+.words-flash strong { display:block; font-size:2rem; margin:1rem; }
+.words-game .words-answer { font-size:1.4rem; border:2px solid var(--accent); }
+.words-actions,.words-accents { display:flex; flex-wrap:wrap; gap:.6rem; margin:1rem 0; }
+.words-accents .btn { font-size:1.1rem; min-width:42px; min-height:42px; padding:.4rem; }
+.words-pairs { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.words-pair { display:block; width:100%; min-height:70px; padding:1rem; margin:.6rem 0; border:2px solid var(--border); border-radius:12px; font:inherit; font-size:1.05rem; background:var(--surface); color:var(--text); cursor:pointer; overflow-wrap:anywhere; }
+.words-pair.is-picked { border-color:var(--accent); background:#3977c91c; }
+.words-pair:disabled { border-color:#309b7270; background:#309b7214; opacity:.7; cursor:default; }
+.words-repeat-list { list-style:none; padding:0; text-align:left; }
+.words-repeat-list li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; padding:.8rem; border-bottom:1px solid var(--border); }
+.words-finish>.btn { margin:.6rem; }
+.words-warning { padding:1rem; background:#d48b1722; border-left:4px solid #b67513; border-radius:8px; }
+@media(max-width:680px) {
+  .words-modes { grid-template-columns:1fr 1fr; }
+  .words-settings { grid-template-columns:1fr; }
+  .words-pairs { gap:.5rem; }
+  .words-pair { padding:.7rem .4rem; font-size:1rem; }
+  .words-picture { font-size:4rem; }
+  .words-challenge h3 { font-size:1.5rem; }
+}
 @media(max-width:760px) {
   .py-layout,.py-route-grid { grid-template-columns:minmax(0,1fr); }
   .py-nav-label { flex-direction:column; align-items:flex-start; }
