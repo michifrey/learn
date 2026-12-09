@@ -1,6 +1,6 @@
 {
   "lernzielBasis": "selbst-formuliert",
-  "hinweis": "Eigene Trainingsauswahl für die 5. Klasse. Die Wörter sind keine vollständige oder verbindliche Lernwortliste einer Lehrmittel-Unit. Aktuelle Schulwörter können als eigene Pakete ergänzt werden.",
+  "hinweis": "Jetzt mit sechs Wortpaketen aus deinen Music- und Sports-Seiten. Die Auswahl ist aus den sichtbaren Aufgaben gewonnen; eine separate verbindliche Prüfungswortliste liegt nicht vor. Die bisherigen eigenen Trainingspakete bleiben zusätzlich verfügbar.",
   "quellen": [],
   "referenzen": [
     {
@@ -40,6 +40,42 @@
       "text": "Ich kann schwierige Wörter erkennen und in kurzen Runden wiederholen.",
       "antwort": "Nach einer falschen Antwort oder einem Tipp wird das Wort nochmals zum Üben vorgeschlagen. Wiederhole später ohne Vorlage.",
       "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Musik beschreiben",
+      "text": "Ich kann Instrumente benennen und kurz erklären, wie man sie spielt.",
+      "frage": "Kannst du Instrumente benennen und kurz erklären, wie man sie spielt?",
+      "antwort": "Name + Spielweise + Ort oder Häufigkeit. Beispiel: I play the piano. I use my fingers. I practise at home."
+    },
+    {
+      "id": "6",
+      "nr": "6",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Zeigewörter und Mehrzahl",
+      "text": "Ich kann this, that, these und those sowie geübte Mehrzahlformen verwenden.",
+      "frage": "Kannst du this, that, these und those sowie geübte Mehrzahlformen verwenden?",
+      "antwort": "This/that: eine Sache; these/those: mehrere. This/these: nah; that/those: weiter weg. child → children, man → men, woman → women."
+    },
+    {
+      "id": "7",
+      "nr": "7",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Über Sport sprechen",
+      "text": "Ich kann Sportarten mit play, go oder do beschreiben und Voraussetzungen nennen.",
+      "frage": "Kannst du Sportarten mit play, go oder do beschreiben und Voraussetzungen nennen?",
+      "antwort": "I play tennis. I go running. I do gymnastics. You need to be flexible. Nach need to steht die Grundform."
+    },
+    {
+      "id": "8",
+      "nr": "8",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Gestern erzählen",
+      "text": "Ich kann was und were sowie geübte regelmässige Vergangenheitsformen einsetzen.",
+      "frage": "Kannst du was und were sowie geübte regelmässige Vergangenheitsformen einsetzen?",
+      "antwort": "I/he/she/it was; you/we/they were. Verneinung: wasn’t / weren’t. Regelmässig: play → played, watch → watched; aber nicht jedes Verb ist regelmässig."
     }
   ],
   "lernen": [
@@ -937,6 +973,221 @@
         {
           "t": "achtung",
           "text": "Eigene Listen und Spielstände bleiben in diesem Browser. Zum Übertragen auf ein anderes Gerät die Wortliste als Text anzeigen, kopieren und dort neu einfügen."
+        }
+      ]
+    },
+    {
+      "id": "schulscan-music",
+      "titel": "Dein Schulmaterial: Music",
+      "lernziele": [
+        "5",
+        "6"
+      ],
+      "intro": "Eigene Erklärung passend zu den hochgeladenen Seiten.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Was beschreibe ich?",
+            "Eigener Beispielsatz"
+          ],
+          "zeilen": [
+            [
+              "Instrument",
+              "I play the piano."
+            ],
+            [
+              "Mit wem?",
+              "I play on my own."
+            ],
+            [
+              "Wo?",
+              "I practise at home."
+            ],
+            [
+              "Wie oft?",
+              "I practise twice a week."
+            ],
+            [
+              "Wie?",
+              "I use my fingers to press the keys."
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Zum Beschreiben: It has got ... / You use ... / It can be loud or quiet. Beispiel: A guitar has got strings. A triangle is a percussion instrument."
+        },
+        {
+          "t": "achtung",
+          "text": "Die Buch-Hördateien und Videos wurden nicht mitgeliefert. Das Vorlesen im Lernspiel nutzt die Sprachstimme des Geräts. Aufgaben ohne vorhandenen Hörtext werden nicht als Original-Hörprüfung ausgegeben."
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Review-Ziel aus dem Buch: I can listen and understand the story.",
+            "Review-Ziel aus dem Buch: I can explain how to make an instrument.",
+            "Review-Ziel aus dem Buch: I can talk about musical instruments.",
+            "Review-Ziel aus dem Buch: I can read and understand a text about favourite instruments.",
+            "Review-Ziel aus dem Buch: I can write a quiz about my favourite instrument.",
+            "Review-Ziel aus dem Buch: I know about different types of music."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Die Review-Ziele stammen aus deinem Activity Book, Seite 20. Das neue Training deckt die sichtbaren Wörter und Sprachmuster ab. Für Hörverstehen, die vollständige Story und einzelne Bauanleitungen brauchst du weiterhin die Unterlagen und Audios der Schule."
+        }
+      ]
+    },
+    {
+      "id": "schulscan-this-plural",
+      "titel": "Nah, fern, eins oder mehrere?",
+      "lernziele": [
+        "6"
+      ],
+      "intro": "Eigene Erklärung passend zu den hochgeladenen Seiten.",
+      "bloecke": [
+        {
+          "t": "bild",
+          "src": "content/img/woertchenspiel/this-that.svg",
+          "alt": "Vier beschriftete Felder: this und these nah; that und those weiter weg, jeweils Einzahl und Mehrzahl."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "",
+            "Nah bei mir",
+            "Weiter weg"
+          ],
+          "zeilen": [
+            [
+              "Eine Sache",
+              "this guitar",
+              "that guitar"
+            ],
+            [
+              "Mehrere Sachen",
+              "these guitars",
+              "those guitars"
+            ]
+          ]
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Regel",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Meist -s",
+              "drum → drums; concert → concerts"
+            ],
+            [
+              "Nach x: -es",
+              "box → boxes; fox → foxes"
+            ],
+            [
+              "Konsonant + y: -ies",
+              "party → parties; country → countries"
+            ],
+            [
+              "Unregelmässig",
+              "man → men; woman → women; child → children"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "this/that + is. these/those + are. Stelle dir zuerst die zwei Fragen: Wie viele? Wie weit weg?"
+        }
+      ]
+    },
+    {
+      "id": "schulscan-sports",
+      "titel": "Dein Schulmaterial: Sports",
+      "lernziele": [
+        "7"
+      ],
+      "intro": "Eigene Erklärung passend zu den hochgeladenen Seiten.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Ausdruck",
+            "Eigener Satz"
+          ],
+          "zeilen": [
+            [
+              "play + viele Ballspiele",
+              "I play basketball."
+            ],
+            [
+              "go + viele -ing-Aktivitäten",
+              "I go swimming."
+            ],
+            [
+              "do + z. B. gymnastics",
+              "I do gymnastics."
+            ],
+            [
+              "need to + Grundform",
+              "You need to jump high."
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Diese Beispiele sind hilfreiche Muster, keine ausnahmslose Regel für jede Sportart. Die Zahlen über moderne Olympische Spiele im älteren Lesetext sind keine aktuelle Statistik."
+        }
+      ]
+    },
+    {
+      "id": "schulscan-past",
+      "titel": "Gestern: was, were und -ed",
+      "lernziele": [
+        "8"
+      ],
+      "intro": "Eigene Erklärung passend zu den hochgeladenen Seiten.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Heute",
+            "Gestern"
+          ],
+          "zeilen": [
+            [
+              "I am / he is / she is / it is",
+              "I was / he was / she was / it was"
+            ],
+            [
+              "you are / we are / they are",
+              "you were / we were / they were"
+            ],
+            [
+              "The players are fast.",
+              "The players were fast."
+            ],
+            [
+              "They play basketball.",
+              "They played basketball."
+            ]
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Eigener kurzer Spielbericht",
+          "zeilen": [
+            "Yesterday, we watched a game.",
+            "The players were fast.",
+            "Luca passed the ball. Mia scored.",
+            "We were happy."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "was/were sind Vergangenheitsformen von be. Nicht «I were» oder «they was». Bei anderen Verben nur bekannte regelmässige Formen mit -ed bilden."
         }
       ]
     }
@@ -1841,6 +2092,531 @@
       "vorne": "⭐⭐⭐ Ich sehe drei Sterne.",
       "hinten": "I can see three stars.",
       "lernziel": "1"
+    },
+    {
+      "vorne": "die Gitarre",
+      "hinten": "guitar",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Bassgitarre",
+      "hinten": "bass guitar",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Geige",
+      "hinten": "violin",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Klavier",
+      "hinten": "piano",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Keyboard",
+      "hinten": "keyboard",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das elektronische Keyboard",
+      "hinten": "electronic keyboard",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Trommel",
+      "hinten": "drum",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Schlagzeug",
+      "hinten": "drums",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Tamburin",
+      "hinten": "tambourine",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Triangel",
+      "hinten": "triangle",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Trompete",
+      "hinten": "trumpet",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Flöte",
+      "hinten": "flute",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Blockflöte",
+      "hinten": "recorder",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Klarinette",
+      "hinten": "clarinet",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Saxofon",
+      "hinten": "saxophone",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Didgeridoo",
+      "hinten": "didgeridoo",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Dudelsack",
+      "hinten": "bagpipes",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Bongos",
+      "hinten": "bongos",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Instrument",
+      "hinten": "an instrument",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "eine Band",
+      "hinten": "a band",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Orchester",
+      "hinten": "an orchestra",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Chor",
+      "hinten": "a choir",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Sänger / eine Sängerin",
+      "hinten": "a singer",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Konzert",
+      "hinten": "a concert",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "üben",
+      "hinten": "to practise / to practice",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "einmal pro Woche",
+      "hinten": "once a week",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "zweimal pro Woche",
+      "hinten": "twice a week",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "allein",
+      "hinten": "on my own",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Saiten",
+      "hinten": "strings",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Tasten",
+      "hinten": "keys",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Finger",
+      "hinten": "fingers",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Mund",
+      "hinten": "mouth",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Metallstab",
+      "hinten": "a metal stick",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "laut",
+      "hinten": "loud",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "leise",
+      "hinten": "quiet",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "schütteln",
+      "hinten": "to shake",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "schlagen",
+      "hinten": "to hit",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "klassische Musik",
+      "hinten": "classical music",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Füchse",
+      "hinten": "foxes",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Trommeln",
+      "hinten": "drums",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Konzerte",
+      "hinten": "concerts",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "CDs",
+      "hinten": "CDs",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Länder",
+      "hinten": "countries",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Männer",
+      "hinten": "men",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Partys",
+      "hinten": "parties",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Schachteln",
+      "hinten": "boxes",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Kinder",
+      "hinten": "children",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Frauen",
+      "hinten": "women",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Turnen",
+      "hinten": "gymnastics",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Schwimmen",
+      "hinten": "swimming",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Hockey",
+      "hinten": "hockey",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Basketball",
+      "hinten": "basketball",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Laufen",
+      "hinten": "running",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Weitsprung",
+      "hinten": "long jump",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Diskuswerfen",
+      "hinten": "discus",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Speerwerfen",
+      "hinten": "javelin",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Boxen",
+      "hinten": "boxing",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ringen",
+      "hinten": "wrestling",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Pferderennen",
+      "hinten": "horse racing",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Fussball",
+      "hinten": "football / soccer",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Tennis",
+      "hinten": "tennis",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "eine Mannschaftssportart",
+      "hinten": "a team sport",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "eine Einzelsportart",
+      "hinten": "an individual sport",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Ausrüstung",
+      "hinten": "equipment",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Torwart",
+      "hinten": "goalkeeper",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Helm",
+      "hinten": "a helmet",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Handschuhe",
+      "hinten": "gloves",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "eine Goldmedaille",
+      "hinten": "a gold medal",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "eine Gewinnerin / ein Gewinner",
+      "hinten": "a winner",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ich spiele Tennis.",
+      "hinten": "I play tennis.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ich gehe laufen.",
+      "hinten": "I go running.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ich turne.",
+      "hinten": "I do gymnastics.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "schnell sein",
+      "hinten": "to be fast",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "hoch springen",
+      "hinten": "to jump high",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "beweglich sein",
+      "hinten": "to be flexible",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "starke Arme haben",
+      "hinten": "to have strong arms",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "trainieren",
+      "hinten": "to train",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Regeln",
+      "hinten": "the rules",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Tor erzielen",
+      "hinten": "to score a goal",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ich war",
+      "hinten": "I was",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "du warst",
+      "hinten": "you were",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "er war",
+      "hinten": "he was",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sie war",
+      "hinten": "she was",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "wir waren",
+      "hinten": "we were",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sie waren",
+      "hinten": "they were",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "war nicht",
+      "hinten": "was not / wasn’t",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "waren nicht",
+      "hinten": "were not / weren’t",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "spielte / spielten",
+      "hinten": "played",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "schaute / schauten",
+      "hinten": "watched",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sprang / sprangen",
+      "hinten": "jumped",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "erzielte / erzielten",
+      "hinten": "scored",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "endete / endeten",
+      "hinten": "ended",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "passte / passten",
+      "hinten": "passed",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "prellte / prellten",
+      "hinten": "bounced",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Saiteninstrument",
+      "hinten": "a string instrument",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "ein Holzblasinstrument",
+      "hinten": "a woodwind instrument",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "ein Blechblasinstrument",
+      "hinten": "a brass instrument",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "ein Schlaginstrument",
+      "hinten": "a percussion instrument",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Popmusik",
+      "hinten": "pop music",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Rockmusik",
+      "hinten": "rock music",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Jazz",
+      "hinten": "jazz",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Rap",
+      "hinten": "rap",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Chormusik",
+      "hinten": "choral music",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Country- und Westernmusik",
+      "hinten": "country and western",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Rock ’n’ Roll",
+      "hinten": "rock ’n’ roll",
+      "lernziel": "5"
     }
   ],
   "uebungen": [
@@ -1927,6 +2703,269 @@
       ],
       "richtig": 0,
       "erklaerung": "die Hausaufgaben = homework"
+    },
+    {
+      "id": "en-scan-instrumente",
+      "lernziel": "5",
+      "typ": "zuordnen",
+      "frage": "Welche Instrumente gehören zusammen?",
+      "paare": [
+        [
+          "guitar",
+          "Gitarre"
+        ],
+        [
+          "violin",
+          "Geige"
+        ],
+        [
+          "trumpet",
+          "Trompete"
+        ],
+        [
+          "recorder",
+          "Blockflöte"
+        ]
+      ],
+      "erklaerung": "Nicht verwechseln: recorder ist hier das Instrument Blockflöte."
+    },
+    {
+      "id": "en-scan-triangle",
+      "lernziel": "5",
+      "typ": "mc",
+      "frage": "It is a percussion instrument. It is a triangle. You play it with a metal stick. What is it?",
+      "optionen": [
+        "a triangle",
+        "a guitar",
+        "a recorder"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Form und der Metallstab sind die entscheidenden Hinweise."
+    },
+    {
+      "id": "en-scan-frequency",
+      "lernziel": "5",
+      "typ": "luecke",
+      "frage": "Wie oft übst du?",
+      "text": "einmal pro Woche = {{0}}; zweimal pro Woche = {{1}}",
+      "luecken": [
+        [
+          "once a week"
+        ],
+        [
+          "twice a week"
+        ]
+      ],
+      "erklaerung": "Once = einmal; twice = zweimal."
+    },
+    {
+      "id": "en-scan-these",
+      "lernziel": "6",
+      "typ": "mc",
+      "frage": "Mehrere Gitarren sind direkt neben dir. Welcher Satz passt?",
+      "optionen": [
+        "These are guitars.",
+        "This are guitars.",
+        "That is guitars."
+      ],
+      "richtig": 0,
+      "erklaerung": "Mehrere + nah = these. Dazu gehört are."
+    },
+    {
+      "id": "en-scan-distance",
+      "lernziel": "6",
+      "typ": "luecke",
+      "frage": "Eine Sache oder mehrere, nah oder fern?",
+      "text": "{{0}} guitar here is mine. {{1}} drums over there are hers.",
+      "luecken": [
+        [
+          "This"
+        ],
+        [
+          "Those"
+        ]
+      ],
+      "erklaerung": "Here = nah: this im Singular. Over there = weiter weg: those im Plural."
+    },
+    {
+      "id": "en-scan-plural-regular",
+      "lernziel": "6",
+      "typ": "zuordnen",
+      "frage": "Bilde die Mehrzahl.",
+      "paare": [
+        [
+          "fox",
+          "foxes"
+        ],
+        [
+          "box",
+          "boxes"
+        ],
+        [
+          "country",
+          "countries"
+        ],
+        [
+          "party",
+          "parties"
+        ]
+      ],
+      "erklaerung": "x → -es; Konsonant + y → -ies."
+    },
+    {
+      "id": "en-scan-plural-irregular",
+      "lernziel": "6",
+      "typ": "zuordnen",
+      "frage": "Diese Mehrzahlformen musst du dir merken.",
+      "paare": [
+        [
+          "man",
+          "men"
+        ],
+        [
+          "woman",
+          "women"
+        ],
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "erklaerung": "Diese Formen werden nicht mit einem einfachen -s gebildet."
+    },
+    {
+      "id": "en-scan-play-go-do",
+      "lernziel": "7",
+      "typ": "luecke",
+      "frage": "Ergänze play, go oder do.",
+      "text": "I {{0}} tennis. I {{1}} running. I {{2}} gymnastics.",
+      "luecken": [
+        [
+          "play"
+        ],
+        [
+          "go"
+        ],
+        [
+          "do"
+        ]
+      ],
+      "erklaerung": "Die drei Beispiele stehen auf deinen Sportseiten."
+    },
+    {
+      "id": "en-scan-need",
+      "lernziel": "7",
+      "typ": "luecke",
+      "frage": "Was braucht man?",
+      "text": "To do gymnastics, you need to {{0}}. To play basketball, you need to {{1}}.",
+      "luecken": [
+        [
+          "be flexible"
+        ],
+        [
+          "jump high"
+        ]
+      ],
+      "erklaerung": "Nach need to folgt die Grundform: be, jump, have ..."
+    },
+    {
+      "id": "en-scan-equipment",
+      "lernziel": "7",
+      "typ": "mc",
+      "frage": "Which word means Ausrüstung?",
+      "optionen": [
+        "equipment",
+        "a winner",
+        "a choir"
+      ],
+      "richtig": 0,
+      "erklaerung": "Equipment bezeichnet Ausrüstung. Ein Chor ist a choir."
+    },
+    {
+      "id": "en-scan-was-were",
+      "lernziel": "8",
+      "typ": "luecke",
+      "frage": "Ergänze die Vergangenheit von be.",
+      "text": "I {{0}} tired. The players {{1}} fast. She {{2}} happy. We {{3}} at school.",
+      "luecken": [
+        [
+          "was"
+        ],
+        [
+          "were"
+        ],
+        [
+          "was"
+        ],
+        [
+          "were"
+        ]
+      ],
+      "erklaerung": "I/he/she/it was; you/we/they were."
+    },
+    {
+      "id": "en-scan-negative",
+      "lernziel": "8",
+      "typ": "luecke",
+      "frage": "Verneine in der Vergangenheit.",
+      "text": "He {{0}} happy. They {{1}} slow.",
+      "luecken": [
+        [
+          "wasn’t",
+          "wasn't",
+          "was not"
+        ],
+        [
+          "weren’t",
+          "weren't",
+          "were not"
+        ]
+      ],
+      "erklaerung": "He was not; they were not. Kurze und lange Formen sind möglich."
+    },
+    {
+      "id": "en-scan-past-regular",
+      "lernziel": "8",
+      "typ": "zuordnen",
+      "frage": "Ordne Grundform und Vergangenheit zu.",
+      "paare": [
+        [
+          "play",
+          "played"
+        ],
+        [
+          "watch",
+          "watched"
+        ],
+        [
+          "jump",
+          "jumped"
+        ],
+        [
+          "score",
+          "scored"
+        ]
+      ],
+      "erklaerung": "Diese Verben sind regelmässig. Bei score wird nur -d angehängt."
+    },
+    {
+      "id": "en-scan-report",
+      "lernziel": "8",
+      "typ": "luecke",
+      "frage": "Ergänze den eigenen Spielbericht.",
+      "text": "Yesterday, we {{0}} a game. Mia {{1}} a goal. We {{2}} happy.",
+      "luecken": [
+        [
+          "watched"
+        ],
+        [
+          "scored"
+        ],
+        [
+          "were"
+        ]
+      ],
+      "erklaerung": "Ein eigener Text zum Üben der sichtbaren Grammatik. Er ist kein Original-Hörtext."
     }
   ],
   "pruefungen": [],
@@ -3286,6 +4325,916 @@
             "emoji": "⭐⭐⭐"
           }
         ]
+      },
+      {
+        "id": "en-u2-schule-instrumente",
+        "title": "🎺 Schulmaterial · Instrumente",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "en-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Double Decker 3 · Music · sichtbare Instrumente und Beschreibungen",
+          "scanSeiten": [
+            1,
+            5,
+            6,
+            10,
+            12,
+            13
+          ]
+        },
+        "hinweis": "Wortauswahl aus den sichtbaren Seiten der Unit 2. Das ist keine vollständige offizielle Prüfungswortliste.",
+        "words": [
+          {
+            "id": "en-u2-schule-instrumente-01",
+            "de": "die Gitarre",
+            "foreign": "guitar",
+            "emoji": "🎸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-02",
+            "de": "die Bassgitarre",
+            "foreign": "bass guitar",
+            "emoji": "🎸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-03",
+            "de": "die Geige",
+            "foreign": "violin",
+            "emoji": "🎻",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-04",
+            "de": "das Klavier",
+            "foreign": "piano",
+            "emoji": "🎹",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-05",
+            "de": "das Keyboard",
+            "foreign": "keyboard",
+            "emoji": "🎹",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-06",
+            "de": "das elektronische Keyboard",
+            "foreign": "electronic keyboard",
+            "emoji": "🎹",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-07",
+            "de": "die Trommel",
+            "foreign": "drum",
+            "emoji": "🥁",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-08",
+            "de": "das Schlagzeug",
+            "foreign": "drums",
+            "emoji": "🥁",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-09",
+            "de": "das Tamburin",
+            "foreign": "tambourine",
+            "emoji": "🪇",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-10",
+            "de": "die Triangel",
+            "foreign": "triangle",
+            "emoji": "🔺",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-11",
+            "de": "die Trompete",
+            "foreign": "trumpet",
+            "emoji": "🎺",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-12",
+            "de": "die Flöte",
+            "foreign": "flute",
+            "emoji": "🪈",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-13",
+            "de": "die Blockflöte",
+            "foreign": "recorder",
+            "emoji": "🪈",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-14",
+            "de": "die Klarinette",
+            "foreign": "clarinet",
+            "emoji": "🎵",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-15",
+            "de": "das Saxofon",
+            "foreign": "saxophone",
+            "emoji": "🎷",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-16",
+            "de": "das Didgeridoo",
+            "foreign": "didgeridoo",
+            "emoji": "🎵",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-17",
+            "de": "der Dudelsack",
+            "foreign": "bagpipes",
+            "emoji": "🎵",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-instrumente-18",
+            "de": "die Bongos",
+            "foreign": "bongos",
+            "emoji": "🥁",
+            "alternatives": []
+          }
+        ]
+      },
+      {
+        "id": "en-u2-schule-musik",
+        "title": "🎵 Schulmaterial · Musik beschreiben",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "en-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Double Decker 3 · Music · Beschreiben und Rollenkarten",
+          "scanSeiten": [
+            1,
+            3,
+            6,
+            12,
+            14
+          ]
+        },
+        "hinweis": "Sichtbarer Wortschatz aus Unit 2. Aussprache kommt auf Wunsch von der Sprachstimme des Geräts, nicht aus den fehlenden Buch-Hördateien.",
+        "words": [
+          {
+            "id": "en-u2-schule-musik-01",
+            "de": "ein Instrument",
+            "foreign": "an instrument",
+            "emoji": "🎵",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-02",
+            "de": "eine Band",
+            "foreign": "a band",
+            "emoji": "🎸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-03",
+            "de": "ein Orchester",
+            "foreign": "an orchestra",
+            "emoji": "🎻",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-04",
+            "de": "ein Chor",
+            "foreign": "a choir",
+            "emoji": "🎤",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-05",
+            "de": "ein Sänger / eine Sängerin",
+            "foreign": "a singer",
+            "emoji": "🎤",
+            "alternatives": [],
+            "deAlternatives": [
+              "ein Sänger",
+              "eine Sängerin"
+            ]
+          },
+          {
+            "id": "en-u2-schule-musik-06",
+            "de": "ein Konzert",
+            "foreign": "a concert",
+            "emoji": "🎫",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-07",
+            "de": "üben",
+            "foreign": "to practise",
+            "emoji": "🔁",
+            "alternatives": [
+              "to practice"
+            ]
+          },
+          {
+            "id": "en-u2-schule-musik-08",
+            "de": "einmal pro Woche",
+            "foreign": "once a week",
+            "emoji": "📅",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-09",
+            "de": "zweimal pro Woche",
+            "foreign": "twice a week",
+            "emoji": "📅",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-10",
+            "de": "allein",
+            "foreign": "on my own",
+            "emoji": "🧍",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-11",
+            "de": "die Saiten",
+            "foreign": "strings",
+            "emoji": "🎸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-12",
+            "de": "die Tasten",
+            "foreign": "keys",
+            "emoji": "🎹",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-13",
+            "de": "die Finger",
+            "foreign": "fingers",
+            "emoji": "🖐️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-14",
+            "de": "der Mund",
+            "foreign": "mouth",
+            "emoji": "👄",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-15",
+            "de": "ein Metallstab",
+            "foreign": "a metal stick",
+            "emoji": "🥢",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-16",
+            "de": "laut",
+            "foreign": "loud",
+            "emoji": "🔊",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-17",
+            "de": "leise",
+            "foreign": "quiet",
+            "emoji": "🔈",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-18",
+            "de": "schütteln",
+            "foreign": "to shake",
+            "emoji": "🪇",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-19",
+            "de": "schlagen",
+            "foreign": "to hit",
+            "emoji": "🥁",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-20",
+            "de": "klassische Musik",
+            "foreign": "classical music",
+            "emoji": "🎻",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-21",
+            "de": "ein Saiteninstrument",
+            "foreign": "a string instrument",
+            "emoji": "🎸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-22",
+            "de": "ein Holzblasinstrument",
+            "foreign": "a woodwind instrument",
+            "emoji": "🪈",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-23",
+            "de": "ein Blechblasinstrument",
+            "foreign": "a brass instrument",
+            "emoji": "🎺",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-24",
+            "de": "ein Schlaginstrument",
+            "foreign": "a percussion instrument",
+            "emoji": "🥁",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-25",
+            "de": "Popmusik",
+            "foreign": "pop music",
+            "emoji": "🎵",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-26",
+            "de": "Rockmusik",
+            "foreign": "rock music",
+            "emoji": "🎸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-27",
+            "de": "Jazz",
+            "foreign": "jazz",
+            "emoji": "🎷",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-28",
+            "de": "Rap",
+            "foreign": "rap",
+            "emoji": "🎤",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-29",
+            "de": "Chormusik",
+            "foreign": "choral music",
+            "emoji": "🎤",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-30",
+            "de": "Country- und Westernmusik",
+            "foreign": "country and western",
+            "emoji": "🤠",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-musik-31",
+            "de": "Rock ’n’ Roll",
+            "foreign": "rock ’n’ roll",
+            "emoji": "🎸",
+            "alternatives": []
+          }
+        ]
+      },
+      {
+        "id": "en-u2-schule-mehrzahl",
+        "title": "🔢 Schulmaterial · Einzahl und Mehrzahl",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "en-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Double Decker 3 · Unit 2 · Language stop, Activity Book S. 18",
+          "scanSeiten": [
+            3
+          ],
+          "buchSeiten": [
+            18
+          ]
+        },
+        "hinweis": "Die zehn Mehrzahlformen aus der sichtbaren Aufgabe. Einzahl und Regel übst du zusätzlich im Reiter «Üben».",
+        "words": [
+          {
+            "id": "en-u2-schule-mehrzahl-01",
+            "de": "Füchse",
+            "foreign": "foxes",
+            "emoji": "🦊",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-02",
+            "de": "Trommeln",
+            "foreign": "drums",
+            "emoji": "🥁",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-03",
+            "de": "Konzerte",
+            "foreign": "concerts",
+            "emoji": "🎫",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-04",
+            "de": "CDs",
+            "foreign": "CDs",
+            "emoji": "💿",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-05",
+            "de": "Länder",
+            "foreign": "countries",
+            "emoji": "🌍",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-06",
+            "de": "Männer",
+            "foreign": "men",
+            "emoji": "👨",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-07",
+            "de": "Partys",
+            "foreign": "parties",
+            "emoji": "🎉",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-08",
+            "de": "Schachteln",
+            "foreign": "boxes",
+            "emoji": "📦",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-09",
+            "de": "Kinder",
+            "foreign": "children",
+            "emoji": "🧒",
+            "alternatives": []
+          },
+          {
+            "id": "en-u2-schule-mehrzahl-10",
+            "de": "Frauen",
+            "foreign": "women",
+            "emoji": "👩",
+            "alternatives": []
+          }
+        ]
+      },
+      {
+        "id": "en-u3-schule-sport",
+        "title": "🏅 Schulmaterial · Sport und Ausrüstung",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "en-u3"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Double Decker 3 · Sports · Sportarten, Fragebogen, Rollenkarten",
+          "scanSeiten": [
+            7,
+            8,
+            15,
+            20
+          ]
+        },
+        "hinweis": "Auswahl aus den sichtbaren Sportseiten. Zahlen im alten Olympia-Lesetext werden nicht als heutige Sportstatistik übernommen.",
+        "words": [
+          {
+            "id": "en-u3-schule-sport-01",
+            "de": "Turnen",
+            "foreign": "gymnastics",
+            "emoji": "🤸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-02",
+            "de": "Schwimmen",
+            "foreign": "swimming",
+            "emoji": "🏊",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-03",
+            "de": "Hockey",
+            "foreign": "hockey",
+            "emoji": "🏑",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-04",
+            "de": "Basketball",
+            "foreign": "basketball",
+            "emoji": "🏀",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-05",
+            "de": "Laufen",
+            "foreign": "running",
+            "emoji": "🏃",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-06",
+            "de": "Weitsprung",
+            "foreign": "long jump",
+            "emoji": "🏃",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-07",
+            "de": "Diskuswerfen",
+            "foreign": "discus",
+            "emoji": "🥏",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-08",
+            "de": "Speerwerfen",
+            "foreign": "javelin",
+            "emoji": "🏹",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-09",
+            "de": "Boxen",
+            "foreign": "boxing",
+            "emoji": "🥊",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-10",
+            "de": "Ringen",
+            "foreign": "wrestling",
+            "emoji": "🤼",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-11",
+            "de": "Pferderennen",
+            "foreign": "horse racing",
+            "emoji": "🏇",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-12",
+            "de": "Fussball",
+            "foreign": "football",
+            "emoji": "⚽",
+            "alternatives": [
+              "soccer"
+            ]
+          },
+          {
+            "id": "en-u3-schule-sport-13",
+            "de": "Tennis",
+            "foreign": "tennis",
+            "emoji": "🎾",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-14",
+            "de": "eine Mannschaftssportart",
+            "foreign": "a team sport",
+            "emoji": "👥",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-15",
+            "de": "eine Einzelsportart",
+            "foreign": "an individual sport",
+            "emoji": "🧍",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-16",
+            "de": "die Ausrüstung",
+            "foreign": "equipment",
+            "emoji": "🎒",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-17",
+            "de": "der Torwart",
+            "foreign": "goalkeeper",
+            "emoji": "🥅",
+            "alternatives": [],
+            "deAlternatives": [
+              "die Torhüterin"
+            ]
+          },
+          {
+            "id": "en-u3-schule-sport-18",
+            "de": "ein Helm",
+            "foreign": "a helmet",
+            "emoji": "⛑️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-19",
+            "de": "Handschuhe",
+            "foreign": "gloves",
+            "emoji": "🧤",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-20",
+            "de": "eine Goldmedaille",
+            "foreign": "a gold medal",
+            "emoji": "🥇",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sport-21",
+            "de": "eine Gewinnerin / ein Gewinner",
+            "foreign": "a winner",
+            "emoji": "🏆",
+            "alternatives": [],
+            "deAlternatives": [
+              "eine Gewinnerin",
+              "ein Gewinner"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-u3-schule-sprache",
+        "title": "💬 Schulmaterial · Über Sport sprechen",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "en-u3"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Double Decker 3 · Sports · need to, play/go/do und Spielbericht",
+          "scanSeiten": [
+            8,
+            19,
+            21
+          ]
+        },
+        "hinweis": "Sprachbausteine aus den sichtbaren Aufgaben. Eigene zusätzliche Satzübungen stehen im Reiter «Üben».",
+        "words": [
+          {
+            "id": "en-u3-schule-sprache-01",
+            "de": "Ich spiele Tennis.",
+            "foreign": "I play tennis.",
+            "emoji": "🎾",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-02",
+            "de": "Ich gehe laufen.",
+            "foreign": "I go running.",
+            "emoji": "🏃",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-03",
+            "de": "Ich turne.",
+            "foreign": "I do gymnastics.",
+            "emoji": "🤸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-04",
+            "de": "schnell sein",
+            "foreign": "to be fast",
+            "emoji": "🏃",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-05",
+            "de": "hoch springen",
+            "foreign": "to jump high",
+            "emoji": "⬆️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-06",
+            "de": "beweglich sein",
+            "foreign": "to be flexible",
+            "emoji": "🤸",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-07",
+            "de": "starke Arme haben",
+            "foreign": "to have strong arms",
+            "emoji": "💪",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-08",
+            "de": "trainieren",
+            "foreign": "to train",
+            "emoji": "🏋️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-09",
+            "de": "die Regeln",
+            "foreign": "the rules",
+            "emoji": "📋",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-sprache-10",
+            "de": "ein Tor erzielen",
+            "foreign": "to score a goal",
+            "emoji": "🥅",
+            "alternatives": []
+          }
+        ]
+      },
+      {
+        "id": "en-u3-schule-vergangenheit",
+        "title": "🕰️ Schulmaterial · Gestern erzählen",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "en-u3"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Double Decker 3 · Unit 3 · Language stop, Pupil’s Book S. 25",
+          "scanSeiten": [
+            21
+          ],
+          "buchSeiten": [
+            25
+          ]
+        },
+        "hinweis": "Vergangenheitsformen aus der sichtbaren Grammatikseite. Unregelmässige Verben nicht durch blosses Anhängen von -ed bilden.",
+        "words": [
+          {
+            "id": "en-u3-schule-vergangenheit-01",
+            "de": "ich war",
+            "foreign": "I was",
+            "emoji": "🕰️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-02",
+            "de": "du warst",
+            "foreign": "you were",
+            "emoji": "🕰️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-03",
+            "de": "er war",
+            "foreign": "he was",
+            "emoji": "🕰️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-04",
+            "de": "sie war",
+            "foreign": "she was",
+            "emoji": "🕰️",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-05",
+            "de": "wir waren",
+            "foreign": "we were",
+            "emoji": "👥",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-06",
+            "de": "sie waren",
+            "foreign": "they were",
+            "emoji": "👥",
+            "alternatives": []
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-07",
+            "de": "war nicht",
+            "foreign": "was not",
+            "emoji": "❌",
+            "alternatives": [
+              "wasn’t"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-08",
+            "de": "waren nicht",
+            "foreign": "were not",
+            "emoji": "❌",
+            "alternatives": [
+              "weren’t"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-09",
+            "de": "spielte / spielten",
+            "foreign": "played",
+            "emoji": "⚽",
+            "alternatives": [],
+            "deAlternatives": [
+              "spielte",
+              "spielten"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-10",
+            "de": "schaute / schauten",
+            "foreign": "watched",
+            "emoji": "👀",
+            "alternatives": [],
+            "deAlternatives": [
+              "schaute",
+              "schauten"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-11",
+            "de": "sprang / sprangen",
+            "foreign": "jumped",
+            "emoji": "🏃",
+            "alternatives": [],
+            "deAlternatives": [
+              "sprang",
+              "sprangen"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-12",
+            "de": "erzielte / erzielten",
+            "foreign": "scored",
+            "emoji": "🥅",
+            "alternatives": [],
+            "deAlternatives": [
+              "erzielte",
+              "erzielten"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-13",
+            "de": "endete / endeten",
+            "foreign": "ended",
+            "emoji": "🏁",
+            "alternatives": [],
+            "deAlternatives": [
+              "endete",
+              "endeten"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-14",
+            "de": "passte / passten",
+            "foreign": "passed",
+            "emoji": "🏀",
+            "alternatives": [],
+            "deAlternatives": [
+              "passte",
+              "passten"
+            ]
+          },
+          {
+            "id": "en-u3-schule-vergangenheit-15",
+            "de": "prellte / prellten",
+            "foreign": "bounced",
+            "emoji": "🏀",
+            "alternatives": [],
+            "deAlternatives": [
+              "prellte",
+              "prellten"
+            ]
+          }
+        ]
       }
     ],
     "units": [
@@ -3349,6 +5298,79 @@
       "Buchfest: Bücher entdecken",
       "Berufsprojekt: ein Heft zum Traumberuf gestalten",
       "Burgenprojekt: einen Ausflug planen"
+    ],
+    "aktuelleUnits": [
+      "en-u2",
+      "en-u3"
+    ],
+    "materialHinweis": "Jetzt mit sechs Wortpaketen aus deinen Music- und Sports-Seiten. Die Auswahl ist aus den sichtbaren Aufgaben gewonnen; eine separate verbindliche Prüfungswortliste liegt nicht vor."
+  },
+  "schulmaterial": {
+    "hinweis": "Jetzt mit sechs Wortpaketen aus deinen Music- und Sports-Seiten. Die Auswahl ist aus den sichtbaren Aufgaben gewonnen; eine separate verbindliche Prüfungswortliste liegt nicht vor.",
+    "quellen": [
+      {
+        "titel": "Double Decker 3 · Music · sichtbare Instrumente und Beschreibungen",
+        "scanSeiten": [
+          1,
+          5,
+          6,
+          10,
+          12,
+          13
+        ]
+      },
+      {
+        "titel": "Double Decker 3 · Music · Beschreiben und Rollenkarten",
+        "scanSeiten": [
+          1,
+          3,
+          12,
+          14
+        ]
+      },
+      {
+        "titel": "Double Decker 3 · Unit 2 · Language stop, Activity Book S. 18",
+        "scanSeiten": [
+          3
+        ],
+        "buchSeiten": [
+          18
+        ]
+      },
+      {
+        "titel": "Double Decker 3 · Sports · Sportarten, Fragebogen, Rollenkarten",
+        "scanSeiten": [
+          7,
+          8,
+          15,
+          20
+        ]
+      },
+      {
+        "titel": "Double Decker 3 · Sports · need to, play/go/do und Spielbericht",
+        "scanSeiten": [
+          8,
+          19,
+          21
+        ]
+      },
+      {
+        "titel": "Double Decker 3 · Unit 3 · Language stop, Pupil’s Book S. 25",
+        "scanSeiten": [
+          21
+        ],
+        "buchSeiten": [
+          25
+        ]
+      }
+    ],
+    "buchzieleMusic": [
+      "I can listen and understand the story.",
+      "I can explain how to make an instrument.",
+      "I can talk about musical instruments.",
+      "I can read and understand a text about favourite instruments.",
+      "I can write a quiz about my favourite instrument.",
+      "I know about different types of music."
     ]
   }
 }

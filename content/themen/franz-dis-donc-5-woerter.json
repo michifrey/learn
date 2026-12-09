@@ -1,6 +1,6 @@
 {
   "lernzielBasis": "selbst-formuliert",
-  "hinweis": "Eigene Trainingsauswahl für die 5. Klasse. Die Wörter sind keine vollständige oder verbindliche Lernwortliste einer Lehrmittel-Unit. Aktuelle Schulwörter können als eigene Pakete ergänzt werden.",
+  "hinweis": "Jetzt mit vier Wortpaketen aus deinen Unité-2-Seiten. Grundwortschatz und Vocabulaire plus bleiben getrennt. Die bisherigen eigenen Trainingspakete bleiben zusätzlich verfügbar.",
   "quellen": [],
   "referenzen": [
     {
@@ -44,6 +44,42 @@
       "text": "Ich kann schwierige Wörter erkennen und in kurzen Runden wiederholen.",
       "antwort": "Nach einer falschen Antwort oder einem Tipp wird das Wort nochmals zum Üben vorgeschlagen. Wiederhole später ohne Vorlage.",
       "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Familie",
+      "text": "Ich kann die Familienmitglieder mit ihrem Artikel benennen.",
+      "frage": "Kannst du die Familienmitglieder mit ihrem Artikel benennen?",
+      "antwort": "Lerne la mère / la maman, le père / le papa, la sœur, le frère und die weiteren Familienwörter mit ihrem Artikel."
+    },
+    {
+      "id": "6",
+      "nr": "6",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Personen vorstellen",
+      "text": "Ich kann eine oder mehrere Personen vorstellen.",
+      "frage": "Kannst du eine oder mehrere Personen vorstellen?",
+      "antwort": "C’est ma famille. Ce sont mes grands-parents. Il s’appelle Léo. Elle s’appelle Léa. Ils s’appellent ..."
+    },
+    {
+      "id": "7",
+      "nr": "7",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Steckbrief und Sprachen",
+      "text": "Ich kann Angaben in einem Steckbrief verstehen und meine Sprachen nennen.",
+      "frage": "Kannst du Angaben in einem Steckbrief verstehen und meine Sprachen nennen?",
+      "antwort": "Le nom = der Name; le prénom = der Vorname; la langue = die Sprache. Je parle allemand, français et anglais."
+    },
+    {
+      "id": "8",
+      "nr": "8",
+      "gruppe": "Eigene Lernziele aus den Schulscans",
+      "kurz": "Zusatzwortschatz",
+      "text": "Ich kann Zusatzwörter aus Vocabulaire plus erkennen.",
+      "frage": "Kannst du Zusatzwörter aus Vocabulaire plus erkennen?",
+      "antwort": "Zusatzwörter separat üben. Beispiele: l’âge, une adresse, le pays, la signature, le néerlandais. Der Prüfungsumfang wird von der Lehrperson festgelegt."
     }
   ],
   "lernen": [
@@ -941,6 +977,92 @@
         {
           "t": "achtung",
           "text": "Eigene Listen und Spielstände bleiben in diesem Browser. Zum Übertragen auf ein anderes Gerät die Wortliste als Text anzeigen, kopieren und dort neu einfügen."
+        }
+      ]
+    },
+    {
+      "id": "schulscan-familie",
+      "titel": "Deine Schulwörter: Familie und Personen",
+      "lernziele": [
+        "5",
+        "6"
+      ],
+      "intro": "Eigene Erklärung passend zu den hochgeladenen Seiten.",
+      "bloecke": [
+        {
+          "t": "bild",
+          "src": "content/img/woertchenspiel/famille.svg",
+          "alt": "Eigener Beispiel-Stammbaum mit Grosseltern, Eltern, Tochter und Sohn sowie französischen Bezeichnungen.",
+          "caption": "Eigener Beispiel-Stammbaum: Anne und Paul sind Claires Eltern. Claire und Marc sind die Eltern von Léa und Léo. Léa und Léo sind Geschwister."
+        },
+        {
+          "t": "merke",
+          "text": "Im Lernspiel Unité 2 wählen. Die vier mit «Schulwörter» oder «Vocabulaire plus» bezeichneten Pakete stammen aus deinen eingescannten Seiten 72–73."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Eine Person / Sache",
+            "Mehrere Personen / Sachen"
+          ],
+          "zeilen": [
+            [
+              "C’est ma sœur.",
+              "Ce sont mes grands-parents."
+            ],
+            [
+              "Il s’appelle Léo.",
+              "Ils s’appellent Léo et Noé."
+            ],
+            [
+              "Elle s’appelle Léa.",
+              "Elles s’appellent Léa et Emma."
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "la fille kann Tochter oder Mädchen bedeuten. le fils bedeutet Sohn. Lerne die Schreibweise genau. sœur und soeur werden im Spiel beide akzeptiert; Akzente wie in père bleiben wichtig."
+        }
+      ]
+    },
+    {
+      "id": "schulscan-steckbrief",
+      "titel": "Deine Schulwörter: Steckbrief und Sprachen",
+      "lernziele": [
+        "7",
+        "8"
+      ],
+      "intro": "Eigene Erklärung passend zu den hochgeladenen Seiten.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Französisch",
+            "Deutsch"
+          ],
+          "zeilen": [
+            [
+              "la fiche personnelle",
+              "der Steckbrief"
+            ],
+            [
+              "le nom / le prénom",
+              "der Name / der Vorname"
+            ],
+            [
+              "la langue",
+              "die Sprache"
+            ],
+            [
+              "Je parle allemand, français et anglais.",
+              "Ich spreche Deutsch, Französisch und Englisch."
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Vocabulaire plus enthält unter anderem Alter, Adresse, Land, Unterschrift und weitere Sprachen. Es ist im Spiel ein eigenes Paket. Der Scan zeigt keine verbindliche vollständige Prüfungsabgrenzung."
         }
       ]
     }
@@ -1845,6 +1967,281 @@
       "vorne": "❓ Welche Farbe hat der Pullover?",
       "hinten": "De quelle couleur est le pull?",
       "lernziel": "1"
+    },
+    {
+      "vorne": "die Familie",
+      "hinten": "la famille",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Kind",
+      "hinten": "un enfant / une enfant",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Mutter",
+      "hinten": "la mère / la maman",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Vater",
+      "hinten": "le père / le papa",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Eltern",
+      "hinten": "les parents",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Schwester",
+      "hinten": "la sœur",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Bruder",
+      "hinten": "le frère",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Grossmutter",
+      "hinten": "la grand-mère",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Grossvater",
+      "hinten": "le grand-père",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Grosseltern",
+      "hinten": "les grands-parents",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Tante",
+      "hinten": "la tante",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Onkel",
+      "hinten": "un oncle",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Cousine",
+      "hinten": "la cousine",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Cousin",
+      "hinten": "le cousin",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Baby",
+      "hinten": "le bébé",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Tochter",
+      "hinten": "la fille",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Sohn",
+      "hinten": "le fils",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "hier ist / da ist",
+      "hinten": "voici / voilà",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "er ist",
+      "hinten": "il est",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sie ist",
+      "hinten": "elle est",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Lionel ist der Bruder von Nathalie.",
+      "hinten": "Lionel est le frère de Nathalie.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sie sind",
+      "hinten": "ils sont / elles sont",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das ist",
+      "hinten": "c’est",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Das ist meine Familie.",
+      "hinten": "C’est ma famille.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das sind",
+      "hinten": "ce sont",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Das sind meine Grosseltern.",
+      "hinten": "Ce sont mes grands-parents.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "wer?",
+      "hinten": "qui?",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "er heisst",
+      "hinten": "il s’appelle",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sie heisst",
+      "hinten": "elle s’appelle",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "sie heissen",
+      "hinten": "ils s’appellent / elles s’appellent",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Steckbrief",
+      "hinten": "la fiche personnelle",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Name",
+      "hinten": "le nom",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Vorname",
+      "hinten": "le prénom",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Sprache",
+      "hinten": "la langue",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ich spreche Deutsch, Französisch und Englisch.",
+      "hinten": "Je parle allemand, français et anglais.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Schauspieler",
+      "hinten": "un acteur",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Stummfilm",
+      "hinten": "le cinéma muet",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "verheiratet",
+      "hinten": "marié / mariée",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "elf",
+      "hinten": "onze",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Enkel",
+      "hinten": "le petit-fils",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Enkelin",
+      "hinten": "la petite-fille",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "der Hund",
+      "hinten": "le chien",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Katze",
+      "hinten": "le chat",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Familienmitglied",
+      "hinten": "le membre de la famille",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "ein Stammbaum",
+      "hinten": "un arbre généalogique",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Geschlecht",
+      "hinten": "le sexe",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Alter",
+      "hinten": "l’âge",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "eine Adresse",
+      "hinten": "une adresse",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "das Land",
+      "hinten": "le pays",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Unterschrift",
+      "hinten": "la signature",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Niederländisch",
+      "hinten": "le néerlandais",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Schwedisch",
+      "hinten": "le suédois",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Italienisch",
+      "hinten": "l’italien",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Spanisch",
+      "hinten": "l’espagnol",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "die Fahne",
+      "hinten": "le drapeau",
+      "lernziel": "2"
     }
   ],
   "uebungen": [
@@ -1931,6 +2328,192 @@
       ],
       "richtig": 0,
       "erklaerung": "singen = chanter"
+    },
+    {
+      "id": "fr-scan-familie",
+      "lernziel": "5",
+      "typ": "zuordnen",
+      "frage": "Welche Wörter gehören zusammen?",
+      "paare": [
+        [
+          "la sœur",
+          "die Schwester"
+        ],
+        [
+          "le frère",
+          "der Bruder"
+        ],
+        [
+          "les parents",
+          "die Eltern"
+        ],
+        [
+          "les grands-parents",
+          "die Grosseltern"
+        ]
+      ],
+      "erklaerung": "Artikel mitlernen. les zeigt die Mehrzahl."
+    },
+    {
+      "id": "fr-scan-mere",
+      "lernziel": "5",
+      "typ": "luecke",
+      "frage": "Ergänze die Mutter und den Vater.",
+      "text": "die Mutter = {{0}}; der Vater = {{1}}",
+      "luecken": [
+        [
+          "la mère",
+          "la maman"
+        ],
+        [
+          "le père",
+          "le papa"
+        ]
+      ],
+      "erklaerung": "Mère/maman und père/papa sind passende Varianten."
+    },
+    {
+      "id": "fr-scan-fille",
+      "lernziel": "5",
+      "typ": "mc",
+      "frage": "Was kann «la fille» bedeuten?",
+      "optionen": [
+        "die Tochter oder das Mädchen",
+        "der Sohn",
+        "die Eltern"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beide deutschen Bedeutungen stehen in deiner Wortliste."
+    },
+    {
+      "id": "fr-scan-namen",
+      "lernziel": "6",
+      "typ": "luecke",
+      "frage": "Stelle eine Person vor.",
+      "text": "Il {{0}} Léo. Elle {{1}} Léa.",
+      "luecken": [
+        [
+          "s’appelle",
+          "s'appelle"
+        ],
+        [
+          "s’appelle",
+          "s'appelle"
+        ]
+      ],
+      "erklaerung": "Il s’appelle = er heisst. Elle s’appelle = sie heisst."
+    },
+    {
+      "id": "fr-scan-cest",
+      "lernziel": "6",
+      "typ": "luecke",
+      "frage": "Eine Person oder mehrere?",
+      "text": "{{0}} ma sœur. {{1}} mes grands-parents.",
+      "luecken": [
+        [
+          "C’est",
+          "C'est"
+        ],
+        [
+          "Ce sont"
+        ]
+      ],
+      "erklaerung": "C’est bei einer Vorstellung im Singular, ce sont bei mehreren Personen."
+    },
+    {
+      "id": "fr-scan-ils",
+      "lernziel": "6",
+      "typ": "mc",
+      "frage": "Welche Aussage über «elles sont» stimmt?",
+      "optionen": [
+        "Es bezieht sich auf mehrere weibliche Personen.",
+        "Es bedeutet: Er ist.",
+        "Es bezeichnet immer nur eine Person."
+      ],
+      "richtig": 0,
+      "erklaerung": "Elles steht für eine Gruppe aus weiblichen Personen. Ils kann eine männliche oder gemischte Gruppe bezeichnen."
+    },
+    {
+      "id": "fr-scan-steckbrief",
+      "lernziel": "7",
+      "typ": "zuordnen",
+      "frage": "Ordne die Felder des Steckbriefs zu.",
+      "paare": [
+        [
+          "le prénom",
+          "der Vorname"
+        ],
+        [
+          "le nom",
+          "der Name"
+        ],
+        [
+          "la langue",
+          "die Sprache"
+        ],
+        [
+          "la fiche personnelle",
+          "der Steckbrief"
+        ]
+      ],
+      "erklaerung": "Die Schreibweise prénom enthält einen Akzent."
+    },
+    {
+      "id": "fr-scan-sprachen",
+      "lernziel": "7",
+      "typ": "luecke",
+      "frage": "Ergänze die Sprachen.",
+      "text": "Je parle {{0}}, {{1}} et {{2}}.",
+      "luecken": [
+        [
+          "allemand"
+        ],
+        [
+          "français"
+        ],
+        [
+          "anglais"
+        ]
+      ],
+      "erklaerung": "Ich spreche Deutsch, Französisch und Englisch."
+    },
+    {
+      "id": "fr-scan-plus",
+      "lernziel": "8",
+      "typ": "zuordnen",
+      "frage": "Zusatzwörter: Was passt zusammen?",
+      "paare": [
+        [
+          "l’âge",
+          "das Alter"
+        ],
+        [
+          "le pays",
+          "das Land"
+        ],
+        [
+          "la signature",
+          "die Unterschrift"
+        ],
+        [
+          "une adresse",
+          "eine Adresse"
+        ]
+      ],
+      "erklaerung": "Diese Begriffe stehen im Vocabulaire plus."
+    },
+    {
+      "id": "fr-scan-neerlandais",
+      "lernziel": "8",
+      "typ": "mc",
+      "frage": "Was bedeutet «le néerlandais»?",
+      "optionen": [
+        "Niederländisch",
+        "Schwedisch",
+        "Italienisch"
+      ],
+      "richtig": 0,
+      "erklaerung": "Niederländisch = le néerlandais; Schwedisch = le suédois."
     }
   ],
   "pruefungen": [],
@@ -3280,6 +3863,510 @@
             "emoji": "❓"
           }
         ]
+      },
+      {
+        "id": "fr-u2-schule-familie",
+        "title": "📘 Schulwörter · Familie",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "fr-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+          "scanSeiten": [
+            2,
+            3
+          ],
+          "buchSeiten": [
+            72,
+            73
+          ]
+        },
+        "hinweis": "Aus dem Vocabulaire deiner Unité 2, Seite 72. Artikel und Akzente mitlernen. Gleichwertige Formen aus der Liste werden akzeptiert.",
+        "words": [
+          {
+            "id": "fr-u2-schule-familie-01",
+            "de": "die Familie",
+            "foreign": "la famille",
+            "emoji": "👪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-02",
+            "de": "ein Kind",
+            "foreign": "un enfant",
+            "emoji": "🧒",
+            "alternatives": [
+              "une enfant"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-familie-03",
+            "de": "die Mutter",
+            "foreign": "la mère",
+            "emoji": "👩",
+            "alternatives": [
+              "la maman"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-familie-04",
+            "de": "der Vater",
+            "foreign": "le père",
+            "emoji": "👨",
+            "alternatives": [
+              "le papa"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-familie-05",
+            "de": "die Eltern",
+            "foreign": "les parents",
+            "emoji": "👪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-06",
+            "de": "die Schwester",
+            "foreign": "la sœur",
+            "emoji": "👧",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-07",
+            "de": "der Bruder",
+            "foreign": "le frère",
+            "emoji": "👦",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-08",
+            "de": "die Grossmutter",
+            "foreign": "la grand-mère",
+            "emoji": "👵",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-09",
+            "de": "der Grossvater",
+            "foreign": "le grand-père",
+            "emoji": "👴",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-10",
+            "de": "die Grosseltern",
+            "foreign": "les grands-parents",
+            "emoji": "👴👵",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-11",
+            "de": "die Tante",
+            "foreign": "la tante",
+            "emoji": "👩",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-12",
+            "de": "ein Onkel",
+            "foreign": "un oncle",
+            "emoji": "👨",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-13",
+            "de": "die Cousine",
+            "foreign": "la cousine",
+            "emoji": "👧",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-14",
+            "de": "der Cousin",
+            "foreign": "le cousin",
+            "emoji": "👦",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-familie-15",
+            "de": "das Baby",
+            "foreign": "le bébé",
+            "emoji": "👶",
+            "alternatives": [],
+            "deAlternatives": [
+              "das Kleinkind"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-familie-16",
+            "de": "die Tochter",
+            "foreign": "la fille",
+            "emoji": "👧",
+            "alternatives": [],
+            "deAlternatives": [
+              "das Mädchen"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-familie-17",
+            "de": "der Sohn",
+            "foreign": "le fils",
+            "emoji": "👦",
+            "alternatives": []
+          }
+        ]
+      },
+      {
+        "id": "fr-u2-schule-saetze",
+        "title": "💬 Schulwörter · Personen vorstellen",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "fr-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+          "scanSeiten": [
+            2,
+            3
+          ],
+          "buchSeiten": [
+            72,
+            73
+          ]
+        },
+        "hinweis": "Aus dem Vocabulaire deiner Unité 2, Seite 72. Artikel und Akzente mitlernen. Gleichwertige Formen aus der Liste werden akzeptiert.",
+        "words": [
+          {
+            "id": "fr-u2-schule-saetze-01",
+            "de": "hier ist / da ist",
+            "foreign": "voici",
+            "emoji": "👋",
+            "alternatives": [
+              "voilà"
+            ],
+            "deAlternatives": [
+              "hier ist",
+              "da ist"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-saetze-02",
+            "de": "er ist",
+            "foreign": "il est",
+            "emoji": "👦",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-03",
+            "de": "sie ist",
+            "foreign": "elle est",
+            "emoji": "👧",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-04",
+            "de": "Lionel ist der Bruder von Nathalie.",
+            "foreign": "Lionel est le frère de Nathalie.",
+            "emoji": "👦👧",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-05",
+            "de": "sie sind",
+            "foreign": "ils sont",
+            "emoji": "👪",
+            "alternatives": [
+              "elles sont"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-saetze-06",
+            "de": "das ist",
+            "foreign": "c’est",
+            "emoji": "👉",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-07",
+            "de": "Das ist meine Familie.",
+            "foreign": "C’est ma famille.",
+            "emoji": "👪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-08",
+            "de": "das sind",
+            "foreign": "ce sont",
+            "emoji": "👉👪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-09",
+            "de": "Das sind meine Grosseltern.",
+            "foreign": "Ce sont mes grands-parents.",
+            "emoji": "👴👵",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-10",
+            "de": "wer?",
+            "foreign": "qui?",
+            "emoji": "❓",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-11",
+            "de": "er heisst",
+            "foreign": "il s’appelle",
+            "emoji": "👦",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-12",
+            "de": "sie heisst",
+            "foreign": "elle s’appelle",
+            "emoji": "👧",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-saetze-13",
+            "de": "sie heissen",
+            "foreign": "ils s’appellent",
+            "emoji": "👪",
+            "alternatives": [
+              "elles s’appellent"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fr-u2-schule-steckbrief",
+        "title": "🪪 Schulwörter · Steckbrief und Sprachen",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "fr-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+          "scanSeiten": [
+            2,
+            3
+          ],
+          "buchSeiten": [
+            72,
+            73
+          ]
+        },
+        "hinweis": "Aus dem Vocabulaire deiner Unité 2, Seite 72. Artikel und Akzente mitlernen. Gleichwertige Formen aus der Liste werden akzeptiert.",
+        "words": [
+          {
+            "id": "fr-u2-schule-steckbrief-01",
+            "de": "der Steckbrief",
+            "foreign": "la fiche personnelle",
+            "emoji": "🪪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-steckbrief-02",
+            "de": "der Name",
+            "foreign": "le nom",
+            "emoji": "🪪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-steckbrief-03",
+            "de": "der Vorname",
+            "foreign": "le prénom",
+            "emoji": "🪪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-steckbrief-04",
+            "de": "die Sprache",
+            "foreign": "la langue",
+            "emoji": "💬",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-steckbrief-05",
+            "de": "Ich spreche Deutsch, Französisch und Englisch.",
+            "foreign": "Je parle allemand, français et anglais.",
+            "emoji": "🗣️",
+            "alternatives": []
+          }
+        ]
+      },
+      {
+        "id": "fr-u2-schule-plus",
+        "title": "⭐ Vocabulaire plus · Zusatzwörter",
+        "unit": "Aus deinen Schulunterlagen",
+        "unitIds": [
+          "fr-u2"
+        ],
+        "schulmaterial": true,
+        "quelle": {
+          "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+          "scanSeiten": [
+            2,
+            3
+          ],
+          "buchSeiten": [
+            72,
+            73
+          ]
+        },
+        "hinweis": "Aus Vocabulaire plus, Seite 73. Separates Zusatzpaket; ob alle Wörter prüfungsrelevant sind, bestimmt eure Lehrperson.",
+        "words": [
+          {
+            "id": "fr-u2-schule-plus-01",
+            "de": "ein Schauspieler",
+            "foreign": "un acteur",
+            "emoji": "🎭",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-02",
+            "de": "der Stummfilm",
+            "foreign": "le cinéma muet",
+            "emoji": "🎬",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-03",
+            "de": "verheiratet",
+            "foreign": "marié",
+            "emoji": "💍",
+            "alternatives": [
+              "mariée"
+            ]
+          },
+          {
+            "id": "fr-u2-schule-plus-04",
+            "de": "elf",
+            "foreign": "onze",
+            "emoji": "1️⃣1️⃣",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-05",
+            "de": "der Enkel",
+            "foreign": "le petit-fils",
+            "emoji": "👦",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-06",
+            "de": "die Enkelin",
+            "foreign": "la petite-fille",
+            "emoji": "👧",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-07",
+            "de": "der Hund",
+            "foreign": "le chien",
+            "emoji": "🐕",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-08",
+            "de": "die Katze",
+            "foreign": "le chat",
+            "emoji": "🐈",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-09",
+            "de": "das Familienmitglied",
+            "foreign": "le membre de la famille",
+            "emoji": "👪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-10",
+            "de": "ein Stammbaum",
+            "foreign": "un arbre généalogique",
+            "emoji": "🌳",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-11",
+            "de": "das Geschlecht",
+            "foreign": "le sexe",
+            "emoji": "🪪",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-12",
+            "de": "das Alter",
+            "foreign": "l’âge",
+            "emoji": "🎂",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-13",
+            "de": "eine Adresse",
+            "foreign": "une adresse",
+            "emoji": "🏠",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-14",
+            "de": "das Land",
+            "foreign": "le pays",
+            "emoji": "🌍",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-15",
+            "de": "die Unterschrift",
+            "foreign": "la signature",
+            "emoji": "✍️",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-16",
+            "de": "Niederländisch",
+            "foreign": "le néerlandais",
+            "emoji": "💬",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-17",
+            "de": "Schwedisch",
+            "foreign": "le suédois",
+            "emoji": "💬",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-18",
+            "de": "Italienisch",
+            "foreign": "l’italien",
+            "emoji": "💬",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-19",
+            "de": "Spanisch",
+            "foreign": "l’espagnol",
+            "emoji": "💬",
+            "alternatives": []
+          },
+          {
+            "id": "fr-u2-schule-plus-20",
+            "de": "die Fahne",
+            "foreign": "le drapeau",
+            "emoji": "🏳️",
+            "alternatives": [],
+            "deAlternatives": [
+              "die Flagge"
+            ]
+          }
+        ]
       }
     ],
     "units": [
@@ -3364,6 +4451,59 @@
     "ergaenzungen": [
       "Entrée: Einstieg und Begrüssungen",
       "Tour d’horizon 5: Wiederholung"
+    ],
+    "aktuelleUnits": [
+      "fr-u2"
+    ],
+    "materialHinweis": "Jetzt mit vier Wortpaketen aus deinen Unité-2-Seiten. Grundwortschatz und Vocabulaire plus bleiben getrennt."
+  },
+  "schulmaterial": {
+    "hinweis": "Jetzt mit vier Wortpaketen aus deinen Unité-2-Seiten. Grundwortschatz und Vocabulaire plus bleiben getrennt.",
+    "quellen": [
+      {
+        "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+        "scanSeiten": [
+          2,
+          3
+        ],
+        "buchSeiten": [
+          72,
+          73
+        ]
+      },
+      {
+        "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+        "scanSeiten": [
+          2,
+          3
+        ],
+        "buchSeiten": [
+          72,
+          73
+        ]
+      },
+      {
+        "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+        "scanSeiten": [
+          2,
+          3
+        ],
+        "buchSeiten": [
+          72,
+          73
+        ]
+      },
+      {
+        "titel": "Bereitgestellter Scan · dis donc! 5 · Unité 2 · S. 72–73",
+        "scanSeiten": [
+          2,
+          3
+        ],
+        "buchSeiten": [
+          72,
+          73
+        ]
+      }
     ]
   }
 }

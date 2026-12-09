@@ -236,6 +236,8 @@ def main():
                     word_ids.add(word.get("id"))
                     if not all(isinstance(v, str) and v.strip() for v in word.get("alternatives", [])):
                         err(w, "lernspiel: ungültige Alternativübersetzung")
+                    if not isinstance(word.get("deAlternatives", []), list) or not all(isinstance(v, str) and v.strip() for v in word.get("deAlternatives", [])):
+                        err(w, "lernspiel: ungültige deutsche Alternativübersetzung")
         elif game:
             if not game.get("titel") or not game.get("aufgaben"):
                 err(w, "lernspiel: Titel und Aufgaben erforderlich")

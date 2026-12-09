@@ -29,7 +29,7 @@ const speech={getVoices:()=>voices,cancel(){},speak:u=>spoken.push(u),addEventLi
 const env={storage,speech,Utterance};
 const en=JSON.parse(fs.readFileSync(path.join(root,'content/themen/englisch-double-decker-3-woerter.json'),'utf8')),fr=JSON.parse(fs.readFileSync(path.join(root,'content/themen/franz-dis-donc-5-woerter.json'),'utf8'));
 const el=new Root(),get=id=>el.querySelector('#'+id),mode=k=>el.querySelectorAll('[data-words-mode]').find(e=>e.dataset.wordsMode===k).click();
-a.renderWordGame(en,el,{},env);assert.equal(spoken.length,0);assert(get('words-start'));assert.equal(en.lernspiel.pakete.length,9);get('words-start').click();get('words-check').click();assert(get('words-feedback').textContent.includes('zuerst'));get('words-answer').value='an elephant';get('words-check').click();assert(get('words-next').hidden===false);get('words-check').handlers.click();assert.equal(JSON.parse(memory.get('learn:words:v1:en')).progress['en-animals:write:forward:en-animals-1'].correct,1);get('words-next').click();get('words-hint').click();get('words-answer').value='a giraffe';get('words-check').click();assert(get('words-feedback').textContent.includes('noch einmal'));get('words-home').click();
+a.renderWordGame(en,el,{},env);assert.equal(spoken.length,0);assert(get('words-start'));assert.equal(en.lernspiel.pakete.filter(p=>!p.schulmaterial).length,9);get('words-start').click();get('words-check').click();assert(get('words-feedback').textContent.includes('zuerst'));get('words-answer').value='an elephant';get('words-check').click();assert(get('words-next').hidden===false);get('words-check').handlers.click();assert.equal(JSON.parse(memory.get('learn:words:v1:en')).progress['en-animals:write:forward:en-animals-1'].correct,1);get('words-next').click();get('words-hint').click();get('words-answer').value='a giraffe';get('words-check').click();assert(get('words-feedback').textContent.includes('noch einmal'));get('words-home').click();
 mode('cards');get('words-start').click();get('words-flip').click();assert(!get('words-card-back').hidden);get('words-home').click();
 mode('match');get('words-start').click();const left=el.querySelectorAll('[data-pair-left]')[0].dataset.pairLeft,right=el.querySelectorAll('[data-pair-right]')[1].dataset.pairRight;
 el.querySelectorAll('[data-pair-left]').find(e=>e.dataset.pairLeft===left).click();el.querySelectorAll('[data-pair-right]').find(e=>e.dataset.pairRight===right).click();assert(get('words-feedback').textContent.includes('noch nicht'));
@@ -41,7 +41,7 @@ a.renderWordGame(fr,el,{},env);get('words-deck').value='fr-family';get('words-de
 const silent=new Root();a.renderWordGame(fr,silent,{}, {storage,speech:{getVoices:()=>[],cancel(){},addEventListener(){}}});assert(silent.querySelectorAll('[data-words-mode]').find(e=>e.dataset.wordsMode==='listen').disabled);assert(silent.innerHTML.includes('keine passende Stimme'));
 assert(memory.has('learn:words:v1:fr'));assert.equal(JSON.parse(memory.get('learn:words:v1:fr')).decks.length,0);
 const index=JSON.parse(fs.readFileSync(path.join(root,'content/index.json'),'utf8'));
-for(const [id,topic] of [['englisch-double-decker-3-woerter',en],['franz-dis-donc-5-woerter',fr]]){const t=index.themen.find(t=>t.id===id);assert.equal(t.klasse,5);assert.equal(t.startTab,'spiel');assert.equal(topic.lernzielBasis,'selbst-formuliert');assert.equal(topic.lernspiel.pakete.flatMap(p=>p.words).length,180);assert(topic.lernspiel.hinweis.includes('keine offizielle'));}
+for(const [id,topic] of [['englisch-double-decker-3-woerter',en],['franz-dis-donc-5-woerter',fr]]){const t=index.themen.find(t=>t.id===id);assert.equal(t.klasse,5);assert.equal(t.startTab,'spiel');assert.equal(topic.lernzielBasis,'selbst-formuliert');assert.equal(topic.lernspiel.pakete.filter(p=>!p.schulmaterial).flatMap(p=>p.words).length,180);assert(topic.lernspiel.hinweis.includes('keine offizielle'));}
 console.log('✓ Word games: accents/articles, Unicode, import validation, alternatives, local persistence, separate languages, retrieval scheduling, failed/hinted answers, matching, audio language/no autoplay, no-voice fallback and safe HTML.');
 
 // Unit scaffolds never pretend an empty unit is a playable word list.
@@ -53,9 +53,9 @@ for(const topic of [en,fr]){
 }
 assert.equal(en.lernspiel.units[5].titel,'Stars and planets');
 assert.equal(fr.lernspiel.units[5].titel,'Drôles d’images!');
-assert.equal(a.decksForUnit(en.lernspiel.pakete,'en-u2')[0].id,'en-u2-training');
-assert.equal(a.decksForUnit(fr.lernspiel.pakete,'fr-u2')[0].id,'fr-u2-training');
-const emptyFr=JSON.parse(JSON.stringify(fr));emptyFr.lernspiel.pakete=emptyFr.lernspiel.pakete.filter(p=>!p.unitTraining);
+assert.equal(a.decksForUnit(en.lernspiel.pakete,'en-u2')[0].id,'en-u2-schule-instrumente');
+assert.equal(a.decksForUnit(fr.lernspiel.pakete,'fr-u2')[0].id,'fr-u2-schule-familie');
+const emptyFr=JSON.parse(JSON.stringify(fr));emptyFr.lernspiel.pakete=emptyFr.lernspiel.pakete.filter(p=>!p.unitTraining&&!p.schulmaterial);
 a.renderWordGame(emptyFr,el,{},env);
 el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u6').click();
 assert(get('words-start').disabled);assert(el.innerHTML.includes('Hier fehlt noch die Schulwortliste'));assert.equal(get('words-unit-id').value,'fr-u6');
@@ -83,7 +83,7 @@ for(const topic of [en,fr]){
   }
   a.renderWordGame(topic,el,{},env);el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit===unit.id).click();
   assert(!get('words-start').disabled);assert(el.innerHTML.includes('24 eigene Trainingswörter'));
-  assert.equal(get('words-deck').value,unit.id==='fr-u6'?JSON.parse(memory.get('learn:words:v1:fr')).decks[0].id:pack.id);
+  assert.equal(get('words-deck').value,unit.id==='fr-u6'?JSON.parse(memory.get('learn:words:v1:fr')).decks[0].id:a.decksForUnit(game.pakete,unit.id)[0].id);
   get('words-start').click();assert(get('words-answer'));get('words-home').click();
  }
 }
@@ -91,3 +91,21 @@ const frUnit6=fr.lernspiel.pakete.find(p=>p.id==='fr-u6-training');assert(a.chec
 const enUnit3=en.lernspiel.pakete.find(p=>p.id==='en-u3-training');assert(a.checkWord('soccer',enUnit3.words.find(w=>w.foreign==='football')).ok);
 const enUnit2=en.lernspiel.pakete.find(p=>p.id==='en-u2-training');assert(a.checkWord('to practice',enUnit2.words.find(w=>w.foreign==='to practise')).ok);
 console.log('✓ Filled units: 12 playable packs × 24 words, unique pairs, accepted alternatives, preserved custom-list priority and legacy progress.');
+
+// Exact current materials are separate from preserved general-training packs.
+assert(a.checkWord('das Mädchen',{de:'die Tochter',deAlternatives:['das Mädchen'],foreign:'la fille'},'reverse').ok);
+assert(!a.checkWord('der Sohn',{de:'die Tochter',deAlternatives:['das Mädchen'],foreign:'la fille'},'reverse').ok);
+for(const [topic,expectedCount,expectedUnits] of [[fr,55,['fr-u2']],[en,105,['en-u2','en-u3']]]){
+ const game=topic.lernspiel,school=game.pakete.filter(p=>p.schulmaterial);
+ assert.equal(school.flatMap(p=>p.words).length,expectedCount);assert.deepEqual(game.aktuelleUnits,expectedUnits);
+ for(const p of school){assert(p.quelle.scanSeiten.length);assert(p.hinweis);assert.equal(a.matchingWords(p.words).length,p.words.length);for(const w of p.words){assert(a.checkWord(w.foreign,w).ok);for(const variant of w.alternatives)assert(a.checkWord(variant,w).ok);for(const variant of w.deAlternatives??[])assert(a.checkWord(variant,w,'reverse').ok);}}
+ a.renderWordGame(topic,el,{},env);assert(el.innerHTML.includes('Aus deinen Schulunterlagen'));
+ for(const id of expectedUnits){el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit===id).click();const first=a.decksForUnit(game.pakete,id)[0];assert.equal(get('words-deck').value,first.id);assert(el.innerHTML.includes(first.hinweis));assert(!get('words-start').disabled);get('words-start').click();assert(get('words-answer'));get('words-home').click();}
+}
+const exactFr=fr.lernspiel.pakete.find(p=>p.id==='fr-u2-schule-familie');
+assert(a.checkWord('la maman',exactFr.words.find(w=>w.foreign==='la mère')).ok);
+assert(a.checkWord('la soeur',exactFr.words.find(w=>w.foreign==='la sœur')).ok);
+assert(!a.checkWord('le pere',exactFr.words.find(w=>w.foreign==='le père')).ok);
+assert.equal(en.schulmaterial.buchzieleMusic.length,6);
+for(const topic of [en,fr]){const newGoals=topic.lernziele.slice(4);assert.equal(newGoals.length,4);for(const z of newGoals)assert(topic.uebungen.some(a=>a.lernziel===z.id));}
+console.log('✓ School scans: 55 French / 105 English words, separate source labels, current-unit buttons, source-first selection, custom-list priority, reverse synonyms and grammar coverage.');
