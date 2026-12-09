@@ -1007,3 +1007,8 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 #sek2-prompt { line-height:1.6; margin-bottom:1rem; }
 .profile-btn span { max-width:min(38vw,400px); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 @media(max-width:680px) { .education-options,.education-entry-grid,.sek2-subjects,.sek2-form-grid { grid-template-columns:minmax(0,1fr); } .dialog--education .picker { padding:18px; } .dialog--education .picker__actions { bottom:-18px; } }
+
+/* Current school vocabulary, with sources separated from general practice. */
+.words-current { border-left:5px solid var(--accent); }
+.words-current-links { display:flex; flex-wrap:wrap; gap:.6rem; }
+.words-unit .words-school-label { color:var(--accent); font-weight:700; }

@@ -978,7 +978,7 @@
       "klasse": 5,
       "stufen": [],
       "titel": "Wörtchenspiel · Double Decker 3",
-      "untertitel": "Bilder, Paare, Schreiben und Hörtraining · eigene Schulwortlisten",
+      "untertitel": "Schulscans: Unit 2 Music und Unit 3 Sports · Wörter und Sprachübungen",
       "datei": "themen/englisch-double-decker-3-woerter.json",
       "lernzielBasis": "selbst-formuliert",
       "startTab": "spiel",
@@ -990,10 +990,11 @@
       ],
       "angebot": [
         "6 Units",
-        "180 Wörter",
-        "9 Wortpakete",
+        "285 Wörter",
+        "15 Wortpakete",
         "4 Spielarten"
-      ]
+      ],
+      "startseite": true
     },
     {
       "id": "franz-dis-donc-5-woerter",
@@ -1001,7 +1002,7 @@
       "klasse": 5,
       "stufen": [],
       "titel": "Wörtchenspiel · dis donc! 5",
-      "untertitel": "Bilder, Paare, Schreiben und Hörtraining · eigene Schulwortlisten",
+      "untertitel": "Schulscans: Unité 2 · Familie, Sätze und Steckbrief",
       "datei": "themen/franz-dis-donc-5-woerter.json",
       "lernzielBasis": "selbst-formuliert",
       "startTab": "spiel",
@@ -1013,10 +1014,11 @@
       ],
       "angebot": [
         "6 Units",
-        "180 Wörter",
-        "9 Wortpakete",
+        "235 Wörter",
+        "13 Wortpakete",
         "4 Spielarten"
-      ]
+      ],
+      "startseite": true
     },
     {
       "id": "rzg-napoleon",
