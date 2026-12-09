@@ -39,6 +39,21 @@
       "titel": "A4-Lernspick - Lernziel, Merksatz und Skizze",
       "art": "Eigene Zusammenfassung",
       "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Spick_A4.pdf"
+    },
+    {
+      "titel": "Gradnetz und Zeit – Merkblatt A4",
+      "art": "1 Seite; Rechenschritte und beschriftete Skizze",
+      "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Ortszeit_Merkblatt_A4.pdf"
+    },
+    {
+      "titel": "Zeittraining zum Schulblatt",
+      "art": "2 Seiten; 34 Punkte, Ortsvergleiche und August-Tabelle",
+      "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Ortszeit_Gradnetz_Zeitzonen_Training.pdf"
+    },
+    {
+      "titel": "Zeittraining – Lösungen",
+      "art": "2 Seiten; vollständige Rechenwege und Hilfen",
+      "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Ortszeit_Gradnetz_Zeitzonen_Loesungen.pdf"
     }
   ],
   "referenzen": [
@@ -61,6 +76,22 @@
     {
       "titel": "US Naval Observatory: Jahreszeiten",
       "url": "https://aa.usno.navy.mil/faq/seasons_orbit"
+    },
+    {
+      "titel": "Zeit-Arbeitsblätter: zusätzliche Schulaufgaben",
+      "hinweis": "Koordinaten und Stadtpaare aus zwei bereitgestellten Schulblättern. Die fünf ursprünglichen Lernziele bleiben unverändert; persönliche Fotos werden nicht veröffentlicht."
+    },
+    {
+      "titel": "IANA: Zeitzonendaten",
+      "url": "https://www.iana.org/time-zones"
+    },
+    {
+      "titel": "Neuseeländische Regierung: Sommerzeit",
+      "url": "https://www.govt.nz/browse/recreation-and-the-environment/daylight-saving/"
+    },
+    {
+      "titel": "Ägypten: Ende der Sommerzeit 2026",
+      "url": "https://sis.gov.eg/en/media-center/news/egypt-gets-ready-to-turn-back-the-clocks-as-daylight-saving-time-ends-this-week/"
     }
   ],
   "hinweis": "Fünf originale Schulziele; 8. Klasse Bez. Die Daten21.3.,21.6.,23.9.,22.12. sind Dossier-Merkdaten, nicht für jedes Jahr exakte Termine. Rechenaufgaben nennen die nötigen UTC-Offsets. Handschriftliche Fehler und ungesicherte Länder-Zeitumstellungen werden nicht übernommen.",
@@ -436,6 +467,11 @@
           "text": "Erkläre den Unterschied zwischen wahrer Ortszeit und Zonenzeit. Rechne: Wie viel Zeit entsprechen 1°15′?"
         },
         {
+          "t": "merke",
+          "titel": "Grundwissen aus dem Arbeitsblatt",
+          "text": "Die Erde ist annähernd eine Kugel mit rund 40 000 km Umfang. Sie rotiert von West nach Ost in rund 24 Stunden. Dadurch entstehen Tag und Nacht. 360° in 24 h entsprechen 15° pro Stunde und 1° in 4 Minuten."
+        },
+        {
           "t": "h",
           "text": "Warum wechseln Tag und Nacht?"
         },
@@ -582,6 +618,170 @@
         {
           "t": "p",
           "text": "Zusatzwissen: Alle Orte drehen sich mit derselben Winkelgeschwindigkeit. Die zurückgelegte Strecke ist am Äquator am grössten und nimmt zum Pol ab. Direkt am geografischen Pol ist die Bahngeschwindigkeit um die Erdachse 0 km/h. Für die Ortszeit ist der Drehwinkel entscheidend."
+        },
+        {
+          "t": "h",
+          "text": "Das Zeit-Arbeitsblatt gezielt üben"
+        },
+        {
+          "t": "p",
+          "text": "Zusatztraining zu Lernziel 4 anhand der Aufgaben d–f: Gradnetz lesen, Längendifferenz in Bogenminuten bestimmen und in Zeit umrechnen. Bei drei Orten sind alle drei Paare gefragt. Die folgenden Ergänzungen sind Lernhilfen, keine neuen offiziellen Lernziele."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-zeittraining/gradnetz.svg",
+          "alt": "Beschriftete Skizze mit Äquator, Nullmeridian, geografischer Breite und Länge",
+          "caption": "Für die wahre Ortszeit zählt die Länge E/W. N/S beschreibt die Breite."
+        },
+        {
+          "t": "merke",
+          "titel": "Der sichere Rechenweg",
+          "text": "1. Nur die Länge E/W übernehmen. 2. Grad × 60 + Bogenminuten; E positiv, W negativ. 3. Abstand der beiden Zahlen bestimmen. 4. Abstand × 4 s; in h/min/s zerlegen. 5. Östlicher voraus, westlicher zurück. 1° = 60′, nicht 100′."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Gleiche Seite: Berlin – Warschau",
+          "aufgabe": "Berlin 13°22′ E; Warschau 21°04′ E. Berechne die wahre Zeitverschiebung.",
+          "zeilen": [
+            "Berlin: 13 × 60 + 22 = 802′. Warschau: 21 × 60 + 4 = 1264′.",
+            "1264 − 802 = 462′ = 7°42′. Alternativ beim Ausleihen: 21°04′ = 20°64′.",
+            "462 × 4 s = 1848 s = 30 min 48 s. Warschau liegt östlicher und ist voraus."
+          ]
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-zeittraining/laenge-zeit.svg",
+          "alt": "Madrid und Berlin auf verschiedenen Seiten des Nullmeridians mit dem vollständigen Ortszeit-Rechenweg",
+          "caption": "E und W: Abstände bis zum Nullmeridian addieren."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Orte aus dem Schulblatt",
+            "Längenabstand",
+            "Zeitunterschied",
+            "Östlicher / voraus"
+          ],
+          "zeilen": [
+            [
+              "Berlin – Warschau",
+              "7°42′ = 462′",
+              "30 min 48 s",
+              "Warschau"
+            ],
+            [
+              "Berlin – Madrid",
+              "17°05′ = 1025′",
+              "1 h 08 min 20 s",
+              "Berlin"
+            ],
+            [
+              "Warschau – Madrid",
+              "24°47′ = 1487′",
+              "1 h 39 min 08 s",
+              "Warschau"
+            ],
+            [
+              "Schanghai – Ürümqi",
+              "33°50′ = 2030′",
+              "2 h 15 min 20 s",
+              "Schanghai"
+            ],
+            [
+              "Kolkata – Mumbai",
+              "15°26′ = 926′",
+              "1 h 01 min 44 s",
+              "Kolkata"
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Sonnenzeit ist nicht die gesetzliche Uhrzeit",
+          "text": "Schanghai und Ürümqi haben offiziell beide die nationale Zeit UTC+8. Kolkata und Mumbai haben beide UTC+5:30. Ihre Sonnenstände und wahren Ortszeiten unterscheiden sich trotzdem. Für Zonenzeitaufgaben gelten die angegebenen UTC-Offsets und das Datum."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-zeittraining/zonenzeit.svg",
+          "alt": "12 Uhr MEZ wird zu 11 Uhr UTC und dann zu 20 Uhr Tokio und 23 Uhr Wellington im August",
+          "caption": "Datierte Zonenzeitrechnung: 15. August 2026, fester Bezug 12:00 MEZ."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Zeitverschiebung gegenüber MEZ bestimmen",
+          "aufgabe": "Normalzeit-Modell des Schulblatts: MEZ = UTC+1, San Francisco = UTC−8, Tokio = UTC+9.",
+          "zeilen": [
+            "Ziel-Offset minus Bezugs-Offset: San Francisco −8 − (+1) = −9 h; Tokio +9 − (+1) = +8 h.",
+            "Gegenüber MEZ im Normalzeit-Modell: San Francisco −9 h; New York −6 h; London −1 h; Berlin 0 h; Kairo +1 h; Tokio +8 h; Wellington +11 h.",
+            "Dieses Normalzeit-Modell gilt ohne Sommerumstellungen. Für ein konkretes Datum prüfst du die angegebenen Offsets neu."
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Die Bezugsuhr immer zuerst lesen",
+          "text": "12:00 MEZ fest bedeutet 11:00 UTC – im August ist es gleichzeitig 13:00 MESZ auf der Schweizer Uhr. Steht dagegen 12:00 Schweizer Sommerzeit, ist erst 10:00 UTC. Darum ändern sich alle gleichzeitigen Zielzeiten um eine Stunde."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Ort",
+            "Normalzeit-Offset",
+            "15. August 2026",
+            "Uhrzeit bei 11:00 UTC"
+          ],
+          "zeilen": [
+            [
+              "San Francisco",
+              "UTC−8",
+              "UTC−7",
+              "04:00"
+            ],
+            [
+              "New York",
+              "UTC−5",
+              "UTC−4",
+              "07:00"
+            ],
+            [
+              "London",
+              "UTC+0",
+              "UTC+1",
+              "12:00"
+            ],
+            [
+              "Berlin",
+              "UTC+1",
+              "UTC+2",
+              "13:00"
+            ],
+            [
+              "Kairo",
+              "UTC+2",
+              "UTC+3",
+              "14:00"
+            ],
+            [
+              "Tokio",
+              "UTC+9",
+              "UTC+9",
+              "20:00"
+            ],
+            [
+              "Wellington",
+              "UTC+12",
+              "UTC+12",
+              "23:00"
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "August ist nicht überall Sommer",
+          "text": "Wellington liegt auf der Südhalbkugel: Am 15. August 2026 gilt Normalzeit UTC+12; am 15. Januar Sommerzeit UTC+13. Bei 11:00 UTC ist es dort im August 23:00 am gleichen Tag, im Januar 00:00 am Folgetag. Tokio stellt nicht auf Sommerzeit um. Ein Normalzeit-Modell ist keine weltweit gültige Januar-Tabelle."
+        },
+        {
+          "t": "p",
+          "text": "Im Zeittrainer kannst du «Schulaufgabe d1» bis «f» wählen. Unter «Gradnetz und Sommerzeit» übst du das Kartenlesen sowie alle sieben Städte des Blatts. Druckmaterial: Merkblatt, Übungsprüfung (34 Punkte) und separate Lösungen unter Material."
         }
       ]
     },
@@ -985,9 +1185,57 @@
       "bild": "content/img/erde-realistisch/karte-32.webp",
       "bildAlt": "Beschriftetes realistisches Schaubild: Wo gibt es Polartag und Polarnacht?",
       "hinten": "Zwischen Polarkreis (etwa 66.5° N/S) und Pol (90° N/S). Polartag: Sonne mindestens 24 h nicht unter dem Horizont. Polarnacht: mindestens 24 h nicht darüber. Im Schulmodell am Pol ungefähr ein halbes Jahr, am Polarkreis rund ein Tag."
+    },
+    {
+      "id": "zeit-gradnetz",
+      "lernziel": "4",
+      "vorne": "Was bedeuten Breite N/S und Länge E/W? Welcher Wert zählt für Ortszeit?",
+      "hinten": "Breite: Abstand vom Äquator nach N/S. Länge: Abstand vom Nullmeridian nach E/W. Für Ortszeit nur die Länge nehmen. Berlin: 13°22′ E = 802′.",
+      "bild": "content/img/erde-zeittraining/gradnetz.svg",
+      "bildAlt": "Was bedeuten Breite N/S und Länge E/W? Welcher Wert zählt für Ortszeit?"
+    },
+    {
+      "id": "zeit-bogen",
+      "lernziel": "4",
+      "vorne": "Warum rechne ich zuerst alles in Bogenminuten um?",
+      "hinten": "1° = 60′. Berlin: 802′, Warschau: 1264′; Differenz 462′. So vermeidest du Fehler beim Ausleihen von 60′. 462 × 4 s = 30 min 48 s.",
+      "bild": "content/img/erde-zeittraining/laenge-zeit.svg",
+      "bildAlt": "Warum rechne ich zuerst alles in Bogenminuten um?"
+    },
+    {
+      "id": "zeit-vorzeichen",
+      "lernziel": "4",
+      "vorne": "Wie rechne ich zwischen E und W?",
+      "hinten": "Verschiedene Seiten des Nullmeridians: addieren. Berlin 13°22′ E + Madrid 3°43′ W = 17°05′ = 1025′. Zeit: 1 h 08 min 20 s. Berlin ist voraus.",
+      "bild": "content/img/erde-zeittraining/laenge-zeit.svg",
+      "bildAlt": "Wie rechne ich zwischen E und W?"
+    },
+    {
+      "id": "zeit-zweiarten",
+      "lernziel": "4",
+      "vorne": "Warum haben Schanghai und Ürümqi verschiedene Sonnenzeiten, aber gleiche offizielle Uhren?",
+      "hinten": "Ihre Längen unterscheiden sich um 33°50′, also 2 h 15 min 20 s Sonnenzeit. Offiziell gilt in beiden Städten die politisch festgelegte nationale Zeit UTC+8.",
+      "bild": "content/img/erde-zeittraining/gradnetz.svg",
+      "bildAlt": "Warum haben Schanghai und Ürümqi verschiedene Sonnenzeiten, aber gleiche offizielle Uhren?"
+    },
+    {
+      "id": "zeit-bezug",
+      "lernziel": "4",
+      "vorne": "Ist 12:00 MEZ im August dasselbe wie 12:00 Schweizer Sommerzeit?",
+      "hinten": "Nein. 12:00 MEZ = 11:00 UTC = 13:00 MESZ. 12:00 MESZ = 10:00 UTC. Die Bezugsvorgabe entscheidet über den Zeitpunkt.",
+      "bild": "content/img/erde-zeittraining/zonenzeit.svg",
+      "bildAlt": "Ist 12:00 MEZ im August dasselbe wie 12:00 Schweizer Sommerzeit?"
+    },
+    {
+      "id": "zeit-wellington",
+      "lernziel": "4",
+      "vorne": "Warum darf ich Wellington im August keine Sommerstunde dazuzählen?",
+      "hinten": "August ist auf der Südhalbkugel Winter. Wellington: 15. August 2026 UTC+12, 15. Januar UTC+13. Tokio bleibt UTC+9. Regeln gelten für das genannte Datum.",
+      "bild": "content/img/erde-zeittraining/zonenzeit.svg",
+      "bildAlt": "Warum darf ich Wellington im August keine Sommerstunde dazuzählen?"
     }
   ],
-  "lernkartenHinweis": "32 realistische Bildkarten mit beschrifteten Schaubildern; Frage vorne, Antwort hinten.",
+  "lernkartenHinweis": "38 Bildkarten: 32 realistische Schaubilder und 6 zusätzliche Karten zu Gradnetz, Ortszeit und Sommerzeit. Die gedruckten 32 Karten bleiben ebenfalls verfügbar.",
   "lernkartenDatei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Lernkaertchen.pdf",
   "uebungen": [
     {
@@ -1402,6 +1650,246 @@
       "antwort": 3.2,
       "einheit": "m",
       "lernziel": "3"
+    },
+    {
+      "id": "schulzeit-gradnetz",
+      "nr": "1",
+      "typ": "offen",
+      "titel": "Gradnetz lesen",
+      "frage": "Berlin: 52°31′ N / 13°22′ E. Was bedeuten N/S und E/W? Welche Angabe zählt für den Zeitunterschied? Wandle diese in Bogenminuten um.",
+      "lernziel": "4",
+      "musterloesung": "N/S ist Breite ab Äquator; E/W ist Länge ab Nullmeridian. Ortszeit braucht die Länge: 13°22′ E = 13 × 60 + 22 = 802′.",
+      "kriterien": [
+        {
+          "text": "Breite ab Äquator",
+          "punkte": 1
+        },
+        {
+          "text": "Länge ab Nullmeridian",
+          "punkte": 1
+        },
+        {
+          "text": "Zeit braucht Länge; 802′",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-berlin-warschau",
+      "nr": "2",
+      "typ": "offen",
+      "titel": "Berlin – Warschau",
+      "frage": "Längenangaben: 13°22′ E und 21°04′ E. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus?",
+      "lernziel": "4",
+      "musterloesung": "7°42′ = 462′. 462 × 4 s = 1848 s = 30 min 48 s. Warschau liegt östlicher und ist in der wahren Ortszeit voraus.",
+      "kriterien": [
+        {
+          "text": "Winkelabstand 7°42′",
+          "punkte": 1
+        },
+        {
+          "text": "Abstand 462′",
+          "punkte": 1
+        },
+        {
+          "text": "Zeitdifferenz 30 min 48 s",
+          "punkte": 1
+        },
+        {
+          "text": "Richtiger Ort voraus: Warschau",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-berlin-madrid",
+      "nr": "3",
+      "typ": "offen",
+      "titel": "Berlin – Madrid",
+      "frage": "Längenangaben: 13°22′ E und 3°43′ W. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus?",
+      "lernziel": "4",
+      "musterloesung": "17°05′ = 1025′. 1025 × 4 s = 4100 s = 1 h 08 min 20 s. Berlin liegt östlicher und ist in der wahren Ortszeit voraus.",
+      "kriterien": [
+        {
+          "text": "Winkelabstand 17°05′",
+          "punkte": 1
+        },
+        {
+          "text": "Abstand 1025′",
+          "punkte": 1
+        },
+        {
+          "text": "Zeitdifferenz 1 h 08 min 20 s",
+          "punkte": 1
+        },
+        {
+          "text": "Richtiger Ort voraus: Berlin",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-warschau-madrid",
+      "nr": "4",
+      "typ": "offen",
+      "titel": "Warschau – Madrid",
+      "frage": "Längenangaben: 21°04′ E und 3°43′ W. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus?",
+      "lernziel": "4",
+      "musterloesung": "24°47′ = 1487′. 1487 × 4 s = 5948 s = 1 h 39 min 08 s. Warschau liegt östlicher und ist in der wahren Ortszeit voraus.",
+      "kriterien": [
+        {
+          "text": "Winkelabstand 24°47′",
+          "punkte": 1
+        },
+        {
+          "text": "Abstand 1487′",
+          "punkte": 1
+        },
+        {
+          "text": "Zeitdifferenz 1 h 39 min 08 s",
+          "punkte": 1
+        },
+        {
+          "text": "Richtiger Ort voraus: Warschau",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-schanghai-ueruemqi",
+      "nr": "5",
+      "typ": "offen",
+      "titel": "Schanghai – Ürümqi",
+      "frage": "Längenangaben: 121°25′ E und 87°35′ E. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus? Beide Orte haben offiziell UTC+8. Erkläre den Unterschied zur Sonnenzeit.",
+      "lernziel": "4",
+      "musterloesung": "33°50′ = 2030′. 2030 × 4 s = 8120 s = 2 h 15 min 20 s. Schanghai liegt östlicher und ist in der wahren Ortszeit voraus. Die offizielle gemeinsame Zonenzeit UTC+8 ist politisch festgelegt und unterscheidet sich von der ortsabhängigen Sonnenzeit.",
+      "kriterien": [
+        {
+          "text": "Winkelabstand 33°50′",
+          "punkte": 1
+        },
+        {
+          "text": "Abstand 2030′",
+          "punkte": 1
+        },
+        {
+          "text": "Zeitdifferenz 2 h 15 min 20 s",
+          "punkte": 1
+        },
+        {
+          "text": "Richtiger Ort voraus: Schanghai",
+          "punkte": 1
+        },
+        {
+          "text": "Zonenzeit und Sonnenzeit unterschieden",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-kolkata-mumbai",
+      "nr": "6",
+      "typ": "offen",
+      "titel": "Kolkata – Mumbai",
+      "frage": "Längenangaben: 88°21′ E und 72°55′ E. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus? Beide Orte haben offiziell UTC+5:30. Erkläre den Unterschied zur Sonnenzeit.",
+      "lernziel": "4",
+      "musterloesung": "15°26′ = 926′. 926 × 4 s = 3704 s = 1 h 01 min 44 s. Kolkata liegt östlicher und ist in der wahren Ortszeit voraus. Die offizielle gemeinsame Zonenzeit UTC+5:30 ist politisch festgelegt und unterscheidet sich von der ortsabhängigen Sonnenzeit.",
+      "kriterien": [
+        {
+          "text": "Winkelabstand 15°26′",
+          "punkte": 1
+        },
+        {
+          "text": "Abstand 926′",
+          "punkte": 1
+        },
+        {
+          "text": "Zeitdifferenz 1 h 01 min 44 s",
+          "punkte": 1
+        },
+        {
+          "text": "Richtiger Ort voraus: Kolkata",
+          "punkte": 1
+        },
+        {
+          "text": "Zonenzeit und Sonnenzeit unterschieden",
+          "punkte": 1
+        }
+      ],
+      "punkte": 5,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-august",
+      "nr": "7",
+      "typ": "offen",
+      "titel": "Die sieben Städte im August",
+      "frage": "Am 15. August 2026 ist der Bezug 12:00 MEZ fest. Wie spät ist es gleichzeitig in San Francisco (UTC−7), New York (UTC−4), London (UTC+1), Berlin (UTC+2), Kairo (UTC+3), Tokio (UTC+9) und Wellington (UTC+12)? Datum mitführen.",
+      "lernziel": "4",
+      "musterloesung": "12:00 MEZ = 11:00 UTC. San Francisco 04:00; New York 07:00; London 12:00; Berlin 13:00; Kairo 14:00; Tokio 20:00; Wellington 23:00. Alles am gleichen Tag.",
+      "kriterien": [
+        {
+          "text": "San Francisco 04:00",
+          "punkte": 1
+        },
+        {
+          "text": "New York 07:00",
+          "punkte": 1
+        },
+        {
+          "text": "London 12:00",
+          "punkte": 1
+        },
+        {
+          "text": "Berlin 13:00",
+          "punkte": 1
+        },
+        {
+          "text": "Kairo 14:00",
+          "punkte": 1
+        },
+        {
+          "text": "Tokio 20:00",
+          "punkte": 1
+        },
+        {
+          "text": "Wellington 23:00",
+          "punkte": 1
+        }
+      ],
+      "punkte": 7,
+      "zeilen": 5
+    },
+    {
+      "id": "schulzeit-mesz",
+      "nr": "8",
+      "typ": "offen",
+      "titel": "Die Bezugsuhr wechselt",
+      "frage": "Nun ist der Bezug 12:00 Schweizer Sommerzeit (MESZ) am 15. August 2026. Wie spät ist es in Tokio (UTC+9) und Wellington (UTC+12)? Begründe den Unterschied zur vorigen Aufgabe.",
+      "lernziel": "4",
+      "musterloesung": "12:00 MESZ = 10:00 UTC. Tokio 19:00; Wellington 22:00 am gleichen Tag. Der Bezug liegt eine Stunde früher als 12:00 MEZ.",
+      "kriterien": [
+        {
+          "text": "Tokio 19:00 mit UTC-Rechenweg",
+          "punkte": 1
+        },
+        {
+          "text": "Wellington 22:00; Bezug eine Stunde früher",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 5
     }
   ],
   "pruefungen": [
@@ -2054,6 +2542,254 @@
             }
           ],
           "punkte": 4,
+          "zeilen": 5
+        }
+      ]
+    },
+    {
+      "id": "zeit-schulblatt-34",
+      "titel": "Gradnetz, Ortszeit und Sommerzeit – 34 Punkte",
+      "richtzeit": 35,
+      "hinweis": "Zusätzliche Teilprüfung zu Lernziel 4. Aufgaben d–f und die Städte des Schulblatts. Eigene Formulierungen; wahre Ortszeit und gesetzliche Uhrzeit trennen. Die beiden bisherigen Gesamtprüfungen bleiben unverändert.",
+      "aufgaben": [
+        {
+          "id": "schulzeit-gradnetz",
+          "nr": "1",
+          "typ": "offen",
+          "titel": "Gradnetz lesen",
+          "frage": "Berlin: 52°31′ N / 13°22′ E. Was bedeuten N/S und E/W? Welche Angabe zählt für den Zeitunterschied? Wandle diese in Bogenminuten um.",
+          "lernziel": "4",
+          "musterloesung": "N/S ist Breite ab Äquator; E/W ist Länge ab Nullmeridian. Ortszeit braucht die Länge: 13°22′ E = 13 × 60 + 22 = 802′.",
+          "kriterien": [
+            {
+              "text": "Breite ab Äquator",
+              "punkte": 1
+            },
+            {
+              "text": "Länge ab Nullmeridian",
+              "punkte": 1
+            },
+            {
+              "text": "Zeit braucht Länge; 802′",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-berlin-warschau",
+          "nr": "2",
+          "typ": "offen",
+          "titel": "Berlin – Warschau",
+          "frage": "Längenangaben: 13°22′ E und 21°04′ E. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus?",
+          "lernziel": "4",
+          "musterloesung": "7°42′ = 462′. 462 × 4 s = 1848 s = 30 min 48 s. Warschau liegt östlicher und ist in der wahren Ortszeit voraus.",
+          "kriterien": [
+            {
+              "text": "Winkelabstand 7°42′",
+              "punkte": 1
+            },
+            {
+              "text": "Abstand 462′",
+              "punkte": 1
+            },
+            {
+              "text": "Zeitdifferenz 30 min 48 s",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiger Ort voraus: Warschau",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-berlin-madrid",
+          "nr": "3",
+          "typ": "offen",
+          "titel": "Berlin – Madrid",
+          "frage": "Längenangaben: 13°22′ E und 3°43′ W. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus?",
+          "lernziel": "4",
+          "musterloesung": "17°05′ = 1025′. 1025 × 4 s = 4100 s = 1 h 08 min 20 s. Berlin liegt östlicher und ist in der wahren Ortszeit voraus.",
+          "kriterien": [
+            {
+              "text": "Winkelabstand 17°05′",
+              "punkte": 1
+            },
+            {
+              "text": "Abstand 1025′",
+              "punkte": 1
+            },
+            {
+              "text": "Zeitdifferenz 1 h 08 min 20 s",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiger Ort voraus: Berlin",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-warschau-madrid",
+          "nr": "4",
+          "typ": "offen",
+          "titel": "Warschau – Madrid",
+          "frage": "Längenangaben: 21°04′ E und 3°43′ W. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus?",
+          "lernziel": "4",
+          "musterloesung": "24°47′ = 1487′. 1487 × 4 s = 5948 s = 1 h 39 min 08 s. Warschau liegt östlicher und ist in der wahren Ortszeit voraus.",
+          "kriterien": [
+            {
+              "text": "Winkelabstand 24°47′",
+              "punkte": 1
+            },
+            {
+              "text": "Abstand 1487′",
+              "punkte": 1
+            },
+            {
+              "text": "Zeitdifferenz 1 h 39 min 08 s",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiger Ort voraus: Warschau",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-schanghai-ueruemqi",
+          "nr": "5",
+          "typ": "offen",
+          "titel": "Schanghai – Ürümqi",
+          "frage": "Längenangaben: 121°25′ E und 87°35′ E. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus? Beide Orte haben offiziell UTC+8. Erkläre den Unterschied zur Sonnenzeit.",
+          "lernziel": "4",
+          "musterloesung": "33°50′ = 2030′. 2030 × 4 s = 8120 s = 2 h 15 min 20 s. Schanghai liegt östlicher und ist in der wahren Ortszeit voraus. Die offizielle gemeinsame Zonenzeit UTC+8 ist politisch festgelegt und unterscheidet sich von der ortsabhängigen Sonnenzeit.",
+          "kriterien": [
+            {
+              "text": "Winkelabstand 33°50′",
+              "punkte": 1
+            },
+            {
+              "text": "Abstand 2030′",
+              "punkte": 1
+            },
+            {
+              "text": "Zeitdifferenz 2 h 15 min 20 s",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiger Ort voraus: Schanghai",
+              "punkte": 1
+            },
+            {
+              "text": "Zonenzeit und Sonnenzeit unterschieden",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-kolkata-mumbai",
+          "nr": "6",
+          "typ": "offen",
+          "titel": "Kolkata – Mumbai",
+          "frage": "Längenangaben: 88°21′ E und 72°55′ E. Berechne den Längenabstand in Grad/Bogenminuten und in Bogenminuten, dann den wahren Zeitunterschied. Welcher Ort ist voraus? Beide Orte haben offiziell UTC+5:30. Erkläre den Unterschied zur Sonnenzeit.",
+          "lernziel": "4",
+          "musterloesung": "15°26′ = 926′. 926 × 4 s = 3704 s = 1 h 01 min 44 s. Kolkata liegt östlicher und ist in der wahren Ortszeit voraus. Die offizielle gemeinsame Zonenzeit UTC+5:30 ist politisch festgelegt und unterscheidet sich von der ortsabhängigen Sonnenzeit.",
+          "kriterien": [
+            {
+              "text": "Winkelabstand 15°26′",
+              "punkte": 1
+            },
+            {
+              "text": "Abstand 926′",
+              "punkte": 1
+            },
+            {
+              "text": "Zeitdifferenz 1 h 01 min 44 s",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiger Ort voraus: Kolkata",
+              "punkte": 1
+            },
+            {
+              "text": "Zonenzeit und Sonnenzeit unterschieden",
+              "punkte": 1
+            }
+          ],
+          "punkte": 5,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-august",
+          "nr": "7",
+          "typ": "offen",
+          "titel": "Die sieben Städte im August",
+          "frage": "Am 15. August 2026 ist der Bezug 12:00 MEZ fest. Wie spät ist es gleichzeitig in San Francisco (UTC−7), New York (UTC−4), London (UTC+1), Berlin (UTC+2), Kairo (UTC+3), Tokio (UTC+9) und Wellington (UTC+12)? Datum mitführen.",
+          "lernziel": "4",
+          "musterloesung": "12:00 MEZ = 11:00 UTC. San Francisco 04:00; New York 07:00; London 12:00; Berlin 13:00; Kairo 14:00; Tokio 20:00; Wellington 23:00. Alles am gleichen Tag.",
+          "kriterien": [
+            {
+              "text": "San Francisco 04:00",
+              "punkte": 1
+            },
+            {
+              "text": "New York 07:00",
+              "punkte": 1
+            },
+            {
+              "text": "London 12:00",
+              "punkte": 1
+            },
+            {
+              "text": "Berlin 13:00",
+              "punkte": 1
+            },
+            {
+              "text": "Kairo 14:00",
+              "punkte": 1
+            },
+            {
+              "text": "Tokio 20:00",
+              "punkte": 1
+            },
+            {
+              "text": "Wellington 23:00",
+              "punkte": 1
+            }
+          ],
+          "punkte": 7,
+          "zeilen": 5
+        },
+        {
+          "id": "schulzeit-mesz",
+          "nr": "8",
+          "typ": "offen",
+          "titel": "Die Bezugsuhr wechselt",
+          "frage": "Nun ist der Bezug 12:00 Schweizer Sommerzeit (MESZ) am 15. August 2026. Wie spät ist es in Tokio (UTC+9) und Wellington (UTC+12)? Begründe den Unterschied zur vorigen Aufgabe.",
+          "lernziel": "4",
+          "musterloesung": "12:00 MESZ = 10:00 UTC. Tokio 19:00; Wellington 22:00 am gleichen Tag. Der Bezug liegt eine Stunde früher als 12:00 MEZ.",
+          "kriterien": [
+            {
+              "text": "Tokio 19:00 mit UTC-Rechenweg",
+              "punkte": 1
+            },
+            {
+              "text": "Wellington 22:00; Bezug eine Stunde früher",
+              "punkte": 1
+            }
+          ],
+          "punkte": 2,
           "zeilen": 5
         }
       ]
