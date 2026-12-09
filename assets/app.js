@@ -146,63 +146,127 @@ const stufeById = (id) => INDEX.stufen.find((s) => s.id === id);
 const hasStufen = (klasse) => klasse >= INDEX.stufenAbKlasse;
 
 function topicMatches(t, klasse, stufe) {
+  if (t.bildungsweg && t.bildungsweg !== 'volksschule') return false;
   if (t.klasse !== klasse) return false;
   if (!hasStufen(klasse) || !t.stufen?.length) return true;
   return t.stufen.includes(stufe);
 }
 
-/* ---------- Profil (Klasse / Stufe) ---------- */
+const bildungsweg = (p) => p?.bildungsweg ?? 'volksschule';
+const isSek2 = (p) => ['kanti', 'bm'].includes(bildungsweg(p));
+const wegById = (id) => INDEX.bildungswege?.find(w => w.id === id);
+const subjectsForProfile = (p) => isSek2(p)
+  ? ((p.bildungsweg === "bm" ? wegById("bm")?.ausrichtungen?.find(a => a.id === p.ausrichtung)?.faecher : null) ?? wegById(p.bildungsweg)?.faecher ?? []).map(id => ({ ...fachById(id), label: fachById(id).labels?.[p.bildungsweg] ?? fachById(id).sek2Label ?? fachById(id).label }))
+  : INDEX.faecher.filter(f => (f.klassen ?? [1, 9]).length === 2 && p.klasse >= f.klassen[0] && p.klasse <= f.klassen[1]);
+function topicMatchesProfile(t, p) {
+  if (!p || bildungsweg(t) !== bildungsweg(p)) return false;
+  if (!isSek2(p)) return topicMatches(t, p.klasse, p.stufe);
+  if (p.jahr && t.jahr && p.jahr !== t.jahr) return false;
+  if (p.ausrichtung && t.ausrichtungen?.length && !t.ausrichtungen.includes(p.ausrichtung)) return false;
+  if (p.modell && t.modelle?.length && !t.modelle.includes(p.modell)) return false;
+  if (p.schwerpunkt && t.schwerpunkte?.length && !t.schwerpunkte.some(s => norm(s) === norm(p.schwerpunkt))) return false;
+  return true;
+}
+const topicLevelLabel = (t) => isSek2(t)
+  ? `${wegById(t.bildungsweg)?.short ?? t.bildungsweg}${t.jahr ? ` · ${t.jahr}. Ausbildungsjahr` : ' · alle Ausbildungsjahre'}`
+  : `${t.klasse}. Klasse`;
+const materialFolder = (p) => isSek2(p)
+  ? `material/${p.bildungsweg}/${p.jahr ? 'jahr-' + p.jahr : 'jahr-offen'}/${p.ausrichtung ? p.ausrichtung + '/' : ''}`
+  : p ? `material/klasse-${p.klasse}${p.stufe ? '-' + p.stufe : ''}/` : 'material/klasse-8-sek/';
 
-const profile = () => store.get("profile", null);
+/* ---------- Profil (Bildungsweg / Ausbildungsjahr) ---------- */
 
+const profile = () => store.get('profile', null);
 function profileLabel(p) {
-  if (!p) return "Klasse wählen";
-  const s = hasStufen(p.klasse) && p.stufe ? ` · ${stufeById(p.stufe)?.short ?? p.stufe}` : "";
+  if (!p) return 'Bildungsweg wählen';
+  if (isSek2(p)) {
+    const weg = wegById(p.bildungsweg);
+    const extra = p.bildungsweg === 'bm' ? [p.modell?.toUpperCase(), weg?.ausrichtungen?.find(a => a.id === p.ausrichtung)?.label].filter(Boolean) : [p.schwerpunkt].filter(Boolean);
+    return `${weg?.short ?? p.bildungsweg} · ${p.jahr ? p.jahr + '. Jahr' : 'alle Jahre'}${extra.length ? ' · ' + extra.join(' · ') : ''}`;
+  }
+  const s = hasStufen(p.klasse) && p.stufe ? ` · ${stufeById(p.stufe)?.short ?? p.stufe}` : '';
   return `${p.klasse}. Klasse${s}`;
 }
-
 function renderProfileBtn() {
-  const p = profile();
-  $("#profile-btn").innerHTML = `${icon("nmg")}<span>${esc(profileLabel(p))}</span>`;
+  $('#profile-btn').setAttribute?.('aria-label', profile() ? `Bildungsweg wählen: ${profileLabel(profile())}` : 'Bildungsweg wählen');
+  $('#profile-btn').innerHTML = `${icon('nmg')}<span>${esc(profileLabel(profile()))}</span>`;
 }
-$("#profile-btn").addEventListener("click", () => openProfilePicker());
+$('#profile-btn').addEventListener('click', () => openProfilePicker());
 
-function openProfilePicker() {
-  const p = profile() ?? {};
-  const dlg = document.createElement("dialog");
-  dlg.className = "dialog";
-  const draw = (k, s) => {
-    dlg.innerHTML = `
-      <form method="dialog" class="picker">
-        <h2>Welche Klasse?</h2>
-        <div class="grade-grid">
-          ${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button type="button" class="grade ${n === k ? "is-on" : ""}" data-k="${n}">${n}<small>${n <= 6 ? "Primar" : "Oberstufe"}</small></button>`).join("")}
-        </div>
-        ${k && hasStufen(k) ? `
-          <h3>Welche Stufe?</h3>
-          <div class="stufe-row">
-            ${INDEX.stufen.map((st) => `<button type="button" class="chip ${st.id === s ? "is-on" : ""}" data-s="${st.id}"><strong>${esc(st.short)}</strong> ${esc(st.label)}</button>`).join("")}
-          </div>` : ""}
-        <div class="picker__actions">
-          <button class="btn btn--ghost" value="cancel">Abbrechen</button>
-          <button class="btn" value="ok" ${!k || (hasStufen(k) && !s) ? "disabled" : ""}>Los geht's</button>
-        </div>
-      </form>`;
-    $$("[data-k]", dlg).forEach((b) => b.addEventListener("click", () => draw(+b.dataset.k, hasStufen(+b.dataset.k) ? s : null)));
-    $$("[data-s]", dlg).forEach((b) => b.addEventListener("click", () => draw(k, b.dataset.s)));
-    dlg.onclose = () => {
-      if (dlg.returnValue === "ok" && k) {
-        store.set("profile", { klasse: k, stufe: hasStufen(k) ? s : null });
-        renderProfileBtn();
-        if (location.hash.startsWith("#/t/") || location.hash === "#/material") location.hash = "#/";
-        else route();
-      }
-      dlg.remove();
-    };
+function openProfilePicker(presetWeg) {
+  const previous = profile() ?? {};
+  let selection = typeof presetWeg === 'string' && wegById(presetWeg) ? { bildungsweg: presetWeg } : { ...previous, bildungsweg: bildungsweg(previous) };
+  const dlg = document.createElement('dialog'); dlg.className = 'dialog dialog--education';
+  const draw = () => {
+    const p = selection, upper = isSek2(p), weg = wegById(p.bildungsweg);
+    const ready = upper || (p.klasse && (!hasStufen(p.klasse) || p.stufe));
+    dlg.innerHTML = `<form method="dialog" class="picker"><h2>Was passt zu deiner Ausbildung?</h2>
+      <div class="education-options" role="group" aria-label="Bildungsweg">${(INDEX.bildungswege ?? [{ id: 'volksschule', label: 'Primar & Oberstufe', beschreibung: '1.–9. Klasse' }]).map(w => `<button type="button" class="education-option ${w.id === p.bildungsweg ? 'is-on' : ''}" data-weg="${w.id}" aria-pressed="${w.id === p.bildungsweg}"><strong>${esc(w.label)}</strong><small>${esc(w.beschreibung)}</small></button>`).join('')}</div>
+      ${upper ? `<label for="profile-year">Ausbildungsjahr</label><select id="profile-year"><option value="">Alle Ausbildungsjahre</option>${weg.jahre.map(n => `<option value="${n}" ${p.jahr === n ? 'selected' : ''}>${n}. Ausbildungsjahr</option>`).join('')}</select>
+        ${p.bildungsweg === 'bm' ? `<label for="profile-model">BM-Modell</label><select id="profile-model"><option value="">Noch offen / alle Modelle</option>${weg.modelle.map(m => `<option value="${m.id}" ${p.modell === m.id ? 'selected' : ''}>${esc(m.label)}</option>`).join('')}</select><label for="profile-direction">Ausrichtung</label><select id="profile-direction"><option value="">Noch offen / alle Ausrichtungen</option>${weg.ausrichtungen.map(a => `<option value="${a.id}" ${p.ausrichtung === a.id ? 'selected' : ''}>${esc(a.label)}</option>`).join('')}</select><p class="muted small">Das Ausbildungsjahr bezieht sich auf den BM-Unterricht. Die Dauer hängt von Schule und Modell ab.</p>` : `<label for="profile-focus">Schwerpunktfach (freiwillig)</label><input id="profile-focus" type="text" maxlength="80" value="${esc(p.schwerpunkt ?? '')}" placeholder="z. B. Biologie und Chemie"><p class="muted small">Die Jahresauswahl orientiert sich am regulären vierjährigen Gymnasium im Aargau. Bei einem anderen Verlauf wähle «Alle Ausbildungsjahre».</p>`}
+      ` : `<h3>Welche Klasse?</h3><div class="grade-grid">${[1,2,3,4,5,6,7,8,9].map(n => `<button type="button" class="grade ${n === p.klasse ? 'is-on' : ''}" data-k="${n}">${n}<small>${n <= 6 ? 'Primar' : 'Oberstufe'}</small></button>`).join('')}</div>${p.klasse && hasStufen(p.klasse) ? `<h3>Welche Stufe?</h3><div class="stufe-row">${INDEX.stufen.map(st => `<button type="button" class="chip ${st.id === p.stufe ? 'is-on' : ''}" data-s="${st.id}"><strong>${esc(st.short)}</strong> ${esc(st.label)}</button>`).join('')}</div>` : ''}`}
+      <div class="picker__actions"><button class="btn btn--ghost" value="cancel">Abbrechen</button><button class="btn" value="ok" ${ready ? '' : 'disabled'}>Los geht's</button></div></form>`;
+    $$('[data-weg]', dlg).forEach(b => b.addEventListener('click', () => { selection = { bildungsweg: b.dataset.weg }; draw(); }));
+    $$('[data-k]', dlg).forEach(b => b.addEventListener('click', () => { selection.klasse = +b.dataset.k; if (!hasStufen(selection.klasse)) selection.stufe = null; draw(); }));
+    $$('[data-s]', dlg).forEach(b => b.addEventListener('click', () => { selection.stufe = b.dataset.s; draw(); }));
+    $('#profile-year', dlg)?.addEventListener('change', e => selection.jahr = e.target.value ? +e.target.value : null);
+    $('#profile-model', dlg)?.addEventListener('change', e => selection.modell = e.target.value);
+    $('#profile-direction', dlg)?.addEventListener('change', e => selection.ausrichtung = e.target.value);
+    $('#profile-focus', dlg)?.addEventListener('input', e => selection.schwerpunkt = e.target.value.trim());
   };
-  draw(p.klasse ?? null, p.stufe ?? null);
-  document.body.append(dlg);
-  dlg.showModal();
+  dlg.onclose = () => {
+    if (dlg.returnValue === 'ok') {
+      const p = selection;
+      store.set('profile', isSek2(p) ? { bildungsweg:p.bildungsweg, jahr:p.jahr ?? null, modell:p.bildungsweg === 'bm' ? p.modell ?? '' : '', ausrichtung:p.bildungsweg === 'bm' ? p.ausrichtung ?? '' : '', schwerpunkt:p.bildungsweg === 'kanti' ? p.schwerpunkt ?? '' : '' } : { klasse:p.klasse, stufe:hasStufen(p.klasse) ? p.stufe : null });
+      renderProfileBtn();
+      if (location.hash !== '#/') location.hash = '#/'; else route();
+    }
+    dlg.remove();
+  };
+  draw(); document.body.append(dlg); dlg.showModal();
+}
+
+/* ---------- Kantonsschule und Berufsmaturität ---------- */
+
+const profileForPath = (path) => bildungsweg(profile()) === path ? profile() : { bildungsweg:path, jahr:null };
+const subjectForTopic = (t) => { const f = fachById(t.fach); return isSek2(t) ? { ...f, label:f.labels?.[t.bildungsweg] ?? f.sek2Label ?? f.label } : f; };
+function educationEntrypoints() {
+  return `<section class="home-section" aria-labelledby="education-title"><div class="home-section__head"><h2 id="education-title">Weiterführende Schulen</h2></div><div class="education-entry-grid">${(INDEX.bildungswege ?? []).filter(w => ['kanti','bm'].includes(w.id)).map(w => `<a class="card education-entry" href="#/bildung/${w.id}"><span class="tag-label">Sekundarstufe II</span><h3>${esc(w.label)}</h3><p>${esc(w.beschreibung)}</p><span class="pill">Bereich vorbereitet</span></a>`).join('')}</div></section>`;
+}
+function renderSek2Home(p) {
+  const weg = wegById(p.bildungsweg); if (!weg) return;
+  document.title = `${weg.label} · Lernen`;
+  const topics = INDEX.themen.filter(t => topicMatchesProfile(t, p)), ready = topics.filter(t => t.status !== 'geplant');
+  const subjects = subjectsForProfile(p);
+  view.innerHTML = `<a class="back" href="#/alle">${icon('back')} Alle Bildungswege</a><header class="hero-banner">${HERO_DECOR}<div class="hero-banner__body"><p class="hero-banner__eyebrow">${esc(profileLabel(p))}</p><h1>${esc(weg.label)}</h1><p class="hero-banner__lead">${ready.length ? `${ready.length} Lernpakete für dein Profil.` : 'Der Bereich ist vorbereitet. Das erste Lernpaket entsteht aus euren Unterlagen und Lernzielen.'}</p><button class="btn btn--light" id="sek2-profile">Ausbildung auswählen</button></div></header>
+    <section class="card sek2-intro"><h2>Prüfungsvorbereitung aus deinem Unterricht</h2><p>Ein Thema verbindet die schulischen Lernziele mit Erklärungen, Lernkarten, mehrschrittigen Übungen, Musterlösungen und einer Probeprüfung. Bei offenen Aufgaben helfen Bewertungskriterien beim Überprüfen.</p>${!ready.length ? '<p class="sek2-status"><strong>Noch keine ausgearbeiteten Lernpakete für dieses Profil.</strong> Fächer und Materialvorbereitung stehen bereit.</p>' : ''}<a class="btn" href="#/material/${p.bildungsweg}">${icon('file')} Erstes oder weiteres Lernpaket vorbereiten</a></section>
+    <section class="home-section"><div class="home-section__head"><h2>Fächer und Lernpakete</h2></div><p class="muted">Die Auswahl ist ein Einstieg. Fächerangebot, Anforderungen und Reihenfolge richten sich nach Schule, Ausbildungsjahr und ${p.bildungsweg === 'bm' ? 'Ausrichtung' : 'Schwerpunktfach'}.</p><div class="sek2-subjects">${subjects.map(f => { const list = topics.filter(t => t.fach === f.id), count = list.filter(t => t.status !== 'geplant').length; return `<article class="card sek2-subject" style="--h:${f.hue}"><h3>${icon(f.icon ?? f.id)} ${esc(f.label)}</h3><p class="muted small">${count ? count + ' Lernpakete bereit' : 'Unterlagen noch ergänzen'}</p>${list.length ? list.map(topicRow).join('') : `<a class="link" href="#/material/${p.bildungsweg}/${f.id}">Material für dieses Fach vorbereiten</a>`}</article>`; }).join('')}</div></section>
+    <section class="card"><h2>So starten wir mit einem Thema</h2><ol class="steps-list"><li>Ein aktuelles Dossier oder Skript und die Lernziele aus dem Unterricht zusammentragen.</li><li>Schule, Ausbildungsjahr, Fach und Prüfungsanforderungen in der Materialvorbereitung festhalten.</li><li>Unterlagen und vorbereitete Anfrage im Chat teilen. Daraus wird das Lernpaket erstellt und geprüft.</li></ol><p class="muted small">${p.bildungsweg === 'bm' ? 'BM 1 und BM 2 sowie die Ausrichtungen können getrennt zugeordnet werden.' : 'Ein Schwerpunktfach kannst du im Ausbildungsprofil ergänzen.'} Die Auswahl erstellt noch keine Lerninhalte automatisch.</p><a class="link" href="${esc(weg.quelle.url)}" target="_blank" rel="noopener noreferrer">${esc(weg.quelle.titel)}</a></section>`;
+  $('#sek2-profile').addEventListener('click', () => openProfilePicker(p.bildungsweg === bildungsweg(profile()) ? undefined : p.bildungsweg));
+}
+function sek2MaterialPrompt(p, draft) {
+  const weg = wegById(p.bildungsweg), f = subjectsForProfile(p).find(f => f.id === draft.fach);
+  return `Bitte erstelle für Learn ein Lernpaket aus den separat angehängten Schulunterlagen.\n\nBildungsweg: ${weg?.label ?? p.bildungsweg}\nAusbildungsprofil: ${profileLabel(p)}\nSchule: ${draft.schule?.trim() || 'noch offen'}\nSchuljahr / Lehrplan: ${draft.schuljahr?.trim() || 'mit den Unterlagen abgleichen'}\nFach: ${f?.label ?? 'noch offen'}\nThema: ${draft.thema?.trim() || 'noch ergänzen'}\n\nOriginal-Lernziele aus dem Unterricht:\n${draft.ziele?.trim() || 'Noch nicht beigefügt. Eigene abgeleitete Ziele ausdrücklich als solche kennzeichnen.'}\n\nVorgehen:\n1. Alle Unterlagen lesen. Original-Lernziele im Wortlaut und in der Reihenfolge übernehmen.\n2. Passende Erklärungen, Skizzen und durchgerechnete Beispiele für dieses Niveau erstellen.\n3. Lernkarten sowie mehrschrittige Übungen und Begründungsaufgaben mit Lösungen ergänzen.\n4. Eine Probeprüfung mit Richtzeit, Punkten, Musterlösungen und Bewertungskriterien erstellen.\n5. Falls bearbeitete Aufgaben vorliegen: Fehlerursachen erklären und gezielte Wiederholungsaufgaben ergänzen.\n6. Schulmaterial und eigene Ergänzungen klar unterscheiden. Fehlende Angaben offen benennen.\n\nAblage: ${materialFolder(p)}${draft.fach || '<fach>'}/<thema>/\nMetadaten: bildungsweg=${p.bildungsweg}; jahr=${p.jahr ?? 'offen'}${p.ausrichtung ? '; ausrichtungen=' + p.ausrichtung : ''}${p.modell ? '; modelle=' + p.modell : ''}${p.schwerpunkt ? '; schwerpunkte=' + p.schwerpunkt : ''}.\nDie Dateien werden separat angehängt; diese Anfrage allein enthält keine Dossiers.`;
+}
+function renderSek2Material(p, requestedFach) {
+  const weg = wegById(p.bildungsweg), subjects = subjectsForProfile(p), key = `sek2Draft:${p.bildungsweg}`;
+  const draft = { fach:subjects[0]?.id ?? '', thema:'', schule:'', schuljahr:'', ziele:'', ...store.get(key, {}) };
+  if (subjects.some(f => f.id === requestedFach)) draft.fach = requestedFach;
+  if (!subjects.some(f => f.id === draft.fach)) draft.fach = subjects[0]?.id ?? '';
+  document.title = `Material vorbereiten · ${weg.short} · Lernen`;
+  view.innerHTML = `<a class="back" href="#/bildung/${p.bildungsweg}">${icon('back')} ${esc(weg.label)}</a><header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">${esc(profileLabel(p))}</p><h1>Lernpaket vorbereiten</h1><p class="hero-banner__lead">Halte die Angaben für ein Thema fest. Kopiere danach die Anfrage und hänge eure Unterlagen im Chat an.</p></div></header><section class="card sek2-material"><button class="btn btn--ghost" id="sek2-change-profile">Ausbildungsprofil ändern</button><p class="muted small">Der Entwurf bleibt in diesem Browser. Er wird hier weder versendet noch als Lernpaket veröffentlicht.</p><div class="sek2-form-grid"><label>Fach<select id="sek2-fach">${subjects.map(f => `<option value="${f.id}" ${draft.fach === f.id ? 'selected' : ''}>${esc(f.label)}</option>`).join('')}</select></label><label>Thema<input id="sek2-thema" maxlength="120" value="${esc(draft.thema)}" placeholder="Thema aus eurem Unterricht"></label><label>Schule (freiwillig)<input id="sek2-schule" maxlength="120" value="${esc(draft.schule)}"></label><label>Schuljahr / Lehrplan (freiwillig)<input id="sek2-schuljahr" maxlength="120" value="${esc(draft.schuljahr)}" placeholder="z. B. 2026/27"></label></div><label for="sek2-ziele">Lernziele im Originalwortlaut (falls vorhanden)</label><textarea id="sek2-ziele" rows="7" maxlength="10000" placeholder="Oder die Lernzielseite separat als Foto oder PDF anhängen">${esc(draft.ziele)}</textarea><p class="small">Geeignete Unterlagen: Lernzielblatt, Dossier oder Skript, Beispielaufgaben und – falls vorhanden – ein früherer Test oder eigene Lösungen.</p><h2>Deine Anfrage</h2><textarea id="sek2-prompt" rows="14" readonly aria-label="Vorbereitete Anfrage zum Kopieren">${esc(sek2MaterialPrompt(p, draft))}</textarea><button class="btn" id="sek2-copy">${icon('copy')} Anfrage kopieren</button><p id="sek2-copy-status" role="status"></p><p class="muted small">Dateien separat im Chat anhängen. Kopierter Text allein lädt keine Unterlagen hoch.</p></section>`;
+  const saveDraft = () => {
+    for (const k of ['fach','thema','schule','schuljahr','ziele']) draft[k] = $('#sek2-' + k).value;
+    store.set(key, draft); $('#sek2-prompt').value = sek2MaterialPrompt(p, draft);
+    $('#sek2-copy-status').textContent = '';
+  };
+  for (const k of ['fach','thema','schule','schuljahr','ziele']) $('#sek2-' + k).addEventListener(k === 'fach' ? 'change' : 'input', saveDraft);
+  $('#sek2-change-profile').addEventListener('click', () => openProfilePicker(bildungsweg(profile()) === p.bildungsweg ? undefined : p.bildungsweg));
+  $('#sek2-copy').addEventListener('click', async () => {
+    if (!draft.thema.trim()) { $('#sek2-copy-status').textContent = 'Gib zuerst das Thema ein.'; $('#sek2-thema').focus(); return; }
+    try { await navigator.clipboard.writeText($('#sek2-prompt').value); $('#sek2-copy-status').textContent = 'Kopiert. Jetzt zusammen mit den Unterlagen im Chat einfügen.'; }
+    catch { $('#sek2-prompt').focus(); $('#sek2-prompt').select(); $('#sek2-copy-status').textContent = 'Bitte den markierten Text selbst kopieren.'; }
+  });
 }
 
 /* ---------- Fortschritt ---------- */
@@ -243,7 +307,8 @@ async function route() {
   stopTimer();
   try {
     if (a === "t" && b) await renderTopic(b, c || "lernen", d);
-    else if (a === "material") await renderMaterial();
+    else if (a === "material") await renderMaterial(b, c);
+    else if (a === "bildung" && ["kanti", "bm"].includes(b)) renderSek2Home(profileForPath(b));
     else if (a === "alle") await renderAll();
     else renderHome();
   } catch (err) {
@@ -275,6 +340,7 @@ function homeHighlights() {
 
 function renderHome() {
   const p = profile();
+  if (isSek2(p)) { renderSek2Home(p); return; }
   if (!p) {
     view.innerHTML = `
       <section class="hero-banner hero-banner--welcome">
@@ -282,20 +348,21 @@ function renderHome() {
         <div class="hero-banner__body">
           <p class="hero-banner__eyebrow">Willkommen</p>
           <h1>Lernen, üben, Prüfung bestehen.</h1>
-          <p class="hero-banner__lead">Lerninhalte, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule. Wähle zuerst deine Klasse.</p>
-          <button class="btn btn--big btn--light" id="start">${icon("nmg")} Klasse wählen</button>
+          <p class="hero-banner__lead">Lerninhalte, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule. Wähle deinen Bildungsweg und das passende Ausbildungsjahr.</p>
+          <button class="btn btn--big btn--light" id="start">${icon("nmg")} Bildungsweg wählen</button>
         </div>
       </section>
+      ${educationEntrypoints()}
       ${homeHighlights()}
       ${howItWorks()}`;
     $("#start").addEventListener("click", openProfilePicker);
     return;
   }
-  const topics = INDEX.themen.filter((t) => topicMatches(t, p.klasse, p.stufe));
+  const topics = INDEX.themen.filter((t) => topicMatchesProfile(t, p));
   const planned = topics.filter((t) => t.status === "geplant").length;
   const ready = topics.length - planned;
   const readyTopics = topics.filter((t) => t.status !== "geplant");
-  const faecher = INDEX.faecher.filter((f) => (f.klassen ?? [1, 9]).length === 2 && p.klasse >= f.klassen[0] && p.klasse <= f.klassen[1]);
+  const faecher = subjectsForProfile(p);
   const fachIds = new Set(topics.map((t) => t.fach));
   const withTopics = faecher.filter((f) => fachIds.has(f.id));
   const without = faecher.filter((f) => !fachIds.has(f.id));
@@ -360,7 +427,7 @@ function renderHome() {
       </div>
       <a class="btn" href="#/material">So kommt es in die App ${icon("next")}</a>
     </section>
-    <p class="center"><a class="link" href="#/alle">Alle Themen aller Klassen ansehen</a></p>`;
+    ${educationEntrypoints()}<p class="center"><a class="link" href="#/alle">Alle Themen und Bildungswege ansehen</a></p>`;
 
   const started = (t) => {
     const prog = getProgress(t.id);
@@ -420,7 +487,7 @@ function renderHome() {
 }
 
 function continueCard(t) {
-  const f = fachById(t.fach);
+  const f = subjectForTopic(t);
   const cached = topicCache.get(t.id);
   const s = cached ? topicSummary(cached) : null;
   const pct = s && s.ueb ? Math.round((100 * s.ok) / s.ueb) : 0;
@@ -437,7 +504,7 @@ function continueCard(t) {
 }
 
 function topicRow(t) {
-  const f = fachById(t.fach);
+  const f = subjectForTopic(t);
   const cached = topicCache.get(t.id);
   const s = cached ? topicSummary(cached) : null;
   const pct = s && s.ueb ? Math.round((100 * s.ok) / s.ueb) : null;
@@ -453,7 +520,7 @@ function topicRow(t) {
 }
 
 function topicCard(t) {
-  const f = fachById(t.fach);
+  const f = subjectForTopic(t);
   const cached = topicCache.get(t.id);
   const s = cached ? topicSummary(cached) : null;
   const stufen = t.stufen?.length && hasStufen(t.klasse) ? t.stufen.map((id) => stufeById(id)?.short ?? id).join(" · ") : "";
@@ -462,7 +529,7 @@ function topicCard(t) {
     <a class="topic-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
       <span class="topic-card__top">
         <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
-        <span class="topic-card__kl">${t.klasse}. Kl.${stufen ? ` · ${esc(stufen)}` : ""}</span>
+        <span class="topic-card__kl">${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}</span>
       </span>
       <strong class="topic-card__title">${esc(t.titel)}</strong>
       <span class="topic-card__sub">${esc(t.untertitel ?? "")}</span>
@@ -486,12 +553,15 @@ function howItWorks() {
 
 async function renderAll() {
   const groups = new Map();
-  for (const t of INDEX.themen) groups.set(t.klasse, [...(groups.get(t.klasse) ?? []), t]);
-  const ks = [...groups.keys()].sort((a, b) => a - b);
-  view.innerHTML = `
-    <a class="back" href="#/">${icon("back")} Zurück</a>
-    <header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen</h1><p class="hero-banner__lead">${INDEX.themen.filter((t) => t.status !== "geplant").length} Themen von der ${ks[0] ?? 1}. bis zur ${ks.at(-1) ?? 9}. Klasse.</p></div></header>
-    ${ks.map((k) => `<section class="fach"><h2 class="fach__title"><span class="fach__icon klasse-badge">${k}</span>${k}. Klasse</h2><div class="topic-grid">${groups.get(k).map(topicCard).join("")}</div></section>`).join("") || `<p class="muted">Noch keine Themen.</p>`}`;
+  for (const t of INDEX.themen) {
+    const key = isSek2(t) ? `${t.bildungsweg}:${t.jahr ?? 0}` : `volksschule:${t.klasse}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(t);
+  }
+  const order = { volksschule:0, kanti:1, bm:2 };
+  const keys = [...groups.keys()].sort((a,b) => { const [wa,ja] = a.split(':'), [wb,jb] = b.split(':'); return order[wa]-order[wb] || +ja-+jb; });
+  document.title = 'Alle Bildungswege · Lernen';
+  view.innerHTML = `<a class="back" href="#/">${icon('back')} Zurück</a><header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen und Bildungswege</h1><p class="hero-banner__lead">${INDEX.themen.filter(t => t.status !== 'geplant').length} ausgearbeitete Themen. Weiterführende Bildungswege stehen für neues Schulmaterial bereit.</p></div></header>${educationEntrypoints()}${keys.map(k => { const list = groups.get(k); return `<section class="fach"><h2 class="fach__title">${esc(topicLevelLabel(list[0]))}</h2><div class="topic-grid">${list.map(topicCard).join('')}</div></section>`; }).join('')}`;
 }
 
 /* ---------- Thema ---------- */
@@ -513,12 +583,12 @@ async function renderTopic(id, tab, sub) {
     view.innerHTML = `<div class="empty"><h2>Thema nicht gefunden</h2><a class="btn" href="#/">Zur Startseite</a></div>`;
     return;
   }
-  const f = fachById(topic.fach);
+  const f = subjectForTopic(topic);
   document.title = `${topic.titel} · Lernen`;
   if (topic.status === "geplant") {
     view.innerHTML = `<div class="topic" style="--h:${f.hue}">
       <a class="back" href="#/">${icon("back")} Übersicht</a>
-      <header class="topic__head topic-banner">${HERO_DECOR}<div class="topic-banner__body"><p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${topic.klasse}. Klasse${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
+      <header class="topic__head topic-banner">${HERO_DECOR}<div class="topic-banner__body"><p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
       <section class="card"><span class="pill">Geplant</span><h2>Dieses Thema ist vorgemerkt</h2>
       <p>Die Themenübersicht ist angelegt. Lerntexte, Übungen und Testprüfung werden später ergänzt.</p>
       <p>Unterlagen und Lernziele aus der Schule helfen, das Thema passend auszuarbeiten.</p>
@@ -541,7 +611,7 @@ async function renderTopic(id, tab, sub) {
       <header class="topic__head topic-banner">
         ${HERO_DECOR}
         <div class="topic-banner__body">
-          <p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${topic.klasse}. Klasse${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
+          <p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
           <h1>${esc(topic.titel)}</h1>
           ${topic.untertitel ? `<p class="topic-banner__lead">${esc(topic.untertitel)}</p>` : ""}
           <ul class="topic-banner__facts">
@@ -725,7 +795,7 @@ function tabZiele(topic, body) {
 function printSpick(topic) {
   printHTML(`
     <h1>${esc(topic.titel)} – Lernspick</h1>
-    <p class="muted">${esc(fachById(topic.fach).label)} · ${topic.klasse}. Klasse</p>
+    <p class="muted">${esc(subjectForTopic(topic).label)} · ${esc(topicLevelLabel(topic))}</p>
     ${topic.lernzielBasis === "selbst-formuliert" ? `<p class="small"><strong>Eigene Lernziele:</strong> Vor einer Prüfung mit den Vorgaben der Lehrperson abgleichen.</p>` : ""}
     <div class="print-cols">
       ${topic.lernziele.map((lz) => `<div class="print-lz"><strong>${esc(lz.nr ?? lz.id)}. ${fmt(lz.text)}</strong><div>→ ${fmt(lz.antwort)}</div></div>`).join("")}
@@ -1314,7 +1384,7 @@ function printTask(a, nr, withSol) {
 function printExam(topic, ex, withSol) {
   printHTML(`
     <header class="p-head">
-      <div><p class="small">${esc(fachById(topic.fach).label)} · ${topic.klasse}. Klasse · ${withSol ? "LÖSUNGEN" : "TESTPRÜFUNG"}</p><h1>${esc(ex.titel)}</h1></div>
+      <div><p class="small">${esc(subjectForTopic(topic).label)} · ${esc(topicLevelLabel(topic))} · ${withSol ? "LÖSUNGEN" : "TESTPRÜFUNG"}</p><h1>${esc(ex.titel)}</h1></div>
       ${withSol ? "" : `<div class="p-name">Name: ____________________<br>Datum: ____________<br>Punkte: _____ / ${fmtNum(examMax(ex))} · Note: _____</div>`}
     </header>
     <p class="small">Richtzeit: ${ex.richtzeit} Minuten · Total ${fmtNum(examMax(ex))} Punkte${ex.hinweis ? ` · ${fmt(ex.hinweis)}` : ""}</p>
@@ -1347,7 +1417,9 @@ function tabMaterial(topic, body) {
     ${topicMediaHTML(topic.medien)}`;
 }
 
-async function renderMaterial() {
+async function renderMaterial(path, fach) {
+  const selected = ["kanti", "bm"].includes(path) ? profileForPath(path) : profile();
+  if (isSek2(selected)) { renderSek2Material(selected, fach); return; }
   document.title = "Material · Lernen";
   const repo = INDEX.repo;
   const p = profile();
@@ -1381,7 +1453,7 @@ async function renderMaterial() {
     <h2 class="page-sub">Bereits verarbeitetes Material</h2>
     ${INDEX.themen.filter((t) => t.status !== "geplant").map((t) => {
       const topic = topicCache.get(t.id);
-      return `<div class="card mat-row" style="--h:${fachById(t.fach).hue}"><span class="tag-label">${icon(fachById(t.fach).icon ?? t.fach)} ${esc(fachById(t.fach).label)}</span> <a class="link" href="#/t/${t.id}"><strong>${esc(t.titel)}</strong></a> <span class="muted small">${t.klasse}. Klasse</span>
+      return `<div class="card mat-row" style="--h:${fachById(t.fach).hue}"><span class="tag-label">${icon(fachById(t.fach).icon ?? t.fach)} ${esc(fachById(t.fach).label)}</span> <a class="link" href="#/t/${t.id}"><strong>${esc(t.titel)}</strong></a> <span class="muted small">${esc(topicLevelLabel(t))}</span>
         <ul class="files files--compact">${topic.quellen.map((q) => `<li><a class="file" href="${esc(q.datei)}" target="_blank" rel="noopener">${icon("file")}<span>${esc(q.titel)}</span></a></li>`).join("")}</ul></div>`;
     }).join("")}`;
   $("#copy").addEventListener("click", async (e) => {
@@ -1398,7 +1470,7 @@ document.addEventListener("keydown", (e) => {
 loadIndex().then(() => {
   // Themen der aktuellen Klasse vorladen, damit Fortschrittsbalken erscheinen
   const p = profile();
-  const pre = p ? INDEX.themen.filter((t) => topicMatches(t, p.klasse, p.stufe)) : [];
+  const pre = p ? INDEX.themen.filter((t) => topicMatchesProfile(t, p)) : [];
   Promise.all(pre.map((t) => loadTopic(t.id))).finally(route);
 });
 

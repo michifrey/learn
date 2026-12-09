@@ -1,6 +1,6 @@
 # Lernen – Anleitung für Claude
 
-Statische Lern-App (GitHub Pages, kein Build). Schüler:innen der 1.–9. Klasse (Aargau: Primar 1–6, Oberstufe 7–9 mit **Bez / Sek / Real**) lernen hier mit Inhalten, die aus hochgeladenem Unterrichtsmaterial erstellt werden.
+Statische Lern-App (GitHub Pages, kein Build). Schüler:innen der Volksschule (Aargau: Primar 1–6, Oberstufe 7–9 mit **Bez / Sek / Real**) sowie der **Kantonsschule und Berufsmaturität** lernen hier mit Inhalten aus hochgeladenem Unterrichtsmaterial.
 
 ## Wenn neues Material kommt
 
@@ -63,3 +63,13 @@ Note in der App: `1 + 5 · Punkte / Maximum`.
 - Neue Texte, Aufgaben und Skizzen eigenständig erstellen; die öffentliche Prisma-Themenübersicht als Strukturreferenz und zusätzliche fachliche Quellen getrennt dokumentieren.
 - Nach Änderungen `python3 tools/validate.py --fix` und `node tools/test_prisma.cjs` ausführen.
 
+
+## Sekundarstufe II: Kantonsschule und Berufsmaturität
+
+Die Bildungswege und Fächer sind im Index unter `bildungswege` konfiguriert. Für die weitere Bearbeitung gilt [docs/sekundarstufe-2.md](docs/sekundarstufe-2.md).
+
+- Keine Sek-II-Inhalte als «10. Klasse» oder als Primarklasse ablegen. `bildungsweg: "kanti"` oder `"bm"` und `jahr: 1` (oder `null` für jahrübergreifend) verwenden, ohne `klasse` und Bez/Sek/Real-Stufen.
+- BM-Themen können `ausrichtungen` und `modelle` eingrenzen. Kanti-Themen können `schwerpunkte` angeben. Fehlende Eingrenzung bedeutet allgemeines Material des Bildungswegs.
+- Unterrichtsmaterial und originale Lernziele bestimmen Niveau und Umfang. Kein vollständiges Lehrplanangebot oder fertiges Lernpaket behaupten, wenn die Unterlagen fehlen.
+- Die Materialvorbereitung erzeugt nur einen lokalen Anfrageentwurf. Dateien müssen separat im Chat angehängt oder ins Repository aufgenommen werden.
+- Prüfung: `python3 tools/validate.py --fix`, `node tools/test_bildungswege.cjs` und die bestehenden Tests.

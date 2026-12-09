@@ -107,7 +107,8 @@
       "klassen": [
         5,
         9
-      ]
+      ],
+      "sek2Label": "Informatik"
     },
     {
       "id": "musik",
@@ -117,6 +118,163 @@
         1,
         9
       ]
+    },
+    {
+      "id": "biologie",
+      "label": "Biologie",
+      "hue": 140,
+      "icon": "bio",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "chemie",
+      "label": "Chemie",
+      "hue": 175,
+      "icon": "nt",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "physik",
+      "label": "Physik",
+      "hue": 215,
+      "icon": "nt",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "geschichte",
+      "label": "Geschichte und Politik",
+      "hue": 30,
+      "icon": "rzg",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "geografie",
+      "label": "Geografie",
+      "hue": 165,
+      "icon": "rzg",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "wirtschaft-recht",
+      "label": "Wirtschaft und Recht",
+      "hue": 45,
+      "icon": "wah",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "rechnungswesen",
+      "label": "Finanz- und Rechnungswesen",
+      "hue": 205,
+      "icon": "mathe",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "sozialwissenschaften",
+      "label": "Sozialwissenschaften",
+      "hue": 335,
+      "icon": "erg",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "gestaltung",
+      "label": "Gestaltung, Kunst und Kultur",
+      "hue": 290,
+      "icon": "pencil",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "information-kommunikation",
+      "label": "Information und Kommunikation",
+      "hue": 190,
+      "icon": "mi",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "technik-umwelt",
+      "label": "Technik und Umwelt",
+      "hue": 155,
+      "icon": "nt",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "weitere-sprachen",
+      "label": "Weitere Sprachen",
+      "hue": 270,
+      "icon": "englisch",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "philosophie",
+      "label": "Philosophie",
+      "hue": 320,
+      "icon": "erg",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ]
+    },
+    {
+      "id": "projektarbeit",
+      "label": "Projekt- und Maturitätsarbeiten",
+      "hue": 225,
+      "icon": "book",
+      "klassen": [],
+      "bildungswege": [
+        "kanti",
+        "bm"
+      ],
+      "labels": {
+        "bm": "Interdisziplinäre Projektarbeit (IDPA)"
+      }
     }
   ],
   "themen": [
@@ -858,6 +1016,184 @@
         "9 Wortpakete",
         "4 Spielarten"
       ]
+    }
+  ],
+  "bildungswege": [
+    {
+      "id": "volksschule",
+      "label": "Primar & Oberstufe",
+      "short": "Schule",
+      "beschreibung": "1.–9. Klasse · Primar, Bez, Sek und Real",
+      "jahre": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "kanti",
+      "label": "Kantonsschule / Gymnasium",
+      "short": "Kanti",
+      "beschreibung": "Ausbildungsjahr, Fach und optionales Schwerpunktfach",
+      "jahre": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "faecher": [
+        "deutsch",
+        "franz",
+        "englisch",
+        "mathe",
+        "biologie",
+        "chemie",
+        "physik",
+        "geschichte",
+        "geografie",
+        "wirtschaft-recht",
+        "mi",
+        "musik",
+        "gestaltung",
+        "weitere-sprachen",
+        "philosophie",
+        "projektarbeit"
+      ],
+      "quelle": {
+        "titel": "Kanton Aargau: Fächer und Aufbau Gymnasium",
+        "url": "https://www.ag.ch/de/themen/bildung-forschung/mittelschulen/gymnasium/faecher-aufbau"
+      }
+    },
+    {
+      "id": "bm",
+      "label": "Berufsmaturität",
+      "short": "BM",
+      "beschreibung": "BM 1 oder BM 2 · Ausbildungsjahr und Ausrichtung",
+      "jahre": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "faecher": [
+        "deutsch",
+        "franz",
+        "englisch",
+        "mathe",
+        "physik",
+        "chemie",
+        "biologie",
+        "wirtschaft-recht",
+        "rechnungswesen",
+        "geschichte",
+        "sozialwissenschaften",
+        "gestaltung",
+        "information-kommunikation",
+        "technik-umwelt",
+        "projektarbeit"
+      ],
+      "modelle": [
+        {
+          "id": "bm1",
+          "label": "BM 1 · während der beruflichen Grundbildung"
+        },
+        {
+          "id": "bm2",
+          "label": "BM 2 · nach der beruflichen Grundbildung"
+        }
+      ],
+      "ausrichtungen": [
+        {
+          "id": "technik",
+          "label": "Technik, Architektur, Life Sciences",
+          "faecher": [
+            "deutsch",
+            "franz",
+            "englisch",
+            "mathe",
+            "physik",
+            "chemie",
+            "biologie",
+            "wirtschaft-recht",
+            "geschichte",
+            "projektarbeit"
+          ]
+        },
+        {
+          "id": "wirtschaft",
+          "label": "Wirtschaft und Dienstleistungen",
+          "faecher": [
+            "deutsch",
+            "franz",
+            "englisch",
+            "mathe",
+            "rechnungswesen",
+            "wirtschaft-recht",
+            "geschichte",
+            "technik-umwelt",
+            "projektarbeit"
+          ]
+        },
+        {
+          "id": "gesundheit",
+          "label": "Gesundheit und Soziales",
+          "faecher": [
+            "deutsch",
+            "franz",
+            "englisch",
+            "mathe",
+            "sozialwissenschaften",
+            "biologie",
+            "chemie",
+            "physik",
+            "geschichte",
+            "wirtschaft-recht",
+            "technik-umwelt",
+            "projektarbeit"
+          ]
+        },
+        {
+          "id": "gestaltung",
+          "label": "Gestaltung und Kunst",
+          "faecher": [
+            "deutsch",
+            "franz",
+            "englisch",
+            "mathe",
+            "gestaltung",
+            "information-kommunikation",
+            "geschichte",
+            "technik-umwelt",
+            "projektarbeit"
+          ]
+        },
+        {
+          "id": "natur",
+          "label": "Natur, Landschaft und Lebensmittel",
+          "faecher": [
+            "deutsch",
+            "franz",
+            "englisch",
+            "mathe",
+            "biologie",
+            "chemie",
+            "physik",
+            "geschichte",
+            "wirtschaft-recht",
+            "projektarbeit"
+          ]
+        }
+      ],
+      "quelle": {
+        "titel": "SBFI: Berufsmaturität",
+        "url": "https://www.sbfi.admin.ch/de/berufsmaturitaet"
+      }
     }
   ]
 }
