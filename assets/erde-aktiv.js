@@ -6,10 +6,19 @@ const ROUTES = [
   ['mond','Mond bewegen','Stellung und Anblick von der Erde verbinden','Lernziel 2'],
   ['gezeiten','Gezeiten entdecken','Küstenort und Wasserstand gleichzeitig verfolgen','Lernziel 3'],
   ['zeit','Zeittrainer','Ortszeit und Zeitzonen Schritt für Schritt','Lernziel 4'],
+  ['schulzeit','Gradnetz und Sommerzeit','Karte lesen und die Uhrzeiten des Schulblatts üben','Lernziel 4'],
   ['zeitmodell','Zeitzonen-Modell','Uhrzeiten und Längengrade mit Reglern verändern','Lernziel 4'],
   ['jahreszeiten','Jahreszeiten entdecken','Achse, Sonnenhöhe und Tageslänge vergleichen','Lernziel 5'],
   ['erklaeren','Erkläre das Bild','Erst selbst beschreiben, dann vergleichen','Alle fünf Lernziele'],
   ['fehler','Fehler finden','Eine falsche Erklärung richtigstellen','Alle fünf Lernziele'],
+];
+// The coordinates are the exercise givens, not a claim of survey precision.
+export const SCHOOL_TIME_PAIRS = [
+  {a:802,b:1264,aName:'Berlin',bName:'Warschau',task:'d1',coords:'52°31′ N / 13°22′ E → 52°19′ N / 21°04′ E'},
+  {a:802,b:-223,aName:'Berlin',bName:'Madrid',task:'d2',coords:'52°31′ N / 13°22′ E → 40°25′ N / 3°43′ W'},
+  {a:1264,b:-223,aName:'Warschau',bName:'Madrid',task:'d3',coords:'52°19′ N / 21°04′ E → 40°25′ N / 3°43′ W'},
+  {a:7285,b:5255,aName:'Schanghai',bName:'Ürümqi',task:'e',coords:'31°15′ N / 121°25′ E → 43°49′ N / 87°35′ E'},
+  {a:5301,b:4375,aName:'Kolkata',bName:'Mumbai',task:'f',coords:'22°27′ N / 88°21′ E → 18°57′ N / 72°55′ E'},
 ];
 const GOAL_ROUTE = {1:'planeten',2:'mond',3:'gezeiten',4:'zeit',5:'jahreszeiten'};
 const TAU = Math.PI * 2;
@@ -120,8 +129,8 @@ export function timePracticeSketch(q,mode,step,finished=false) {
       text(400,56,'0° = Nullmeridian · gleiche Uhrzeiten werden gleichzeitig verglichen','text-anchor="middle" class="small-label"')+
       line(xa,85,xa,220,'stroke="#2467aa" stroke-width="4"')+line(xb,95,xb,233,'stroke="#008374" stroke-width="4"')+
       `<circle cx="${xa}" cy="125" r="9" fill="#2467aa"/><circle cx="${xb}" cy="190" r="9" fill="#008374"/>`+
-      text(xa,77,`A · ${lon(q.a)}`,'text-anchor="middle" class="small-label"')+
-      text(xb,269,`B · ${lon(q.b)}`,'text-anchor="middle" class="small-label"')+
+      text(xa,77,`A${q.aName?' ('+q.aName+')':''} · ${lon(q.a)}`,`text-anchor="${xa<200?'start':xa>600?'end':'middle'}" class="small-label"`)+
+      text(xb,269,`B${q.bName?' ('+q.bName+')':''} · ${lon(q.b)}`,`text-anchor="${xb<200?'start':xb>600?'end':'middle'}" class="small-label"`)+
       arrow(xa,arrowY,xb,arrowY,'#008374')+
       text(400,321,shown>=1?`Längenabstand: ${r.arcminutes}′ = ${Math.floor(r.arcminutes/60)}°${String(r.arcminutes%60).padStart(2,'0')}′`:'Wie viele Bogenminuten liegen zwischen A und B?','text-anchor="middle"')+
       text(400,360,shown>=2?`${r.arcminutes}′ × 4 s = ${r.seconds} s Zeitunterschied`:'1° = 60′ · 1′ Längenabstand entspricht 4 Sekunden Zeit','text-anchor="middle"')+
@@ -191,6 +200,9 @@ export function renderEarthLab(topic,root,sub,api) {
   const toggleLabels=callback=>{const el=$('#earth-labels');if(el)el.addEventListener('change',()=>callback(el.checked));};
   const labelsControl='<label class="earth-switch"><input type="checkbox" id="earth-labels" checked> Beschriftungen und Erklärung zeigen</label>';
   const modelNote='<p class="small muted">Vereinfachtes Lernmodell. Grössen und Abstände sind nicht massstabsgetreu.</p>';
+  if(route==='schulzeit') {
+    api.renderSchoolTime(root,{shell,esc,topicId:topic.id});return;
+  }
   if(route==='zeitmodell') {
     api.renderTimeModel(root,{shell,esc,topicId:topic.id});return;
   }
@@ -239,6 +251,7 @@ export function renderEarthLab(topic,root,sub,api) {
       {a:555,b:-90,base:47400,label:'A: 9°15′ E · B: 1°30′ W · In A: 13:10:00 wahre Ortszeit'},
       {a:513,b:483,base:43200,label:'A (Zürich): 8°33′ E · B (Aarau): 8°03′ E · In A: 12:00:00 wahre Ortszeit'},
       {a:-150,b:225,base:35100,label:'A: 2°30′ W · B: 3°45′ E · In A: 09:45:00 wahre Ortszeit'},
+      ...SCHOOL_TIME_PAIRS.map(q=>({...q,base:43200,label:`Schulaufgabe ${q.task}: A ${q.aName} → B ${q.bName}. ${q.coords}. Für den letzten Rechenschritt nehmen wir an: In A ist es 12:00:00 wahre Ortszeit.`})),
     ];
     const flights=[
       {base:1060,origin:60,duration:615,target:540,label:'Abflug: Montag 17:40 · Zürich UTC+1 · Flugzeit: 10 h 15 min · Ziel: UTC+9'},
@@ -252,9 +265,10 @@ export function renderEarthLab(topic,root,sub,api) {
       const hints=mode==='ort'?['Wandle Grad in Bogenminuten um: 1° = 60′. Bei E und W liegen die Orte auf verschiedenen Seiten des Nullmeridians.','Multipliziere den Abstand in Bogenminuten mit 4 Sekunden.','Östlich ist die wahre Ortszeit voraus, westlich zurück.','Addiere die Zeitdifferenz für Osten, subtrahiere sie für Westen. Achte auf Sekunden.']:['UTC = örtliche Uhrzeit minus UTC-Offset. Beachte einen möglichen Tageswechsel.','Rechne die Flugzeit zur UTC-Abflugzeit dazu.','Örtliche Zielzeit = UTC-Ankunftszeit plus Ziel-Offset.'];
       const entry=mode==='ort'&&step===2?'<label for="time-answer">Lage von B</label><select id="time-answer"><option value="">Bitte wählen</option><option value="ost">östlicher · Zeit addieren</option><option value="west">westlicher · Zeit subtrahieren</option></select>':`<label for="time-answer">${mode==='ort'&&step<2?(step===0?'Abstand in Bogenminuten (′)':'Zeitunterschied in Sekunden'):'Uhrzeit '+(mode==='ort'?'HH:MM:SS':'HH:MM')}</label><input id="time-answer" type="text" autocomplete="off" ${mode==='ort'&&step<2?'inputmode="decimal"':''}>${mode==='zone'?'<label for="time-day">Wochentag</label><select id="time-day"><option value="">Bitte wählen</option><option value="-1">Sonntag (Vortag)</option><option value="0">Montag</option><option value="1">Dienstag</option><option value="2">Mittwoch</option></select>':''}`;
       const result=mode==='ort'?`Abstand: ${r.arcminutes}′ → ${r.seconds} s Zeitunterschied. B liegt ${r.direction==='ost'?'östlicher: addieren':'westlicher: subtrahieren'}. Ergebnis: ${clock(r.time)} wahre Ortszeit.`:r.map((v,i)=>`${['Abflug UTC','Ankunft UTC','Ankunft am Ziel'][i]}: ${['Sonntag','Montag','Dienstag','Mittwoch'][v.day+1]} ${v.time}`).join('<br>');
-      shell('Zeittrainer',`<div class="card earth-controls"><div class="earth-presets"><button class="btn ${mode==='ort'?'':'btn--ghost'}" id="time-local" aria-pressed="${mode==='ort'}">Wahre Ortszeit</button><button class="btn ${mode==='zone'?'':'btn--ghost'}" id="time-zone" aria-pressed="${mode==='zone'}">Zeitzonen und Flugzeit</button></div><p>${mode==='ort'?'Hier rechnest du mit geografischen Längen und Sonnenzeit. Die gesetzliche Schweizer Uhrzeit spielt in diesen Aufgaben keine Rolle.':'Hier rechnest du mit den ausdrücklich angegebenen UTC-Offsets. Geografische Längen brauchst du nicht.'}</p><p class="box box--merke"><strong>${q.label}</strong></p>${timePracticeSketch(q,mode,step,finished)}${finished?`<h3>Alle Schritte geschafft</h3><p>${result}</p><p>Erkläre den Rechenweg noch einmal ohne Vorlage.</p><button class="btn" id="time-new">Nächstes Beispiel</button>`:`<p class="eyebrow">Schritt ${step+1} von ${prompts.length}</p><h3>${prompts[step]}</h3><div class="earth-entry">${entry}</div><div class="earth-presets"><button class="btn" id="time-check">Schritt prüfen</button><button class="btn btn--ghost" id="time-hint">Tipp zeigen</button><button class="btn" id="time-next" hidden>${step===prompts.length-1?'Rechenweg ansehen':'Nächster Schritt'}</button></div><p id="time-feedback" role="status"></p><p id="time-help" class="box box--tipp" hidden>${hints[step]}</p>`}<details><summary>Die beiden Regeln unterscheiden</summary><p><strong>Ortszeit:</strong> 15° = 1 h · 1° = 4 min · 1′ = 4 s. Osten voraus, Westen zurück.</p><p><strong>Zonenzeit:</strong> erst auf UTC umrechnen, dann Flugzeit addieren, dann Ziel-Offset anwenden. Datum mitführen. MEZ: UTC+1, MESZ: UTC+2. An der Datumsgrenze gilt beim Überqueren nach Osten: Datum −1 Tag; nach Westen: +1 Tag.</p></details></div>`);
+      shell('Zeittrainer',`<div class="card earth-controls"><div class="earth-presets"><button class="btn ${mode==='ort'?'':'btn--ghost'}" id="time-local" aria-pressed="${mode==='ort'}">Wahre Ortszeit</button><button class="btn ${mode==='zone'?'':'btn--ghost'}" id="time-zone" aria-pressed="${mode==='zone'}">Zeitzonen und Flugzeit</button></div><p>${mode==='ort'?'Hier rechnest du mit geografischen Längen und Sonnenzeit. Die gesetzliche Schweizer Uhrzeit spielt in diesen Aufgaben keine Rolle.':'Hier rechnest du mit den ausdrücklich angegebenen UTC-Offsets. Geografische Längen brauchst du nicht.'}</p><label for="time-example">Aufgabe wählen</label><select id="time-example">${(mode==='ort'?local:flights).map((v,i)=>`<option value="${i}" ${i===example?'selected':''}>${v.task?'Schulaufgabe '+v.task+': '+v.aName+' – '+v.bName:'Beispiel '+(i+1)}</option>`).join('')}</select><p><a href="${link('schulzeit')}">Karte, Gradnetz und Sommerzeit üben →</a></p><p class="box box--merke"><strong>${q.label}</strong></p>${q.task?'<p class="small">Nur die Länge E/W zählt für die Ortszeit. Die Breite N/S brauchst du hier nicht. Das Schulblatt verlangt die Zeitdifferenz; die Uhrzeit in Schritt 4 ist eine zusätzliche Übung.</p>':''}${timePracticeSketch(q,mode,step,finished)}${finished?`<h3>Alle Schritte geschafft</h3><p>${result}</p><p>Erkläre den Rechenweg noch einmal ohne Vorlage.</p><button class="btn" id="time-new">Nächstes Beispiel</button>`:`<p class="eyebrow">Schritt ${step+1} von ${prompts.length}</p><h3>${prompts[step]}</h3><div class="earth-entry">${entry}</div><div class="earth-presets"><button class="btn" id="time-check">Schritt prüfen</button><button class="btn btn--ghost" id="time-hint">Tipp zeigen</button><button class="btn" id="time-next" hidden>${step===prompts.length-1?'Rechenweg ansehen':'Nächster Schritt'}</button></div><p id="time-feedback" role="status"></p><p id="time-help" class="box box--tipp" hidden>${hints[step]}</p>`}<details><summary>Die beiden Regeln unterscheiden</summary><p><strong>Ortszeit:</strong> 15° = 1 h · 1° = 4 min · 1′ = 4 s. Osten voraus, Westen zurück.</p><p><strong>Zonenzeit:</strong> erst auf UTC umrechnen, dann Flugzeit addieren, dann Ziel-Offset anwenden. Datum mitführen. MEZ: UTC+1, MESZ: UTC+2. An der Datumsgrenze gilt beim Überqueren nach Osten: Datum −1 Tag; nach Westen: +1 Tag.</p></details></div>`);
       for(const m of ['ort','zone'])$(m==='ort'?'#time-local':'#time-zone').addEventListener('click',()=>{mode=m;example=0;step=0;finished=false;draw()});
-      if(finished){$('#time-new').addEventListener('click',()=>{example=(example+1)%4;step=0;finished=false;draw()});return;}
+      $('#time-example').addEventListener('change',e=>{example=Number(e.target.value);step=0;finished=false;draw()});
+      if(finished){$('#time-new').addEventListener('click',()=>{example=(example+1)%(mode==='ort'?local.length:flights.length);step=0;finished=false;draw()});return;}
       $('#time-hint').addEventListener('click',()=>{$('#time-help').hidden=false});
       $('#time-check').addEventListener('click',()=>{
         if($('#time-check').disabled)return;

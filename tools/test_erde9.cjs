@@ -10,7 +10,7 @@ vm.runInContext(code+'\nthis.api={loadTopic,renderHome,tabKarten,deck,grade,maxP
 (async()=>{
  const a=context.api;a.seed(index,8,'bez');const t=await a.loadTopic('rzg-sonnensystem-erde-9');assert(t);assert.equal(t.klasse,8);assert.equal(t.fach,'rzg');
  const meta=index.themen.find(x=>x.id===t.id);assert(a.topicMatches(meta,8,'bez'));assert(!a.topicMatches(meta,5,'bez'));assert(!a.topicMatches(meta,8,'sek'));
- assert.equal(t.lernziele.length,5);assert.equal(t.karten.length,32);assert.equal(t.uebungen.length,20);
+ assert.equal(t.lernziele.length,5);assert.equal(t.karten.length,38);assert.equal(t.uebungen.length,28);
  const exam=t.pruefungen[0];assert.equal(exam.aufgaben.reduce((sum,x)=>sum+a.maxPunkte(x),0),60);
  for(const z of t.lernziele){assert(t.karten.some(k=>k.lernziel===z.id));assert(t.uebungen.some(e=>e.lernziel===z.id));assert(exam.aufgaben.some(e=>e.lernziel===z.id));}
  for(const task of [...exam.aufgaben,...t.uebungen]){
@@ -37,5 +37,5 @@ vm.runInContext(code+'\nthis.api={loadTopic,renderHome,tabKarten,deck,grade,maxP
   assert(view.innerHTML.includes('href="#/t/rzg-sonnensystem-erde-9"'));
   assert(view.innerHTML.includes('8. Kl. · Bez'));
  }
- console.log('✓ Erde9: Bez-only route, five school goals, 32 cards, 20 exercises, 60-point exam; Amélie: 20 visual cards and working filter/flip verified.');
+ console.log('✓ Erde9: Bez-only route, five school goals, 38 cards, 28 exercises, 60-point exam; Amélie: 20 visual cards and working filter/flip verified.');
 })().catch(e=>{console.error(e);process.exitCode=1});
