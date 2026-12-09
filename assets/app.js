@@ -425,7 +425,7 @@ function continueCard(t) {
   const s = cached ? topicSummary(cached) : null;
   const pct = s && s.ueb ? Math.round((100 * s.ok) / s.ueb) : 0;
   return `
-    <a class="continue-card" href="#/t/${esc(t.id)}" style="--h:${f.hue}">
+    <a class="continue-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
       <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
       <strong>${esc(t.titel)}</strong>
       <span class="continue-card__foot">
@@ -442,7 +442,7 @@ function topicRow(t) {
   const s = cached ? topicSummary(cached) : null;
   const pct = s && s.ueb ? Math.round((100 * s.ok) / s.ueb) : null;
   return `
-    <a class="topic-row" href="#/t/${esc(t.id)}" style="--h:${f.hue}">
+    <a class="topic-row" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
       <span class="topic-row__icon">${icon(f.icon ?? f.id)}</span>
       <span class="topic-row__main"><strong>${esc(t.titel)}</strong><small>${esc(t.untertitel ?? "")}</small></span>
       ${t.status === "geplant" ? `<span class="pill">Geplant</span>` : ""}
@@ -459,7 +459,7 @@ function topicCard(t) {
   const stufen = t.stufen?.length && hasStufen(t.klasse) ? t.stufen.map((id) => stufeById(id)?.short ?? id).join(" · ") : "";
   const pct = s && s.ok ? Math.round((100 * s.ok) / s.ueb) : null;
   return `
-    <a class="topic-card" href="#/t/${esc(t.id)}" style="--h:${f.hue}">
+    <a class="topic-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
       <span class="topic-card__top">
         <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
         <span class="topic-card__kl">${t.klasse}. Kl.${stufen ? ` · ${esc(stufen)}` : ""}</span>
@@ -532,7 +532,7 @@ async function renderTopic(id, tab, sub) {
     ueben: topic.uebungen.length,
     pruefung: topic.pruefungen.length,
     material: topic.quellen.length,
-    spiel: topic.lernspiel?.aufgaben?.length ?? 0,
+    spiel: topic.lernspiel?.typ === "wortschatz" ? 1 : topic.lernspiel?.aufgaben?.length ?? 0,
     aktiv: topic.aktiv ? 1 : 0,
   };
   view.innerHTML = `
@@ -977,8 +977,18 @@ const selfPoints = (el) => $$("[data-crit]:checked", el).reduce((s, x) => s + +x
 
 /* ----- Kurzes Lernspiel mit vorhandener Aufgabenbewertung ----- */
 
-function tabLernspiel(topic, body) {
+async function tabLernspiel(topic, body) {
   const game = topic.lernspiel;
+  if (game?.typ === "wortschatz") {
+    body.innerHTML = '<p role="status">Wörtchenspiel wird geladen …</p>';
+    try {
+      const { renderWordGame } = await import("./woertchenspiel.js?v=1");
+      if (body.isConnected) renderWordGame(topic, body, { esc });
+    } catch {
+      if (body.isConnected) body.innerHTML = '<p>Das Wörtchenspiel konnte nicht geladen werden. Lade die Seite neu.</p>';
+    }
+    return;
+  }
   const rounds = game?.aufgaben ?? [];
   let position = 0;
   let correct = 0;

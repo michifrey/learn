@@ -1,0 +1,629 @@
+{
+  "lernzielBasis": "selbst-formuliert",
+  "hinweis": "Eigene Trainingsauswahl für die 5. Klasse. Die Wörter sind keine vollständige oder verbindliche Lernwortliste einer Lehrmittel-Unit. Aktuelle Schulwörter können als eigene Pakete ergänzt werden.",
+  "quellen": [],
+  "referenzen": [
+    {
+      "titel": "Kanton Aargau: Lehrmittel und Stoffpläne Englisch",
+      "url": "https://www.schulen-aargau.ch/regelschule/unterricht/lehrplan-lehrmittel"
+    },
+    {
+      "titel": "dis donc! – offizieller Wortschatztrainer",
+      "url": "https://www.lmvz.ch/lehrmittel/dis-donc/wortschatztrainer"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "kurz": "Wörter verstehen",
+      "text": "Ich kann Wörter mithilfe von Bildern verstehen und passende Übersetzungen zuordnen.",
+      "antwort": "Schau das Bild an, lies das deutsche Wort und suche die passende Übersetzung.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "kurz": "Aus dem Kopf schreiben",
+      "text": "Ich kann geübte Wörter aus dem Kopf in der anderen Sprache schreiben.",
+      "antwort": "Decke das fremdsprachige Wort zu. Schreibe es aus dem Kopf und vergleiche danach.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "kurz": "Genau hinschauen und zuhören",
+      "text": "Ich achte auf Artikel, besondere Buchstaben und die Aussprache.",
+      "antwort": "Lerne die Artikel mit. Höre das Wort an und sprich es nach, wenn dein Gerät eine passende Sprachstimme hat.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "kurz": "Schwierige Wörter wiederholen",
+      "text": "Ich kann schwierige Wörter erkennen und in kurzen Runden wiederholen.",
+      "antwort": "Nach einer falschen Antwort oder einem Tipp wird das Wort nochmals zum Üben vorgeschlagen. Wiederhole später ohne Vorlage.",
+      "gruppe": "Eigene Lernziele zum Worttraining"
+    }
+  ],
+  "lernen": [
+    {
+      "id": "start",
+      "titel": "So spielst du die Wörterreise",
+      "lernziele": [
+        "1",
+        "2"
+      ],
+      "intro": "Öffne den Reiter «Lernspiel». Dort kannst du sofort mit einem Wortpaket starten.",
+      "bloecke": [
+        {
+          "t": "liste",
+          "items": [
+            "Entdecken: Bild, Wort und Übersetzung anschauen.",
+            "Paare finden: Zwei passende Wörter antippen.",
+            "Schreiben: Übersetzung aus dem Kopf eingeben.",
+            "Hören & schreiben: Wort anhören und aufschreiben, falls eine Sprachstimme vorhanden ist."
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Eine Runde mit sechs Wörtern reicht für den Anfang. Lieber später nochmals kurz üben."
+        }
+      ]
+    },
+    {
+      "id": "genau",
+      "titel": "Artikel, Aussprache und Schreibweise",
+      "lernziele": [
+        "3"
+      ],
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Lerne die Artikel mit. Höre das Wort an und sprich es nach, wenn dein Gerät eine passende Sprachstimme hat."
+        },
+        {
+          "t": "merke",
+          "text": "Im Spiel werden Gross- und Kleinschreibung nicht bewertet. In der Schule schreibst du Wörter mit der richtigen Gross- und Kleinschreibung."
+        }
+      ]
+    },
+    {
+      "id": "eigene-woerter",
+      "titel": "Die eigene Unit hinzufügen",
+      "lernziele": [
+        "4"
+      ],
+      "bloecke": [
+        {
+          "t": "schritte",
+          "titel": "Eigene Schulwörter",
+          "items": [
+            "Im Lernspiel «Eigene Schulwörter hinzufügen oder sichern» öffnen.",
+            "Name und Unit eingeben. Pro Zeile ein Wortpaar: Deutsch; Fremdsprache.",
+            "Paket speichern, auswählen und eine kurze Runde starten."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Eigene Listen und Spielstände bleiben in diesem Browser. Zum Übertragen auf ein anderes Gerät die Wortliste als Text anzeigen, kopieren und dort neu einfügen."
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "vorne": "🐘 ein Elefant",
+      "hinten": "an elephant",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦒 eine Giraffe",
+      "hinten": "a giraffe",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐒 ein Affe",
+      "hinten": "a monkey",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐅 ein Tiger",
+      "hinten": "a tiger",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦁 ein Löwe",
+      "hinten": "a lion",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐬 ein Delfin",
+      "hinten": "a dolphin",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚠️ gefährlich",
+      "hinten": "dangerous",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💪 stark",
+      "hinten": "strong",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚡ schnell",
+      "hinten": "fast",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐌 langsam",
+      "hinten": "slow",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🦒 gross (von hoher Gestalt)",
+      "hinten": "tall",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🐭 klein",
+      "hinten": "small",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏊 schwimmen",
+      "hinten": "to swim",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📖 lesen",
+      "hinten": "to read",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "✏️ zeichnen",
+      "hinten": "to draw",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎤 singen",
+      "hinten": "to sing",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "💃 tanzen",
+      "hinten": "to dance",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "⚽ Fussball spielen",
+      "hinten": "to play football",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🚲 Velo fahren",
+      "hinten": "to ride a bike",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎧 Musik hören",
+      "hinten": "to listen to music",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 das Wochenende",
+      "hinten": "the weekend",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🤝 ein Freund",
+      "hinten": "a friend",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎲 ein Spiel",
+      "hinten": "a game",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎨 ein Hobby",
+      "hinten": "a hobby",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🧑‍🏫 die Lehrperson",
+      "hinten": "the teacher",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🏫 das Klassenzimmer",
+      "hinten": "the classroom",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🗓️ der Stundenplan",
+      "hinten": "the timetable",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📝 die Hausaufgaben",
+      "hinten": "homework",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🛝 der Pausenplatz",
+      "hinten": "the playground",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📚 die Bibliothek",
+      "hinten": "the library",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Montag",
+      "hinten": "Monday",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Dienstag",
+      "hinten": "Tuesday",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Mittwoch",
+      "hinten": "Wednesday",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Donnerstag",
+      "hinten": "Thursday",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "📅 Freitag",
+      "hinten": "Friday",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "🎒 die Schultasche",
+      "hinten": "the schoolbag",
+      "lernziel": "1"
+    }
+  ],
+  "uebungen": [
+    {
+      "id": "en-zuordnen-0-0",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🐘 Was bedeutet «ein Elefant» auf Englisch?",
+      "optionen": [
+        "an elephant",
+        "a giraffe",
+        "a monkey",
+        "a tiger"
+      ],
+      "richtig": 0,
+      "erklaerung": "ein Elefant = an elephant"
+    },
+    {
+      "id": "en-zuordnen-0-3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🐅 Was bedeutet «ein Tiger» auf Englisch?",
+      "optionen": [
+        "a tiger",
+        "an elephant",
+        "a giraffe",
+        "a monkey"
+      ],
+      "richtig": 0,
+      "erklaerung": "ein Tiger = a tiger"
+    },
+    {
+      "id": "en-zuordnen-1-0",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🏊 Was bedeutet «schwimmen» auf Englisch?",
+      "optionen": [
+        "to swim",
+        "to read",
+        "to draw",
+        "to sing"
+      ],
+      "richtig": 0,
+      "erklaerung": "schwimmen = to swim"
+    },
+    {
+      "id": "en-zuordnen-1-3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🎤 Was bedeutet «singen» auf Englisch?",
+      "optionen": [
+        "to sing",
+        "to swim",
+        "to read",
+        "to draw"
+      ],
+      "richtig": 0,
+      "erklaerung": "singen = to sing"
+    },
+    {
+      "id": "en-zuordnen-2-0",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "🧑‍🏫 Was bedeutet «die Lehrperson» auf Englisch?",
+      "optionen": [
+        "the teacher",
+        "the classroom",
+        "the timetable",
+        "homework"
+      ],
+      "richtig": 0,
+      "erklaerung": "die Lehrperson = the teacher"
+    },
+    {
+      "id": "en-zuordnen-2-3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "📝 Was bedeutet «die Hausaufgaben» auf Englisch?",
+      "optionen": [
+        "homework",
+        "the teacher",
+        "the classroom",
+        "the timetable"
+      ],
+      "richtig": 0,
+      "erklaerung": "die Hausaufgaben = homework"
+    }
+  ],
+  "pruefungen": [],
+  "lernspiel": {
+    "typ": "wortschatz",
+    "titel": "Wörterreise – Englisch",
+    "sprache": "en",
+    "lehrmittel": "Double Decker 3",
+    "hinweis": "Eigene Trainingswörter für die 5. Klasse; keine offizielle Unit-Lernwortliste.",
+    "pakete": [
+      {
+        "id": "en-animals",
+        "title": "🐘 Tiere und Eigenschaften",
+        "unit": "Eigenes Training",
+        "words": [
+          {
+            "id": "en-animals-1",
+            "de": "ein Elefant",
+            "foreign": "an elephant",
+            "emoji": "🐘"
+          },
+          {
+            "id": "en-animals-2",
+            "de": "eine Giraffe",
+            "foreign": "a giraffe",
+            "emoji": "🦒"
+          },
+          {
+            "id": "en-animals-3",
+            "de": "ein Affe",
+            "foreign": "a monkey",
+            "emoji": "🐒"
+          },
+          {
+            "id": "en-animals-4",
+            "de": "ein Tiger",
+            "foreign": "a tiger",
+            "emoji": "🐅"
+          },
+          {
+            "id": "en-animals-5",
+            "de": "ein Löwe",
+            "foreign": "a lion",
+            "emoji": "🦁"
+          },
+          {
+            "id": "en-animals-6",
+            "de": "ein Delfin",
+            "foreign": "a dolphin",
+            "emoji": "🐬"
+          },
+          {
+            "id": "en-animals-7",
+            "de": "gefährlich",
+            "foreign": "dangerous",
+            "emoji": "⚠️"
+          },
+          {
+            "id": "en-animals-8",
+            "de": "stark",
+            "foreign": "strong",
+            "emoji": "💪"
+          },
+          {
+            "id": "en-animals-9",
+            "de": "schnell",
+            "foreign": "fast",
+            "emoji": "⚡"
+          },
+          {
+            "id": "en-animals-10",
+            "de": "langsam",
+            "foreign": "slow",
+            "emoji": "🐌"
+          },
+          {
+            "id": "en-animals-11",
+            "de": "gross (von hoher Gestalt)",
+            "foreign": "tall",
+            "emoji": "🦒"
+          },
+          {
+            "id": "en-animals-12",
+            "de": "klein",
+            "foreign": "small",
+            "emoji": "🐭"
+          }
+        ]
+      },
+      {
+        "id": "en-free-time",
+        "title": "⚽ Freizeit und Hobbys",
+        "unit": "Eigenes Training",
+        "words": [
+          {
+            "id": "en-free-time-1",
+            "de": "schwimmen",
+            "foreign": "to swim",
+            "emoji": "🏊"
+          },
+          {
+            "id": "en-free-time-2",
+            "de": "lesen",
+            "foreign": "to read",
+            "emoji": "📖"
+          },
+          {
+            "id": "en-free-time-3",
+            "de": "zeichnen",
+            "foreign": "to draw",
+            "emoji": "✏️"
+          },
+          {
+            "id": "en-free-time-4",
+            "de": "singen",
+            "foreign": "to sing",
+            "emoji": "🎤"
+          },
+          {
+            "id": "en-free-time-5",
+            "de": "tanzen",
+            "foreign": "to dance",
+            "emoji": "💃"
+          },
+          {
+            "id": "en-free-time-6",
+            "de": "Fussball spielen",
+            "foreign": "to play football",
+            "emoji": "⚽"
+          },
+          {
+            "id": "en-free-time-7",
+            "de": "Velo fahren",
+            "foreign": "to ride a bike",
+            "emoji": "🚲"
+          },
+          {
+            "id": "en-free-time-8",
+            "de": "Musik hören",
+            "foreign": "to listen to music",
+            "emoji": "🎧"
+          },
+          {
+            "id": "en-free-time-9",
+            "de": "das Wochenende",
+            "foreign": "the weekend",
+            "emoji": "📅"
+          },
+          {
+            "id": "en-free-time-10",
+            "de": "ein Freund",
+            "foreign": "a friend",
+            "emoji": "🤝"
+          },
+          {
+            "id": "en-free-time-11",
+            "de": "ein Spiel",
+            "foreign": "a game",
+            "emoji": "🎲"
+          },
+          {
+            "id": "en-free-time-12",
+            "de": "ein Hobby",
+            "foreign": "a hobby",
+            "emoji": "🎨"
+          }
+        ]
+      },
+      {
+        "id": "en-school",
+        "title": "📚 Schule und Wochentage",
+        "unit": "Eigenes Training",
+        "words": [
+          {
+            "id": "en-school-1",
+            "de": "die Lehrperson",
+            "foreign": "the teacher",
+            "emoji": "🧑‍🏫"
+          },
+          {
+            "id": "en-school-2",
+            "de": "das Klassenzimmer",
+            "foreign": "the classroom",
+            "emoji": "🏫"
+          },
+          {
+            "id": "en-school-3",
+            "de": "der Stundenplan",
+            "foreign": "the timetable",
+            "emoji": "🗓️"
+          },
+          {
+            "id": "en-school-4",
+            "de": "die Hausaufgaben",
+            "foreign": "homework",
+            "emoji": "📝"
+          },
+          {
+            "id": "en-school-5",
+            "de": "der Pausenplatz",
+            "foreign": "the playground",
+            "emoji": "🛝"
+          },
+          {
+            "id": "en-school-6",
+            "de": "die Bibliothek",
+            "foreign": "the library",
+            "emoji": "📚"
+          },
+          {
+            "id": "en-school-7",
+            "de": "Montag",
+            "foreign": "Monday",
+            "emoji": "📅"
+          },
+          {
+            "id": "en-school-8",
+            "de": "Dienstag",
+            "foreign": "Tuesday",
+            "emoji": "📅"
+          },
+          {
+            "id": "en-school-9",
+            "de": "Mittwoch",
+            "foreign": "Wednesday",
+            "emoji": "📅"
+          },
+          {
+            "id": "en-school-10",
+            "de": "Donnerstag",
+            "foreign": "Thursday",
+            "emoji": "📅"
+          },
+          {
+            "id": "en-school-11",
+            "de": "Freitag",
+            "foreign": "Friday",
+            "emoji": "📅"
+          },
+          {
+            "id": "en-school-12",
+            "de": "die Schultasche",
+            "foreign": "the schoolbag",
+            "emoji": "🎒"
+          }
+        ]
+      }
+    ]
+  }
+}

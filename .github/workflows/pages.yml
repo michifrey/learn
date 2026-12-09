@@ -50,6 +50,9 @@ jobs:
       - name: Check Pythagoras simulators and geometry
         run: node tools/test_pythagoras_labor.cjs
 
+      - name: Check primary-school vocabulary games
+        run: node tools/test_woertchenspiel.cjs
+
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: validate

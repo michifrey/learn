@@ -172,7 +172,28 @@ def main():
                 err(w, f"doppelte Aufgaben-id {a.get('id')}")
             ids.add(a.get("id"))
         game = topic.get("lernspiel")
-        if game:
+        if game and game.get("typ") == "wortschatz":
+            if not game.get("titel") or not game.get("lehrmittel") or game.get("sprache") not in ("en", "fr"):
+                err(w, "lernspiel: Worttrainer braucht Titel, Lehrmittel und Sprache en/fr")
+            packs = game.get("pakete", [])
+            if not packs:
+                err(w, "lernspiel: Wortpakete fehlen")
+            pack_ids = set()
+            for pack in packs:
+                if not pack.get("id") or pack.get("id") in pack_ids or not pack.get("title"):
+                    err(w, "lernspiel: eindeutige Paket-ID und Titel erforderlich")
+                pack_ids.add(pack.get("id"))
+                words = pack.get("words", [])
+                word_ids = set()
+                if not 2 <= len(words) <= 200:
+                    err(w, "lernspiel: Wortpaket braucht 2 bis 200 Wörter")
+                for word in words:
+                    if not word.get("id") or word.get("id") in word_ids or not all(isinstance(word.get(k), str) and word[k].strip() for k in ("de", "foreign")):
+                        err(w, "lernspiel: eindeutige Wort-ID, Deutsch und Fremdsprache erforderlich")
+                    word_ids.add(word.get("id"))
+                    if not all(isinstance(v, str) and v.strip() for v in word.get("alternatives", [])):
+                        err(w, "lernspiel: ungültige Alternativübersetzung")
+        elif game:
             if not game.get("titel") or not game.get("aufgaben"):
                 err(w, "lernspiel: Titel und Aufgaben erforderlich")
             for a in game.get("aufgaben", []):
@@ -222,6 +243,9 @@ def main():
             f"{len(topic.get('uebungen', []))} Übungen",
             f"{len(topic.get('pruefungen', []))} Prüfung{'en' if len(topic.get('pruefungen', [])) != 1 else ''}",
         ]
+        if game and game.get("typ") == "wortschatz":
+            packs = game.get("pakete", [])
+            angebot = [f"{sum(len(p.get('words', [])) for p in packs)} Wörter", f"{len(packs)} Wortpakete", "4 Spielarten"]
         if fix:
             t["angebot"] = angebot
         total["themen"] += 1
