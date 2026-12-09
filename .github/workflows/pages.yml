@@ -23,6 +23,8 @@ jobs:
       - uses: actions/checkout@v5
       - name: Validate content
         run: python3 tools/validate.py
+      - name: Check educational pathways and profile compatibility
+        run: node tools/test_bildungswege.cjs
       - name: Check Prisma routes and exercises
         run: node tools/test_prisma.cjs
       - name: Check Mathematik 2 content and calculations

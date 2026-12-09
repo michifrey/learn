@@ -981,3 +981,29 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 #words-practice { scroll-margin-top:5rem; }
 
 .words-origin:empty { display:none; }
+
+/* Educational pathways beyond compulsory school. */
+.dialog--education { width:min(720px,calc(100vw - 24px)); max-height:92dvh; overflow-y:auto; }
+.education-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; margin:1rem 0; }
+.education-option { display:flex; flex-direction:column; gap:.45rem; padding:1rem; background:var(--surface); color:var(--text); border:2px solid var(--border); border-radius:14px; font:inherit; text-align:left; cursor:pointer; }
+.education-option small { font-size:.85rem; line-height:1.5; color:var(--muted); }
+.education-option.is-on { border-color:var(--accent); background:#3977c914; }
+.dialog--education label { display:block; margin:1rem 0 .4rem; font-weight:650; }
+.dialog--education input,.dialog--education select { width:100%; font:inherit; font-size:1rem; padding:.8rem; border:1px solid var(--border); border-radius:10px; background:var(--surface); color:var(--text); }
+.dialog--education .picker__actions { position:sticky; bottom:-24px; background:var(--surface); padding:1rem 0; }
+.education-entry-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.education-entry { display:block; text-decoration:none; color:var(--text); margin:0; border-top:4px solid var(--accent); }
+.education-entry h3 { margin:.75rem 0; }
+.education-entry:hover { border-color:var(--accent); }
+.sek2-status { padding:1rem; border-left:4px solid var(--accent); background:#3977c914; border-radius:8px; }
+.sek2-subjects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.sek2-subject { margin:0; min-width:0; }
+.sek2-subject h3 { display:flex; align-items:center; gap:.6rem; }
+.sek2-subject h3 svg { width:24px; height:24px; flex-shrink:0; fill:none; stroke:currentColor; stroke-width:1.7; }
+.sek2-form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.sek2-material label { display:block; font-weight:650; margin:1rem 0 .5rem; }
+.sek2-material input,.sek2-material select,.sek2-material textarea { width:100%; font:inherit; font-size:1rem; padding:.8rem; border:1px solid var(--border); border-radius:10px; background:var(--surface); color:var(--text); }
+.sek2-material label>input,.sek2-material label>select { display:block; margin-top:.5rem; }
+#sek2-prompt { line-height:1.6; margin-bottom:1rem; }
+.profile-btn span { max-width:min(38vw,400px); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+@media(max-width:680px) { .education-options,.education-entry-grid,.sek2-subjects,.sek2-form-grid { grid-template-columns:minmax(0,1fr); } .dialog--education .picker { padding:18px; } .dialog--education .picker__actions { bottom:-18px; } }

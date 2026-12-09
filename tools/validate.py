@@ -103,12 +103,47 @@ def check_block(where, b):
             check_block(where, bb)
 
 
+def check_topic_placement(where, topic, index):
+    paths = {p["id"]: p for p in index.get("bildungswege", [])}
+    path_id = topic.get("bildungsweg", "volksschule")
+    if path_id == "volksschule":
+        if not isinstance(topic.get("klasse"), int) or isinstance(topic.get("klasse"), bool) or not 1 <= topic["klasse"] <= 9:
+            err(where, "klasse muss für die Volksschule 1–9 sein")
+        return
+    path = paths.get(path_id)
+    if not path or path_id not in ("kanti", "bm"):
+        return err(where, "unbekannter Bildungsweg")
+    if "klasse" in topic or topic.get("stufen"):
+        err(where, "Sekundarstufe II verwendet jahr statt klasse und keine Bez/Sek/Real-Stufen")
+    year = topic.get("jahr")
+    if year is not None and (not isinstance(year, int) or isinstance(year, bool) or year not in path["jahre"]):
+        err(where, "ungültiges Ausbildungsjahr")
+    if topic.get("fach") not in path.get("faecher", []):
+        err(where, "Fach ist für diesen Bildungsweg nicht konfiguriert")
+    for key, configured in (("ausrichtungen", path.get("ausrichtungen", [])), ("modelle", path.get("modelle", []))):
+        values = topic.get(key, [])
+        if not isinstance(values, list) or any(value not in {v["id"] for v in configured} for value in values):
+            err(where, f"unbekannte {key}")
+    focuses = topic.get("schwerpunkte", [])
+    if not isinstance(focuses, list) or any(not isinstance(value, str) or not value.strip() for value in focuses) or (focuses and path_id != "kanti"):
+        err(where, "ungültige Schwerpunktfach-Zuordnung")
+
+
 def main():
     fix = "--fix" in sys.argv
     with open(os.path.join(CONTENT, "index.json"), encoding="utf-8") as f:
         index = json.load(f)
     faecher = {f["id"] for f in index["faecher"]}
     stufen = {s["id"] for s in index["stufen"]}
+    paths = index.get("bildungswege", [])
+    if paths:
+        if {p.get("id") for p in paths} != {"volksschule", "kanti", "bm"} or len(paths) != 3:
+            err("bildungswege", "Volksschule, Kanti und BM genau einmal konfigurieren")
+        for path in paths:
+            if not path.get("label") or not path.get("jahre"):
+                err("bildungswege", "Bezeichnung und Ausbildungsjahre erforderlich")
+            if any(fach not in faecher for fach in path.get("faecher", [])):
+                err("bildungswege", "unbekanntes Fach")
     seen = set()
     total = {"themen": 0, "geplant": 0, "uebungen": 0, "pruefungen": 0}
     for t in index["themen"]:
@@ -118,8 +153,7 @@ def main():
         seen.add(t["id"])
         if t["fach"] not in faecher:
             err(w, f"fach {t['fach']!r} unbekannt")
-        if not (1 <= t["klasse"] <= 9):
-            err(w, "klasse muss 1–9 sein")
+        check_topic_placement(w, t, index)
         for s in t.get("stufen", []):
             if s not in stufen:
                 err(w, f"stufe {s!r} unbekannt")
