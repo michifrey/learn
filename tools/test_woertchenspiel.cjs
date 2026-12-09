@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..');const source=fs.readFileSync(path.join(root,'assets/woertchenspiel.js'),'utf8');
 const randomMath=Object.create(Math);randomMath.random=()=>.99999;
 const callbacks={};const ctx={Math:randomMath,console,window:{addEventListener:(n,cb)=>callbacks[n]=cb}};vm.createContext(ctx);
-vm.runInContext(source.replace(/export /g,'')+'\nthis.api={normalizeWord,checkWord,parseWordList,progressId,nextProgress,selectRound,matchingWords,chooseVoice,renderWordGame};',ctx);
+vm.runInContext(source.replace(/export /g,'')+'\nthis.api={normalizeWord,checkWord,parseWordList,progressId,nextProgress,selectRound,matchingWords,decksForUnit,chooseVoice,renderWordGame};',ctx);
 const a=ctx.api;
 const word={id:'ecole',de:'die Schule',foreign:'l’école'};
 assert(a.checkWord("L'ÉCOLE!",word).ok);assert(!a.checkWord("l'ecole",word).ok);assert(a.checkWord("l'ecole",word).accent);assert(a.checkWord('die Schule',word,'reverse').ok);
@@ -43,3 +43,28 @@ assert(memory.has('learn:words:v1:fr'));assert.equal(JSON.parse(memory.get('lear
 const index=JSON.parse(fs.readFileSync(path.join(root,'content/index.json'),'utf8'));
 for(const [id,topic] of [['englisch-double-decker-3-woerter',en],['franz-dis-donc-5-woerter',fr]]){const t=index.themen.find(t=>t.id===id);assert.equal(t.klasse,5);assert.equal(t.startTab,'spiel');assert.equal(topic.lernzielBasis,'selbst-formuliert');assert.equal(topic.lernspiel.pakete.flatMap(p=>p.words).length,36);assert(topic.lernspiel.hinweis.includes('keine offizielle'));}
 console.log('✓ Word games: accents/articles, Unicode, import validation, alternatives, local persistence, separate languages, retrieval scheduling, failed/hinted answers, matching, audio language/no autoplay, no-voice fallback and safe HTML.');
+
+// Unit scaffolds never pretend an empty unit is a playable word list.
+for(const topic of [en,fr]){
+ assert.equal(topic.lernspiel.units.length,6);
+ assert.deepEqual(topic.lernspiel.units.map(u=>u.nummer),[1,2,3,4,5,6]);
+ assert(topic.lernspiel.unitQuelle.url.startsWith('https://'));
+ for(const pack of topic.lernspiel.pakete) for(const id of pack.unitIds) assert(topic.lernspiel.units.some(u=>u.id===id));
+}
+assert.equal(en.lernspiel.units[5].titel,'Stars and planets');
+assert.equal(fr.lernspiel.units[5].titel,'Drôles d’images!');
+assert.equal(a.decksForUnit(en.lernspiel.pakete,'en-u2').length,0);
+assert.equal(a.decksForUnit(fr.lernspiel.pakete,'fr-u2')[0].id,'fr-family');
+a.renderWordGame(fr,el,{},env);
+el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u6').click();
+assert(get('words-start').disabled);assert(el.innerHTML.includes('Hier fehlt noch die Schulwortliste'));assert.equal(get('words-unit-id').value,'fr-u6');
+get('words-title').value='Kleidung';get('words-import').value='der Hut; le chapeau; 🎩\nder Rock; la jupe; 👗';get('words-save-list').click();
+assert(!get('words-start').disabled);assert(el.innerHTML.includes('2 Schulwörter'));assert.equal(JSON.parse(memory.get('learn:words:v1:fr')).decks[0].unitId,'fr-u6');
+get('words-start').click();assert(el.innerHTML.includes('Kleidung'));get('words-home').click();
+el.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u4').click();assert(get('words-start').disabled);assert(!el.innerHTML.includes('Kleidung (2)'));
+get('words-all-units').click();assert(el.innerHTML.includes('Kleidung (2)'));assert(!get('words-start').disabled);
+const unitRestored=new Root();a.renderWordGame(fr,unitRestored,{},env);unitRestored.querySelectorAll('[data-word-unit]').find(e=>e.dataset.wordUnit==='fr-u6').click();assert(!unitRestored.querySelector('#words-start').disabled);assert(unitRestored.innerHTML.includes('2 Schulwörter'));
+// Legacy custom lists without unitId remain available in the all-pack view.
+assert(a.decksForUnit([{custom:true,id:'legacy',words:[]}],'').length===1);
+assert(a.decksForUnit([{custom:true,id:'legacy',words:[]}],'fr-u1').length===0);
+console.log('✓ Unit scaffold: six ordered units per book, source references, thematic packs, empty-unit guard, assigned import, restore and legacy packs.');
