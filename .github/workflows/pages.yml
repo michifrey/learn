@@ -52,6 +52,9 @@ jobs:
       - name: Check Pythagoras simulators and geometry
         run: node tools/test_pythagoras_labor.cjs
 
+      - name: Check France revision and Napoleon learning package
+        run: node tools/test_rzg_frankreich_napoleon.cjs
+
       - name: Check primary-school vocabulary games
         run: node tools/test_woertchenspiel.cjs
 

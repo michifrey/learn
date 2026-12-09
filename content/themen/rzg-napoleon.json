@@ -1,0 +1,1584 @@
+{
+  "lernzielBasis": "selbst-formuliert",
+  "quellen": [
+    {
+      "titel": "Napoleon: Lernziele und Erklärungen",
+      "art": "Lerndossier",
+      "seiten": 4,
+      "datei": "material/klasse-8-bez/rzg/napoleon/Napoleon_Lerndossier.pdf"
+    },
+    {
+      "titel": "Napoleon: Übungsblätter mit Lösungen",
+      "art": "Übungsblatt",
+      "seiten": 4,
+      "datei": "material/klasse-8-bez/rzg/napoleon/Napoleon_Uebungsblaetter_mit_Loesungen.pdf"
+    },
+    {
+      "titel": "Napoleon: Probeprüfung · 40 Punkte",
+      "art": "Probeprüfung",
+      "seiten": 3,
+      "datei": "material/klasse-8-bez/rzg/napoleon/Napoleon_Probepruefung_40_Punkte.pdf"
+    },
+    {
+      "titel": "Napoleon: Musterlösungen und Teilpunkte",
+      "art": "Lösungen",
+      "seiten": 3,
+      "datei": "material/klasse-8-bez/rzg/napoleon/Napoleon_Probepruefung_Loesungen.pdf"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "gruppe": "Napoleon",
+      "kurz": "Aufstieg und Krise",
+      "text": "Ich kann Napoleons Aufstieg mit der Krise nach der Revolution verbinden.",
+      "frage": "Warum konnte Napoleon nach der Revolution aufsteigen?",
+      "antwort": "Napoleon wurde am 15. August 1769 in Ajaccio auf Korsika geboren. Nach der Revolution war Frankreich von Kriegen, politischen Konflikten und Korruption geprägt. Der erfolgreiche Offizier versprach Ordnung. 1795 schlug er einen royalistischen Aufstand nieder; 1796 übernahm er den Oberbefehl in Italien. Siege gegen Österreich und der Frieden von Campo Formio 1797 stärkten seinen Einfluss. Militärischer Ruhm half ihm, politische Macht zu gewinnen."
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "gruppe": "Napoleon",
+      "kurz": "Ägypten und Quellenkritik",
+      "text": "Ich kann den Ägyptenfeldzug erklären und die Sphinx-Legende prüfen.",
+      "frage": "Welches Ziel hatte der Ägyptenfeldzug, und was stimmt an der Sphinx-Geschichte nicht?",
+      "antwort": "1798 begann der Ägyptenfeldzug. Napoleon wollte britischen Einfluss und die Verbindung nach Indien schwächen. Wissenschaftler begleiteten das Heer. Militärische Probleme und die Zerstörung der französischen Flotte begrenzten den Erfolg. Die Behauptung, Napoleon habe der Sphinx die Nase abgeschossen, ist falsch: Die Nase fehlte bereits vor seinem Feldzug. Ein Bild belegt ohne zusätzliche Quellen keine solche Geschichte."
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "gruppe": "Napoleon",
+      "kurz": "Staatsstreich und Konsulat",
+      "text": "Ich kann Staatsstreich, Konsulat und Zentralisierung erklären.",
+      "frage": "Wie wurde Napoleon vom General zum mächtigen Ersten Konsul?",
+      "antwort": "Am 9./10. November 1799, dem 18./19. Brumaire VIII, wurde das Direktorium gestürzt. Truppen und politische Verbündete halfen Napoleon. Er wurde Erster Konsul und bündelte Macht; 1802 wurde er Konsul auf Lebenszeit. Frankreich war zunächst formal Republik, aber politische Freiheit wurde eingeschränkt. Präfekten und zentrale Verwaltung stärkten die staatliche Kontrolle. Das Konkordat von 1801 regelte das Verhältnis zur katholischen Kirche neu."
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "gruppe": "Napoleon",
+      "kurz": "Code Civil",
+      "text": "Ich kann Fortschritte und Grenzen des Code Civil erklären.",
+      "frage": "Welche Fortschritte und Grenzen hatte der Code Civil?",
+      "antwort": "Der Code Civil von 1804 vereinheitlichte das Zivilrecht. Er schützte Eigentum und beseitigte rechtliche Standesprivilegien für männliche Bürger. Er regelte etwa Eigentum und Familie, nicht die gesamte politische Verfassung. Gleichberechtigung für alle entstand dadurch nicht: Frauen waren insbesondere im Ehe- und Familienrecht benachteiligt. Napoleon verband dauerhafte Reformen mit autoritärer Herrschaft."
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Napoleon",
+      "kurz": "Kaisertum und Herrscherbild",
+      "text": "Ich kann die Kaiserkrönung zeitlich einordnen und ihre politische Aussage deuten.",
+      "frage": "Was änderte sich 1804, und was sollte die Krönung zeigen?",
+      "antwort": "Am 18. Mai 1804 wurde das erbliche Kaisertum eingeführt. Die Krönung fand am 2. Dezember 1804 in Notre-Dame in Paris statt; Papst Pius VII. war anwesend. Napoleon setzte sich selbst die Krone auf und krönte Joséphine. Das bekannte Gemälde zeigt die Krönung Joséphines. Frankreich wurde vom Konsulat als formaler Republik zum Kaiserreich: einer erblichen, autoritären Monarchie. Die Krönung allein schuf das Kaisertum also nicht erst im Dezember."
+    },
+    {
+      "id": "6",
+      "nr": "6",
+      "gruppe": "Napoleon",
+      "kurz": "Herrschaft über Europa",
+      "text": "Ich kann verschiedene Formen napoleonischer Vorherrschaft und den Rheinbund unterscheiden.",
+      "frage": "Wie organisierte Napoleon seine Vorherrschaft in Europa?",
+      "antwort": "Hegemonie bedeutet Vorherrschaft. Frankreich herrschte direkt über annektierte Gebiete, setzte Verwandte als Herrscher ein oder band Staaten durch Bündnisse und militärischen Druck. Beispiele sind Westphalen unter Jérôme ab 1807 und Spanien unter Joseph ab 1808. Viele Rheinbundstaaten waren formell selbständig, aber eng an Napoleon gebunden. «Deutschland» war damals kein einheitlicher Nationalstaat. 1803 wurde das Alte Reich stark umgeordnet; 1806 entstanden der Rheinbund und das Ende des Heiligen Römischen Reiches."
+    },
+    {
+      "id": "7",
+      "nr": "7",
+      "gruppe": "Napoleon",
+      "kurz": "Trafalgar und Austerlitz",
+      "text": "Ich kann die Ergebnisse der beiden Schlachten von 1805 vergleichen.",
+      "frage": "Wie unterscheiden sich Trafalgar und Austerlitz?",
+      "antwort": "Im Dritten Koalitionskrieg standen Frankreich unter anderem Grossbritannien, Österreich und Russland gegenüber. Mehrere süddeutsche Staaten waren mit Napoleon verbündet. Bei Trafalgar besiegte die britische Flotte am 21. Oktober 1805 die französisch-spanische Flotte. Grossbritannien blieb zur See überlegen. Bei Austerlitz besiegte Napoleon am 2. Dezember 1805 Österreich und Russland an Land. Beide Schlachten haben verschiedene Kriegsschauplätze und unterschiedliche Sieger."
+    },
+    {
+      "id": "8",
+      "nr": "8",
+      "gruppe": "Napoleon",
+      "kurz": "Kontinentalsperre und Schweiz",
+      "text": "Ich kann Ursache, Mittel, Ziel und Nebenwirkungen der Kontinentalsperre erklären.",
+      "frage": "Wie sollte die Kontinentalsperre wirken, und welche Folgen hatte sie?",
+      "antwort": "Ab 1806 wollte Napoleon Grossbritannien durch ein Handelsverbot schwächen. Europäische Häfen sollten britische Waren ausschliessen. Ziel: weniger britische Einnahmen und politischer Druck. Die Sperre schadete aber auch europäischen Händlern und Verbrauchern; Schmuggel nahm zu. Die Schweiz litt unter Versorgungsproblemen. Zugleich half weniger britische Konkurrenz manchen mechanischen Baumwollspinnereien. Diese unterschiedlichen Wirkungen erklären, weshalb «Bumerang» als Bild passt."
+    },
+    {
+      "id": "9",
+      "nr": "9",
+      "gruppe": "Napoleon",
+      "kurz": "Tilsit und Widerstand",
+      "text": "Ich kann den Frieden von Tilsit und den Widerstand gegen Napoleon einordnen.",
+      "frage": "Was änderte Tilsit, und warum regte sich Widerstand?",
+      "antwort": "Nach Siegen über Preussen und Russland schloss Napoleon 1807 in Tilsit Frieden. Preussen verlor ungefähr die Hälfte seines Gebiets. Russland wurde zeitweise Bündnispartner und beteiligte sich an der Kontinentalsperre. Bündnisse konnten sich später ändern. Besatzung, Abgaben und Truppenforderungen verstärkten Widerstand. In Spanien begann 1808 ein langer Krieg mit Aufständen und britischer Unterstützung. Die Gegner Napoleons waren zu verschiedenen Zeiten nicht dieselben."
+    },
+    {
+      "id": "10",
+      "nr": "10",
+      "gruppe": "Napoleon",
+      "kurz": "Familie und Dynastie",
+      "text": "Ich kann erklären, weshalb Napoleon Heirat und Nachfolge politisch einsetzte.",
+      "frage": "Wozu dienten Napoleon Heirat und Thronfolger?",
+      "antwort": "Napoleon wollte eine dauerhafte Herrscherfamilie, also eine Dynastie, gründen. Die kinderlose gemeinsame Ehe mit Joséphine wurde zivil bereits im Dezember 1809 aufgelöst; 1810 folgte die Heirat mit Marie-Louise von Österreich. 1811 wurde ihr Sohn geboren. Napoleon verband damit die Hoffnung auf einen Thronfolger und auf Anerkennung bei europäischen Herrscherhäusern. Die Dossierformulierung «Scheidung 1810» vereinfacht die zeitliche Abfolge."
+    },
+    {
+      "id": "11",
+      "nr": "11",
+      "gruppe": "Napoleon",
+      "kurz": "Russlandfeldzug",
+      "text": "Ich kann das Scheitern des Russlandfeldzugs als Ursachenkette erklären.",
+      "frage": "Warum scheiterte der Russlandfeldzug?",
+      "antwort": "Russlands Abkehr von der Kontinentalsperre und machtpolitische Konflikte verschärften den Streit. 1812 marschierte Napoleon mit einer sehr grossen Armee ein. Lange Versorgungswege, Hunger, Krankheiten, russische Rückzüge und Kämpfe schwächten das Heer schon vor dem Winter. In Moskau brachen grosse Brände aus; der Zar schloss keinen Frieden. Beim späten Rückzug verschärften Kälte und weitere Angriffe die Verluste. Eine einzige genaue Rückkehrerzahl hängt davon ab, welche Truppen gezählt werden; lerne vor allem die Ursachen des Scheiterns."
+    },
+    {
+      "id": "12",
+      "nr": "12",
+      "gruppe": "Napoleon",
+      "kurz": "Niederlage und Folgen",
+      "text": "Ich kann die Ereignisse von Leipzig bis St. Helena in die richtige Reihenfolge bringen.",
+      "frage": "Wie verlor Napoleon seine Macht, und was blieb von seiner Herrschaft?",
+      "antwort": "1813 wurde Napoleon bei Leipzig von einer Koalition unter anderem aus Russland, Preussen, Österreich und Schweden entscheidend geschlagen. 1814 musste er abdanken und ging nach Elba; Ludwig XVIII. übernahm den Thron. 1815 kehrte Napoleon für die Hundert Tage zurück. Nach Waterloo am 18. Juni 1815 folgte die zweite Verbannung nach St. Helena im Südatlantik. Er starb dort 1821. Seine sterblichen Überreste wurden 1840 nach Paris überführt; sein Grab befindet sich im Invalidendom. Reformen des Rechts und der Verwaltung wirkten über seine Herrschaft hinaus."
+    }
+  ],
+  "lernen": [
+    {
+      "id": "ziel-1",
+      "titel": "Aufstieg und Krise",
+      "lernziele": [
+        "1"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Napoleon wurde am 15. August 1769 in Ajaccio auf Korsika geboren. Nach der Revolution war Frankreich von Kriegen, politischen Konflikten und Korruption geprägt. Der erfolgreiche Offizier versprach Ordnung. 1795 schlug er einen royalistischen Aufstand nieder; 1796 übernahm er den Oberbefehl in Italien. Siege gegen Österreich und der Frieden von Campo Formio 1797 stärkten seinen Einfluss. Militärischer Ruhm half ihm, politische Macht zu gewinnen."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/zeitstrahl.svg",
+          "alt": "Beschriftete Zeittafel von 1769 bis 1815 mit Aufstieg, Konsulat, Kaisertum und Niederlagen."
+        },
+        {
+          "t": "merke",
+          "text": "Militärischer Erfolg schafft Ansehen; Krisen ermöglichen Machtgewinn."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 1–5. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-2",
+      "titel": "Ägypten und Quellenkritik",
+      "lernziele": [
+        "2"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "1798 begann der Ägyptenfeldzug. Napoleon wollte britischen Einfluss und die Verbindung nach Indien schwächen. Wissenschaftler begleiteten das Heer. Militärische Probleme und die Zerstörung der französischen Flotte begrenzten den Erfolg. Die Behauptung, Napoleon habe der Sphinx die Nase abgeschossen, ist falsch: Die Nase fehlte bereits vor seinem Feldzug. Ein Bild belegt ohne zusätzliche Quellen keine solche Geschichte."
+        },
+        {
+          "t": "merke",
+          "text": "Behauptung + Bild sind noch kein Beweis: Quelle und Zeitpunkt prüfen."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 7–8. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-3",
+      "titel": "Staatsstreich und Konsulat",
+      "lernziele": [
+        "3"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Am 9./10. November 1799, dem 18./19. Brumaire VIII, wurde das Direktorium gestürzt. Truppen und politische Verbündete halfen Napoleon. Er wurde Erster Konsul und bündelte Macht; 1802 wurde er Konsul auf Lebenszeit. Frankreich war zunächst formal Republik, aber politische Freiheit wurde eingeschränkt. Präfekten und zentrale Verwaltung stärkten die staatliche Kontrolle. Das Konkordat von 1801 regelte das Verhältnis zur katholischen Kirche neu."
+        },
+        {
+          "t": "merke",
+          "text": "1799: Erster Konsul. 1802: Konsul auf Lebenszeit. 1804: Kaiser."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 6, 9–10. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-4",
+      "titel": "Code Civil",
+      "lernziele": [
+        "4"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Der Code Civil von 1804 vereinheitlichte das Zivilrecht. Er schützte Eigentum und beseitigte rechtliche Standesprivilegien für männliche Bürger. Er regelte etwa Eigentum und Familie, nicht die gesamte politische Verfassung. Gleichberechtigung für alle entstand dadurch nicht: Frauen waren insbesondere im Ehe- und Familienrecht benachteiligt. Napoleon verband dauerhafte Reformen mit autoritärer Herrschaft."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/macht-rechte.svg",
+          "alt": "Reformen, ungleiche Rechte und politische Macht im Vergleich."
+        },
+        {
+          "t": "merke",
+          "text": "Einheitliches Recht bedeutet noch keine gleichen Rechte für alle."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 11. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-5",
+      "titel": "Kaisertum und Herrscherbild",
+      "lernziele": [
+        "5"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Am 18. Mai 1804 wurde das erbliche Kaisertum eingeführt. Die Krönung fand am 2. Dezember 1804 in Notre-Dame in Paris statt; Papst Pius VII. war anwesend. Napoleon setzte sich selbst die Krone auf und krönte Joséphine. Das bekannte Gemälde zeigt die Krönung Joséphines. Frankreich wurde vom Konsulat als formaler Republik zum Kaiserreich: einer erblichen, autoritären Monarchie. Die Krönung allein schuf das Kaisertum also nicht erst im Dezember."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/macht-rechte.svg",
+          "alt": "Reformen, ungleiche Rechte und politische Macht im Vergleich."
+        },
+        {
+          "t": "merke",
+          "text": "Mai: Kaisertum eingeführt. Dezember: Krönung inszeniert Macht."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 12–13. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-6",
+      "titel": "Herrschaft über Europa",
+      "lernziele": [
+        "6"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Hegemonie bedeutet Vorherrschaft. Frankreich herrschte direkt über annektierte Gebiete, setzte Verwandte als Herrscher ein oder band Staaten durch Bündnisse und militärischen Druck. Beispiele sind Westphalen unter Jérôme ab 1807 und Spanien unter Joseph ab 1808. Viele Rheinbundstaaten waren formell selbständig, aber eng an Napoleon gebunden. «Deutschland» war damals kein einheitlicher Nationalstaat. 1803 wurde das Alte Reich stark umgeordnet; 1806 entstanden der Rheinbund und das Ende des Heiligen Römischen Reiches."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/zeitstrahl.svg",
+          "alt": "Beschriftete Zeittafel von 1769 bis 1815 mit Aufstieg, Konsulat, Kaisertum und Niederlagen."
+        },
+        {
+          "t": "merke",
+          "text": "Vorherrschaft hat mehrere Formen; «Deutschland» war kein einzelner Staat."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 5–6. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-7",
+      "titel": "Trafalgar und Austerlitz",
+      "lernziele": [
+        "7"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Im Dritten Koalitionskrieg standen Frankreich unter anderem Grossbritannien, Österreich und Russland gegenüber. Mehrere süddeutsche Staaten waren mit Napoleon verbündet. Bei Trafalgar besiegte die britische Flotte am 21. Oktober 1805 die französisch-spanische Flotte. Grossbritannien blieb zur See überlegen. Bei Austerlitz besiegte Napoleon am 2. Dezember 1805 Österreich und Russland an Land. Beide Schlachten haben verschiedene Kriegsschauplätze und unterschiedliche Sieger."
+        },
+        {
+          "t": "merke",
+          "text": "Trafalgar: Meer / britischer Sieg. Austerlitz: Land / französischer Sieg."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 14–16. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-8",
+      "titel": "Kontinentalsperre und Schweiz",
+      "lernziele": [
+        "8"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Ab 1806 wollte Napoleon Grossbritannien durch ein Handelsverbot schwächen. Europäische Häfen sollten britische Waren ausschliessen. Ziel: weniger britische Einnahmen und politischer Druck. Die Sperre schadete aber auch europäischen Händlern und Verbrauchern; Schmuggel nahm zu. Die Schweiz litt unter Versorgungsproblemen. Zugleich half weniger britische Konkurrenz manchen mechanischen Baumwollspinnereien. Diese unterschiedlichen Wirkungen erklären, weshalb «Bumerang» als Bild passt."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/kontinentalsperre.svg",
+          "alt": "Ursache, Mittel, Ziel und Rückwirkung der Kontinentalsperre sowie Schweizer Folgen."
+        },
+        {
+          "t": "merke",
+          "text": "Handelsverbot gegen Grossbritannien trifft auch den Kontinent."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 17. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-9",
+      "titel": "Tilsit und Widerstand",
+      "lernziele": [
+        "9"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Nach Siegen über Preussen und Russland schloss Napoleon 1807 in Tilsit Frieden. Preussen verlor ungefähr die Hälfte seines Gebiets. Russland wurde zeitweise Bündnispartner und beteiligte sich an der Kontinentalsperre. Bündnisse konnten sich später ändern. Besatzung, Abgaben und Truppenforderungen verstärkten Widerstand. In Spanien begann 1808 ein langer Krieg mit Aufständen und britischer Unterstützung. Die Gegner Napoleons waren zu verschiedenen Zeiten nicht dieselben."
+        },
+        {
+          "t": "merke",
+          "text": "Bündnisse sind zeitabhängig; Widerstand hat konkrete Ursachen."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 18. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-10",
+      "titel": "Familie und Dynastie",
+      "lernziele": [
+        "10"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Napoleon wollte eine dauerhafte Herrscherfamilie, also eine Dynastie, gründen. Die kinderlose gemeinsame Ehe mit Joséphine wurde zivil bereits im Dezember 1809 aufgelöst; 1810 folgte die Heirat mit Marie-Louise von Österreich. 1811 wurde ihr Sohn geboren. Napoleon verband damit die Hoffnung auf einen Thronfolger und auf Anerkennung bei europäischen Herrscherhäusern. Die Dossierformulierung «Scheidung 1810» vereinfacht die zeitliche Abfolge."
+        },
+        {
+          "t": "merke",
+          "text": "Dynastie = Herrscherfamilie mit erblicher Nachfolge."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 19–20. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-11",
+      "titel": "Russlandfeldzug",
+      "lernziele": [
+        "11"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Russlands Abkehr von der Kontinentalsperre und machtpolitische Konflikte verschärften den Streit. 1812 marschierte Napoleon mit einer sehr grossen Armee ein. Lange Versorgungswege, Hunger, Krankheiten, russische Rückzüge und Kämpfe schwächten das Heer schon vor dem Winter. In Moskau brachen grosse Brände aus; der Zar schloss keinen Frieden. Beim späten Rückzug verschärften Kälte und weitere Angriffe die Verluste. Eine einzige genaue Rückkehrerzahl hängt davon ab, welche Truppen gezählt werden; lerne vor allem die Ursachen des Scheiterns."
+        },
+        {
+          "t": "merke",
+          "text": "Versorgung und Krankheiten schwächen das Heer bereits vor der Winterkälte."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 21–25. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "ziel-12",
+      "titel": "Niederlage und Folgen",
+      "lernziele": [
+        "12"
+      ],
+      "intro": "Erst verstehen, dann ohne Text erklären.",
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "1813 wurde Napoleon bei Leipzig von einer Koalition unter anderem aus Russland, Preussen, Österreich und Schweden entscheidend geschlagen. 1814 musste er abdanken und ging nach Elba; Ludwig XVIII. übernahm den Thron. 1815 kehrte Napoleon für die Hundert Tage zurück. Nach Waterloo am 18. Juni 1815 folgte die zweite Verbannung nach St. Helena im Südatlantik. Er starb dort 1821. Seine sterblichen Überreste wurden 1840 nach Paris überführt; sein Grab befindet sich im Invalidendom. Reformen des Rechts und der Verwaltung wirkten über seine Herrschaft hinaus."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/rzg-napoleon/zeitstrahl.svg",
+          "alt": "Beschriftete Zeittafel von 1769 bis 1815 mit Aufstieg, Konsulat, Kaisertum und Niederlagen."
+        },
+        {
+          "t": "merke",
+          "text": "1813 Leipzig → 1814 Elba → 1815 Waterloo → St. Helena."
+        },
+        {
+          "t": "p",
+          "text": "Bezug zum Unterrichtsdossier: Auftrag 26–32. Diese Lernziele wurden aus den Aufträgen abgeleitet."
+        }
+      ]
+    },
+    {
+      "id": "lernspick",
+      "titel": "Lernspick: die Chronologie aus dem Dossier",
+      "lernziele": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "intro": "Lerne Zusammenhänge und Reihenfolge. 1804 kommt der Code Civil vor der Krönung.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Wann?",
+            "Was?",
+            "Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "1801",
+              "Konkordat",
+              "Verhältnis zur Kirche neu geregelt"
+            ],
+            [
+              "1802",
+              "Konsul auf Lebenszeit",
+              "Persönliche Macht verstärkt"
+            ],
+            [
+              "1803",
+              "Reichsdeputationshauptschluss",
+              "Altes Reich stark umgeordnet und geschwächt"
+            ],
+            [
+              "21. März 1804",
+              "Code Civil",
+              "Einheitliches Zivilrecht"
+            ],
+            [
+              "18. Mai / 2. Dezember 1804",
+              "Kaisertum / Krönung",
+              "Rechtliche Einführung und Zeremonie trennen"
+            ],
+            [
+              "1806",
+              "Rheinbund; Ende des Alten Reiches",
+              "Deutsche Staaten neu gebunden"
+            ],
+            [
+              "1807",
+              "Frieden von Tilsit",
+              "Russland zeitweise Partner; Preussen geschwächt"
+            ],
+            [
+              "September 1812",
+              "Moskau brennt",
+              "Besetzung bringt keinen Friedensschluss"
+            ],
+            [
+              "30. Dezember 1812",
+              "Konvention von Tauroggen",
+              "Preussisches Korps erklärt sich gegenüber Russland neutral"
+            ],
+            [
+              "1813",
+              "Befreiungskriege; Leipzig",
+              "Koalition schlägt Napoleon"
+            ],
+            [
+              "1814",
+              "Abdankung; Elba",
+              "Erste Verbannung"
+            ],
+            [
+              "1815",
+              "Hundert Tage; Waterloo; St. Helena",
+              "Endgültige Niederlage; zweite Verbannung"
+            ]
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Zahlen zum Russlandfeldzug hängen von Zeitpunkt und gezählten Truppen ab. «Nur der Winter» erklärt das Scheitern nicht. Beim Brand Moskaus ist die pauschale Behauptung, die gesamte Stadt sei planmässig von allen Einwohnern angezündet worden, zu einfach."
+        },
+        {
+          "t": "schritte",
+          "titel": "Vor der Prüfung erklären können",
+          "items": [
+            "Ohne Text je einen Satz zu Aufstieg, Machtübernahme und Reformen sagen.",
+            "Trafalgar und Austerlitz mit Land/See und Sieger vergleichen.",
+            "Die Kontinentalsperre als Ursache → Mittel → Ziel → Nebenwirkung erklären.",
+            "1812 bis 1815 ohne Vorlage ordnen.",
+            "Bei jeder Beurteilung mindestens einen konkreten Beleg nennen."
+          ]
+        },
+        {
+          "t": "liste",
+          "items": [
+            "Fachlicher Abgleich: Fondation Napoléon: Chronologie · https://www.napoleon.org/en/enseignants/documents/chronologie-detaillee-et-illustree-du-consulat-et-du-premier-empire/",
+            "Fachlicher Abgleich: Assemblée nationale: Staatsstreich 1799 · https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/le-coup-d-etat-des-18-et-19-brumaire-an-viii",
+            "Fachlicher Abgleich: Fondation Napoléon: Code Civil · https://www.napoleon.org/en/history-of-the-two-empires/articles/the-french-civil-code-or-code-civil-21-march-1804-an-overview",
+            "Fachlicher Abgleich: Fondation Napoléon: Einführung des Kaisertums · https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-proclamation-of-empire/",
+            "Fachlicher Abgleich: National Army Museum: Sphinx-Legende · https://collection.nam.ac.uk/detail.php?acc=1975-03-63-5-197",
+            "Fachlicher Abgleich: Historisches Lexikon der Schweiz: Kontinentalsperre · https://hls-dhs-dss.ch/de/articles/013928/2008-10-30/",
+            "Fachlicher Abgleich: Fondation Napoléon: zivile Eheauflösung · https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-divorce-the-civil-annullment/",
+            "Fachlicher Abgleich: German Historical Institute: Rheinbund · https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806"
+          ]
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "vorne": "Ich kann Napoleons Aufstieg mit der Krise nach der Revolution verbinden.",
+      "hinten": "Napoleon wurde am 15. August 1769 in Ajaccio auf Korsika geboren. Nach der Revolution war Frankreich von Kriegen, politischen Konflikten und Korruption geprägt. Der erfolgreiche Offizier versprach Ordnung. 1795 schlug er einen royalistischen Aufstand nieder; 1796 übernahm er den Oberbefehl in Italien. Siege gegen Österreich und der Frieden von Campo Formio 1797 stärkten seinen Einfluss. Militärischer Ruhm half ihm, politische Macht zu gewinnen.",
+      "lernziel": "1",
+      "bild": "content/img/rzg-napoleon/zeitstrahl.svg",
+      "bildAlt": "Zeittafel"
+    },
+    {
+      "vorne": "Ich kann den Ägyptenfeldzug erklären und die Sphinx-Legende prüfen.",
+      "hinten": "1798 begann der Ägyptenfeldzug. Napoleon wollte britischen Einfluss und die Verbindung nach Indien schwächen. Wissenschaftler begleiteten das Heer. Militärische Probleme und die Zerstörung der französischen Flotte begrenzten den Erfolg. Die Behauptung, Napoleon habe der Sphinx die Nase abgeschossen, ist falsch: Die Nase fehlte bereits vor seinem Feldzug. Ein Bild belegt ohne zusätzliche Quellen keine solche Geschichte.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ich kann Staatsstreich, Konsulat und Zentralisierung erklären.",
+      "hinten": "Am 9./10. November 1799, dem 18./19. Brumaire VIII, wurde das Direktorium gestürzt. Truppen und politische Verbündete halfen Napoleon. Er wurde Erster Konsul und bündelte Macht; 1802 wurde er Konsul auf Lebenszeit. Frankreich war zunächst formal Republik, aber politische Freiheit wurde eingeschränkt. Präfekten und zentrale Verwaltung stärkten die staatliche Kontrolle. Das Konkordat von 1801 regelte das Verhältnis zur katholischen Kirche neu.",
+      "lernziel": "3"
+    },
+    {
+      "vorne": "Ich kann Fortschritte und Grenzen des Code Civil erklären.",
+      "hinten": "Der Code Civil von 1804 vereinheitlichte das Zivilrecht. Er schützte Eigentum und beseitigte rechtliche Standesprivilegien für männliche Bürger. Er regelte etwa Eigentum und Familie, nicht die gesamte politische Verfassung. Gleichberechtigung für alle entstand dadurch nicht: Frauen waren insbesondere im Ehe- und Familienrecht benachteiligt. Napoleon verband dauerhafte Reformen mit autoritärer Herrschaft.",
+      "lernziel": "4",
+      "bild": "content/img/rzg-napoleon/macht-rechte.svg",
+      "bildAlt": "Reformen und Herrschaft"
+    },
+    {
+      "vorne": "Ich kann die Kaiserkrönung zeitlich einordnen und ihre politische Aussage deuten.",
+      "hinten": "Am 18. Mai 1804 wurde das erbliche Kaisertum eingeführt. Die Krönung fand am 2. Dezember 1804 in Notre-Dame in Paris statt; Papst Pius VII. war anwesend. Napoleon setzte sich selbst die Krone auf und krönte Joséphine. Das bekannte Gemälde zeigt die Krönung Joséphines. Frankreich wurde vom Konsulat als formaler Republik zum Kaiserreich: einer erblichen, autoritären Monarchie. Die Krönung allein schuf das Kaisertum also nicht erst im Dezember.",
+      "lernziel": "5",
+      "bild": "content/img/rzg-napoleon/macht-rechte.svg",
+      "bildAlt": "Reformen und Herrschaft"
+    },
+    {
+      "vorne": "Ich kann verschiedene Formen napoleonischer Vorherrschaft und den Rheinbund unterscheiden.",
+      "hinten": "Hegemonie bedeutet Vorherrschaft. Frankreich herrschte direkt über annektierte Gebiete, setzte Verwandte als Herrscher ein oder band Staaten durch Bündnisse und militärischen Druck. Beispiele sind Westphalen unter Jérôme ab 1807 und Spanien unter Joseph ab 1808. Viele Rheinbundstaaten waren formell selbständig, aber eng an Napoleon gebunden. «Deutschland» war damals kein einheitlicher Nationalstaat. 1803 wurde das Alte Reich stark umgeordnet; 1806 entstanden der Rheinbund und das Ende des Heiligen Römischen Reiches.",
+      "lernziel": "6",
+      "bild": "content/img/rzg-napoleon/zeitstrahl.svg",
+      "bildAlt": "Zeittafel"
+    },
+    {
+      "vorne": "Ich kann die Ergebnisse der beiden Schlachten von 1805 vergleichen.",
+      "hinten": "Im Dritten Koalitionskrieg standen Frankreich unter anderem Grossbritannien, Österreich und Russland gegenüber. Mehrere süddeutsche Staaten waren mit Napoleon verbündet. Bei Trafalgar besiegte die britische Flotte am 21. Oktober 1805 die französisch-spanische Flotte. Grossbritannien blieb zur See überlegen. Bei Austerlitz besiegte Napoleon am 2. Dezember 1805 Österreich und Russland an Land. Beide Schlachten haben verschiedene Kriegsschauplätze und unterschiedliche Sieger.",
+      "lernziel": "7"
+    },
+    {
+      "vorne": "Ich kann Ursache, Mittel, Ziel und Nebenwirkungen der Kontinentalsperre erklären.",
+      "hinten": "Ab 1806 wollte Napoleon Grossbritannien durch ein Handelsverbot schwächen. Europäische Häfen sollten britische Waren ausschliessen. Ziel: weniger britische Einnahmen und politischer Druck. Die Sperre schadete aber auch europäischen Händlern und Verbrauchern; Schmuggel nahm zu. Die Schweiz litt unter Versorgungsproblemen. Zugleich half weniger britische Konkurrenz manchen mechanischen Baumwollspinnereien. Diese unterschiedlichen Wirkungen erklären, weshalb «Bumerang» als Bild passt.",
+      "lernziel": "8",
+      "bild": "content/img/rzg-napoleon/kontinentalsperre.svg",
+      "bildAlt": "Kontinentalsperre"
+    },
+    {
+      "vorne": "Ich kann den Frieden von Tilsit und den Widerstand gegen Napoleon einordnen.",
+      "hinten": "Nach Siegen über Preussen und Russland schloss Napoleon 1807 in Tilsit Frieden. Preussen verlor ungefähr die Hälfte seines Gebiets. Russland wurde zeitweise Bündnispartner und beteiligte sich an der Kontinentalsperre. Bündnisse konnten sich später ändern. Besatzung, Abgaben und Truppenforderungen verstärkten Widerstand. In Spanien begann 1808 ein langer Krieg mit Aufständen und britischer Unterstützung. Die Gegner Napoleons waren zu verschiedenen Zeiten nicht dieselben.",
+      "lernziel": "9"
+    },
+    {
+      "vorne": "Ich kann erklären, weshalb Napoleon Heirat und Nachfolge politisch einsetzte.",
+      "hinten": "Napoleon wollte eine dauerhafte Herrscherfamilie, also eine Dynastie, gründen. Die kinderlose gemeinsame Ehe mit Joséphine wurde zivil bereits im Dezember 1809 aufgelöst; 1810 folgte die Heirat mit Marie-Louise von Österreich. 1811 wurde ihr Sohn geboren. Napoleon verband damit die Hoffnung auf einen Thronfolger und auf Anerkennung bei europäischen Herrscherhäusern. Die Dossierformulierung «Scheidung 1810» vereinfacht die zeitliche Abfolge.",
+      "lernziel": "10"
+    },
+    {
+      "vorne": "Ich kann das Scheitern des Russlandfeldzugs als Ursachenkette erklären.",
+      "hinten": "Russlands Abkehr von der Kontinentalsperre und machtpolitische Konflikte verschärften den Streit. 1812 marschierte Napoleon mit einer sehr grossen Armee ein. Lange Versorgungswege, Hunger, Krankheiten, russische Rückzüge und Kämpfe schwächten das Heer schon vor dem Winter. In Moskau brachen grosse Brände aus; der Zar schloss keinen Frieden. Beim späten Rückzug verschärften Kälte und weitere Angriffe die Verluste. Eine einzige genaue Rückkehrerzahl hängt davon ab, welche Truppen gezählt werden; lerne vor allem die Ursachen des Scheiterns.",
+      "lernziel": "11"
+    },
+    {
+      "vorne": "Ich kann die Ereignisse von Leipzig bis St. Helena in die richtige Reihenfolge bringen.",
+      "hinten": "1813 wurde Napoleon bei Leipzig von einer Koalition unter anderem aus Russland, Preussen, Österreich und Schweden entscheidend geschlagen. 1814 musste er abdanken und ging nach Elba; Ludwig XVIII. übernahm den Thron. 1815 kehrte Napoleon für die Hundert Tage zurück. Nach Waterloo am 18. Juni 1815 folgte die zweite Verbannung nach St. Helena im Südatlantik. Er starb dort 1821. Seine sterblichen Überreste wurden 1840 nach Paris überführt; sein Grab befindet sich im Invalidendom. Reformen des Rechts und der Verwaltung wirkten über seine Herrschaft hinaus.",
+      "lernziel": "12",
+      "bild": "content/img/rzg-napoleon/zeitstrahl.svg",
+      "bildAlt": "Zeittafel"
+    },
+    {
+      "vorne": "Ordne die Daten aus Napoleons Aufstieg zu.",
+      "hinten": "Die Ereignisse erklären den Weg vom Offizier zum einflussreichen General.",
+      "lernziel": "1"
+    },
+    {
+      "vorne": "Welche Behauptung zur Sphinx ist haltbar?",
+      "hinten": "Frühere Darstellungen zeigen die fehlende Nase. Die verbreitete Napoleon-Geschichte ist eine Legende.",
+      "lernziel": "2"
+    },
+    {
+      "vorne": "Ordne den Machtaufstieg chronologisch.",
+      "hinten": "Die Titel und Daten zeigen die zunehmende Machtkonzentration.",
+      "lernziel": "3"
+    },
+    {
+      "vorne": "Welche Aussage zum Code Civil stimmt?",
+      "hinten": "Fortschritt und Grenze müssen beide genannt werden.",
+      "lernziel": "4"
+    },
+    {
+      "vorne": "Ordne Ereignis und Zeitpunkt zu.",
+      "hinten": "Einführung und Krönungszeremonie fanden an verschiedenen Tagen statt.",
+      "lernziel": "5"
+    },
+    {
+      "vorne": "Welche Aussage über Napoleons Europa ist richtig?",
+      "hinten": "Unterscheide direkte Herrschaft, dynastische Staaten und Bündnisse. Das Alte Reich endete 1806.",
+      "lernziel": "6"
+    },
+    {
+      "vorne": "Vergleiche die beiden Schlachten.",
+      "hinten": "Gleiches Jahr, verschiedene Sieger und Kriegsschauplätze.",
+      "lernziel": "7"
+    },
+    {
+      "vorne": "Ordne die beabsichtigte Wirkung der Kontinentalsperre.",
+      "hinten": "Das ist Napoleons beabsichtigte Wirkung, keine Garantie des tatsächlichen Erfolgs.",
+      "lernziel": "8"
+    },
+    {
+      "vorne": "Was änderte sich 1807 im Frieden von Tilsit?",
+      "hinten": "Ein Friedensschluss änderte die Machtverteilung. Die Partnerschaft mit Russland war nicht dauerhaft.",
+      "lernziel": "9"
+    },
+    {
+      "vorne": "Weshalb waren Heirat und Thronfolger politisch wichtig?",
+      "hinten": "Erbliche Herrschaft braucht eine geregelte Nachfolge; die Verbindung mit Österreich sollte zusätzlich Anerkennung bringen.",
+      "lernziel": "10"
+    },
+    {
+      "vorne": "Welche Erklärung für das Scheitern 1812 ist vollständig?",
+      "hinten": "Viele Verluste entstanden bereits vor dem Winter. Die Einnahme Moskaus zwang den Zaren nicht zum Frieden.",
+      "lernziel": "11"
+    },
+    {
+      "vorne": "Ordne die letzten Jahre.",
+      "hinten": "Elba und St. Helena sind verschiedene Verbannungen.",
+      "lernziel": "12"
+    }
+  ],
+  "uebungen": [
+    {
+      "id": "n-1a",
+      "lernziel": "1",
+      "typ": "zuordnen",
+      "frage": "Ordne die Daten aus Napoleons Aufstieg zu.",
+      "paare": [
+        [
+          "1769",
+          "Geburt auf Korsika"
+        ],
+        [
+          "1795",
+          "Niederschlagung eines royalistischen Aufstands"
+        ],
+        [
+          "1797",
+          "Frieden von Campo Formio"
+        ]
+      ],
+      "erklaerung": "Die Ereignisse erklären den Weg vom Offizier zum einflussreichen General."
+    },
+    {
+      "id": "n-1b",
+      "lernziel": "1",
+      "typ": "offen",
+      "frage": "Erkläre mit zwei Gründen, weshalb Napoleon nach der Revolution Macht gewinnen konnte.",
+      "musterloesung": "Die politische Krise liess den Wunsch nach Ordnung wachsen. Militärische Siege machten Napoleon bekannt und stärkten sein Ansehen.",
+      "kriterien": [
+        {
+          "text": "Politische Krise erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Militärischer Erfolg als Machtgrund erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-2a",
+      "lernziel": "2",
+      "typ": "mc",
+      "frage": "Welche Behauptung zur Sphinx ist haltbar?",
+      "optionen": [
+        "Napoleon schoss ihr 1798 die Nase ab.",
+        "Die Nase fehlte bereits vor Napoleons Ägyptenfeldzug.",
+        "Ein Gemälde allein beweist den Abschuss."
+      ],
+      "richtig": 1,
+      "erklaerung": "Frühere Darstellungen zeigen die fehlende Nase. Die verbreitete Napoleon-Geschichte ist eine Legende."
+    },
+    {
+      "id": "n-2b",
+      "lernziel": "2",
+      "typ": "offen",
+      "frage": "Nenne das strategische Ziel des Ägyptenfeldzugs und erkläre, wie du eine Geschichte zu einem Bild überprüfst.",
+      "musterloesung": "Napoleon wollte den britischen Einfluss und die Verbindung nach Indien schwächen. Ich prüfe Entstehungszeit, Bildaussage und weitere unabhängige Quellen.",
+      "kriterien": [
+        {
+          "text": "Britischen Einfluss/Indienverbindung als Ziel genannt",
+          "punkte": 1
+        },
+        {
+          "text": "Quellenprüfung mit konkretem Schritt erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-3a",
+      "lernziel": "3",
+      "typ": "reihenfolge",
+      "frage": "Ordne den Machtaufstieg chronologisch.",
+      "items": [
+        "1799: Staatsstreich und Konsulat",
+        "1801: Konkordat",
+        "1802: Konsul auf Lebenszeit",
+        "1804: Kaisertum"
+      ],
+      "erklaerung": "Die Titel und Daten zeigen die zunehmende Machtkonzentration."
+    },
+    {
+      "id": "n-3b",
+      "lernziel": "3",
+      "typ": "offen",
+      "frage": "Definiere Staatsstreich und nenne zwei Merkmale von Napoleons neuer Ordnung.",
+      "musterloesung": "Ein Staatsstreich ist die erzwungene Machtübernahme durch eine kleine Gruppe ausserhalb des vorgesehenen Verfahrens. Napoleon stärkte die zentrale Verwaltung und bündelte politische Macht.",
+      "kriterien": [
+        {
+          "text": "Staatsstreich erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Zentrale Verwaltung",
+          "punkte": 1
+        },
+        {
+          "text": "Machtkonzentration",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-4a",
+      "lernziel": "4",
+      "typ": "mc",
+      "frage": "Welche Aussage zum Code Civil stimmt?",
+      "optionen": [
+        "Er führte gleiche politische und rechtliche Rechte für alle ein.",
+        "Er vereinheitlichte das Zivilrecht, benachteiligte aber Frauen.",
+        "Er war das Seekriegsabkommen von Trafalgar."
+      ],
+      "richtig": 1,
+      "erklaerung": "Fortschritt und Grenze müssen beide genannt werden."
+    },
+    {
+      "id": "n-4b",
+      "lernziel": "4",
+      "typ": "offen",
+      "frage": "Erkläre einen Fortschritt und eine Grenze des Code Civil.",
+      "musterloesung": "Fortschritt: einheitliches Zivilrecht und Schutz des Eigentums. Grenze: Frauen standen rechtlich unter männlicher Autorität; volle Gleichberechtigung fehlte.",
+      "kriterien": [
+        {
+          "text": "Fortschritt mit Erklärung",
+          "punkte": 1
+        },
+        {
+          "text": "Grenze mit Erklärung",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-5a",
+      "lernziel": "5",
+      "typ": "zuordnen",
+      "frage": "Ordne Ereignis und Zeitpunkt zu.",
+      "paare": [
+        [
+          "Einführung des Kaisertums",
+          "18. Mai 1804"
+        ],
+        [
+          "Krönung in Notre-Dame",
+          "2. Dezember 1804"
+        ],
+        [
+          "Staatsform danach",
+          "Erbliches, autoritäres Kaiserreich"
+        ]
+      ],
+      "erklaerung": "Einführung und Krönungszeremonie fanden an verschiedenen Tagen statt."
+    },
+    {
+      "id": "n-5b",
+      "lernziel": "5",
+      "typ": "offen",
+      "frage": "Was will die Krönungszeremonie über Napoleons Macht aussagen? Nenne zwei konkrete Zeichen.",
+      "musterloesung": "Die Selbstkrönung zeigt seinen Anspruch auf eigene Macht. Die Anwesenheit des Papstes und die prächtige Kirche stellen religiöse Anerkennung und dynastische Würde dar.",
+      "kriterien": [
+        {
+          "text": "Selbstkrönung als Zeichen gedeutet",
+          "punkte": 1
+        },
+        {
+          "text": "Papst/Kirche als zweites Zeichen gedeutet",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-6a",
+      "lernziel": "6",
+      "typ": "mc",
+      "frage": "Welche Aussage über Napoleons Europa ist richtig?",
+      "optionen": [
+        "Alle deutschen Staaten bekämpften ihn immer gemeinsam.",
+        "Manche Staaten waren annektiert, andere verbündet oder von Verwandten regiert.",
+        "Der Rheinbund beendete 1803 das Deutsche Kaiserreich von 1871."
+      ],
+      "richtig": 1,
+      "erklaerung": "Unterscheide direkte Herrschaft, dynastische Staaten und Bündnisse. Das Alte Reich endete 1806."
+    },
+    {
+      "id": "n-6b",
+      "lernziel": "6",
+      "typ": "zuordnen",
+      "frage": "Ordne die Beispiele ein.",
+      "paare": [
+        [
+          "Westphalen unter Jérôme ab 1807",
+          "Herrschaft eines Verwandten"
+        ],
+        [
+          "Rheinbund ab 1806",
+          "Bündnis und Abhängigkeit"
+        ],
+        [
+          "1806: Franz II. legt Reichskrone nieder",
+          "Ende des Heiligen Römischen Reiches"
+        ]
+      ],
+      "erklaerung": "Nicht jedes Gebiet war gleich organisiert. Belgien gehörte direkt zu Frankreich, nicht zu einem unabhängigen Königreich eines Verwandten."
+    },
+    {
+      "id": "n-7a",
+      "lernziel": "7",
+      "typ": "zuordnen",
+      "frage": "Vergleiche die beiden Schlachten.",
+      "paare": [
+        [
+          "Trafalgar 1805",
+          "Britischer Sieg zur See"
+        ],
+        [
+          "Austerlitz 1805",
+          "Französischer Sieg gegen Österreich und Russland an Land"
+        ]
+      ],
+      "erklaerung": "Gleiches Jahr, verschiedene Sieger und Kriegsschauplätze."
+    },
+    {
+      "id": "n-7b",
+      "lernziel": "7",
+      "typ": "offen",
+      "frage": "Warum folgt aus Napoleons Sieg bei Austerlitz keine Beherrschung der Meere?",
+      "musterloesung": "Austerlitz war ein Landsieg. Bei Trafalgar hatte die britische Flotte die französisch-spanische Flotte geschlagen; Grossbritannien blieb zur See überlegen.",
+      "kriterien": [
+        {
+          "text": "Land und See unterschieden",
+          "punkte": 1
+        },
+        {
+          "text": "Trafalgar als konkreter Gegenbeleg",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-8a",
+      "lernziel": "8",
+      "typ": "reihenfolge",
+      "frage": "Ordne die beabsichtigte Wirkung der Kontinentalsperre.",
+      "items": [
+        "Europäische Häfen sperren britische Waren aus",
+        "Britische Händler verkaufen weniger auf dem Kontinent",
+        "Britische Einnahmen sollen sinken",
+        "Grossbritannien soll politisch nachgeben"
+      ],
+      "erklaerung": "Das ist Napoleons beabsichtigte Wirkung, keine Garantie des tatsächlichen Erfolgs."
+    },
+    {
+      "id": "n-8b",
+      "lernziel": "8",
+      "typ": "offen",
+      "frage": "Erkläre den Bumerang-Effekt und je eine Belastung und Chance für die Schweiz.",
+      "musterloesung": "Auch europäischen Händlern und Verbrauchern fehlten Waren und Absatz; Schmuggel und Widerstand nahmen zu. Schweizer Rohstoffversorgung wurde erschwert. Manche Spinnereien profitierten von weniger britischer Konkurrenz.",
+      "kriterien": [
+        {
+          "text": "Rückwirkung erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Schweizer Belastung",
+          "punkte": 1
+        },
+        {
+          "text": "Schweizer Chance",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+      "bild": "content/img/rzg-napoleon/kontinentalsperre.svg"
+    },
+    {
+      "id": "n-9a",
+      "lernziel": "9",
+      "typ": "mc",
+      "frage": "Was änderte sich 1807 im Frieden von Tilsit?",
+      "optionen": [
+        "Preussen gewann die Hälfte Europas.",
+        "Russland wurde zeitweise Partner; Preussen verlor grosse Gebiete.",
+        "Napoleon wurde nach St. Helena verbannt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Ein Friedensschluss änderte die Machtverteilung. Die Partnerschaft mit Russland war nicht dauerhaft."
+    },
+    {
+      "id": "n-9b",
+      "lernziel": "9",
+      "typ": "offen",
+      "frage": "Erkläre zwei Gründe für Widerstand in besetzten Ländern.",
+      "musterloesung": "Besatzung und Abgaben belasteten die Bevölkerung. Fremde Herrschaft und Truppenforderungen konnten politischen und nationalen Widerstand auslösen.",
+      "kriterien": [
+        {
+          "text": "Erste konkrete Belastung erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Zweiter eigenständiger Grund erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-10a",
+      "lernziel": "10",
+      "typ": "mc",
+      "frage": "Weshalb waren Heirat und Thronfolger politisch wichtig?",
+      "optionen": [
+        "Sie sollten eine dauerhafte Dynastie und Anerkennung sichern.",
+        "Sie beendeten automatisch alle Kriege.",
+        "Der Code Civil verbot kinderlose Herrscher."
+      ],
+      "richtig": 0,
+      "erklaerung": "Erbliche Herrschaft braucht eine geregelte Nachfolge; die Verbindung mit Österreich sollte zusätzlich Anerkennung bringen."
+    },
+    {
+      "id": "n-10b",
+      "lernziel": "10",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Familienpolitik.",
+      "items": [
+        "1809: zivile Auflösung der Ehe mit Joséphine",
+        "1810: Heirat mit Marie-Louise",
+        "1811: Geburt des Sohnes"
+      ],
+      "erklaerung": "Die zivile Ehe wurde bereits im Dezember 1809 aufgelöst. 1810 folgten weitere Schritte und die neue Heirat."
+    },
+    {
+      "id": "n-11a",
+      "lernziel": "11",
+      "typ": "mc",
+      "frage": "Welche Erklärung für das Scheitern 1812 ist vollständig?",
+      "optionen": [
+        "Nur die Kälte war entscheidend.",
+        "Versorgungsprobleme, Hunger, Krankheiten, Kämpfe und später Kälte wirkten zusammen.",
+        "Russland ergab sich nach der Besetzung Moskaus."
+      ],
+      "richtig": 1,
+      "erklaerung": "Viele Verluste entstanden bereits vor dem Winter. Die Einnahme Moskaus zwang den Zaren nicht zum Frieden."
+    },
+    {
+      "id": "n-11b",
+      "lernziel": "11",
+      "typ": "offen",
+      "frage": "Erkläre das Scheitern als Kette mit mindestens drei Gliedern.",
+      "musterloesung": "Lange Wege erschweren Nachschub → Hunger und Krankheiten schwächen das Heer → kein Friedensschluss in Moskau → später Rückzug bei Kälte und russischen Angriffen mit enormen Verlusten.",
+      "kriterien": [
+        {
+          "text": "Versorgung als Ursache",
+          "punkte": 1
+        },
+        {
+          "text": "Schwächung und fehlender Frieden erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Rückzug und weitere Verluste als Folge erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-12a",
+      "lernziel": "12",
+      "typ": "reihenfolge",
+      "frage": "Ordne die letzten Jahre.",
+      "items": [
+        "1813: Niederlage bei Leipzig",
+        "1814: Abdankung und Elba",
+        "1815: Rückkehr / Hundert Tage",
+        "1815: Waterloo",
+        "1815: St. Helena"
+      ],
+      "erklaerung": "Elba und St. Helena sind verschiedene Verbannungen."
+    },
+    {
+      "id": "n-12b",
+      "lernziel": "12",
+      "typ": "zuordnen",
+      "frage": "Ordne die Orte und Personen zu.",
+      "paare": [
+        [
+          "Elba",
+          "Erste Verbannung 1814 im Mittelmeer"
+        ],
+        [
+          "St. Helena",
+          "Zweite Verbannung 1815 im Südatlantik"
+        ],
+        [
+          "Invalidendom in Paris",
+          "Heutiger Ort des Grabes"
+        ],
+        [
+          "Ludwig XVIII.",
+          "König nach Napoleons Abdankung 1814"
+        ]
+      ],
+      "erklaerung": "Ludwig XIV. lebte nicht mehr. Napoleon starb 1821 auf St. Helena; 1840 kamen seine Überreste nach Paris."
+    },
+    {
+      "id": "n-transfer-rechte",
+      "lernziel": "4",
+      "typ": "offen",
+      "frage": "Beurteile «Napoleon verwirklichte die Revolution vollständig»: ein Beleg dafür, einer dagegen, ein begründetes Urteil.",
+      "musterloesung": "Dafür spricht einheitliches Zivilrecht ohne alte Standesprivilegien für männliche Bürger. Dagegen sprechen Zensur und persönliche Macht sowie die Benachteiligung von Frauen. Urteil: Er sicherte einzelne Reformen, verwirklichte aber Freiheit und Gleichheit nicht vollständig.",
+      "kriterien": [
+        {
+          "text": "Beleg für Reformen",
+          "punkte": 1
+        },
+        {
+          "text": "Gegenbeleg",
+          "punkte": 1
+        },
+        {
+          "text": "Abgewogenes Urteil",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+      "bild": "content/img/rzg-napoleon/macht-rechte.svg"
+    },
+    {
+      "id": "n-transfer-ursachen",
+      "lernziel": "8",
+      "typ": "offen",
+      "frage": "Trenne bei der Kontinentalsperre Ursache, Mittel, Ziel und unbeabsichtigte Folge.",
+      "musterloesung": "Ursache: britische Stärke zur See. Mittel: Verbot britischer Waren in europäischen Häfen. Ziel: britische Einnahmen schwächen. Unbeabsichtigte Folge: Versorgungsprobleme und Widerstand auf dem Kontinent.",
+      "kriterien": [
+        {
+          "text": "Ursache",
+          "punkte": 1
+        },
+        {
+          "text": "Mittel",
+          "punkte": 1
+        },
+        {
+          "text": "Ziel",
+          "punkte": 1
+        },
+        {
+          "text": "Unbeabsichtigte Folge",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-transfer-vergleich",
+      "lernziel": "3",
+      "typ": "offen",
+      "frage": "Vergleiche Ludwig XIV. und Napoleon: eine Gemeinsamkeit der Machtausübung und ein Unterschied des Wegs an die Macht.",
+      "musterloesung": "Beide bündelten Macht und nutzten Inszenierung. Ludwig XIV. wurde als Angehöriger der Dynastie König; Napoleon stieg als Offizier auf und sicherte seine Herrschaft durch Staatsstreich und später ein erbliches Kaisertum.",
+      "kriterien": [
+        {
+          "text": "Gemeinsamkeit mit Machtbezug",
+          "punkte": 1
+        },
+        {
+          "text": "Unterschied im Machtzugang",
+          "punkte": 1
+        }
+      ],
+      "punkte": 2,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    },
+    {
+      "id": "n-transfer-bild",
+      "lernziel": "5",
+      "typ": "offen",
+      "frage": "Eine eigene Darstellung zeigt Napoleon mit erhobener Krone, Joséphine kniend und den Papst dahinter. Beschreibe zwei Merkmale und deute anschliessend zwei Machtaussagen.",
+      "musterloesung": "Beschreibung: Napoleon hebt die Krone; Joséphine kniet vor ihm, der Papst sitzt dahinter. Deutung: Napoleon erscheint als Handelnder und Herrscher; päpstliche Anwesenheit und Zeremonie inszenieren Anerkennung und Legitimität. Ein Herrscherbild ist keine neutrale Dokumentation.",
+      "kriterien": [
+        {
+          "text": "Erstes sichtbares Merkmal",
+          "punkte": 1
+        },
+        {
+          "text": "Zweites sichtbares Merkmal",
+          "punkte": 1
+        },
+        {
+          "text": "Erste Deutung mit Beleg",
+          "punkte": 1
+        },
+        {
+          "text": "Zweite Deutung mit Beleg",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 6,
+      "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage."
+    }
+  ],
+  "pruefungen": [
+    {
+      "id": "napoleon-40",
+      "titel": "Napoleon · Probeprüfung mit Begründungen · 40 Punkte",
+      "richtzeit": 45,
+      "hinweis": "Eigene Probeprüfung aus den 32 Dossieraufträgen. Abgeleitete Lernziele vor einer Schulprüfung abgleichen. Offene Antworten selbst anhand der Kriterien bewerten. Vollständige Teilantworten sind wichtiger als lange Texte.",
+      "aufgaben": [
+        {
+          "id": "np-1",
+          "lernziel": "1",
+          "typ": "offen",
+          "frage": "Erkläre zwei Ursachen für Napoleons Aufstieg. Nenne Geburtsjahr und Geburtsort.",
+          "musterloesung": "Politische Krise förderte den Wunsch nach Ordnung; militärische Siege verschafften Ansehen. Geboren 1769 in Ajaccio auf Korsika.",
+          "kriterien": [
+            {
+              "text": "Politische Krise erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Militärischer Ruhm erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "1769 und Ajaccio/Korsika",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "1"
+        },
+        {
+          "id": "np-2",
+          "lernziel": "2",
+          "typ": "offen",
+          "frage": "Erkläre das Ziel des Ägyptenfeldzugs und berichtige die Behauptung über die Sphinx-Nase mit einem Beleg.",
+          "musterloesung": "Schwächung britischen Einflusses und der Verbindung nach Indien. Die Nase fehlte bereits vor Napoleons Ankunft; ältere Darstellungen widerlegen die Legende.",
+          "kriterien": [
+            {
+              "text": "Britischer Einfluss/Indien als Ziel",
+              "punkte": 1
+            },
+            {
+              "text": "Legende richtig berichtigt",
+              "punkte": 1
+            },
+            {
+              "text": "Ältere Darstellung als Beleg",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "2"
+        },
+        {
+          "id": "np-3",
+          "lernziel": "3",
+          "typ": "offen",
+          "frage": "Ordne 1799, 1801 und 1802 den Ereignissen zu. Erkläre, weshalb das Konsulat trotz Republik keine freiheitliche Demokratie war.",
+          "musterloesung": "1799 Staatsstreich; 1801 Konkordat; 1802 Konsul auf Lebenszeit. Napoleon bündelte Macht und schränkte politische Freiheit ein.",
+          "kriterien": [
+            {
+              "text": "1799 zugeordnet",
+              "punkte": 1
+            },
+            {
+              "text": "1801 zugeordnet",
+              "punkte": 1
+            },
+            {
+              "text": "1802 zugeordnet",
+              "punkte": 1
+            },
+            {
+              "text": "Autoritäre Machtkonzentration erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "3"
+        },
+        {
+          "id": "np-4",
+          "lernziel": "4",
+          "typ": "offen",
+          "frage": "Nenne und erkläre zwei Leistungen des Code Civil sowie eine Grenze seiner Gleichheitsidee. Beurteile anschliessend in einem Satz, ob dies die Revolution vollständig verwirklichte.",
+          "musterloesung": "Einheitliches Zivilrecht ersetzte unterschiedliche Regeln; Eigentum wurde geschützt. Frauen waren im Ehe- und Familienrecht benachteiligt. Urteil: Teilweise Sicherung von Reformen, aber keine vollständige Verwirklichung von Freiheit und Gleichheit.",
+          "kriterien": [
+            {
+              "text": "Vereinheitlichung erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Eigentumsschutz erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Grenze der Gleichheit erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Abgewogenes, belegtes Urteil",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "erklaerung": "Einheitliches Zivilrecht ersetzte unterschiedliche Regeln; Eigentum wurde geschützt. Frauen waren im Ehe- und Familienrecht benachteiligt.",
+          "nr": "4"
+        },
+        {
+          "id": "np-5",
+          "lernziel": "5",
+          "typ": "offen",
+          "frage": "Wann wurde das Kaisertum eingeführt und wann fand die Krönung statt? Nenne Ort und deute Selbstkrönung und Anwesenheit des Papstes.",
+          "musterloesung": "Einführung 18. Mai 1804; Krönung 2. Dezember 1804 in Notre-Dame, Paris. Selbstkrönung inszeniert den eigenen Machtanspruch; der Papst steht für religiöse Anerkennung.",
+          "kriterien": [
+            {
+              "text": "Einführung und Krönung zeitlich richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Ort",
+              "punkte": 1
+            },
+            {
+              "text": "Selbstkrönung gedeutet",
+              "punkte": 1
+            },
+            {
+              "text": "Papst gedeutet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 4,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "5"
+        },
+        {
+          "id": "np-6",
+          "lernziel": "6",
+          "typ": "offen",
+          "frage": "Erkläre Hegemonie, nenne ein Beispiel für Herrschaft durch einen Verwandten und ordne Rheinbund und Reichsende zeitlich ein.",
+          "musterloesung": "Hegemonie ist Vorherrschaft. Westphalen unter Jérôme ab 1807 ist ein Beispiel dynastischer Herrschaft. Rheinbund und Ende des Heiligen Römischen Reiches gehören ins Jahr 1806.",
+          "kriterien": [
+            {
+              "text": "Hegemonie erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Passendes datiertes Verwandtenbeispiel",
+              "punkte": 1
+            },
+            {
+              "text": "1806 für Rheinbund und Reichsende",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "6"
+        },
+        {
+          "id": "np-7",
+          "lernziel": "7",
+          "typ": "offen",
+          "frage": "Vergleiche Trafalgar und Austerlitz: Jahr, Kriegsschauplatz, Sieger und Bedeutung.",
+          "musterloesung": "Beide 1805: Trafalgar war ein britischer Seesieg über die französisch-spanische Flotte; Grossbritannien blieb zur See überlegen. Austerlitz war ein französischer Landsieg gegen Österreich und Russland und stärkte Napoleons Macht auf dem Kontinent.",
+          "kriterien": [
+            {
+              "text": "Jahr und See/Land",
+              "punkte": 1
+            },
+            {
+              "text": "Trafalgar: Gegner/Sieger und Bedeutung",
+              "punkte": 1
+            },
+            {
+              "text": "Austerlitz: Gegner/Sieger und Bedeutung",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "7"
+        },
+        {
+          "id": "np-8",
+          "lernziel": "8",
+          "typ": "offen",
+          "frage": "Erkläre Ursache, Mittel und Ziel der Kontinentalsperre. Begründe den Bumerang-Effekt und nenne für die Schweiz eine Belastung und eine Chance.",
+          "musterloesung": "Britische Seemacht erschwerte einen direkten Sieg. Napoleon sperrte europäische Häfen für britische Waren, um Grossbritanniens Einnahmen zu senken. Auch Europa litt unter fehlenden Waren und Absatzmärkten. Die Schweizer Versorgung wurde erschwert, während manche Spinnereien weniger britische Konkurrenz hatten.",
+          "kriterien": [
+            {
+              "text": "Ursache",
+              "punkte": 1
+            },
+            {
+              "text": "Mittel",
+              "punkte": 1
+            },
+            {
+              "text": "Ziel",
+              "punkte": 1
+            },
+            {
+              "text": "Bumerang begründet",
+              "punkte": 1
+            },
+            {
+              "text": "Schweizer Belastung",
+              "punkte": 1
+            },
+            {
+              "text": "Schweizer Chance",
+              "punkte": 1
+            }
+          ],
+          "punkte": 6,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "8"
+        },
+        {
+          "id": "np-9",
+          "lernziel": "9",
+          "typ": "offen",
+          "frage": "Nenne eine Folge des Friedens von Tilsit und einen Grund für Widerstand gegen Napoleon.",
+          "musterloesung": "Preussen verlor grosse Gebiete; Russland wurde zeitweise Partner. Besatzung, Abgaben oder Truppenforderungen konnten Widerstand auslösen.",
+          "kriterien": [
+            {
+              "text": "Folge von Tilsit",
+              "punkte": 1
+            },
+            {
+              "text": "Widerstandsgrund erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 2,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "9"
+        },
+        {
+          "id": "np-10",
+          "lernziel": "10",
+          "typ": "offen",
+          "frage": "Erkläre die politische Bedeutung von Thronfolger und Heirat. Ordne neue Heirat und Geburt des Sohnes zeitlich ein.",
+          "musterloesung": "Napoleon wollte eine erbliche Dynastie und Anerkennung bei Herrscherhäusern sichern. Heirat mit Marie-Louise 1810; Sohn 1811.",
+          "kriterien": [
+            {
+              "text": "Dynastie und Anerkennung erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "1810 und 1811 richtig zugeordnet",
+              "punkte": 1
+            }
+          ],
+          "punkte": 2,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "10"
+        },
+        {
+          "id": "np-11",
+          "lernziel": "11",
+          "typ": "offen",
+          "frage": "Erkläre das Scheitern 1812 als Ursachenkette mit drei unterschiedlichen Faktoren.",
+          "musterloesung": "Lange Nachschubwege führten zu Hunger und Krankheiten. Kämpfe und fehlender Frieden in Moskau erzwangen den Rückzug. Späte Kälte und russische Angriffe steigerten die Verluste.",
+          "kriterien": [
+            {
+              "text": "Versorgungsproblem erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Weiterer Faktor vor dem Winter",
+              "punkte": 1
+            },
+            {
+              "text": "Rückzug mit Kälte/Angriffen erklärt",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "11"
+        },
+        {
+          "id": "np-12",
+          "lernziel": "12",
+          "typ": "offen",
+          "frage": "Ordne Leipzig, Elba, Waterloo und St. Helena mit Jahren. Wo befindet sich das Grab heute?",
+          "musterloesung": "1813 Leipzig; 1814 Elba; 1815 Waterloo und danach St. Helena. Das Grab befindet sich im Invalidendom in Paris.",
+          "kriterien": [
+            {
+              "text": "Leipzig und Elba mit Jahren",
+              "punkte": 1
+            },
+            {
+              "text": "Waterloo und St. Helena richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Grab in Paris / Invalidendom",
+              "punkte": 1
+            }
+          ],
+          "punkte": 3,
+          "zeilen": 6,
+          "hilfe": "Markiere zuerst alle Teilaufträge. Schreibe pro Teilauftrag eine eigene Aussage.",
+          "nr": "12"
+        }
+      ]
+    }
+  ],
+  "herkunft": {
+    "unterricht": "Napoleon.pdf, 6 Scan-Seiten mit den Dossierseiten 1–10 und 32 Aufträgen. Kein separates offizielles Lernzielblatt vorhanden.",
+    "hinweis": "Lernziele aus dem Dossier abgeleitet; persönliche Handschrift und unzutreffende Notizen wurden fachlich geprüft, nicht als Musterlösung übernommen. Das persönliche Original wird nicht öffentlich abgelegt."
+  },
+  "fachquellen": [
+    {
+      "titel": "Fondation Napoléon: Chronologie",
+      "url": "https://www.napoleon.org/en/enseignants/documents/chronologie-detaillee-et-illustree-du-consulat-et-du-premier-empire/"
+    },
+    {
+      "titel": "Assemblée nationale: Staatsstreich 1799",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/le-coup-d-etat-des-18-et-19-brumaire-an-viii"
+    },
+    {
+      "titel": "Fondation Napoléon: Code Civil",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-french-civil-code-or-code-civil-21-march-1804-an-overview"
+    },
+    {
+      "titel": "Fondation Napoléon: Einführung des Kaisertums",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-proclamation-of-empire/"
+    },
+    {
+      "titel": "National Army Museum: Sphinx-Legende",
+      "url": "https://collection.nam.ac.uk/detail.php?acc=1975-03-63-5-197"
+    },
+    {
+      "titel": "Historisches Lexikon der Schweiz: Kontinentalsperre",
+      "url": "https://hls-dhs-dss.ch/de/articles/013928/2008-10-30/"
+    },
+    {
+      "titel": "Fondation Napoléon: zivile Eheauflösung",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-divorce-the-civil-annullment/"
+    },
+    {
+      "titel": "German Historical Institute: Rheinbund",
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806"
+    }
+  ]
+}

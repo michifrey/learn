@@ -1263,7 +1263,7 @@ function examRun(topic, ex, body) {
       ${ex.hinweis ? `<div class="box box--merke">${fmt(ex.hinweis)}</div>` : ""}
       ${ex.aufgaben.map((a, i) => `${a.abschnitt ? `<h3 class="exam__section">${esc(a.abschnitt)}</h3>` : ""}${aufgabeHTML(a, { nr: a.nr ?? i + 1 })}`).join("")}
       <div class="exam__submit card">
-        <p>Fertig? Kontrolliere nochmals Einheiten und Rechenwege.</p>
+        <p>Fertig? Kontrolliere nochmals deine Antworten und alle Teilaufträge.</p>
         <button class="btn btn--big" id="submit">Prüfung abgeben</button>
       </div>
       <div id="result"></div>
