@@ -59,6 +59,11 @@
       "titel": "Wendekreise, Polarkreise und Sonne – Lernplakat A4",
       "art": "2 Seiten; Juni/Dezember, Gradangaben und 24-Stunden-Kurven",
       "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Wendekreise_Polarkreise_Lernplakat_A4.pdf"
+    },
+    {
+      "titel": "Gezeitenkurve, Springtide und Nipptide – A4",
+      "art": "2 Seiten; beschriftete Kurve, Begriffe und Mondstellungen",
+      "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Gezeiten_Kurve_Springtide_Nipptide_A4.pdf"
     }
   ],
   "referenzen": [
@@ -109,6 +114,22 @@
     {
       "titel": "Schulbild Sonnenstand und Passat",
       "hinweis": "Die bereitgestellte Dezember-Abbildung dient als inhaltlicher Bezug. Eigene Skizzen mit zusätzlichen Gradangaben und Juni-Gegenbild; das Originalbild wird nicht veröffentlicht."
+    },
+    {
+      "titel": "NOAA: Unterschied zwischen Wasserstand und Gezeitenströmung",
+      "url": "https://tidesandcurrents.noaa.gov/faq.html"
+    },
+    {
+      "titel": "NOAA: Spring- und Nipptide",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html"
+    },
+    {
+      "titel": "Schulabbildungen Gezeitenkurve und Sonne–Erde–Mond",
+      "hinweis": "Zwei bereitgestellte Vorlagen dienen als Bezug. Eigene Zeichnungen und ausdrücklich gewählte Modellwerte; die Originalbilder werden nicht veröffentlicht."
+    },
+    {
+      "titel": "Bundesanstalt für Wasserbau: Strömungskennwerte",
+      "url": "https://wiki.baw.de/de/index.php/Tidekennwerte_der_Str%C3%B6mung"
     }
   ],
   "hinweis": "Fünf originale Schulziele; 8. Klasse Bez. Die Daten21.3.,21.6.,23.9.,22.12. sind Dossier-Merkdaten, nicht für jedes Jahr exakte Termine. Rechenaufgaben nennen die nötigen UTC-Offsets. Handschriftliche Fehler und ungesicherte Länder-Zeitumstellungen werden nicht übernommen.",
@@ -467,6 +488,61 @@
           "src": "content/img/erde-bildkarten/gezeiten.svg",
           "alt": "Gezeiten",
           "caption": "Eigene schematische Lernzeichnung. Grössen und Abstände vereinfacht."
+        },
+        {
+          "t": "h",
+          "text": "Gezeitenkurve: Wasserstand, Zeit und Strömung"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-gezeitenkurve/kurve.svg",
+          "alt": "Beschriftete Wasserstandskurve mit Hochwasser, Niedrigwasser, Flut, Ebbe, Tidenhub, Flutdauer, Ebbedauer, Tidedauer und beispielhaften Kenterpunkten",
+          "caption": "Eigene Modellkurve zur bereitgestellten Vorlage: eine Tide dauert hier 12 h 25 min. Alle Höhen und der Strömungsversatz sind gewählte Anschauungswerte."
+        },
+        {
+          "t": "merke",
+          "titel": "Zustand oder Vorgang?",
+          "text": "Hochwasser und Niedrigwasser sind der höchste und tiefste Wasserstand. Flut und Ebbe sind die Zeiträume, in denen das Wasser steigt oder fällt. Tidenhub = Hochwasserhöhe minus Niedrigwasserhöhe (m oder cm). Tidedauer = Zeit von einem Niedrigwasser zum nächsten oder einem Hochwasser zum nächsten."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Höhe und Dauer getrennt ablesen",
+          "aufgabe": "Modellwerte: Niedrigwasser 0 m, Hochwasser 4 m. Erstes Niedrigwasser bei 0 h, Hochwasser bei 6 h 12 min 30 s, nächstes Niedrigwasser bei 12 h 25 min.",
+          "zeilen": [
+            "Tidenhub: 4 m − 0 m = 4 m.",
+            "Flutdauer: 6 h 12 min 30 s; Ebbedauer gleich lang in dieser Modellkurve.",
+            "Eine Tide: 12 h 25 min. Zwei Tiden ergeben 24 h 50 min. Wirkliche Küsten haben andere und auch ungleich lange Verläufe."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Kenterpunkte betreffen die Strömung",
+          "text": "Gezeitenströmung ist waagerechte Wasserbewegung. Am Ebbstromkenterpunkt endet der Ebbstrom und beginnt der Flutstrom; am Flutstromkenterpunkt umgekehrt. Diese Wechsel müssen nicht gleichzeitig mit Hoch- oder Niedrigwasser sein. Die Skizze wählt 60 Minuten Versatz nur als Beispiel. Wirkliche Kenterzeiten sind ortsabhängig und brauchen eigene Strömungsdaten."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-gezeitenkurve/springtide.svg",
+          "alt": "Sonne, Erde und Mond mit den vier Mondphasen: bei Neu- und Vollmond auf einer Linie und grösserer Tidenhub",
+          "caption": "Springtide: Die gezeitenbildenden Wirkungen von Sonne und Mond verstärken sich. Auch bei Vollmond, wenn Sonne und Mond auf verschiedenen Seiten der Erde stehen."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-gezeitenkurve/nipptide.svg",
+          "alt": "Nipptide beim ersten und letzten Viertel: Richtungen von der Erde zur Sonne und zum Mond stehen rechtwinklig",
+          "caption": "Nipptide: Der Tidenhub ist kleiner. Die Sonnenwirkung schwächt die Mondwirkung teilweise; Hoch- und Niedrigwasser verschwinden nicht."
+        },
+        {
+          "t": "p",
+          "text": "Das neue Training «Gezeitenkurve lesen» verbindet die beiden Vorlagen. Wechsle die Mondstellung: Die Wasserstandskurve bleibt auf derselben Höhenskala, aber der Tidenhub verändert sich. Unter «Sonne–Erde–Mond» siehst du Neu-, Voll- und beide Halbmonde. Die Mondstellung verändert sich über Wochen; die Zeit auf der Kurve zählt dagegen Stunden an einem Küstenort."
+        },
+        {
+          "t": "p",
+          "text": "Die Spring-/Nipptide erreicht einen Ort häufig mit Verzögerung gegenüber der auslösenden Mondphase. Grössen, Entfernungen, Flutberge und die Modellhöhen 4 m / 1.8 m sind keine massstabsgetreue oder örtliche Vorhersage. Die fünf offiziellen Lernziele bleiben unverändert; die Strömungsbegriffe sind eine zusätzliche Erklärung zur Abbildung."
+        },
+        {
+          "t": "merke",
+          "titel": "Tidefall und Flutstromdauer aus der Vorlage",
+          "text": "Tidefall ist die Höhenabnahme vom Hochwasser zum folgenden Niedrigwasser. In unserer regelmässigen Kurve entspricht sie dem Tidenhub. Flutstromdauer ist die Zeit zwischen Ebbstromkenterpunkt (Beginn Flutstrom) und Flutstromkenterpunkt (Ende Flutstrom). Flutdauer bezeichnet dagegen das Steigen des Wasserstands. In der Modellkurve sind beide gleich lang, aber zeitlich versetzt; in Wirklichkeit können auch die Dauern verschieden sein."
         }
       ]
     },
@@ -1340,9 +1416,33 @@
       "hinten": "Polartag: Die Sonne bleibt während einer Erddrehung über dem Horizont (0°). Polarnacht: Sie steigt nicht darüber. Negative Winkel sind unter dem Horizont. Dämmerung ist trotzdem möglich.",
       "bild": "content/img/erde-polar/june-day.svg",
       "bildAlt": "Wie erkennst du Polartag und Polarnacht an der Sonnenhöhen-Kurve?"
+    },
+    {
+      "id": "tide-kurve",
+      "lernziel": "3",
+      "vorne": "Erkläre Hochwasser, Niedrigwasser, Flut und Ebbe an der Kurve.",
+      "hinten": "Hoch-/Niedrigwasser: höchster/tiefster Stand. Flut: steigend; Ebbe: fallend. Der Tidenhub ist ein Höhenunterschied, die Tidedauer eine Zeitspanne.",
+      "bild": "content/img/erde-gezeitenkurve/kurve.svg",
+      "bildAlt": "Erkläre Hochwasser, Niedrigwasser, Flut und Ebbe an der Kurve."
+    },
+    {
+      "id": "tide-stellung",
+      "lernziel": "3",
+      "vorne": "Warum gibt es bei Neu- und Vollmond Springtide, bei Halbmond Nipptide?",
+      "hinten": "Neu-/Vollmond: Sonne, Erde und Mond ungefähr auf einer Linie; gezeitenbildende Wirkungen verstärken sich → grösserer Hub. Halbmond: Richtungen etwa 90°; Wirkungen schwächen sich teilweise → kleinerer Hub.",
+      "bild": "content/img/erde-gezeitenkurve/springtide.svg",
+      "bildAlt": "Warum gibt es bei Neu- und Vollmond Springtide, bei Halbmond Nipptide?"
+    },
+    {
+      "id": "tide-kentern",
+      "lernziel": "3",
+      "vorne": "Was unterscheidet einen Kenterpunkt von Hoch- oder Niedrigwasser?",
+      "hinten": "Kenterpunkt: Die Gezeitenströmung wechselt ihre Richtung. Hoch-/Niedrigwasser: Extrem des Wasserstands. Die Zeitpunkte müssen nicht zusammenfallen; Strömungsdaten sind nötig.",
+      "bild": "content/img/erde-gezeitenkurve/kurve.svg",
+      "bildAlt": "Was unterscheidet einen Kenterpunkt von Hoch- oder Niedrigwasser?"
     }
   ],
-  "lernkartenHinweis": "42 Bildkarten: 32 realistische Schaubilder, 6 zusätzliche Karten zu Gradnetz und Zeit sowie 4 zu Wendekreisen, Polarkreisen und Sonnenstand. Gedruckte 32er-Karten weiterhin verfügbar.",
+  "lernkartenHinweis": "45 Bildkarten: 32 realistische Schaubilder und 13 zusätzliche Karten zu Zeit, Sonnenstand und Gezeiten. Gedruckte 32er-Karten weiterhin verfügbar.",
   "lernkartenDatei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Lernkaertchen.pdf",
   "uebungen": [
     {
@@ -2101,6 +2201,85 @@
       ],
       "punkte": 3,
       "zeilen": 6
+    },
+    {
+      "id": "tide-hub-dauer",
+      "nr": "33",
+      "typ": "offen",
+      "titel": "Gezeitenkurve auswerten",
+      "frage": "Niedrigwasser: 0 m bei 0 h. Hochwasser: 4 m bei 6 h 12 min 30 s. Nächstes Niedrigwasser: bei 12 h 25 min. Bestimme Tidenhub, Flutdauer, Ebbedauer und Tidedauer.",
+      "lernziel": "3",
+      "musterloesung": "Tidenhub 4 m; Flutdauer und Ebbedauer jeweils 6 h 12 min 30 s; Tidedauer 12 h 25 min. Höhe und Zeit sind verschiedene Grössen.",
+      "kriterien": [
+        {
+          "text": "Tidenhub 4 m",
+          "punkte": 1
+        },
+        {
+          "text": "Flutdauer",
+          "punkte": 1
+        },
+        {
+          "text": "Ebbedauer",
+          "punkte": 1
+        },
+        {
+          "text": "Tidedauer",
+          "punkte": 1
+        }
+      ],
+      "punkte": 4,
+      "zeilen": 5
+    },
+    {
+      "id": "tide-spring-nipp",
+      "nr": "34",
+      "typ": "offen",
+      "titel": "Vier Mondstellungen zuordnen",
+      "frage": "Zeichne Sonne, Erde und Mond bei Neu-, Vollmond, erstem und letztem Viertel. Ordne Spring-/Nipptide zu und vergleiche den Tidenhub.",
+      "lernziel": "3",
+      "musterloesung": "Neu- und Vollmond: auf einer Linie → Springtide, grösserer Hub. Erstes und letztes Viertel: Richtungen Sonne/Mond von der Erde aus etwa 90° → Nipptide, kleinerer Hub. Nipptide bedeutet nicht keine Gezeiten.",
+      "kriterien": [
+        {
+          "text": "Neu- und Vollmond auf einer Linie",
+          "punkte": 2
+        },
+        {
+          "text": "Beide Halbmonde rechtwinklig",
+          "punkte": 2
+        },
+        {
+          "text": "Spring/Nipp und Hub korrekt",
+          "punkte": 2
+        }
+      ],
+      "punkte": 6,
+      "zeilen": 5
+    },
+    {
+      "id": "tide-kenterzeit",
+      "nr": "35",
+      "typ": "offen",
+      "titel": "Wasserstand und Strömung unterscheiden",
+      "frage": "In einer Skizze liegt der Ebbstromkenterpunkt nach Niedrigwasser. Ist das ein Fehler? Erkläre beide Kenterpunkte und welche Angaben du für wirkliche Kenterzeiten brauchst.",
+      "lernziel": "3",
+      "musterloesung": "Das kann vorkommen: Wasserstands-Extrem und Stromkenterung müssen nicht gleichzeitig sein. Ende Ebbstrom → Flutstrom; Ende Flutstrom → Ebbstrom. Wirkliche Kenterzeiten benötigen örtliche Strömungsdaten.",
+      "kriterien": [
+        {
+          "text": "Keine feste Gleichzeitigkeit",
+          "punkte": 1
+        },
+        {
+          "text": "Beide Stromwechsel richtig",
+          "punkte": 1
+        },
+        {
+          "text": "Örtliche Strömungsdaten nötig",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 5
     }
   ],
   "pruefungen": [

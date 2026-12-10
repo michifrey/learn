@@ -4,6 +4,7 @@ const ROUTES = [
   ['planeten','Sonnensystem ordnen','Planeten verschieben und Begriffe unterscheiden','Lernziel 1'],
   ['sonnensystem','Sonnensystem-Simulator','Reihenfolge, echte Grössen und Abstände vergleichen','Lernziel 1'],
   ['mond','Mond bewegen','Stellung und Anblick von der Erde verbinden','Lernziel 2'],
+  ['tidenkurve','Gezeitenkurve lesen','Hochwasser, Ebbe, Tidenhub und Mondstellungen verbinden','Lernziel 3'],
   ['gezeiten','Gezeiten entdecken','Küstenort und Wasserstand gleichzeitig verfolgen','Lernziel 3'],
   ['zeit','Zeittrainer','Ortszeit und Zeitzonen Schritt für Schritt','Lernziel 4'],
   ['schulzeit','Gradnetz und Sommerzeit','Karte lesen und die Uhrzeiten des Schulblatts üben','Lernziel 4'],
@@ -201,6 +202,9 @@ export function renderEarthLab(topic,root,sub,api) {
   const toggleLabels=callback=>{const el=$('#earth-labels');if(el)el.addEventListener('change',()=>callback(el.checked));};
   const labelsControl='<label class="earth-switch"><input type="checkbox" id="earth-labels" checked> Beschriftungen und Erklärung zeigen</label>';
   const modelNote='<p class="small muted">Vereinfachtes Lernmodell. Grössen und Abstände sind nicht massstabsgetreu.</p>';
+  if(route==='tidenkurve') {
+    api.renderTideTraining(root,{shell,topicId:topic.id});return;
+  }
   if(route==='polar') {
     api.renderPolarSun(root,{shell,esc,topicId:topic.id});return;
   }
@@ -225,7 +229,7 @@ export function renderEarthLab(topic,root,sub,api) {
   }
   if(route==='gezeiten') {
     let minutes=0,spring=true,labels=true;
-    shell('Gezeiten entdecken',`<p>Verfolge den roten Küstenort und den roten Punkt auf der Kurve. Sage vor dem Weiterdrehen voraus: Steigt oder fällt das Wasser?</p>${scene('Ein Küstenort im Gezeitenmodell','<div id="tide-scene"></div>')}<div class="card earth-controls"><label for="tide-time">Zeit seit dem ersten Hochwasser (Start: Montag 06:30)</label><input type="range" id="tide-time" min="0" max="1490" step="2.5" value="0"><div class="earth-presets"><button class="btn btn--ghost" id="tide-quarter">Zum nächsten Hoch-/Niedrigwasser</button><button class="btn btn--ghost" id="tide-reset">Zum Start</button></div><label for="tide-kind">Stellung von Sonne und Mond</label><select id="tide-kind"><option value="spring">Springtide · Neu-/Vollmond · grösserer Tidenhub</option><option value="nipp">Nipptide · Halbmond · kleinerer Tidenhub</option></select>${labelsControl}<p id="tide-output" role="status"></p><p class="small">Modell mit zwei Hochwassern in 24 h 50 min: Das ist die Drehung des Ortes relativ zum weiterwandernden Mond. Die Erdrotation gegenüber der Sonne dauert rund 24 h. Örtliche Gezeiten können deutlich abweichen. Höhen der Kurve sind Modellwerte.</p></div>`);
+    shell('Gezeiten entdecken',`<p><a href="${link('tidenkurve')}">Beschriftete Gezeitenkurve, Springtide und Nipptide üben →</a></p><p>Verfolge den roten Küstenort und den roten Punkt auf der Kurve. Sage vor dem Weiterdrehen voraus: Steigt oder fällt das Wasser?</p>${scene('Ein Küstenort im Gezeitenmodell','<div id="tide-scene"></div>')}<div class="card earth-controls"><label for="tide-time">Zeit seit dem ersten Hochwasser (Start: Montag 06:30)</label><input type="range" id="tide-time" min="0" max="1490" step="2.5" value="0"><div class="earth-presets"><button class="btn btn--ghost" id="tide-quarter">Zum nächsten Hoch-/Niedrigwasser</button><button class="btn btn--ghost" id="tide-reset">Zum Start</button></div><label for="tide-kind">Stellung von Sonne und Mond</label><select id="tide-kind"><option value="spring">Springtide · Neu-/Vollmond · grösserer Tidenhub</option><option value="nipp">Nipptide · Halbmond · kleinerer Tidenhub</option></select>${labelsControl}<p id="tide-output" role="status"></p><p class="small">Modell mit zwei Hochwassern in 24 h 50 min: Das ist die Drehung des Ortes relativ zum weiterwandernden Mond. Die Erdrotation gegenüber der Sonne dauert rund 24 h. Örtliche Gezeiten können deutlich abweichen. Höhen der Kurve sind Modellwerte.</p></div>`);
     const draw=()=>{$('#tide-scene').innerHTML=tideDiagram(minutes,spring,labels);$('#tide-time').value=minutes;const s=tideState(minutes,spring),now=dayClock(390+minutes);$('#tide-output').textContent=`${now.day?'Dienstag':'Montag'} ${clock((390+minutes)*60)} · vergangen: ${duration(minutes)}${labels?' · '+s.label:''}`;};
     $('#tide-time').addEventListener('input',e=>{minutes=+e.target.value;draw()});$('#tide-quarter').addEventListener('click',()=>{minutes=minutes>=1490?0:Math.min(1490,minutes+372.5);draw()});$('#tide-reset').addEventListener('click',()=>{minutes=0;draw()});$('#tide-kind').addEventListener('change',e=>{spring=e.target.value==='spring';draw()});toggleLabels(v=>{labels=v;draw()});draw();return;
   }

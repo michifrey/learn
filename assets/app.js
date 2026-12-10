@@ -640,12 +640,13 @@ async function tabAktiv(topic, body, sub) {
       if (body.isConnected) renderPythagorasLab(topic, body, sub, { esc });
       return;
     }
-    const { renderEarthLab } = await import("./erde-aktiv.js?v=polar-4");
+    const { renderEarthLab } = await import("./erde-aktiv.js?v=tidenkurve-5");
+    const renderTideTraining = sub === "tidenkurve" ? (await import("./gezeiten-training.js?v=1")).renderTideTraining : null;
     const renderPolarSun = sub === "polar" ? (await import("./polar-sonnenstand.js?v=1")).renderPolarSun : null;
     const renderSchoolTime = sub === "schulzeit" ? (await import("./zeit-schultraining.js?v=1")).renderSchoolTime : null;
     const renderTimeModel = sub === "zeitmodell" ? (await import("./zeitzonen-modell.js?v=2")).renderTimeModel : null;
     const renderSolarSystem = sub === "sonnensystem" ? (await import("./sonnensystem-simulator.js?v=1")).renderSolarSystem : null;
-    if (body.isConnected) renderEarthLab(topic, body, sub, { esc, fmt, shuffle, aufgabeHTML, grade, feedbackHTML, lockTask, renderTimeModel, renderSolarSystem, renderSchoolTime, renderPolarSun });
+    if (body.isConnected) renderEarthLab(topic, body, sub, { esc, fmt, shuffle, aufgabeHTML, grade, feedbackHTML, lockTask, renderTimeModel, renderSolarSystem, renderSchoolTime, renderPolarSun, renderTideTraining });
   } catch {
     if (body.isConnected) body.innerHTML = '<p>Die Übungen konnten nicht geladen werden. Lade die Seite neu.</p>';
   }
