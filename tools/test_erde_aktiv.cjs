@@ -95,7 +95,7 @@ for(const [i,t] of topic.aktiv.startcheck.entries()){
 }
 assert(el.innerHTML.includes('9 von 10'));assert(el.innerHTML.includes('1/2 richtig'));assert(el.innerHTML.includes('aktiv/gezeiten'));assert(!el.innerHTML.includes('beherrscht!'));get('quiz-again').click();assert.equal(el.task.data.id,'start-1');
 // Original goals, decks, exams and existing practice are retained.
-assert.equal(topic.lernziele.length,5);assert.equal(topic.karten.length,38);assert.equal(topic.uebungen.length,28);
+assert.equal(topic.lernziele.length,5);assert.equal(topic.karten.length,42);assert.equal(topic.uebungen.length,32);
 for(const goal of topic.lernziele){assert.equal(topic.aktiv.startcheck.filter(x=>x.lernziel===goal.id).length,2);assert.equal(topic.aktiv.fehler.filter(x=>x.lernziel===goal.id).length,2);assert(topic.aktiv.erklaeren.some(x=>x.lernziel===goal.id));}
 for(const name of ['erde','mond','sonne'])assert(fs.existsSync(path.join(root,'content/img/erde-aktiv/'+name+'.webp')));
 console.log('✓ Earth active: physical invariants, local/UTC calculations, invalid input and retry, all eight views, label toggle, self-check, diagnostic scoring and duplicate-submit guard.');

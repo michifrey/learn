@@ -43,6 +43,9 @@ jobs:
       - name: Check interactive Earth models and training flows
         run: node tools/test_erde_aktiv.cjs
 
+      - name: Check polar circles and solar geometry
+        run: node tools/test_polar_sonnenstand.cjs
+
       - name: Check school time practice and preserved learning goals
         run: node tools/test_ortszeit_schule.cjs
 

@@ -54,6 +54,11 @@
       "titel": "Zeittraining – Lösungen",
       "art": "2 Seiten; vollständige Rechenwege und Hilfen",
       "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Ortszeit_Gradnetz_Zeitzonen_Loesungen.pdf"
+    },
+    {
+      "titel": "Wendekreise, Polarkreise und Sonne – Lernplakat A4",
+      "art": "2 Seiten; Juni/Dezember, Gradangaben und 24-Stunden-Kurven",
+      "datei": "material/klasse-8-bez/rzg/sonnensystem-erde/Wendekreise_Polarkreise_Lernplakat_A4.pdf"
     }
   ],
   "referenzen": [
@@ -92,6 +97,18 @@
     {
       "titel": "Ägypten: Ende der Sommerzeit 2026",
       "url": "https://sis.gov.eg/en/media-center/news/egypt-gets-ready-to-turn-back-the-clocks-as-daylight-saving-time-ends-this-week/"
+    },
+    {
+      "titel": "NOAA/NASA: Sonnenwenden und besondere Breitenkreise",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-solstice"
+    },
+    {
+      "titel": "NOAA: Globale Luftzirkulation und Passate",
+      "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations"
+    },
+    {
+      "titel": "Schulbild Sonnenstand und Passat",
+      "hinweis": "Die bereitgestellte Dezember-Abbildung dient als inhaltlicher Bezug. Eigene Skizzen mit zusätzlichen Gradangaben und Juni-Gegenbild; das Originalbild wird nicht veröffentlicht."
     }
   ],
   "hinweis": "Fünf originale Schulziele; 8. Klasse Bez. Die Daten21.3.,21.6.,23.9.,22.12. sind Dossier-Merkdaten, nicht für jedes Jahr exakte Termine. Rechenaufgaben nennen die nötigen UTC-Offsets. Handschriftliche Fehler und ungesicherte Länder-Zeitumstellungen werden nicht übernommen.",
@@ -925,6 +942,64 @@
           "t": "merke",
           "titel": "Zenitbereich und Polargebiete sind verschieden",
           "text": "Zenitstand: nur zwischen den Wendekreisen, von 23.5° S bis 23.5° N. Polartag und Polarnacht: in den Polargebieten jenseits etwa 66.5° N/S. Die Schweiz liegt in keinem dieser beiden Bereiche."
+        },
+        {
+          "t": "h",
+          "text": "Wendekreise und Polarkreise mit Gradangaben"
+        },
+        {
+          "t": "merke",
+          "titel": "Fünf Breitenkreise von Nord nach Süd",
+          "text": "Nördlicher Polarkreis 66.5° N → nördlicher Wendekreis 23.5° N → Äquator 0° → südlicher Wendekreis 23.5° S → südlicher Polarkreis 66.5° S. Die Pole liegen bei 90° N/S."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-polar/december.svg",
+          "alt": "Dezember-Sonnenwende: alle fünf Breitenkreise mit Gradangaben, 23.5 Grad Achsenneigung, Zenit bei 23.5 Grad Süd, nördliche Polarnacht und südlicher Polartag",
+          "caption": "Eigene beschriftete Seitenansicht zur Dezember-Vorlage. Der Süden ist zur Sonne geneigt; Zenitstand am südlichen Wendekreis. Sonnenwende ungefähr 21./22. Dezember."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-polar/june.svg",
+          "alt": "Juni-Sonnenwende: Zenit am nördlichen Wendekreis, Polartag im nördlichen und Polarnacht im südlichen Polargebiet",
+          "caption": "Gegenbild für Juni. Die Achse bleibt im Raum nahezu gleich ausgerichtet; die beiden Bilder sind jeweils von der Sonnenseite aus betrachtet."
+        },
+        {
+          "t": "h",
+          "text": "Warum genau 66.5 Grad?"
+        },
+        {
+          "t": "p",
+          "text": "Die Achsneigung beträgt im Schulmodell 23.5° zur Senkrechten auf der Erdbahnebene. 90° − 23.5° = 66.5°: Dort liegen die Polarkreise. An der Sonnenwende kann ein Breitkreis im Polargebiet beim ganzen Drehen im Licht oder im Schatten bleiben."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-polar/june-day.svg",
+          "alt": "70 Grad Nord im Juni: Sonnenhöhe auch um Mitternacht über dem Horizont; Polartag",
+          "caption": "Polartag bei 70° N: mittags 43.5°, um Mitternacht 3.5°. Der ganze Verlauf bleibt über 0°."
+        },
+        {
+          "t": "bild",
+          "src": "content/img/erde-polar/december-day.svg",
+          "alt": "70 Grad Nord im Dezember: Sonnenhöhe bleibt selbst mittags unter dem Horizont; Polarnacht",
+          "caption": "Polarnacht bei 70° N: mittags −3.5°, um Mitternacht −43.5°. Unter dem Horizont bedeutet nicht immer völlige Dunkelheit: Dämmerung ist möglich."
+        },
+        {
+          "t": "achtung",
+          "titel": "Zwei Arten von Gradangaben",
+          "text": "23.5° N ist eine geografische Breite, vom Äquator aus gemessen. 90° Sonnenhöhe bedeutet dagegen: Die Sonne steht senkrecht über dem örtlichen Horizont im Zenit. Die Schweiz liegt etwa bei 47° N: im Juni mittags rund 66.5°, im Dezember 19.5° Sonnenhöhe – nie 90°."
+        },
+        {
+          "t": "p",
+          "text": "Die neue Ansicht «Wendekreise und Polartag» zeigt die fünf Breitenkreise, die Achsneigung und den Zenitpunkt. Verändere Breite und Tageszeit; die Sonnenhöhe und der orange Ortspunkt bewegen sich gleichzeitig. Die Tageszeiten sind wahre Ortszeiten, keine MEZ/MESZ-Uhrzeiten."
+        },
+        {
+          "t": "p",
+          "text": "Ergänzung zur Passat-Vorlage: In der tropischen Aufstiegszone steigt erwärmte Luft auf; in den Subtropen um etwa 30° N/S sinkt sie ab. Bodennah strömt sie als Passat zurück. Die Erdrotation lenkt sie ab: Nordostpassat im Norden, Südostpassat im Süden. Die Aufstiegszone verschiebt sich im Jahreslauf und liegt nicht immer genau unter dem Zenitpunkt. Dies ist eine zusätzliche Erklärung zur Abbildung, kein neues offizielles Lernziel."
+        },
+        {
+          "t": "p",
+          "text": "Alle Winkel sind gerundete Schulmodellwerte. Am Polarkreis berührt die Sonnenmitte im Grenzfall den Horizont. Wirkliche Sonnenaufgänge und -untergänge werden auch durch Lichtbrechung, Sonnenrand und Gelände beeinflusst."
         }
       ]
     }
@@ -1233,9 +1308,41 @@
       "hinten": "August ist auf der Südhalbkugel Winter. Wellington: 15. August 2026 UTC+12, 15. Januar UTC+13. Tokio bleibt UTC+9. Regeln gelten für das genannte Datum.",
       "bild": "content/img/erde-zeittraining/zonenzeit.svg",
       "bildAlt": "Warum darf ich Wellington im August keine Sommerstunde dazuzählen?"
+    },
+    {
+      "id": "polar-breiten",
+      "lernziel": "5",
+      "vorne": "Nenne die fünf Breitenkreise mit Gradangaben von Nord nach Süd.",
+      "hinten": "66.5° N Polarkreis; 23.5° N Wendekreis; 0° Äquator; 23.5° S Wendekreis; 66.5° S Polarkreis. Pole: 90° N/S.",
+      "bild": "content/img/erde-polar/december.svg",
+      "bildAlt": "Nenne die fünf Breitenkreise mit Gradangaben von Nord nach Süd."
+    },
+    {
+      "id": "polar-juni",
+      "lernziel": "5",
+      "vorne": "Wo gibt es im Juni Polartag, Polarnacht und Zenitstand?",
+      "hinten": "Nördliches Polargebiet: Polartag. Südliches: Polarnacht. Zenit mittags am nördlichen Wendekreis, 23.5° N. Im Dezember umgekehrt.",
+      "bild": "content/img/erde-polar/june.svg",
+      "bildAlt": "Wo gibt es im Juni Polartag, Polarnacht und Zenitstand?"
+    },
+    {
+      "id": "polar-dezember",
+      "lernziel": "5",
+      "vorne": "Erkläre die Dezember-Skizze mit Achse, Sonnenlicht und Breitengraden.",
+      "hinten": "Der Süden ist zur Sonne geneigt. Am südlichen Wendekreis (23.5° S) steht die Sonne mittags 90° hoch. Nördlich von etwa 66.5° N kann Polarnacht herrschen; südlich von etwa 66.5° S Polartag.",
+      "bild": "content/img/erde-polar/december.svg",
+      "bildAlt": "Erkläre die Dezember-Skizze mit Achse, Sonnenlicht und Breitengraden."
+    },
+    {
+      "id": "polar-horizont",
+      "lernziel": "5",
+      "vorne": "Wie erkennst du Polartag und Polarnacht an der Sonnenhöhen-Kurve?",
+      "hinten": "Polartag: Die Sonne bleibt während einer Erddrehung über dem Horizont (0°). Polarnacht: Sie steigt nicht darüber. Negative Winkel sind unter dem Horizont. Dämmerung ist trotzdem möglich.",
+      "bild": "content/img/erde-polar/june-day.svg",
+      "bildAlt": "Wie erkennst du Polartag und Polarnacht an der Sonnenhöhen-Kurve?"
     }
   ],
-  "lernkartenHinweis": "38 Bildkarten: 32 realistische Schaubilder und 6 zusätzliche Karten zu Gradnetz, Ortszeit und Sommerzeit. Die gedruckten 32 Karten bleiben ebenfalls verfügbar.",
+  "lernkartenHinweis": "42 Bildkarten: 32 realistische Schaubilder, 6 zusätzliche Karten zu Gradnetz und Zeit sowie 4 zu Wendekreisen, Polarkreisen und Sonnenstand. Gedruckte 32er-Karten weiterhin verfügbar.",
   "lernkartenDatei": "material/klasse-9-bez/rzg/sonnensystem-erde/Sonnensystem_Erde_Lernkaertchen.pdf",
   "uebungen": [
     {
@@ -1890,6 +1997,110 @@
       ],
       "punkte": 2,
       "zeilen": 5
+    },
+    {
+      "id": "polar-beschriften",
+      "nr": "29",
+      "typ": "offen",
+      "titel": "Breitenkreise beschriften",
+      "frage": "Zeichne eine Erde. Trage Äquator, beide Wendekreise, beide Polarkreise und beide Pole mit Gradangaben ein.",
+      "lernziel": "5",
+      "musterloesung": "Äquator 0°; Wendekreise 23.5° N/S; Polarkreise 66.5° N/S; Pole 90° N/S.",
+      "kriterien": [
+        {
+          "text": "Äquator 0°",
+          "punkte": 1
+        },
+        {
+          "text": "Beide Wendekreise mit N/S",
+          "punkte": 2
+        },
+        {
+          "text": "Beide Polarkreise mit N/S",
+          "punkte": 2
+        },
+        {
+          "text": "Pole 90° N/S",
+          "punkte": 1
+        }
+      ],
+      "punkte": 6,
+      "zeilen": 6
+    },
+    {
+      "id": "polar-sonnenwenden",
+      "nr": "30",
+      "typ": "offen",
+      "titel": "Juni und Dezember vergleichen",
+      "frage": "Zeichne Sonne, Lichtstrahlen und Erdachse für Juni und Dezember. Zeige Zenitpunkt, Polartag und Polarnacht in beiden Bildern.",
+      "lernziel": "5",
+      "musterloesung": "Juni: Norden zur Sonne geneigt, Zenit 23.5° N, Nordpolargebiet Polartag/Südpolargebiet Polarnacht. Dezember: Süden zur Sonne geneigt, Zenit 23.5° S, Norden Polarnacht/Süden Polartag. Achsneigung 23.5° zur Bahnsenkrechten; Achse bleibt im Raum nahezu gleich ausgerichtet.",
+      "kriterien": [
+        {
+          "text": "Juni: Zenit, Polartag und Polarnacht",
+          "punkte": 3
+        },
+        {
+          "text": "Dezember: Zenit, Polartag und Polarnacht",
+          "punkte": 3
+        },
+        {
+          "text": "Achsneigung korrekt erklärt",
+          "punkte": 1
+        }
+      ],
+      "punkte": 7,
+      "zeilen": 6
+    },
+    {
+      "id": "polar-kurve",
+      "nr": "31",
+      "typ": "offen",
+      "titel": "Eine Tageskurve erklären",
+      "frage": "Bei 70° N hat die Sonne im Juni um Mitternacht +3.5°, im Dezember selbst mittags −3.5° Höhe. Was bedeutet das? Ist die Sonne mittags im Juni im Zenit?",
+      "lernziel": "5",
+      "musterloesung": "Juni: Polartag, weil selbst der tiefste Sonnenstand über 0° liegt. Dezember: Polarnacht, weil selbst der höchste Sonnenstand unter 0° bleibt. Dämmerung ist möglich. Juni mittags 43.5°, daher kein Zenit. Zenitstand ist nur zwischen den Wendekreisen möglich.",
+      "kriterien": [
+        {
+          "text": "Polartag aus Minimum erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Polarnacht aus Maximum erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Kein Zenit bei 70° N",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 6
+    },
+    {
+      "id": "polar-winkel",
+      "nr": "32",
+      "typ": "offen",
+      "titel": "23.5°, 66.5° und 90° unterscheiden",
+      "frage": "Erkläre den Zusammenhang 90° − 23.5° = 66.5°. Was bedeutet 90° bei der Sonnenhöhe?",
+      "lernziel": "5",
+      "musterloesung": "23.5° ist die gerundete Achsneigung zur Bahnsenkrechten und der Betrag der Wendekreisbreite. 66.5° ist die Polarkreisbreite. 90° Sonnenhöhe ist der Zenitstand über einem Ort; das ist ein anderer Winkel als geografische Breite.",
+      "kriterien": [
+        {
+          "text": "Achsneigung und Wendekreisbreite",
+          "punkte": 1
+        },
+        {
+          "text": "Polarkreis aus 90° minus Neigung",
+          "punkte": 1
+        },
+        {
+          "text": "Zenit 90° über Horizont unterschieden",
+          "punkte": 1
+        }
+      ],
+      "punkte": 3,
+      "zeilen": 6
     }
   ],
   "pruefungen": [
