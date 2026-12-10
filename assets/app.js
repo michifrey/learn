@@ -301,6 +301,7 @@ function parseHash() {
 
 async function route() {
   await loadIndex();
+  document.title = "Lernen";
   renderProfileBtn();
   const [a, b, c, d] = parseHash();
   $$(".topnav [data-nav]").forEach((n) => n.classList.toggle("is-on", n.dataset.nav === a));
