@@ -16,6 +16,8 @@ Lern-App für die 1. bis 9. Klasse (Primar · Bez · Sek · Real). Aus hochgelad
 
 ## Neues Material → neuer Lerninhalt
 
+Der Bereich **[Mathe-Tricks](https://michifrey.github.io/learn/#/mathe-tricks)** ist unabhängig von der Klassenwahl auf der Startseite und über die Navigation erreichbar. Er enthält 12 eigene Rechentricks zu Kopfrechnen, Brüchen und Prozenten mit Beispielen, Begründungen, Anwendungsgrenzen und 36 Mini-Übungen. Filter unterscheiden Bereich und Lernstand (Start, Aufbau, Knobel). Ein interaktiver Prozentrechner zeigt `a % von b = b % von a`; `%` bedeutet «von hundert». Selbst gelöste Aufgaben bleiben im Browser gespeichert; aufgedeckte Lösungen zählen nicht dazu. Inhalte: `content/mathe-tricks.json`, Oberfläche: `assets/mathe-tricks.js`. Prüfung: `node tools/test_mathe_tricks.cjs`.
+
 1. Unterlagen hochladen nach `material/klasse-<n>[-bez|-sek|-real]/<fach>/<thema>/` (GitHub: *Add file → Upload files*) oder direkt im Chat an Claude anhängen.
 2. Claude Code mit diesem Repo: *«Ich habe neues Material hochgeladen: material/…  Bitte erstelle daraus Lerninhalt und eine Testprüfung.»*
 3. Claude erstellt `content/themen/<id>.json` (+ Abbildungen) nach der Anleitung in [`CLAUDE.md`](CLAUDE.md) und öffnet einen PR. Nach dem Merge ist das Thema online.

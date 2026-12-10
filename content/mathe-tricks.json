@@ -1,0 +1,380 @@
+{
+  "titel": "Mathe-Tricks",
+  "hinweis": "Eigene Ergänzungen zum Unterricht. Wähle einen Trick, verstehe den Rechenweg und probiere ihn selbst aus.",
+  "tricks": [
+    {
+      "id": "prozent-tauschen",
+      "titel": "Prozente einfach vertauschen",
+      "kategorie": "Prozente",
+      "niveau": "Aufbau",
+      "merksatz": "a % von b = b % von a",
+      "beispiel": "8 % von 50 = 50 % von 8 = 4",
+      "schritte": [
+        "Tausche die beiden Zahlen: 8 % von 50 → 50 % von 8.",
+        "50 % bedeutet die Hälfte. Die Hälfte von 8 ist 4."
+      ],
+      "warum": "a % von b bedeutet a · b : 100. Weil a · b = b · a gilt, bleibt das Ergebnis beim Vertauschen gleich. Das Prozentzeichen bedeutet «von hundert».",
+      "achtung": "Du vertauschst die Zahlen einer Prozentaufgabe. 8 % allein ist nicht dasselbe wie 50 %. Bei Rabattfolgen gelten andere Regeln.",
+      "aufgaben": [
+        {
+          "frage": "4 % von 75 = ?",
+          "antwort": 3,
+          "weg": "75 % von 4 = drei Viertel von 4 = 3."
+        },
+        {
+          "frage": "16 % von 25 = ?",
+          "antwort": 4,
+          "weg": "25 % von 16 = ein Viertel von 16 = 4."
+        },
+        {
+          "frage": "12 % von 50 = ?",
+          "antwort": 6,
+          "weg": "50 % von 12 = die Hälfte von 12 = 6."
+        }
+      ]
+    },
+    {
+      "id": "zehner-freund",
+      "titel": "Erst den Zehner vollmachen",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Start",
+      "merksatz": "Zerlege die zweite Zahl bis zum nächsten Zehner.",
+      "beispiel": "38 + 7 = 38 + 2 + 5 = 45",
+      "schritte": [
+        "Bis 40 fehlen 2. Zerlege 7 in 2 + 5.",
+        "Rechne 38 + 2 = 40, dann 40 + 5 = 45."
+      ],
+      "warum": "Du addierst dieselbe Zahl in zwei passenden Teilen. Die Summe bleibt gleich.",
+      "achtung": "Vergiss den Rest nicht: Von den 7 hast du erst 2 verbraucht.",
+      "aufgaben": [
+        {
+          "frage": "27 + 8 = ?",
+          "antwort": 35,
+          "weg": "27 + 3 + 5 = 30 + 5 = 35."
+        },
+        {
+          "frage": "56 + 7 = ?",
+          "antwort": 63,
+          "weg": "56 + 4 + 3 = 60 + 3 = 63."
+        },
+        {
+          "frage": "78 + 6 = ?",
+          "antwort": 84,
+          "weg": "78 + 2 + 4 = 80 + 4 = 84."
+        }
+      ]
+    },
+    {
+      "id": "runden-ausgleichen",
+      "titel": "Runden und ausgleichen",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Start",
+      "merksatz": "Runde auf eine einfache Zahl und gleiche danach aus.",
+      "beispiel": "73 − 29 = 73 − 30 + 1 = 44",
+      "schritte": [
+        "Ziehe zuerst die runde Zahl 30 ab: 73 − 30 = 43.",
+        "Du hast 1 zu viel abgezogen. Gib es zurück: 43 + 1 = 44."
+      ],
+      "warum": "29 ist 30 − 1. Wenn du 30 statt 29 abziehst, musst du 1 wieder dazuzählen.",
+      "achtung": "Beim Addieren ist der Ausgleich umgekehrt: 48 + 19 = 48 + 20 − 1.",
+      "aufgaben": [
+        {
+          "frage": "64 − 19 = ?",
+          "antwort": 45,
+          "weg": "64 − 20 + 1 = 44 + 1 = 45."
+        },
+        {
+          "frage": "48 + 29 = ?",
+          "antwort": 77,
+          "weg": "48 + 30 − 1 = 78 − 1 = 77."
+        },
+        {
+          "frage": "152 − 98 = ?",
+          "antwort": 54,
+          "weg": "152 − 100 + 2 = 52 + 2 = 54."
+        }
+      ]
+    },
+    {
+      "id": "mal-neun",
+      "titel": "Mal 9: mal 10 minus einmal",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Start",
+      "merksatz": "9 · a = 10 · a − a",
+      "beispiel": "9 · 7 = 70 − 7 = 63",
+      "schritte": [
+        "Rechne zuerst 10 · 7 = 70.",
+        "Ziehe eine 7 ab: 70 − 7 = 63."
+      ],
+      "warum": "Neun gleiche Gruppen sind zehn gleiche Gruppen minus eine Gruppe.",
+      "achtung": "Ziehe die andere Zahl ab, nicht pauschal 9. Für 9 · 7 ziehst du 7 ab.",
+      "aufgaben": [
+        {
+          "frage": "9 · 6 = ?",
+          "antwort": 54,
+          "weg": "60 − 6 = 54."
+        },
+        {
+          "frage": "9 · 14 = ?",
+          "antwort": 126,
+          "weg": "140 − 14 = 126."
+        },
+        {
+          "frage": "9 · 23 = ?",
+          "antwort": 207,
+          "weg": "230 − 23 = 207."
+        }
+      ]
+    },
+    {
+      "id": "halbieren-verdoppeln",
+      "titel": "Halbieren und verdoppeln",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Start",
+      "merksatz": "Halbiere einen Faktor und verdopple den anderen.",
+      "beispiel": "16 · 25 = 8 · 50 = 4 · 100 = 400",
+      "schritte": [
+        "Halbiere 16 zu 8 und verdopple 25 zu 50.",
+        "Noch einmal: 8 · 50 → 4 · 100 = 400."
+      ],
+      "warum": "(a : 2) · (b · 2) = a · b. Halbieren und Verdoppeln gleichen sich aus.",
+      "achtung": "Du musst beide Faktoren ändern. Bei geraden Zahlen ist das Halbieren besonders praktisch.",
+      "aufgaben": [
+        {
+          "frage": "14 · 5 = ?",
+          "antwort": 70,
+          "weg": "14 · 5 = 7 · 10 = 70."
+        },
+        {
+          "frage": "24 · 25 = ?",
+          "antwort": 600,
+          "weg": "24 · 25 = 12 · 50 = 6 · 100 = 600."
+        },
+        {
+          "frage": "32 · 125 = ?",
+          "antwort": 4000,
+          "weg": "32 · 125 = 16 · 250 = 8 · 500 = 4 · 1000 = 4000."
+        }
+      ]
+    },
+    {
+      "id": "mal-fuenf",
+      "titel": "Mal 5 und mal 25",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Start",
+      "merksatz": "Mal 5 = mal 10, dann halbieren. Mal 25 = mal 100, dann vierteln.",
+      "beispiel": "36 · 25 = 3600 : 4 = 900",
+      "schritte": [
+        "25 ist ein Viertel von 100. Rechne 36 · 100 = 3600.",
+        "Teile durch 4: 3600 : 4 = 900."
+      ],
+      "warum": "5 = 10 : 2 und 25 = 100 : 4. Du ersetzt den Faktor durch eine einfache Rechnung.",
+      "achtung": "Das Ergebnis ist nicht immer ganzzahlig: 3 · 25 = 300 : 4 = 75.",
+      "aufgaben": [
+        {
+          "frage": "18 · 5 = ?",
+          "antwort": 90,
+          "weg": "180 : 2 = 90."
+        },
+        {
+          "frage": "28 · 25 = ?",
+          "antwort": 700,
+          "weg": "2800 : 4 = 700."
+        },
+        {
+          "frage": "7 · 25 = ?",
+          "antwort": 175,
+          "weg": "700 : 4 = 175."
+        }
+      ]
+    },
+    {
+      "id": "mal-elf",
+      "titel": "Zweistellige Zahlen mal 11",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Knobel",
+      "merksatz": "Addiere die Ziffern und setze die Summe dazwischen. Den Übertrag beachten!",
+      "beispiel": "53 · 11 = 583",
+      "schritte": [
+        "5 + 3 = 8. Setze die 8 zwischen 5 und 3: 583.",
+        "Mit Übertrag: 78 · 11 → 7 + 8 = 15. Einer 8, Zehner 5, Hunderter 7 + 1 = 8 → 858."
+      ],
+      "warum": "11 · (10a + b) = 100a + 10(a + b) + b. Ist die Ziffernsumme mindestens 10, gibt es einen Übertrag.",
+      "achtung": "Dieser Zifferntrick ist hier für zweistellige positive ganze Zahlen beschrieben. Bei 78 · 11 ist 7158 falsch.",
+      "aufgaben": [
+        {
+          "frage": "34 · 11 = ?",
+          "antwort": 374,
+          "weg": "3 + 4 = 7 → 374."
+        },
+        {
+          "frage": "67 · 11 = ?",
+          "antwort": 737,
+          "weg": "6 + 7 = 13. 6 + 1 = 7 Hunderter, 3 Zehner, 7 Einer → 737."
+        },
+        {
+          "frage": "99 · 11 = ?",
+          "antwort": 1089,
+          "weg": "9 + 9 = 18. 9 + 1 = 10 Hunderter, 8 Zehner, 9 Einer → 1089."
+        }
+      ]
+    },
+    {
+      "id": "quadrat-fuenf",
+      "titel": "Quadrate von Zahlen mit Endziffer 5",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Knobel",
+      "merksatz": "Multipliziere die Zahl vor der 5 mit ihrem Nachfolger und hänge 25 an.",
+      "beispiel": "35² = (3 · 4) mit 25 dahinter = 1225",
+      "schritte": [
+        "Vor der 5 steht 3. Rechne 3 · 4 = 12.",
+        "Hänge 25 an die 12: 1225."
+      ],
+      "warum": "Für eine Zahl 10a + 5 gilt: (10a + 5)² = 100a(a + 1) + 25. Die letzten zwei Ziffern sind deshalb immer 25.",
+      "achtung": "Der Trick gilt für positive ganze Zahlen mit Endziffer 5. «25 anhängen» bedeutet nicht «25 addieren».",
+      "aufgaben": [
+        {
+          "frage": "25² = ?",
+          "antwort": 625,
+          "weg": "2 · 3 = 6; 25 anhängen → 625."
+        },
+        {
+          "frage": "65² = ?",
+          "antwort": 4225,
+          "weg": "6 · 7 = 42; 25 anhängen → 4225."
+        },
+        {
+          "frage": "105² = ?",
+          "antwort": 11025,
+          "weg": "10 · 11 = 110; 25 anhängen → 11025."
+        }
+      ]
+    },
+    {
+      "id": "prozent-bausteine",
+      "titel": "Prozente aus Bausteinen bauen",
+      "kategorie": "Prozente",
+      "niveau": "Aufbau",
+      "merksatz": "10 % = durch 10. 5 % = die Hälfte davon. 1 % = durch 100.",
+      "beispiel": "15 % von 80 = 8 + 4 = 12",
+      "schritte": [
+        "10 % von 80 sind 8.",
+        "5 % sind die Hälfte davon: 4. Addiere 8 + 4 = 12."
+      ],
+      "warum": "Bei derselben Grundzahl darfst du Prozentanteile addieren: 15 % = 10 % + 5 %.",
+      "achtung": "Alle Teile müssen sich auf dieselbe Grundzahl beziehen. Zwei aufeinanderfolgende Rabatte darfst du nicht einfach addieren.",
+      "aufgaben": [
+        {
+          "frage": "15 % von 60 = ?",
+          "antwort": 9,
+          "weg": "10 % = 6; 5 % = 3; zusammen 9."
+        },
+        {
+          "frage": "21 % von 200 = ?",
+          "antwort": 42,
+          "weg": "20 % = 40; 1 % = 2; zusammen 42."
+        },
+        {
+          "frage": "35 % von 80 = ?",
+          "antwort": 28,
+          "weg": "30 % = 24; 5 % = 4; zusammen 28."
+        }
+      ]
+    },
+    {
+      "id": "bruch-prozent",
+      "titel": "Brüche und Prozente verbinden",
+      "kategorie": "Prozente",
+      "niveau": "Aufbau",
+      "merksatz": "50 % = ½, 25 % = ¼, 75 % = ¾, 20 % = ⅕, 10 % = ⅒.",
+      "beispiel": "75 % von 60 = 60 : 4 · 3 = 45",
+      "schritte": [
+        "75 % sind drei Viertel. Berechne ein Viertel: 60 : 4 = 15.",
+        "Nimm drei Viertel: 15 · 3 = 45."
+      ],
+      "warum": "Prozent bedeutet Hundertstel: 75/100 gekürzt ergibt 3/4.",
+      "achtung": "Der Nenner sagt, in wie viele gleiche Teile du teilst. Der Zähler sagt, wie viele Teile du nimmst.",
+      "aufgaben": [
+        {
+          "frage": "25 % von 84 = ?",
+          "antwort": 21,
+          "weg": "Ein Viertel von 84: 84 : 4 = 21."
+        },
+        {
+          "frage": "75 % von 32 = ?",
+          "antwort": 24,
+          "weg": "32 : 4 · 3 = 8 · 3 = 24."
+        },
+        {
+          "frage": "20 % von 65 = ?",
+          "antwort": 13,
+          "weg": "Ein Fünftel von 65: 65 : 5 = 13."
+        }
+      ]
+    },
+    {
+      "id": "kuerzen",
+      "titel": "Vor dem Multiplizieren kürzen",
+      "kategorie": "Brüche",
+      "niveau": "Aufbau",
+      "merksatz": "Kürze gemeinsame Faktoren im Zähler und Nenner vor dem Ausrechnen.",
+      "beispiel": "3/8 · 4/9 = 1/2 · 1/3 = 1/6",
+      "schritte": [
+        "Kürze 3 und 9 durch 3: 3 → 1 und 9 → 3.",
+        "Kürze 4 und 8 durch 4: 4 → 1 und 8 → 2.",
+        "Multipliziere die Reste: (1 · 1)/(2 · 3) = 1/6."
+      ],
+      "warum": "Du teilst Zähler und Nenner des Gesamtprodukts durch dieselben Faktoren. Der Wert des Bruchs bleibt gleich.",
+      "achtung": "Kürzen gilt für Faktoren. Aus Summen darfst du keine einzelnen Zahlen wegkürzen. Bei 1/2 + 1/3 brauchst du einen gemeinsamen Nenner.",
+      "aufgaben": [
+        {
+          "frage": "2/3 · 9/4: Wie lautet der Nenner des vollständig gekürzten Ergebnisses?",
+          "antwort": 2,
+          "weg": "2 mit 4 kürzen und 9 mit 3 kürzen → 3/2. Der Nenner ist 2."
+        },
+        {
+          "frage": "5/6 · 3/10: Wie lautet der Nenner des vollständig gekürzten Ergebnisses?",
+          "antwort": 4,
+          "weg": "5 mit 10 und 3 mit 6 kürzen → 1/4. Der Nenner ist 4."
+        },
+        {
+          "frage": "7/12 · 6/7: Wie lautet der Nenner des vollständig gekürzten Ergebnisses?",
+          "antwort": 2,
+          "weg": "7 mit 7 und 6 mit 12 kürzen → 1/2. Der Nenner ist 2."
+        }
+      ]
+    },
+    {
+      "id": "bruch-dividieren",
+      "titel": "Brüche teilen: den zweiten umdrehen",
+      "kategorie": "Brüche",
+      "niveau": "Aufbau",
+      "merksatz": "Durch einen Bruch teilen = mit seinem Kehrwert multiplizieren.",
+      "beispiel": "3/4 : 2/5 = 3/4 · 5/2 = 15/8",
+      "schritte": [
+        "Lass den ersten Bruch unverändert: 3/4.",
+        "Drehe nur den zweiten Bruch um: 2/5 → 5/2. Ersetze : durch ·.",
+        "Multipliziere und kürze, wenn möglich."
+      ],
+      "warum": "Der Kehrwert von 2/5 ist 5/2. Ihr Produkt ist 1. Damit lässt sich die Division in eine Multiplikation verwandeln.",
+      "achtung": "Nur den zweiten Bruch umdrehen! Durch 0 darfst du nicht teilen. Beim Teilen durch einen Bruch kleiner als 1 kann das Ergebnis grösser werden.",
+      "aufgaben": [
+        {
+          "frage": "3/4 : 1/4 = ?",
+          "antwort": 3,
+          "weg": "3/4 · 4/1 = 3. Drei Viertel enthalten drei Viertelstücke."
+        },
+        {
+          "frage": "2/3 : 1/6 = ?",
+          "antwort": 4,
+          "weg": "2/3 · 6/1 = 4."
+        },
+        {
+          "frage": "5/6 : 5/12 = ?",
+          "antwort": 2,
+          "weg": "5/6 · 12/5 = 2."
+        }
+      ]
+    }
+  ]
+}

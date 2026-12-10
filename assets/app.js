@@ -239,7 +239,7 @@ function renderSek2Home(p) {
   const topics = INDEX.themen.filter(t => topicMatchesProfile(t, p)), ready = topics.filter(t => t.status !== 'geplant');
   const subjects = subjectsForProfile(p);
   view.innerHTML = `<a class="back" href="#/alle">${icon('back')} Alle Bildungswege</a><header class="hero-banner">${HERO_DECOR}<div class="hero-banner__body"><p class="hero-banner__eyebrow">${esc(profileLabel(p))}</p><h1>${esc(weg.label)}</h1><p class="hero-banner__lead">${ready.length ? `${ready.length} Lernpakete für dein Profil.` : 'Der Bereich ist vorbereitet. Das erste Lernpaket entsteht aus euren Unterlagen und Lernzielen.'}</p><button class="btn btn--light" id="sek2-profile">Ausbildung auswählen</button></div></header>
-    <section class="card sek2-intro"><h2>Prüfungsvorbereitung aus deinem Unterricht</h2><p>Ein Thema verbindet die schulischen Lernziele mit Erklärungen, Lernkarten, mehrschrittigen Übungen, Musterlösungen und einer Probeprüfung. Bei offenen Aufgaben helfen Bewertungskriterien beim Überprüfen.</p>${!ready.length ? '<p class="sek2-status"><strong>Noch keine ausgearbeiteten Lernpakete für dieses Profil.</strong> Fächer und Materialvorbereitung stehen bereit.</p>' : ''}<a class="btn" href="#/material/${p.bildungsweg}">${icon('file')} Erstes oder weiteres Lernpaket vorbereiten</a></section>
+    ${mathTricksEntry()}<section class="card sek2-intro"><h2>Prüfungsvorbereitung aus deinem Unterricht</h2><p>Ein Thema verbindet die schulischen Lernziele mit Erklärungen, Lernkarten, mehrschrittigen Übungen, Musterlösungen und einer Probeprüfung. Bei offenen Aufgaben helfen Bewertungskriterien beim Überprüfen.</p>${!ready.length ? '<p class="sek2-status"><strong>Noch keine ausgearbeiteten Lernpakete für dieses Profil.</strong> Fächer und Materialvorbereitung stehen bereit.</p>' : ''}<a class="btn" href="#/material/${p.bildungsweg}">${icon('file')} Erstes oder weiteres Lernpaket vorbereiten</a></section>
     <section class="home-section"><div class="home-section__head"><h2>Fächer und Lernpakete</h2></div><p class="muted">Die Auswahl ist ein Einstieg. Fächerangebot, Anforderungen und Reihenfolge richten sich nach Schule, Ausbildungsjahr und ${p.bildungsweg === 'bm' ? 'Ausrichtung' : 'Schwerpunktfach'}.</p><div class="sek2-subjects">${subjects.map(f => { const list = topics.filter(t => t.fach === f.id), count = list.filter(t => t.status !== 'geplant').length; return `<article class="card sek2-subject" style="--h:${f.hue}"><h3>${icon(f.icon ?? f.id)} ${esc(f.label)}</h3><p class="muted small">${count ? count + ' Lernpakete bereit' : 'Unterlagen noch ergänzen'}</p>${list.length ? list.map(topicRow).join('') : `<a class="link" href="#/material/${p.bildungsweg}/${f.id}">Material für dieses Fach vorbereiten</a>`}</article>`; }).join('')}</div></section>
     <section class="card"><h2>So starten wir mit einem Thema</h2><ol class="steps-list"><li>Ein aktuelles Dossier oder Skript und die Lernziele aus dem Unterricht zusammentragen.</li><li>Schule, Ausbildungsjahr, Fach und Prüfungsanforderungen in der Materialvorbereitung festhalten.</li><li>Unterlagen und vorbereitete Anfrage im Chat teilen. Daraus wird das Lernpaket erstellt und geprüft.</li></ol><p class="muted small">${p.bildungsweg === 'bm' ? 'BM 1 und BM 2 sowie die Ausrichtungen können getrennt zugeordnet werden.' : 'Ein Schwerpunktfach kannst du im Ausbildungsprofil ergänzen.'} Die Auswahl erstellt noch keine Lerninhalte automatisch.</p><a class="link" href="${esc(weg.quelle.url)}" target="_blank" rel="noopener noreferrer">${esc(weg.quelle.titel)}</a></section>`;
   $('#sek2-profile').addEventListener('click', () => openProfilePicker(p.bildungsweg === bildungsweg(profile()) ? undefined : p.bildungsweg));
@@ -307,6 +307,10 @@ async function route() {
   stopTimer();
   try {
     if (a === "t" && b) await renderTopic(b, c || "lernen", d);
+    else if (a === "mathe-tricks") {
+      const { renderMathTricks } = await import("./mathe-tricks.js?v=1");
+      await renderMathTricks(view, { esc, fmt, store });
+    }
     else if (a === "material") await renderMaterial(b, c);
     else if (a === "bildung" && ["kanti", "bm"].includes(b)) renderSek2Home(profileForPath(b));
     else if (a === "alle") await renderAll();
@@ -327,6 +331,10 @@ const angebotSum = (topics, word) => topics.reduce((sum, t) => {
   const hit = (t.angebot ?? []).find((x) => new RegExp(`^\\d+\\s+${word}`).test(x));
   return sum + (hit ? parseInt(hit, 10) : 0);
 }, 0);
+
+function mathTricksEntry() {
+  return `<section class="card math-tricks-entry"><div><p class="eyebrow">Mathematik · für verschiedene Lernstände</p><h2>Mathe-Tricks</h2><p>Schneller im Kopf rechnen: 12 Tricks mit Erklärung und Mini-Übungen. Entdecke zum Beispiel, warum 8 % von 50 dasselbe ist wie 50 % von 8.</p></div><a class="btn" href="#/mathe-tricks">Tricks entdecken ${icon("next")}</a></section>`;
+}
 
 function homeHighlights() {
   const topics = INDEX.themen.filter((t) => t.startseite && t.status !== "geplant");
@@ -353,7 +361,7 @@ function renderHome() {
         </div>
       </section>
       ${educationEntrypoints()}
-      ${homeHighlights()}
+      ${mathTricksEntry()}${homeHighlights()}
       ${howItWorks()}`;
     $("#start").addEventListener("click", openProfilePicker);
     return;
@@ -396,7 +404,7 @@ function renderHome() {
       </div>
       ${stats.length ? `<div class="hero-stats">${stats.map((x) => `<div class="stat stat--${x.c}"><strong>${x.n}</strong><span>${x.l}</span></div>`).join("")}</div>` : ""}
     </section>
-    ${homeHighlights()}
+    ${mathTricksEntry()}${homeHighlights()}
     <section id="home-continue" class="home-section" hidden></section>
     ${topics.length ? `
     <section class="home-section">
