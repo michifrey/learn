@@ -52,5 +52,5 @@ get('school-season').value='january';get('school-season').change();assert.equal(
 for(const [i,c] of school.SCHOOL_TIME_CITIES.entries()){get('school-clock-'+c.id).value=times.january[i];get('school-day-'+c.id).value='0';}
 get('school-civil-check').click();assert(get('school-civil-status').textContent.startsWith('6 von 7'));get('school-day-wellington').value='1';get('school-civil-check').click();assert(get('school-civil-status').textContent.startsWith('7 von 7'));
 get('school-civil-reveal').click();assert(!get('school-civil-solutions').hidden);assert(get('school-civil-solutions').innerHTML.includes('00:00 am Folgetag'));
-const app=fs.readFileSync(path.join(root,'assets/app.js'),'utf8');assert(app.includes('erde-aktiv.js?v=polar-4'));assert(app.includes('zeit-schultraining.js?v=1'));
+const app=fs.readFileSync(path.join(root,'assets/app.js'),'utf8');assert(app.includes('erde-aktiv.js?v=tidenkurve-5'));assert(app.includes('zeit-schultraining.js?v=1'));
 console.log('✓ School time: all five source pairs, direction and borrowing; original goals/material unchanged; January/August, two reference clocks, date rollover, map practice and all exercise selectors.');
