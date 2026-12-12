@@ -21,15 +21,15 @@ export async function renderMathTricks(root, { esc, fmt, store }) {
   const nf = new Intl.NumberFormat('de-CH', { maximumFractionDigits: 8 });
   let category = 'Alle', level = 'Alle';
   root.innerHTML = `<a class="back" href="#/">‹ Zur Startseite</a>
-    <header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Entdecken · verstehen · ausprobieren</p><h1>Mathe-Tricks</h1><p class="hero-banner__lead">Kleine Abkürzungen, die du erklären kannst. Fürs Kopfrechnen, für Brüche und für Prozente.</p></div></header>
-    <section class="card mt-lab" aria-labelledby="mt-lab-title"><p class="eyebrow">Probier den Trick aus dem Bild aus</p><h2 id="mt-lab-title">Prozente dürfen die Plätze tauschen</h2>
+    <header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Entdecken · verstehen · ausprobieren</p><h1>Mathe-Tricks</h1><p class="hero-banner__lead">Kleine Abkürzungen, die du erklären kannst. Fürs Kopfrechnen, für Brüche, für Prozente und für Zahlenmuster.</p></div></header>
+    <section class="card mt-lab" aria-labelledby="mt-lab-title"><p class="eyebrow">Interaktives Prozent-Labor</p><h2 id="mt-lab-title">Prozente dürfen die Plätze tauschen</h2>
       <p><strong>a % von b = b % von a.</strong> Nimm die Richtung, die sich leichter rechnen lässt.</p>
       <form id="mt-lab-form" class="row" novalidate><label>Prozentzahl<input id="mt-a" type="text" inputmode="decimal" value="8" autocomplete="off"></label><span aria-hidden="true">% von</span><label>Grundzahl<input id="mt-b" type="text" inputmode="decimal" value="50" autocomplete="off"></label><button class="btn" type="submit">Ausrechnen</button><button class="btn btn--ghost" type="button" id="mt-swap">Zahlen tauschen ⇄</button></form>
       <div id="mt-lab-result" role="status" aria-live="polite"></div>
       <p class="muted small">% bedeutet «von hundert». Beide Rechnungen sind a · b : 100. Deshalb funktioniert das Vertauschen. Eine Prozentzahl über 100 ist erlaubt und bedeutet mehr als das Ganze.</p>
     </section>
-    <section class="home-section" aria-labelledby="mt-tricks-title"><div class="home-section__head"><h2 id="mt-tricks-title">Deine Trick-Sammlung</h2><span id="mt-progress" class="pill" role="status"></span></div><p class="muted">${esc(data.hinweis)} Start: Zehner und Einmaleins · Aufbau: Brüche und Prozente · Knobel: Quadrate und Überträge.</p>
-      <div class="row mt-filters"><label>Bereich<select id="mt-category">${['Alle', 'Kopfrechnen', 'Prozente', 'Brüche'].map(x => `<option>${x}</option>`).join('')}</select></label><label>Lernstand<select id="mt-level">${['Alle', 'Start', 'Aufbau', 'Knobel'].map(x => `<option>${x}</option>`).join('')}</select></label><span id="mt-count" class="muted small" role="status"></span></div><div id="mt-list" class="mt-list"></div>
+    <section class="home-section" aria-labelledby="mt-tricks-title"><div class="home-section__head"><h2 id="mt-tricks-title">Deine Trick-Sammlung</h2><span id="mt-progress" class="pill" role="status"></span></div><p class="muted">${esc(data.hinweis)} Start: Grundlagen · Aufbau: clevere Rechenwege · Knobel: Muster und Zusammenhänge.</p>
+      <div class="row mt-filters"><label>Bereich<select id="mt-category">${['Alle', ...new Set(data.tricks.map(t => t.kategorie))].map(x => `<option>${esc(x)}</option>`).join('')}</select></label><label>Lernstand<select id="mt-level">${['Alle', 'Start', 'Aufbau', 'Knobel'].map(x => `<option>${x}</option>`).join('')}</select></label><span id="mt-count" class="muted small" role="status"></span></div><div id="mt-list" class="mt-list"></div>
     </section>`;
   const updateProgress = () => {
     const mastered = data.tricks.reduce((n, t) => n + t.aufgaben.filter((_, i) => progress[`${t.id}:${i}`] === true).length, 0);
