@@ -169,7 +169,7 @@
         "Teile durch 4: 3600 : 4 = 900."
       ],
       "warum": "5 = 10 : 2 und 25 = 100 : 4. Du ersetzt den Faktor durch eine einfache Rechnung.",
-      "achtung": "Das Ergebnis ist nicht immer ganzzahlig: 3 · 25 = 300 : 4 = 75.",
+      "achtung": "Du darfst zuerst multiplizieren und dann teilen. Bei ganzen Zahlen bleiben die Ergebnisse ganzzahlig: 3 · 25 = 75. Bei Dezimalzahlen kann das Ergebnis ein Dezimalbruch sein.",
       "aufgaben": [
         {
           "frage": "18 · 5 = ?",
@@ -373,6 +373,378 @@
           "frage": "5/6 : 5/12 = ?",
           "antwort": 2,
           "weg": "5/6 · 12/5 = 2."
+        }
+      ]
+    },
+    {
+      "id": "mal-neunundneunzig",
+      "titel": "Mal 99: fast mal 100",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Aufbau",
+      "merksatz": "99 · a = 100 · a − a",
+      "beispiel": "99 · 37 = 3700 − 37 = 3663",
+      "schritte": [
+        "Rechne 37 · 100 = 3700.",
+        "Ziehe einmal 37 ab: 3663."
+      ],
+      "warum": "99 = 100 − 1. Du nutzt das Verteilgesetz.",
+      "achtung": "Bei 98 musst du zweimal die Zahl abziehen.",
+      "aufgaben": [
+        {
+          "frage": "99 · 12 = ?",
+          "antwort": 1188,
+          "weg": "1200 − 12 = 1188."
+        },
+        {
+          "frage": "99 · 24 = ?",
+          "antwort": 2376,
+          "weg": "2400 − 24 = 2376."
+        },
+        {
+          "frage": "99 · 53 = ?",
+          "antwort": 5247,
+          "weg": "5300 − 53 = 5247."
+        }
+      ]
+    },
+    {
+      "id": "teilen-fuenf",
+      "titel": "Durch 5 teilen",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Start",
+      "merksatz": "Verdoppeln, dann durch 10 teilen.",
+      "beispiel": "85 : 5 = 170 : 10 = 17",
+      "schritte": [
+        "Verdopple 85: 170.",
+        "Teile 170 durch 10: 17."
+      ],
+      "warum": "Weil 5 = 10 : 2 ist, gilt a : 5 = (2 · a) : 10.",
+      "achtung": "Der Trick funktioniert auch, wenn das Ergebnis keine ganze Zahl ist.",
+      "aufgaben": [
+        {
+          "frage": "45 : 5 = ?",
+          "antwort": 9,
+          "weg": "90 : 10 = 9."
+        },
+        {
+          "frage": "135 : 5 = ?",
+          "antwort": 27,
+          "weg": "270 : 10 = 27."
+        },
+        {
+          "frage": "23 : 5 = ?",
+          "antwort": 4.6,
+          "weg": "46 : 10 = 4,6."
+        }
+      ]
+    },
+    {
+      "id": "mal-fuenfzig",
+      "titel": "Mal 50: halbieren und mal 100",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Aufbau",
+      "merksatz": "50 · a = 100 · (a : 2)",
+      "beispiel": "48 · 50 = 24 · 100 = 2400",
+      "schritte": [
+        "Halbiere 48 zu 24.",
+        "Multipliziere 24 mit 100."
+      ],
+      "warum": "50 ist die Hälfte von 100.",
+      "achtung": "Bei ungeraden Zahlen entsteht beim Halbieren ein Dezimalbruch; alternativ zuerst mal 100, dann halbieren.",
+      "aufgaben": [
+        {
+          "frage": "18 · 50 = ?",
+          "antwort": 900,
+          "weg": "9 · 100 = 900."
+        },
+        {
+          "frage": "64 · 50 = ?",
+          "antwort": 3200,
+          "weg": "32 · 100 = 3200."
+        },
+        {
+          "frage": "13 · 50 = ?",
+          "antwort": 650,
+          "weg": "1300 : 2 = 650."
+        }
+      ]
+    },
+    {
+      "id": "nahe-hundert",
+      "titel": "Zwei Zahlen nahe bei 100 multiplizieren",
+      "kategorie": "Kopfrechnen",
+      "niveau": "Knobel",
+      "merksatz": "(100 − a)(100 − b) = 10000 − 100(a + b) + ab",
+      "beispiel": "97 · 96 = 9300 + 12 = 9312",
+      "schritte": [
+        "97 fehlen 3 bis 100, 96 fehlen 4.",
+        "100 − 3 − 4 = 93. Rechne 93 · 100 + 3 · 4 = 9312."
+      ],
+      "warum": "Ausmultiplizieren liefert 10000 − 100a − 100b + ab.",
+      "achtung": "Nicht einfach Ziffern anhängen: Wenn das Produkt der Abstände mindestens 100 ist, musst du richtig addieren.",
+      "aufgaben": [
+        {
+          "frage": "98 · 97 = ?",
+          "antwort": 9506,
+          "weg": "95 · 100 + 2 · 3 = 9506."
+        },
+        {
+          "frage": "94 · 95 = ?",
+          "antwort": 8930,
+          "weg": "89 · 100 + 6 · 5 = 8930."
+        },
+        {
+          "frage": "88 · 89 = ?",
+          "antwort": 7832,
+          "weg": "77 · 100 + 12 · 11 = 7832."
+        }
+      ]
+    },
+    {
+      "id": "teilbar-drei-neun",
+      "titel": "Teilbarkeit durch 3 und 9",
+      "kategorie": "Zahlen & Muster",
+      "niveau": "Aufbau",
+      "merksatz": "Bilde die Quersumme. Ist sie durch 3 oder 9 teilbar, gilt das auch für die Zahl.",
+      "beispiel": "729: 7 + 2 + 9 = 18; teilbar durch 3 und 9.",
+      "schritte": [
+        "Addiere die Ziffern: 7 + 2 + 9 = 18.",
+        "18 : 9 = 2; deshalb ist auch 729 durch 9 teilbar."
+      ],
+      "warum": "10, 100, 1000 usw. haben beim Teilen durch 3 oder 9 jeweils Rest 1. Daher genügt die Ziffernsumme.",
+      "achtung": "Die Quersummenregel gilt nicht allgemein für 2, 4 oder 5.",
+      "aufgaben": [
+        {
+          "frage": "Ist 312 durch 3 teilbar? 1 = ja, 0 = nein.",
+          "antwort": 1,
+          "weg": "3 + 1 + 2 = 6; ja."
+        },
+        {
+          "frage": "Ist 524 durch 9 teilbar? 1 = ja, 0 = nein.",
+          "antwort": 0,
+          "weg": "5 + 2 + 4 = 11; nein."
+        },
+        {
+          "frage": "Ist 873 durch 9 teilbar? 1 = ja, 0 = nein.",
+          "antwort": 1,
+          "weg": "8 + 7 + 3 = 18; ja."
+        }
+      ]
+    },
+    {
+      "id": "teilbar-zwei-fuenf-zehn",
+      "titel": "Teilbarkeit durch 2, 5 und 10",
+      "kategorie": "Zahlen & Muster",
+      "niveau": "Start",
+      "merksatz": "2: gerade Endziffer. 5: Endziffer 0 oder 5. 10: Endziffer 0.",
+      "beispiel": "340 ist durch 2, 5 und 10 teilbar.",
+      "schritte": [
+        "Schau nur die letzte Ziffer an: 0.",
+        "0 ist gerade und erfüllt auch die Regeln für 5 und 10."
+      ],
+      "warum": "Alle Zehner, Hunderter und Tausender sind durch 2, 5 und 10 teilbar. Nur der Einer entscheidet.",
+      "achtung": "Die letzte Ziffer allein reicht nicht für Teilbarkeit durch 3.",
+      "aufgaben": [
+        {
+          "frage": "Ist 127 durch 2 teilbar? 1 = ja, 0 = nein.",
+          "antwort": 0,
+          "weg": "7 ist ungerade; nein."
+        },
+        {
+          "frage": "Ist 345 durch 5 teilbar? 1 = ja, 0 = nein.",
+          "antwort": 1,
+          "weg": "Endziffer 5; ja."
+        },
+        {
+          "frage": "Ist 830 durch 10 teilbar? 1 = ja, 0 = nein.",
+          "antwort": 1,
+          "weg": "Endziffer 0; ja."
+        }
+      ]
+    },
+    {
+      "id": "quadrate-nachbarn",
+      "titel": "Quadrate mit einer runden Nachbarzahl",
+      "kategorie": "Zahlen & Muster",
+      "niveau": "Knobel",
+      "merksatz": "(a + b)² = a² + 2ab + b²",
+      "beispiel": "21² = 400 + 40 + 1 = 441",
+      "schritte": [
+        "Zerlege 21 in 20 + 1.",
+        "Rechne 20² + 2 · 20 · 1 + 1² = 441."
+      ],
+      "warum": "Ein Quadrat mit Seitenlänge a + b besteht aus zwei Quadraten und zwei Rechtecken mit Fläche ab.",
+      "achtung": "Der mittlere Term 2ab darf nicht fehlen. Bei einer kleineren Nachbarzahl gilt (a − b)² = a² − 2ab + b².",
+      "aufgaben": [
+        {
+          "frage": "31² = ?",
+          "antwort": 961,
+          "weg": "900 + 60 + 1 = 961."
+        },
+        {
+          "frage": "42² = ?",
+          "antwort": 1764,
+          "weg": "1600 + 160 + 4 = 1764."
+        },
+        {
+          "frage": "19² = ?",
+          "antwort": 361,
+          "weg": "400 − 40 + 1 = 361."
+        }
+      ]
+    },
+    {
+      "id": "differenz-quadrate",
+      "titel": "Zwei Nachbarzahlen um eine Mitte",
+      "kategorie": "Zahlen & Muster",
+      "niveau": "Knobel",
+      "merksatz": "(a − b)(a + b) = a² − b²",
+      "beispiel": "19 · 21 = 20² − 1² = 399",
+      "schritte": [
+        "Finde die Mitte: 20. Beide Zahlen sind 1 davon entfernt.",
+        "Rechne 20² − 1² = 399."
+      ],
+      "warum": "Beim Ausmultiplizieren heben sich +ab und −ab gegenseitig auf.",
+      "achtung": "Die beiden Faktoren müssen gleich weit von der gewählten Mitte entfernt sein.",
+      "aufgaben": [
+        {
+          "frage": "29 · 31 = ?",
+          "antwort": 899,
+          "weg": "30² − 1² = 899."
+        },
+        {
+          "frage": "48 · 52 = ?",
+          "antwort": 2496,
+          "weg": "50² − 2² = 2496."
+        },
+        {
+          "frage": "95 · 105 = ?",
+          "antwort": 9975,
+          "weg": "100² − 5² = 9975."
+        }
+      ]
+    },
+    {
+      "id": "bruch-vergleichen",
+      "titel": "Brüche mit Kreuzprodukten vergleichen",
+      "kategorie": "Brüche",
+      "niveau": "Aufbau",
+      "merksatz": "Bei positiven Nennern gilt: a/b > c/d genau dann, wenn a·d > c·b.",
+      "beispiel": "3/4 > 5/7, denn 3 · 7 = 21 und 5 · 4 = 20.",
+      "schritte": [
+        "Multipliziere 3 mit 7 und 5 mit 4.",
+        "Vergleiche 21 und 20: Der erste Bruch ist grösser."
+      ],
+      "warum": "Beide Brüche lassen sich auf denselben positiven Nenner 28 erweitern: 21/28 und 20/28.",
+      "achtung": "Bei negativen Nennern bringst du das Minuszeichen zuerst in den Zähler; Gleichheit ist möglich.",
+      "aufgaben": [
+        {
+          "frage": "Welcher Bruch ist grösser: 2/3 oder 3/5? 1 = erster, 2 = zweiter.",
+          "antwort": 1,
+          "weg": "10 > 9; der erste Bruch."
+        },
+        {
+          "frage": "Welcher Bruch ist grösser: 4/7 oder 3/5? 1 = erster, 2 = zweiter.",
+          "antwort": 2,
+          "weg": "20 < 21; der zweite Bruch."
+        },
+        {
+          "frage": "Sind 6/8 und 9/12 gleich? 1 = ja, 0 = nein.",
+          "antwort": 1,
+          "weg": "72 = 72; ja."
+        }
+      ]
+    },
+    {
+      "id": "bruch-anteil",
+      "titel": "Einen Bruchteil einer Zahl berechnen",
+      "kategorie": "Brüche",
+      "niveau": "Start",
+      "merksatz": "Durch den Nenner teilen, dann mit dem Zähler multiplizieren.",
+      "beispiel": "3/8 von 64 = 64 : 8 · 3 = 24",
+      "schritte": [
+        "Teile 64 in 8 gleich grosse Teile: 8.",
+        "Nimm 3 dieser Teile: 3 · 8 = 24."
+      ],
+      "warum": "Ein Achtel ist ein Teil von acht gleich grossen Teilen. Drei Achtel sind drei davon.",
+      "achtung": "Zähler und Nenner nicht vertauschen.",
+      "aufgaben": [
+        {
+          "frage": "2/3 von 36 = ?",
+          "antwort": 24,
+          "weg": "36 : 3 · 2 = 24."
+        },
+        {
+          "frage": "5/8 von 80 = ?",
+          "antwort": 50,
+          "weg": "80 : 8 · 5 = 50."
+        },
+        {
+          "frage": "3/5 von 45 = ?",
+          "antwort": 27,
+          "weg": "45 : 5 · 3 = 27."
+        }
+      ]
+    },
+    {
+      "id": "rabatt-rest",
+      "titel": "Rabatt direkt über den Rest berechnen",
+      "kategorie": "Prozente",
+      "niveau": "Aufbau",
+      "merksatz": "Neuer Preis = alter Preis · (100 − Rabatt in %) : 100.",
+      "beispiel": "80 CHF mit 25 % Rabatt kosten 60 CHF.",
+      "schritte": [
+        "100 % − 25 % = 75 % des Preises bleiben.",
+        "75 % von 80 CHF = 60 CHF."
+      ],
+      "warum": "Der ursprüngliche Preis entspricht 100 %. Der Rabatt wird davon abgezogen.",
+      "achtung": "Die 25 % sind der Rabattbetrag, nicht der neue Preis.",
+      "aufgaben": [
+        {
+          "frage": "120 CHF minus 50 % Rabatt: neuer Preis in CHF?",
+          "antwort": 60,
+          "weg": "120 : 2 = 60."
+        },
+        {
+          "frage": "90 CHF minus 10 % Rabatt: neuer Preis in CHF?",
+          "antwort": 81,
+          "weg": "90 − 9 = 81."
+        },
+        {
+          "frage": "160 CHF minus 25 % Rabatt: neuer Preis in CHF?",
+          "antwort": 120,
+          "weg": "160 : 4 · 3 = 120."
+        }
+      ]
+    },
+    {
+      "id": "prozent-falle",
+      "titel": "Plus und minus dieselben Prozente",
+      "kategorie": "Prozente",
+      "niveau": "Knobel",
+      "merksatz": "Gleiche prozentuale Erhöhung und Senkung heben sich nicht auf.",
+      "beispiel": "100 CHF + 20 % = 120 CHF; danach − 20 % = 96 CHF.",
+      "schritte": [
+        "Erhöhe 100 um 20 % auf 120.",
+        "Berechne 20 % von 120 = 24. Ziehe 24 ab: 96."
+      ],
+      "warum": "Die zweite Rechnung hat eine neue Grundzahl. (1 + p)(1 − p) = 1 − p², wobei p die Dezimalzahl zum Prozentsatz ist.",
+      "achtung": "20 % plus und danach 20 % minus sind nicht gleich 0 % Änderung.",
+      "aufgaben": [
+        {
+          "frage": "100 CHF zuerst +10 %, dann −10 %: Endpreis in CHF?",
+          "antwort": 99,
+          "weg": "110 − 11 = 99."
+        },
+        {
+          "frage": "200 CHF zuerst +50 %, dann −50 %: Endpreis in CHF?",
+          "antwort": 150,
+          "weg": "300 : 2 = 150."
+        },
+        {
+          "frage": "80 CHF zuerst −25 %, dann +25 %: Endpreis in CHF?",
+          "antwort": 75,
+          "weg": "60 + 15 = 75."
         }
       ]
     }
