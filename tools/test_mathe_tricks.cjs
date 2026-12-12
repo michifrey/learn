@@ -29,14 +29,27 @@ const expected = {
  'prozent-bausteine':[.15*60,.21*200,.35*80],
  'bruch-prozent':[.25*84,.75*32,.2*65],
  'kuerzen':[[2*9,3*4],[5*3,6*10],[7*6,12*7]].map(([a,b])=>{const gcd=(x,y)=>y?gcd(y,x%y):x;return b/gcd(a,b);}),
- 'bruch-dividieren':[(3/4)/(1/4),(2/3)/(1/6),(5/6)/(5/12)]
+ 'bruch-dividieren':[(3/4)/(1/4),(2/3)/(1/6),(5/6)/(5/12)],
+ 'mal-neunundneunzig':[99*12,99*24,99*53],
+ 'teilen-fuenf':[45/5,135/5,23/5],
+ 'mal-fuenfzig':[18*50,64*50,13*50],
+ 'nahe-hundert':[98*97,94*95,88*89],
+ 'teilbar-drei-neun':[+(312%3===0),+(524%9===0),+(873%9===0)],
+ 'teilbar-zwei-fuenf-zehn':[+(127%2===0),+(345%5===0),+(830%10===0)],
+ 'quadrate-nachbarn':[31**2,42**2,19**2],
+ 'differenz-quadrate':[29*31,48*52,95*105],
+ 'bruch-vergleichen':[2/3>3/5?1:2,4/7>3/5?1:2,+(6/8===9/12)],
+ 'bruch-anteil':[2/3*36,5/8*80,3/5*45],
+ 'rabatt-rest':[120*.5,90*.9,160*.75],
+ 'prozent-falle':[100*1.1*.9,200*1.5*.5,80*.75*1.25]
 };
-assert.equal(data.tricks.length,12);
+assert.equal(data.tricks.length,24);
+assert.equal(Object.keys(expected).length,data.tricks.length);
 const ids = new Set();
 for(const t of data.tricks) {
   assert(!ids.has(t.id));ids.add(t.id);
   for(const field of ['titel','merksatz','beispiel','warum','achtung']) assert(t[field]?.trim(),`${t.id}: ${field}`);
-  assert(['Kopfrechnen','Brüche','Prozente'].includes(t.kategorie));
+  assert(['Kopfrechnen','Brüche','Prozente','Zahlen & Muster'].includes(t.kategorie));
   assert(['Start','Aufbau','Knobel'].includes(t.niveau));
   assert(t.schritte.length>=2);
   assert.equal(t.aufgaben.length,3);
@@ -47,4 +60,4 @@ assert(app.includes('a === "mathe-tricks"'));
 assert(app.includes('renderMathTricks(view'));
 assert.equal((app.match(/\$\{mathTricksEntry\(\)\}/g)||[]).length,3); // welcome, Volksschule, Sek II
 assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('data-nav="mathe-tricks"'));
-console.log('✓ Mathe-Tricks: 12 complete tricks, 36 independent calculations, percentage symmetry, zero/decimals/limits, strict inputs and entrypoints for all pathways.');
+console.log('✓ Mathe-Tricks: 24 complete tricks, 72 independent calculations, percentage symmetry, zero/decimals/limits, strict inputs and entrypoints for all pathways.');
