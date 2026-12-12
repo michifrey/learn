@@ -48,21 +48,24 @@ const expected = [
  api.seed(index, 8); let automatic=0, open=0, totalPoints=0;
  for (const [j,meta] of curriculum.entries()) {
   const t = await api.loadTopic(meta.id);
+  const consolidated = meta.id === 'mathe-pythagoras';
   assert.equal(t.lernzielBasis, 'selbst-formuliert');
-  assert.equal(t.lernziele.length,8); assert.equal(t.lernen.length,9);
-  assert.equal(t.karten.length,12); assert.equal(api.deck(t).length,20);
+  assert.equal(t.lernziele.length,consolidated ? 11 : 8); assert.equal(t.lernen.length,consolidated ? 14 : 9);
+  assert.equal(t.karten.length,consolidated ? 24 : 12); assert.equal(api.deck(t).length,consolidated ? 35 : 20);
   const hasFractionExtras = meta.id === 'mathe2-brueche-gleichungen-wurzeln';
-  assert.equal(t.uebungen.length,hasFractionExtras ? 36 : 24); assert.equal(t.pruefungen.length,1);
-  assert.equal(t.pruefungen[0].aufgaben.reduce((s,a)=>s+a.punkte,0),32);
-  await api.renderTopic(meta.id,'lernen','lz-1');
+  assert.equal(t.uebungen.length,consolidated ? 106 : hasFractionExtras ? 36 : 24); assert.equal(t.pruefungen.length,consolidated ? 5 : 1);
+  const basicExam = consolidated ? t.pruefungen.find(e=>e.id==='grundlagentest-32') : t.pruefungen[0];
+  assert.equal(basicExam.aufgaben.reduce((s,a)=>s+a.punkte,0),32);
+  await api.renderTopic(meta.id,'lernen',consolidated ? 'dreieck' : 'lz-1');
   assert.match(view.innerHTML,/Eigene Lernziele/);
   assert(!view.innerHTML.includes('undefined'));
-  for(const [i,g] of t.lernziele.entries()) {
-   assert.equal(t.uebungen.filter(a=>a.lernziel===g.id).length,hasFractionExtras && g.id === '4' ? 15 : 3);
+  for(const [i,g] of t.lernziele.slice(0,consolidated ? 8 : undefined).entries()) {
+   if (!consolidated) assert.equal(t.uebungen.filter(a=>a.lernziel===g.id).length,hasFractionExtras && g.id === '4' ? 15 : 3);
    const a=t.uebungen.find(a=>a.id===`u${i+1}-2`);
    assert(Math.abs(a.antwort-expected[j][i])<1e-8,`${meta.id}/${a.id}: independently recalculated answer`);
   }
-  for (const a of [...t.uebungen,...t.pruefungen[0].aufgaben]) {
+  const basicExercises = consolidated ? t.uebungen.filter(a=>/^u[1-8]-[1-3]$/.test(a.id)) : t.uebungen;
+  for (const a of [...basicExercises,...basicExam.aufgaben]) {
    assert(!api.aufgabeHTML(a).includes('undefined'));
    assert(api.maxPunkte(a)>0);
    if(a.typ==='offen') {

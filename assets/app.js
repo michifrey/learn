@@ -117,10 +117,12 @@ async function loadIndex() {
   if (INDEX) return INDEX;
   const res = await fetch("content/index.json", { cache: "no-cache" });
   INDEX = await res.json();
+  migrateTopicProgress();
   return INDEX;
 }
 
 async function loadTopic(id) {
+  id = INDEX.themenAliase?.[id]?.ziel ?? id;
   if (topicCache.has(id)) return topicCache.get(id);
   const meta = INDEX.themen.find((t) => t.id === id);
   if (!meta) return null;
@@ -275,6 +277,45 @@ const progressKey = (topicId) => `p:${topicId}`;
 const getProgress = (topicId) => store.get(progressKey(topicId), { aufgaben: {}, karten: {}, pruefungen: {} });
 const setProgress = (topicId, p) => store.set(progressKey(topicId), p);
 
+// Consolidated topics keep old bookmarks and browser-local learning records.
+function migrateTopicProgress() {
+  for (const [oldId, alias] of Object.entries(INDEX.themenAliase ?? {})) {
+    const marker = `migration:topic:${oldId}:${alias.ziel}`;
+    if (store.get(marker, false)) continue;
+    const previous = store.get(progressKey(oldId), null);
+    if (!previous) continue;
+    const merged = structuredClone(getProgress(alias.ziel));
+    merged.aufgaben ??= {};
+    merged.karten ??= {};
+    merged.pruefungen ??= {};
+    for (const [id, record] of Object.entries(previous.aufgaben ?? {})) {
+      const current = merged.aufgaben[id];
+      if (!current || (record.t ?? 0) > (current.t ?? 0)) merged.aufgaben[id] = record;
+    }
+    for (const [id, box] of Object.entries(previous.karten ?? {})) {
+      const target = alias.karten?.[id] ?? id;
+      merged.karten[target] = Math.max(merged.karten[target] ?? 0, box);
+    }
+    for (const [id, records] of Object.entries(previous.pruefungen ?? {})) {
+      const combined = [...(merged.pruefungen[id] ?? [])];
+      for (const record of records) {
+        if (!combined.some(r => r.id === record.id)) combined.push(record);
+      }
+      merged.pruefungen[id] = combined;
+    }
+    setProgress(alias.ziel, merged);
+    store.set(marker, true);
+  }
+}
+
+function topicRoute(id, tab = 'lernen', sub) {
+  const alias = INDEX.themenAliase?.[id];
+  if (!alias) return { id, tab, sub };
+  if (tab === 'lernen') sub = alias.kapitel?.[sub] ?? sub;
+  if (tab === 'ueben') sub = alias.lernziele?.[sub] ?? sub;
+  return { id: alias.ziel, tab, sub };
+}
+
 function lernzielStatus(topic, lzId) {
   const prog = getProgress(topic.id);
   const tasks = topic.uebungen.filter((a) => lzList(a).includes(lzId));
@@ -307,7 +348,14 @@ async function route() {
   $$(".topnav [data-nav]").forEach((n) => n.classList.toggle("is-on", n.dataset.nav === a));
   stopTimer();
   try {
-    if (a === "t" && b) await renderTopic(b, c || "lernen", d);
+    if (a === "t" && b) {
+      const target = topicRoute(b, c || 'lernen', d);
+      if (target.id !== b) {
+        location.replace(`#/t/${target.id}/${target.tab}${target.sub ? '/' + encodeURIComponent(target.sub) : ''}`);
+        return;
+      }
+      await renderTopic(target.id, target.tab, target.sub);
+    }
     else if (a === "mathe-tricks") {
       const { renderMathTricks } = await import("./mathe-tricks.js?v=1");
       await renderMathTricks(view, { esc, fmt, store });

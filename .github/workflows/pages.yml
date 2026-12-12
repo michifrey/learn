@@ -29,6 +29,8 @@ jobs:
         run: node tools/test_prisma.cjs
       - name: Check Mathematik 2 content and calculations
         run: node tools/test_mathematik2.cjs
+      - name: Check merged mathematics topics and saved progress
+        run: node tools/test_topic_consolidation.cjs
       - name: Check math tricks and percentage calculations
         run: node tools/test_mathe_tricks.cjs
       - name: Check primary German and exact spelling

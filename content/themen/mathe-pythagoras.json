@@ -24,12 +24,37 @@
       "seiten": 3,
       "datei": "material/klasse-8/mathe/pythagoras/Pythagoras_Uebungsblaetter_Loesungen.pdf"
     },
-    { "titel": "Prüfungsvorbereitung Pythagoras", "art": "Lernheft mit Training, Probeprüfung und Lösungen", "seiten": 20, "datei": "material/klasse-8/mathe/pythagoras/Pruefungsvorbereitung_Pythagoras_Schulbuchstil.pdf" },
-    { "titel": "Pythagoras auf einen Blick", "art": "Merkblatt", "seiten": 1, "datei": "material/klasse-8/mathe/pythagoras/Pythagoras_Merkblatt_Formeln_Grundlagen.pdf" },
-    {"titel": "Übungsprüfung Thales und Pythagoras - 60 Punkte", "art": "Übungsprüfung", "seiten": 5, "datei": "material/klasse-8/mathe/pythagoras/Mathematik_Uebungspruefung_Thales_Pythagoras.pdf"},
-    {"titel": "Lösungen zur Übungsprüfung - mit Rechenwegen", "art": "Separate Musterlösungen und Bewertungsraster", "seiten": 4, "datei": "material/klasse-8/mathe/pythagoras/Mathematik_Uebungspruefung_Loesungen.pdf"}
+    {
+      "titel": "Prüfungsvorbereitung Pythagoras",
+      "art": "Lernheft mit Training, Probeprüfung und Lösungen",
+      "seiten": 20,
+      "datei": "material/klasse-8/mathe/pythagoras/Pruefungsvorbereitung_Pythagoras_Schulbuchstil.pdf"
+    },
+    {
+      "titel": "Pythagoras auf einen Blick",
+      "art": "Merkblatt",
+      "seiten": 1,
+      "datei": "material/klasse-8/mathe/pythagoras/Pythagoras_Merkblatt_Formeln_Grundlagen.pdf"
+    },
+    {
+      "titel": "Übungsprüfung Thales und Pythagoras - 60 Punkte",
+      "art": "Übungsprüfung",
+      "seiten": 5,
+      "datei": "material/klasse-8/mathe/pythagoras/Mathematik_Uebungspruefung_Thales_Pythagoras.pdf"
+    },
+    {
+      "titel": "Lösungen zur Übungsprüfung - mit Rechenwegen",
+      "art": "Separate Musterlösungen und Bewertungsraster",
+      "seiten": 4,
+      "datei": "material/klasse-8/mathe/pythagoras/Mathematik_Uebungspruefung_Loesungen.pdf"
+    },
+    {
+      "titel": "Thales und Pythagoras - Lerndossier",
+      "art": "Eigene Lerntexte, Skizzen, Übungen, Test und Lösungen",
+      "seiten": 12,
+      "datei": "material/klasse-8/mathe2/thales-pythagoras/Mathematik2_thales-pythagoras_Lerndossier.pdf"
+    }
   ],
-
   "aktiv": {
     "typ": "pythagoras",
     "titel": "Pythagoras entdecken und üben",
@@ -48,99 +73,232 @@
     }
   },
   "lernziele": [
-    { "id": "1", "nr": "1", "gruppe": "Grundlagen", "kurz": "Katheten, Hypotenuse, rechter Winkel", "text": "Ich kann im rechtwinkligen Dreieck den rechten Winkel, die Katheten und die Hypotenuse erkennen.", "antwort": "Zuerst den rechten Winkel (90°) suchen. Die zwei Seiten, die den rechten Winkel bilden, sind die **Katheten**. Die Seite gegenüber dem rechten Winkel ist die **Hypotenuse** – sie ist immer die längste Seite. Die Lage auf dem Blatt und die Buchstaben spielen keine Rolle." },
-    { "id": "2", "nr": "2", "gruppe": "Grundlagen", "kurz": "Thaleskreis und Winkel", "text": "Ich kann den Thaleskreis nutzen, Winkel berechnen und ein rechtwinkliges Dreieck konstruieren.", "antwort": "**Satz von Thales:** Liegt C auf dem Halbkreis über AB, ist der Winkel bei C ein rechter Winkel. Winkelsumme 180° → α + β = 90°, also β = 90° − α (z. B. α = 63° → β = 27°). Konstruktion: Strecke AB, Mitte M, Halbkreis mit Radius MA, Punkt C wählen, mit A und B verbinden." },
-    { "id": "3", "nr": "3", "gruppe": "Grundlagen", "kurz": "Pythagoras als Flächensatz", "text": "Ich kann den Satz des Pythagoras als Aussage über Quadratflächen erklären.", "antwort": "**a² + b² = c²**: Die beiden Kathetenquadrate haben zusammen genau die Fläche des Hypotenusenquadrats (9 cm² + 16 cm² = 25 cm²). Addiert werden die Quadrat**flächen**, nicht die Seitenlängen (3 + 4 ≠ 5). Gilt nur im rechtwinkligen Dreieck." },
-    { "id": "4", "nr": "4", "gruppe": "Seiten berechnen", "kurz": "Hypotenuse oder Kathete berechnen", "text": "Ich kann eine Hypotenuse oder eine Kathete berechnen.", "antwort": "Hypotenuse gesucht → Quadrate **addieren**: c = √(a² + b²).\nKathete gesucht → Quadrate **subtrahieren**: a = √(c² − b²), b = √(c² − a²).\nBeispiele: c = √(6² + 8²) = √100 = 10 cm; b = √(15² − 9²) = √144 = 12 cm." },
-    { "id": "5", "nr": "5", "gruppe": "Seiten berechnen", "kurz": "Sauber vorgehen, Einheiten, Runden", "text": "Ich kann sauber vorgehen, Einheiten umrechnen und sinnvoll runden.", "antwort": "Rechenplan: Skizze → rechten Winkel markieren → Seiten zuordnen → Gleichung aufschreiben → quadrieren, addieren/subtrahieren, Wurzel ziehen → Einheit und Grösse prüfen. Vorher alles in **dieselbe Einheit** umrechnen (0.4 m = 40 cm). Erst **am Schluss runden**." },
-    { "id": "6", "nr": "6", "gruppe": "Anwendungen", "kurz": "Diagonalen und Rechteckseiten", "text": "Ich kann Diagonalen und fehlende Rechteckseiten berechnen.", "antwort": "Die Diagonale teilt das Rechteck in zwei rechtwinklige Dreiecke; die Diagonale ist die Hypotenuse: d = √(a² + b²). Fehlende Seite: b = √(d² − a²). Quadrat: d = s · √2 (s = 6 cm → d = 6√2 ≈ 8.5 cm)." },
-    { "id": "7", "nr": "7", "gruppe": "Anwendungen", "kurz": "Höhen und Teildreiecke", "text": "Ich kann Höhen berechnen und Teilfiguren geschickt nutzen.", "antwort": "Höhe einzeichnen → zwei rechtwinklige Teildreiecke. Im gleichschenkligen Dreieck halbiert die Höhe von der Spitze die Basis: h = √(Schenkel² − (Basis/2)²). Danach A = g · h : 2. Gleichseitig (s = 6): h = √27 = 3√3 ≈ 5.2 cm." },
-    { "id": "8", "nr": "8", "gruppe": "Anwendungen", "kurz": "Strecken im Koordinatensystem", "text": "Ich kann Streckenlängen im Koordinatensystem bestimmen.", "antwort": "Δx = x₂ − x₁ und Δy = y₂ − y₁ sind die Katheten eines Hilfsdreiecks. Länge = √(Δx² + Δy²). Beispiel A(2/6), B(7/8): √(5² + 2²) = √29 ≈ 5.4 LE. Nicht Δx + Δy rechnen – das wäre der Umweg über die Gitterlinien." },
-    { "id": "9", "nr": "9", "gruppe": "Vertiefung", "kurz": "Wurzeln, Rhomben, Buchstaben", "text": "Ich kann mit Wurzeln exakt rechnen sowie Rhomben und Aufgaben mit Buchstaben lösen.", "antwort": "√72 = √(36 · 2) = 6√2 (exakt) ≈ 8.5. Rhombus: Diagonalen halbieren sich senkrecht → Seite = √((e/2)² + (f/2)²). Mit Buchstaben: (3k)² + (4k)² = 25k² → c = 5k." },
-    { "id": "10", "nr": "10", "gruppe": "Vertiefung", "kurz": "Fehler erkennen, Ergebnisse prüfen", "text": "Ich kann typische Fehler erkennen und Ergebnisse überprüfen.", "antwort": "Häufige Fehler: c = a + b; bei der Kathete addieren statt subtrahieren; Wurzel vergessen; verschiedene Einheiten; zu früh runden. Kontrolle: Hypotenuse ist die längste Seite. **Umkehrung**: Gilt für die drei Seiten a² + b² = c² (c = längste Seite), ist das Dreieck rechtwinklig (5, 12, 13 ja; 6, 8, 11 nein)." },
-    {"id": "11", "nr": "11", "gruppe": "Ergänzung zur Übungsprüfung", "kurz": "Raumdiagonalen und räumliche Sachaufgaben", "text": "Ich kann Pythagoras zweimal anwenden, um Raumdiagonalen und räumliche Flugbahnen zu berechnen.", "frage": "Warum wird bei einer Raumdiagonale Pythagoras zweimal angewendet?", "antwort": "Zuerst berechnest du die schräge Strecke am Boden: d² = Länge² + Tiefe². Diese Bodenstrecke bildet mit der Höhe ein zweites rechtwinkliges Dreieck: r² = d² + Höhe². Zusammen: r = √(Länge² + Tiefe² + Höhe²). Erst am Schluss runden."}
-  ],
-
-  "lernen": [
-{
-  "id": "pruefung-nachbesprechen",
-  "titel": "Prüfung nachbesprechen: die nächsten Schritte",
-  "lernziele": [
-    "2",
-    "5",
-    "7",
-    "8",
-    "10",
-    "11"
-  ],
-  "intro": "Suche die Ursache eines Fehlers und übe dann genau diesen Schritt. Die neue Probeprüfung B findest du unter Testprüfung.",
-  "bloecke": [
     {
-      "t": "tabelle",
-      "kopf": [
-        "Fehlerbild",
-        "So gehst du vor"
-      ],
-      "zeilen": [
-        [
-          "Thalesbereiche passen nicht zu beiden Bedingungen",
-          "Für jede Strecke einen Kreis zeichnen. Stumpf: innerhalb. Spitz: ausserhalb. Dann nur den gemeinsamen Bereich markieren."
-        ],
-        [
-          "Flächendiagonale statt Körperdiagonale berechnet",
-          "Bodendreieck zeichnen und danach die Höhe ergänzen: r² = Länge² + Tiefe² + Höhe²."
-        ],
-        [
-          "Wurzel zu früh gerundet",
-          "Exakt bedeutet: √48 = 4√3 stehen lassen. Ist eine Näherung verlangt, erst das Schlussresultat runden."
-        ],
-        [
-          "Eine Höhe berechnet, die Fläche vergessen",
-          "Jeden Teilauftrag abhaken: h bestimmen; danach A = g × h / 2. Längen in m, Flächen in m²."
-        ],
-        [
-          "Pyramidenkante mit Flächenhöhe verwechselt",
-          "Grundflächenmitte mit der Seitenmitte verbinden: hₛ = √(h² + (a/2)²). Danach M = 4 × a × hₛ / 2."
-        ],
-        [
-          "Seiten gefunden, Umfang falsch addiert",
-          "Alle drei Längen ungerundet addieren. Erst die Summe runden und mit einer Überschlagsrechnung prüfen."
-        ],
-        [
-          "Baumhöhe nur ungefähr angegeben",
-          "Stammrest zur Länge des abgeknickten Teils addieren. Auf cm genau in Metern heisst: zwei Nachkommastellen."
-        ]
-      ]
+      "id": "1",
+      "nr": "1",
+      "gruppe": "Grundlagen",
+      "kurz": "Katheten, Hypotenuse, rechter Winkel",
+      "text": "Ich kann im rechtwinkligen Dreieck den rechten Winkel, die Katheten und die Hypotenuse erkennen.",
+      "antwort": "Zuerst den rechten Winkel (90°) suchen. Die zwei Seiten, die den rechten Winkel bilden, sind die **Katheten**. Die Seite gegenüber dem rechten Winkel ist die **Hypotenuse** – sie ist immer die längste Seite. Die Lage auf dem Blatt und die Buchstaben spielen keine Rolle."
     },
     {
-      "t": "schritte",
-      "titel": "Drei kurze Trainingsrunden",
-      "items": [
-        "10 Minuten: Thaleskreise und Winkel. Begründe jeden Winkel mit einem Satz.",
-        "15 Minuten: Flächendiagonale, Körperdiagonale und Pyramide. Zeichne jeweils das verwendete rechtwinklige Dreieck.",
-        "10 Minuten: exakte Wurzeln, Einheiten und Runden. Danach Probeprüfung B ohne Unterlagen in 50 Minuten lösen."
-      ]
+      "id": "2",
+      "nr": "2",
+      "gruppe": "Grundlagen",
+      "kurz": "Thaleskreis und Winkel",
+      "text": "Ich kann den Thaleskreis nutzen, Winkel berechnen und ein rechtwinkliges Dreieck konstruieren.",
+      "antwort": "**Satz von Thales:** Liegt C auf dem Halbkreis über AB, ist der Winkel bei C ein rechter Winkel. Winkelsumme 180° → α + β = 90°, also β = 90° − α (z. B. α = 63° → β = 27°). Konstruktion: Strecke AB, Mitte M, Halbkreis mit Radius MA, Punkt C wählen, mit A und B verbinden."
     },
     {
-      "t": "merke",
-      "titel": "Vor der Abgabe",
-      "text": "Habe ich alle Teilaufträge gelöst? Ist meine Hypotenuse die längste Seite? Passen Länge und Flächeneinheit? Habe ich die verlangte Genauigkeit eingehalten?"
+      "id": "3",
+      "nr": "3",
+      "gruppe": "Grundlagen",
+      "kurz": "Pythagoras als Flächensatz",
+      "text": "Ich kann den Satz des Pythagoras als Aussage über Quadratflächen erklären.",
+      "antwort": "**a² + b² = c²**: Die beiden Kathetenquadrate haben zusammen genau die Fläche des Hypotenusenquadrats (9 cm² + 16 cm² = 25 cm²). Addiert werden die Quadrat**flächen**, nicht die Seitenlängen (3 + 4 ≠ 5). Gilt nur im rechtwinkligen Dreieck."
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "gruppe": "Seiten berechnen",
+      "kurz": "Hypotenuse oder Kathete berechnen",
+      "text": "Ich kann eine Hypotenuse oder eine Kathete berechnen.",
+      "antwort": "Hypotenuse gesucht → Quadrate **addieren**: c = √(a² + b²).\nKathete gesucht → Quadrate **subtrahieren**: a = √(c² − b²), b = √(c² − a²).\nBeispiele: c = √(6² + 8²) = √100 = 10 cm; b = √(15² − 9²) = √144 = 12 cm."
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Seiten berechnen",
+      "kurz": "Sauber vorgehen, Einheiten, Runden",
+      "text": "Ich kann sauber vorgehen, Einheiten umrechnen und sinnvoll runden.",
+      "antwort": "Rechenplan: Skizze → rechten Winkel markieren → Seiten zuordnen → Gleichung aufschreiben → quadrieren, addieren/subtrahieren, Wurzel ziehen → Einheit und Grösse prüfen. Vorher alles in **dieselbe Einheit** umrechnen (0.4 m = 40 cm). Erst **am Schluss runden**."
+    },
+    {
+      "id": "6",
+      "nr": "6",
+      "gruppe": "Anwendungen",
+      "kurz": "Diagonalen und Rechteckseiten",
+      "text": "Ich kann Diagonalen und fehlende Rechteckseiten berechnen.",
+      "antwort": "Die Diagonale teilt das Rechteck in zwei rechtwinklige Dreiecke; die Diagonale ist die Hypotenuse: d = √(a² + b²). Fehlende Seite: b = √(d² − a²). Quadrat: d = s · √2 (s = 6 cm → d = 6√2 ≈ 8.5 cm)."
+    },
+    {
+      "id": "7",
+      "nr": "7",
+      "gruppe": "Anwendungen",
+      "kurz": "Höhen und Teildreiecke",
+      "text": "Ich kann Höhen berechnen und Teilfiguren geschickt nutzen.",
+      "antwort": "Höhe einzeichnen → zwei rechtwinklige Teildreiecke. Im gleichschenkligen Dreieck halbiert die Höhe von der Spitze die Basis: h = √(Schenkel² − (Basis/2)²). Danach A = g · h : 2. Gleichseitig (s = 6): h = √27 = 3√3 ≈ 5.2 cm."
+    },
+    {
+      "id": "8",
+      "nr": "8",
+      "gruppe": "Anwendungen",
+      "kurz": "Strecken im Koordinatensystem",
+      "text": "Ich kann Streckenlängen im Koordinatensystem bestimmen.",
+      "antwort": "Δx = x₂ − x₁ und Δy = y₂ − y₁ sind die Katheten eines Hilfsdreiecks. Länge = √(Δx² + Δy²). Beispiel A(2/6), B(7/8): √(5² + 2²) = √29 ≈ 5.4 LE. Nicht Δx + Δy rechnen – das wäre der Umweg über die Gitterlinien."
+    },
+    {
+      "id": "9",
+      "nr": "9",
+      "gruppe": "Vertiefung",
+      "kurz": "Wurzeln, Rhomben, Buchstaben",
+      "text": "Ich kann mit Wurzeln exakt rechnen sowie Rhomben und Aufgaben mit Buchstaben lösen.",
+      "antwort": "√72 = √(36 · 2) = 6√2 (exakt) ≈ 8.5. Rhombus: Diagonalen halbieren sich senkrecht → Seite = √((e/2)² + (f/2)²). Mit Buchstaben: (3k)² + (4k)² = 25k² → c = 5k."
+    },
+    {
+      "id": "10",
+      "nr": "10",
+      "gruppe": "Vertiefung",
+      "kurz": "Fehler erkennen, Ergebnisse prüfen",
+      "text": "Ich kann typische Fehler erkennen und Ergebnisse überprüfen.",
+      "antwort": "Häufige Fehler: c = a + b; bei der Kathete addieren statt subtrahieren; Wurzel vergessen; verschiedene Einheiten; zu früh runden. Kontrolle: Hypotenuse ist die längste Seite. **Umkehrung**: Gilt für die drei Seiten a² + b² = c² (c = längste Seite), ist das Dreieck rechtwinklig (5, 12, 13 ja; 6, 8, 11 nein)."
+    },
+    {
+      "id": "11",
+      "nr": "11",
+      "gruppe": "Ergänzung zur Übungsprüfung",
+      "kurz": "Raumdiagonalen und räumliche Sachaufgaben",
+      "text": "Ich kann Pythagoras zweimal anwenden, um Raumdiagonalen und räumliche Flugbahnen zu berechnen.",
+      "frage": "Warum wird bei einer Raumdiagonale Pythagoras zweimal angewendet?",
+      "antwort": "Zuerst berechnest du die schräge Strecke am Boden: d² = Länge² + Tiefe². Diese Bodenstrecke bildet mit der Höhe ein zweites rechtwinkliges Dreieck: r² = d² + Höhe². Zusammen: r = √(Länge² + Tiefe² + Höhe²). Erst am Schluss runden."
     }
-  ]
-},
+  ],
+  "lernen": [
     {
-      "id": "dreieck", "titel": "Das rechtwinklige Dreieck", "lernziele": ["1"],
+      "id": "pruefung-nachbesprechen",
+      "titel": "Prüfung nachbesprechen: die nächsten Schritte",
+      "lernziele": [
+        "2",
+        "5",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "intro": "Suche die Ursache eines Fehlers und übe dann genau diesen Schritt. Die neue Probeprüfung B findest du unter Testprüfung.",
+      "bloecke": [
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Fehlerbild",
+            "So gehst du vor"
+          ],
+          "zeilen": [
+            [
+              "Thalesbereiche passen nicht zu beiden Bedingungen",
+              "Für jede Strecke einen Kreis zeichnen. Stumpf: innerhalb. Spitz: ausserhalb. Dann nur den gemeinsamen Bereich markieren."
+            ],
+            [
+              "Flächendiagonale statt Körperdiagonale berechnet",
+              "Bodendreieck zeichnen und danach die Höhe ergänzen: r² = Länge² + Tiefe² + Höhe²."
+            ],
+            [
+              "Wurzel zu früh gerundet",
+              "Exakt bedeutet: √48 = 4√3 stehen lassen. Ist eine Näherung verlangt, erst das Schlussresultat runden."
+            ],
+            [
+              "Eine Höhe berechnet, die Fläche vergessen",
+              "Jeden Teilauftrag abhaken: h bestimmen; danach A = g × h / 2. Längen in m, Flächen in m²."
+            ],
+            [
+              "Pyramidenkante mit Flächenhöhe verwechselt",
+              "Grundflächenmitte mit der Seitenmitte verbinden: hₛ = √(h² + (a/2)²). Danach M = 4 × a × hₛ / 2."
+            ],
+            [
+              "Seiten gefunden, Umfang falsch addiert",
+              "Alle drei Längen ungerundet addieren. Erst die Summe runden und mit einer Überschlagsrechnung prüfen."
+            ],
+            [
+              "Baumhöhe nur ungefähr angegeben",
+              "Stammrest zur Länge des abgeknickten Teils addieren. Auf cm genau in Metern heisst: zwei Nachkommastellen."
+            ]
+          ]
+        },
+        {
+          "t": "schritte",
+          "titel": "Drei kurze Trainingsrunden",
+          "items": [
+            "10 Minuten: Thaleskreise und Winkel. Begründe jeden Winkel mit einem Satz.",
+            "15 Minuten: Flächendiagonale, Körperdiagonale und Pyramide. Zeichne jeweils das verwendete rechtwinklige Dreieck.",
+            "10 Minuten: exakte Wurzeln, Einheiten und Runden. Danach Probeprüfung B ohne Unterlagen in 50 Minuten lösen."
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Vor der Abgabe",
+          "text": "Habe ich alle Teilaufträge gelöst? Ist meine Hypotenuse die längste Seite? Passen Länge und Flächeneinheit? Habe ich die verlangte Genauigkeit eingehalten?"
+        }
+      ]
+    },
+    {
+      "id": "dreieck",
+      "titel": "Das rechtwinklige Dreieck",
+      "lernziele": [
+        "1"
+      ],
       "intro": "Zuerst den rechten Winkel finden. Erst danach die Seiten zuordnen.",
       "bloecke": [
-        { "t": "bild", "src": "content/img/mathe-pythagoras/dreieck.svg", "alt": "Rechtwinkliges Dreieck mit Katheten a und b in Blau und Hypotenuse c in Rot", "caption": "Katheten blau, Hypotenuse rot. Der Winkelhaken markiert den rechten Winkel." },
-        { "t": "tabelle", "kopf": ["Begriff", "Wo liegt sie?", "Merkmal"], "zeilen": [
-          ["**Katheten** a und b", "bilden gemeinsam den rechten Winkel", "die zwei kürzeren Seiten"],
-          ["**Hypotenuse** c", "liegt dem rechten Winkel gegenüber", "immer die längste Seite"]
-        ] },
-        { "t": "h", "text": "Die Winkel passen zusammen" },
-        { "t": "formel", "text": "α + β + 90° = 180°  →  α + β = 90°", "notiz": "Winkelsumme im Dreieck" },
-        { "t": "beispiel", "titel": "Beispiel", "zeilen": ["α = 63°", "β = 90° − 63° = 27°"], "notiz": "Bei gleich langen Katheten gilt α = β = 45°." },
-        { "t": "merke", "titel": "Die Lage spielt keine Rolle", "text": "Auch in einem gedrehten Dreieck liegt die Hypotenuse gegenüber dem rechten Winkel. Die Buchstaben können anders heissen – entscheidend ist die Lage zum rechten Winkel." }
+        {
+          "t": "bild",
+          "src": "content/img/mathe-pythagoras/dreieck.svg",
+          "alt": "Rechtwinkliges Dreieck mit Katheten a und b in Blau und Hypotenuse c in Rot",
+          "caption": "Katheten blau, Hypotenuse rot. Der Winkelhaken markiert den rechten Winkel."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Begriff",
+            "Wo liegt sie?",
+            "Merkmal"
+          ],
+          "zeilen": [
+            [
+              "**Katheten** a und b",
+              "bilden gemeinsam den rechten Winkel",
+              "die zwei kürzeren Seiten"
+            ],
+            [
+              "**Hypotenuse** c",
+              "liegt dem rechten Winkel gegenüber",
+              "immer die längste Seite"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Die Winkel passen zusammen"
+        },
+        {
+          "t": "formel",
+          "text": "α + β + 90° = 180°  →  α + β = 90°",
+          "notiz": "Winkelsumme im Dreieck"
+        },
+        {
+          "t": "beispiel",
+          "titel": "Beispiel",
+          "zeilen": [
+            "α = 63°",
+            "β = 90° − 63° = 27°"
+          ],
+          "notiz": "Bei gleich langen Katheten gilt α = β = 45°."
+        },
+        {
+          "t": "merke",
+          "titel": "Die Lage spielt keine Rolle",
+          "text": "Auch in einem gedrehten Dreieck liegt die Hypotenuse gegenüber dem rechten Winkel. Die Buchstaben können anders heissen – entscheidend ist die Lage zum rechten Winkel."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "Bei einem 3-4-5-Dreieck sind 3 und 4 die Katheten; 5 ist die Hypotenuse."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Die untere Seite eines Dreiecks ist immer die Hypotenuse."
+        }
       ]
     },
     {
@@ -218,138 +376,565 @@
         {
           "t": "p",
           "text": "Bei zwei Bedingungen zeichnest du beide Kreise und suchst die **Schnittmenge der erlaubten Bereiche**. Ein stumpfer Winkel über BC und gleichzeitig ein spitzer über AB bedeutet: innerhalb des BC-Kreises, ausserhalb des AB-Kreises. Beschränke die Markierung auf die verlangte Figur. Kreisränder gehören bei „spitz“ und „stumpf“ nicht dazu."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "AB = 10 cm: Kreisradius 5 cm. Ein weiterer Punkt C auf dem Kreis liefert bei C 90°."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Beim Thaleskreis liegt der rechte Winkel immer im Kreismittelpunkt."
         }
       ]
     },
     {
-      "id": "flaechensatz", "titel": "Pythagoras als Flächensatz", "lernziele": ["3"],
+      "id": "flaechensatz",
+      "titel": "Pythagoras als Flächensatz",
+      "lernziele": [
+        "3"
+      ],
       "intro": "Die beiden Kathetenquadrate haben zusammen genau die Fläche des Hypotenusenquadrats.",
       "bloecke": [
-        { "t": "formel", "text": "a² + b² = c²", "notiz": "gilt nur im rechtwinkligen Dreieck" },
-        { "t": "bild", "src": "content/img/mathe-pythagoras/flaechensatz.svg", "alt": "Dreieck mit Seiten 3, 4 und 5 cm und den Quadraten 9, 16 und 25 cm² über den Seiten", "klein": true },
-        { "t": "beispiel", "titel": "Katheten 3 cm und 4 cm", "zeilen": ["3² + 4² = 5²", "9 + 16 = 25"], "notiz": "Die Hypotenuse ist 5 cm lang." },
-        { "t": "achtung", "titel": "Was wird addiert?", "text": "Es werden **Quadratflächen** addiert. Die Seitenlängen selbst darfst du nicht addieren: 3 + 4 = 7, die Hypotenuse ist aber 5 cm lang." },
-        { "t": "p", "text": "**Quadrieren:** a² = a · a.  **Wurzel ziehen** macht das Quadrieren bei positiven Zahlen rückgängig: √25 = 5." },
-        { "t": "p", "text": "Bei anderen Dreiecken brauchst du zuerst ein passendes rechtwinkliges Teildreieck." }
+        {
+          "t": "formel",
+          "text": "a² + b² = c²",
+          "notiz": "gilt nur im rechtwinkligen Dreieck"
+        },
+        {
+          "t": "bild",
+          "src": "content/img/mathe-pythagoras/flaechensatz.svg",
+          "alt": "Dreieck mit Seiten 3, 4 und 5 cm und den Quadraten 9, 16 und 25 cm² über den Seiten",
+          "klein": true
+        },
+        {
+          "t": "beispiel",
+          "titel": "Katheten 3 cm und 4 cm",
+          "zeilen": [
+            "3² + 4² = 5²",
+            "9 + 16 = 25"
+          ],
+          "notiz": "Die Hypotenuse ist 5 cm lang."
+        },
+        {
+          "t": "achtung",
+          "titel": "Was wird addiert?",
+          "text": "Es werden **Quadratflächen** addiert. Die Seitenlängen selbst darfst du nicht addieren: 3 + 4 = 7, die Hypotenuse ist aber 5 cm lang."
+        },
+        {
+          "t": "p",
+          "text": "**Quadrieren:** a² = a · a.  **Wurzel ziehen** macht das Quadrieren bei positiven Zahlen rückgängig: √25 = 5."
+        },
+        {
+          "t": "p",
+          "text": "Bei anderen Dreiecken brauchst du zuerst ein passendes rechtwinkliges Teildreieck."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "3² + 4² = 9 + 16 = 25 = 5²."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Für jedes beliebige Dreieck gilt a² + b² = c²."
+        }
       ]
     },
     {
-      "id": "hypotenuse", "titel": "Die Hypotenuse berechnen", "lernziele": ["4"],
+      "id": "hypotenuse",
+      "titel": "Die Hypotenuse berechnen",
+      "lernziele": [
+        "4"
+      ],
       "intro": "Gesucht ist die Seite gegenüber dem rechten Winkel: Du addierst die beiden Kathetenquadrate.",
       "bloecke": [
-        { "t": "formel", "text": "c = √(a² + b²)", "notiz": "Quadrate addieren, dann Wurzel ziehen" },
-        { "t": "beispiel", "titel": "a = 6 cm, b = 8 cm", "zeilen": ["c² = 6² + 8²", "c² = 36 + 64", "c² = 100", "c = √100 = **10 cm**"] },
-        { "t": "liste", "items": [
-          "**Quadrieren:** 6² bedeutet 6 · 6 = 36.",
-          "**Addieren:** Die beiden Quadratflächen ergeben 100.",
-          "**Wurzel ziehen:** Gesucht ist die Seitenlänge – aus 100 wird wieder 10.",
-          "**Einheit ergänzen:** 10 cm, nicht 100 cm und nicht 10 cm²."
-        ] },
-        { "t": "beispiel", "titel": "Nicht jedes Ergebnis ist ganz", "zeilen": ["a = 5 cm, b = 7 cm", "c = √(5² + 7²) = √74 ≈ 8.6 cm"] },
-        { "t": "merke", "titel": "Prüfe dein Ergebnis", "text": "Die Hypotenuse ist die längste Seite: 10 cm ist länger als 6 cm und 8 cm. ✓" }
+        {
+          "t": "formel",
+          "text": "c = √(a² + b²)",
+          "notiz": "Quadrate addieren, dann Wurzel ziehen"
+        },
+        {
+          "t": "beispiel",
+          "titel": "a = 6 cm, b = 8 cm",
+          "zeilen": [
+            "c² = 6² + 8²",
+            "c² = 36 + 64",
+            "c² = 100",
+            "c = √100 = **10 cm**"
+          ]
+        },
+        {
+          "t": "liste",
+          "items": [
+            "**Quadrieren:** 6² bedeutet 6 · 6 = 36.",
+            "**Addieren:** Die beiden Quadratflächen ergeben 100.",
+            "**Wurzel ziehen:** Gesucht ist die Seitenlänge – aus 100 wird wieder 10.",
+            "**Einheit ergänzen:** 10 cm, nicht 100 cm und nicht 10 cm²."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Nicht jedes Ergebnis ist ganz",
+          "zeilen": [
+            "a = 5 cm, b = 7 cm",
+            "c = √(5² + 7²) = √74 ≈ 8.6 cm"
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Prüfe dein Ergebnis",
+          "text": "Die Hypotenuse ist die längste Seite: 10 cm ist länger als 6 cm und 8 cm. ✓"
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "a = 5, b = 12: c = √(25 + 144) = √169 = 13."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "c = a + b ist die Formel für die Hypotenuse."
+        }
       ]
     },
     {
-      "id": "kathete", "titel": "Eine Kathete berechnen", "lernziele": ["4"],
+      "id": "kathete",
+      "titel": "Eine Kathete berechnen",
+      "lernziele": [
+        "4"
+      ],
       "intro": "Hypotenuse und eine Kathete sind bekannt: Du subtrahierst die Quadrate.",
       "bloecke": [
-        { "t": "formel", "text": "a² + b² = c²  →  b² = c² − a²  →  b = √(c² − a²)" },
-        { "t": "beispiel", "titel": "c = 15 cm, a = 9 cm", "zeilen": ["b² = 15² − 9²", "b² = 225 − 81", "b² = 144", "b = √144 = **12 cm**"] },
-        { "t": "p", "text": "**Warum subtrahieren?** Das Hypotenusenquadrat ist so gross wie beide Kathetenquadrate zusammen. Ziehst du das bekannte Kathetenquadrat ab, bleibt das gesuchte übrig." },
-        { "t": "tabelle", "kopf": ["Gesucht", "Formel", "Merke"], "zeilen": [
-          ["Hypotenuse c", "c = √(a² + b²)", "Quadrate addieren"],
-          ["Kathete a", "a = √(c² − b²)", "Quadrate subtrahieren"],
-          ["Kathete b", "b = √(c² − a²)", "Quadrate subtrahieren"]
-        ] },
-        { "t": "merke", "titel": "Schneller Kontrollblick", "text": "Die Kathete muss kürzer als die Hypotenuse sein. Kommt unter der Wurzel eine negative Zahl heraus, stimmt die Seitenzuordnung nicht." }
+        {
+          "t": "formel",
+          "text": "a² + b² = c²  →  b² = c² − a²  →  b = √(c² − a²)"
+        },
+        {
+          "t": "beispiel",
+          "titel": "c = 15 cm, a = 9 cm",
+          "zeilen": [
+            "b² = 15² − 9²",
+            "b² = 225 − 81",
+            "b² = 144",
+            "b = √144 = **12 cm**"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "**Warum subtrahieren?** Das Hypotenusenquadrat ist so gross wie beide Kathetenquadrate zusammen. Ziehst du das bekannte Kathetenquadrat ab, bleibt das gesuchte übrig."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Gesucht",
+            "Formel",
+            "Merke"
+          ],
+          "zeilen": [
+            [
+              "Hypotenuse c",
+              "c = √(a² + b²)",
+              "Quadrate addieren"
+            ],
+            [
+              "Kathete a",
+              "a = √(c² − b²)",
+              "Quadrate subtrahieren"
+            ],
+            [
+              "Kathete b",
+              "b = √(c² − a²)",
+              "Quadrate subtrahieren"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Schneller Kontrollblick",
+          "text": "Die Kathete muss kürzer als die Hypotenuse sein. Kommt unter der Wurzel eine negative Zahl heraus, stimmt die Seitenzuordnung nicht."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "c = 10, b = 6: a = √(100 - 36) = √64 = 8."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Eine fehlende Kathete berechnet man mit √(c² + b²)."
+        }
       ]
     },
     {
-      "id": "rechenplan", "titel": "Rechenplan, Einheiten, Runden", "lernziele": ["5"],
+      "id": "rechenplan",
+      "titel": "Rechenplan, Einheiten, Runden",
+      "lernziele": [
+        "5"
+      ],
       "intro": "Mit diesem Ablauf vermeidest du die häufigsten Fehler.",
       "bloecke": [
-        { "t": "schritte", "items": [
-          "**Skizze:** Figur zeichnen, bekannte Längen eintragen.",
-          "**Rechter Winkel:** markieren, passendes Teildreieck suchen.",
-          "**Seiten zuordnen:** Hypotenuse und Katheten bestimmen. Welche Seite ist gesucht?",
-          "**Gleichung:** zuerst den Satz hinschreiben und passend umstellen.",
-          "**Rechnen und prüfen:** quadrieren, addieren/subtrahieren, Wurzel ziehen, Einheit ergänzen, Grösse prüfen."
-        ] },
-        { "t": "beispiel", "titel": "Vor dem Rechnen: gleiche Längeneinheit", "aufgabe": "a = 30 cm, b = 0.4 m", "zeilen": ["b = 0.4 m = 40 cm", "c² = 30² + 40² = 900 + 1600 = 2500", "c = √2500 = **50 cm = 0.5 m**"] },
-        { "t": "merke", "titel": "Runden", "text": "Wurzel ziehen und **erst am Ende runden** – meist auf eine Dezimalstelle. Mit dem exakten oder gespeicherten Wert weiterrechnen. Längen in cm, Flächen in cm²." }
+        {
+          "t": "schritte",
+          "items": [
+            "**Skizze:** Figur zeichnen, bekannte Längen eintragen.",
+            "**Rechter Winkel:** markieren, passendes Teildreieck suchen.",
+            "**Seiten zuordnen:** Hypotenuse und Katheten bestimmen. Welche Seite ist gesucht?",
+            "**Gleichung:** zuerst den Satz hinschreiben und passend umstellen.",
+            "**Rechnen und prüfen:** quadrieren, addieren/subtrahieren, Wurzel ziehen, Einheit ergänzen, Grösse prüfen."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Vor dem Rechnen: gleiche Längeneinheit",
+          "aufgabe": "a = 30 cm, b = 0.4 m",
+          "zeilen": [
+            "b = 0.4 m = 40 cm",
+            "c² = 30² + 40² = 900 + 1600 = 2500",
+            "c = √2500 = **50 cm = 0.5 m**"
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Runden",
+          "text": "Wurzel ziehen und **erst am Ende runden** – meist auf eine Dezimalstelle. Mit dem exakten oder gespeicherten Wert weiterrechnen. Längen in cm, Flächen in cm²."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "Leiter 5 m, Abstand zur Wand 3 m: Höhe h = √(25 - 9) = 4 m."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Bei einer Leiteraufgabe ist die Wandhöhe immer die Hypotenuse."
+        }
       ]
     },
     {
-      "id": "rechteck", "titel": "Rechteck und Quadrat", "lernziele": ["6"],
+      "id": "rechteck",
+      "titel": "Rechteck und Quadrat",
+      "lernziele": [
+        "6"
+      ],
       "intro": "Die Diagonale teilt Rechteck und Quadrat in zwei rechtwinklige Dreiecke.",
       "bloecke": [
-        { "t": "bild", "src": "content/img/mathe-pythagoras/rechteck.svg", "alt": "Rechteck mit Seiten a und b und Diagonale d", "klein": true },
-        { "t": "formel", "text": "d = √(a² + b²)", "notiz": "Die Diagonale ist die Hypotenuse." },
-        { "t": "beispiel", "titel": "Rechteck 5 cm × 12 cm", "zeilen": ["d = √(5² + 12²) = √169 = **13 cm**"] },
-        { "t": "beispiel", "titel": "Fehlende Seite: a = 9 cm, d = 15 cm", "zeilen": ["b = √(15² − 9²) = √144 = **12 cm**"] },
-        { "t": "h", "text": "Quadrat" },
-        { "t": "formel", "text": "d² = s² + s² = 2s²  →  d = s · √2" },
-        { "t": "beispiel", "titel": "s = 5 cm", "zeilen": ["d = 5√2 cm ≈ 7.1 cm"] }
+        {
+          "t": "bild",
+          "src": "content/img/mathe-pythagoras/rechteck.svg",
+          "alt": "Rechteck mit Seiten a und b und Diagonale d",
+          "klein": true
+        },
+        {
+          "t": "formel",
+          "text": "d = √(a² + b²)",
+          "notiz": "Die Diagonale ist die Hypotenuse."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Rechteck 5 cm × 12 cm",
+          "zeilen": [
+            "d = √(5² + 12²) = √169 = **13 cm**"
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Fehlende Seite: a = 9 cm, d = 15 cm",
+          "zeilen": [
+            "b = √(15² − 9²) = √144 = **12 cm**"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Quadrat"
+        },
+        {
+          "t": "formel",
+          "text": "d² = s² + s² = 2s²  →  d = s · √2"
+        },
+        {
+          "t": "beispiel",
+          "titel": "s = 5 cm",
+          "zeilen": [
+            "d = 5√2 cm ≈ 7.1 cm"
+          ]
+        }
       ]
     },
     {
-      "id": "hoehen", "titel": "Höhen und Teildreiecke", "lernziele": ["7"],
+      "id": "hoehen",
+      "titel": "Höhen und Teildreiecke",
+      "lernziele": [
+        "7"
+      ],
       "intro": "Zeichne die Höhe ein. So entstehen zwei rechtwinklige Teildreiecke.",
       "bloecke": [
-        { "t": "bild", "src": "content/img/mathe-pythagoras/gleichschenklig.svg", "alt": "Gleichschenkliges Dreieck, Basis 6 cm, Schenkel 5 cm, Höhe h halbiert die Basis", "klein": true },
-        { "t": "beispiel", "titel": "Basis 6 cm, Schenkel 5 cm", "zeilen": ["h² + 3² = 5²", "h = √(25 − 9) = √16 = 4 cm", "A = 6 · 4 : 2 = **12 cm²**"] },
-        { "t": "achtung", "titel": "Die Basis wird nur hier halbiert", "text": "Die Höhe von der Spitze eines **gleichschenkligen** Dreiecks halbiert die Basis. Bei einem beliebigen Dreieck darfst du das nicht annehmen." },
-        { "t": "beispiel", "titel": "Sonderfall gleichseitiges Dreieck, s = 6 cm", "zeilen": ["h² = 6² − 3² = 27", "h = √27 = 3√3 cm ≈ 5.2 cm", "A = 6 · 3√3 : 2 = 9√3 cm² ≈ 15.6 cm²"] },
-        { "t": "h", "text": "Eine Figur in Teildreiecke zerlegen" },
-        { "t": "p", "text": "Die Höhe h steht senkrecht auf der Grundseite und gehört zu **beiden** Teildreiecken. Du kannst sie von links oder rechts berechnen." },
-        { "t": "spalten", "spalten": [
-          [{ "t": "beispiel", "titel": "Linkes Teildreieck (120 cm, 96 cm)", "zeilen": ["h² = 120² − 96²", "h² = 14400 − 9216", "h = √5184 = 72 cm"] }],
-          [{ "t": "beispiel", "titel": "Rechtes Teildreieck (75 cm, 21 cm)", "zeilen": ["h² = 75² − 21²", "h² = 5625 − 441", "h = √5184 = 72 cm"] }]
-        ] },
-        { "t": "beispiel", "titel": "Danach die Fläche", "zeilen": ["g = 96 + 21 = 117 cm", "A = 117 · 72 : 2 = **4212 cm²**"], "notiz": "Kontrolle: Beide Rechnungen ergeben dieselbe Höhe." }
+        {
+          "t": "bild",
+          "src": "content/img/mathe-pythagoras/gleichschenklig.svg",
+          "alt": "Gleichschenkliges Dreieck, Basis 6 cm, Schenkel 5 cm, Höhe h halbiert die Basis",
+          "klein": true
+        },
+        {
+          "t": "beispiel",
+          "titel": "Basis 6 cm, Schenkel 5 cm",
+          "zeilen": [
+            "h² + 3² = 5²",
+            "h = √(25 − 9) = √16 = 4 cm",
+            "A = 6 · 4 : 2 = **12 cm²**"
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Die Basis wird nur hier halbiert",
+          "text": "Die Höhe von der Spitze eines **gleichschenkligen** Dreiecks halbiert die Basis. Bei einem beliebigen Dreieck darfst du das nicht annehmen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Sonderfall gleichseitiges Dreieck, s = 6 cm",
+          "zeilen": [
+            "h² = 6² − 3² = 27",
+            "h = √27 = 3√3 cm ≈ 5.2 cm",
+            "A = 6 · 3√3 : 2 = 9√3 cm² ≈ 15.6 cm²"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Eine Figur in Teildreiecke zerlegen"
+        },
+        {
+          "t": "p",
+          "text": "Die Höhe h steht senkrecht auf der Grundseite und gehört zu **beiden** Teildreiecken. Du kannst sie von links oder rechts berechnen."
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "beispiel",
+                "titel": "Linkes Teildreieck (120 cm, 96 cm)",
+                "zeilen": [
+                  "h² = 120² − 96²",
+                  "h² = 14400 − 9216",
+                  "h = √5184 = 72 cm"
+                ]
+              }
+            ],
+            [
+              {
+                "t": "beispiel",
+                "titel": "Rechtes Teildreieck (75 cm, 21 cm)",
+                "zeilen": [
+                  "h² = 75² − 21²",
+                  "h² = 5625 − 441",
+                  "h = √5184 = 72 cm"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Danach die Fläche",
+          "zeilen": [
+            "g = 96 + 21 = 117 cm",
+            "A = 117 · 72 : 2 = **4212 cm²**"
+          ],
+          "notiz": "Kontrolle: Beide Rechnungen ergeben dieselbe Höhe."
+        }
       ]
     },
     {
-      "id": "koordinaten", "titel": "Strecken im Koordinatensystem", "lernziele": ["8"],
+      "id": "koordinaten",
+      "titel": "Strecken im Koordinatensystem",
+      "lernziele": [
+        "8"
+      ],
       "intro": "Die waagrechte und die senkrechte Strecke sind die Katheten eines Hilfsdreiecks.",
       "bloecke": [
-        { "t": "bild", "src": "content/img/mathe-pythagoras/koordinaten.svg", "alt": "Koordinatensystem mit A(2/6) und B(7/8), Hilfsdreieck mit Δx = 5 und Δy = 2", "klein": true },
-        { "t": "beispiel", "titel": "A(2/6), B(7/8)", "zeilen": ["Waagrecht: Δx = 7 − 2 = 5", "Senkrecht: Δy = 8 − 6 = 2", "AB² = 5² + 2² = 29", "AB = √29 ≈ **5.4 LE**"], "notiz": "LE = Längeneinheiten (Abstand zweier Gitterlinien)." },
-        { "t": "formel", "text": "AB = √((x₂ − x₁)² + (y₂ − y₁)²)" },
-        { "t": "beispiel", "titel": "Auch bei absteigenden Strecken: A(1/5), B(4/1)", "zeilen": ["Δx = 3, Δy = −4", "AB = √(3² + (−4)²) = √25 = **5 LE**"] },
-        { "t": "achtung", "text": "Die Strecke ist **nicht** 3 + 4 = 7 LE lang. 3 und 4 beschreiben den Umweg entlang der Gitterlinien – gesucht ist die direkte Verbindung." }
+        {
+          "t": "bild",
+          "src": "content/img/mathe-pythagoras/koordinaten.svg",
+          "alt": "Koordinatensystem mit A(2/6) und B(7/8), Hilfsdreieck mit Δx = 5 und Δy = 2",
+          "klein": true
+        },
+        {
+          "t": "beispiel",
+          "titel": "A(2/6), B(7/8)",
+          "zeilen": [
+            "Waagrecht: Δx = 7 − 2 = 5",
+            "Senkrecht: Δy = 8 − 6 = 2",
+            "AB² = 5² + 2² = 29",
+            "AB = √29 ≈ **5.4 LE**"
+          ],
+          "notiz": "LE = Längeneinheiten (Abstand zweier Gitterlinien)."
+        },
+        {
+          "t": "formel",
+          "text": "AB = √((x₂ − x₁)² + (y₂ − y₁)²)"
+        },
+        {
+          "t": "beispiel",
+          "titel": "Auch bei absteigenden Strecken: A(1/5), B(4/1)",
+          "zeilen": [
+            "Δx = 3, Δy = −4",
+            "AB = √(3² + (−4)²) = √25 = **5 LE**"
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Die Strecke ist **nicht** 3 + 4 = 7 LE lang. 3 und 4 beschreiben den Umweg entlang der Gitterlinien – gesucht ist die direkte Verbindung."
+        }
       ]
     },
     {
-      "id": "vertiefung", "titel": "Wurzeln, Rhombus, Buchstaben", "lernziele": ["9"],
+      "id": "vertiefung",
+      "titel": "Wurzeln, Rhombus, Buchstaben",
+      "lernziele": [
+        "9"
+      ],
       "intro": "Vertiefung für weiterführende Aufgaben.",
       "bloecke": [
-        { "t": "beispiel", "titel": "Rhombus mit Diagonalen 24 cm und 10 cm", "zeilen": ["Halbe Diagonalen: 12 cm und 5 cm", "s = √(12² + 5²) = 13 cm", "U = 4 · 13 = 52 cm", "A = 24 · 10 : 2 = 120 cm²"], "notiz": "Die Diagonalen eines Rhombus stehen senkrecht aufeinander und halbieren sich." },
-        { "t": "beispiel", "titel": "Exakt mit Wurzeln", "zeilen": ["√72 = √(36 · 2) = 6√2"], "notiz": "6√2 ist exakt, 8.5 nur gerundet." },
-        { "t": "beispiel", "titel": "Seiten mit Buchstaben: Katheten 3k und 4k (k > 0)", "zeilen": ["c² = (3k)² + (4k)² = 9k² + 16k² = 25k²", "c = 5k"] },
-        { "t": "merke", "titel": "Komplizierte Figuren", "text": "Suche zuerst ein rechtwinkliges Dreieck. Berechne eine Hilfsstrecke und nutze sie im nächsten Dreieck. Nicht jede gezeichnete Strecke gehört zum gesuchten Umfang." }
+        {
+          "t": "beispiel",
+          "titel": "Rhombus mit Diagonalen 24 cm und 10 cm",
+          "zeilen": [
+            "Halbe Diagonalen: 12 cm und 5 cm",
+            "s = √(12² + 5²) = 13 cm",
+            "U = 4 · 13 = 52 cm",
+            "A = 24 · 10 : 2 = 120 cm²"
+          ],
+          "notiz": "Die Diagonalen eines Rhombus stehen senkrecht aufeinander und halbieren sich."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Exakt mit Wurzeln",
+          "zeilen": [
+            "√72 = √(36 · 2) = 6√2"
+          ],
+          "notiz": "6√2 ist exakt, 8.5 nur gerundet."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Seiten mit Buchstaben: Katheten 3k und 4k (k > 0)",
+          "zeilen": [
+            "c² = (3k)² + (4k)² = 9k² + 16k² = 25k²",
+            "c = 5k"
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Komplizierte Figuren",
+          "text": "Suche zuerst ein rechtwinkliges Dreieck. Berechne eine Hilfsstrecke und nutze sie im nächsten Dreieck. Nicht jede gezeichnete Strecke gehört zum gesuchten Umfang."
+        }
       ]
     },
     {
-      "id": "fehler", "titel": "Typische Fehler und Kontrollen", "lernziele": ["10"],
+      "id": "fehler",
+      "titel": "Typische Fehler und Kontrollen",
+      "lernziele": [
+        "10"
+      ],
       "intro": "Bevor du abgibst: Formel, Grössenordnung und Einheit prüfen.",
       "bloecke": [
-        { "t": "tabelle", "kopf": ["Typischer Fehler", "So ist es richtig"], "zeilen": [
-          ["c = a + b", "c = √(a² + b²) – addiert werden die Quadrate."],
-          ["Kathete: b² = c² + a²", "Bei der Kathete wird subtrahiert: b² = c² − a²."],
-          ["c² = 100, also c = 100", "Noch die Wurzel ziehen: c = 10."],
-          ["√(a² + b²) = a + b", "Eine Wurzel darf man nicht auf eine Summe verteilen."],
-          ["Alle Höhen halbieren die Grundseite", "Nur die Höhe von der Spitze eines gleichschenkligen Dreiecks."],
-          ["30 cm und 0.4 m direkt einsetzen", "Zuerst in dieselbe Einheit umrechnen."],
-          ["Zwischenergebnis zu früh runden", "Mit dem exakten Wert weiterrechnen."]
-        ] },
-        { "t": "h", "text": "Mit Seitenlängen einen rechten Winkel nachweisen" },
-        { "t": "p", "text": "Nimm die längste Seite als mögliche Hypotenuse. Stimmen die Quadratflächen, ist das Dreieck rechtwinklig (**Umkehrung** des Satzes von Pythagoras)." },
-        { "t": "spalten", "spalten": [
-          [{ "t": "beispiel", "titel": "Seiten 5, 12, 13", "zeilen": ["5² + 12² = 25 + 144 = 169", "13² = 169 → **rechtwinklig**"] }],
-          [{ "t": "beispiel", "titel": "Seiten 6, 8, 11", "zeilen": ["6² + 8² = 100", "11² = 121 → **nicht** rechtwinklig"] }]
-        ] },
-        { "t": "merke", "titel": "Nicht nach Augenmass entscheiden", "text": "Die Rechnung ist zuverlässiger als der erste Eindruck." }
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Typischer Fehler",
+            "So ist es richtig"
+          ],
+          "zeilen": [
+            [
+              "c = a + b",
+              "c = √(a² + b²) – addiert werden die Quadrate."
+            ],
+            [
+              "Kathete: b² = c² + a²",
+              "Bei der Kathete wird subtrahiert: b² = c² − a²."
+            ],
+            [
+              "c² = 100, also c = 100",
+              "Noch die Wurzel ziehen: c = 10."
+            ],
+            [
+              "√(a² + b²) = a + b",
+              "Eine Wurzel darf man nicht auf eine Summe verteilen."
+            ],
+            [
+              "Alle Höhen halbieren die Grundseite",
+              "Nur die Höhe von der Spitze eines gleichschenkligen Dreiecks."
+            ],
+            [
+              "30 cm und 0.4 m direkt einsetzen",
+              "Zuerst in dieselbe Einheit umrechnen."
+            ],
+            [
+              "Zwischenergebnis zu früh runden",
+              "Mit dem exakten Wert weiterrechnen."
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Mit Seitenlängen einen rechten Winkel nachweisen"
+        },
+        {
+          "t": "p",
+          "text": "Nimm die längste Seite als mögliche Hypotenuse. Stimmen die Quadratflächen, ist das Dreieck rechtwinklig (**Umkehrung** des Satzes von Pythagoras)."
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "beispiel",
+                "titel": "Seiten 5, 12, 13",
+                "zeilen": [
+                  "5² + 12² = 25 + 144 = 169",
+                  "13² = 169 → **rechtwinklig**"
+                ]
+              }
+            ],
+            [
+              {
+                "t": "beispiel",
+                "titel": "Seiten 6, 8, 11",
+                "zeilen": [
+                  "6² + 8² = 100",
+                  "11² = 121 → **nicht** rechtwinklig"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "titel": "Nicht nach Augenmass entscheiden",
+          "text": "Die Rechnung ist zuverlässiger als der erste Eindruck."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "6² + 8² = 100 = 10²: rechtwinklig. 6² + 7² = 85 ≠ 100: nicht rechtwinklig."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Es reicht, wenn die längste Seite grösser als jede andere Seite ist."
+        }
       ]
     },
     {
@@ -422,107 +1007,1030 @@
           "src": "content/img/mathe-pythagoras/testtraining/pyramide.svg",
           "alt": "Pyramide mit Körperhöhe und Seitenflächenhöhe",
           "caption": "Die Seitenflächenhöhe endet in der Mitte einer Grundkante, nicht in einer Ecke."
+        },
+        {
+          "t": "beispiel",
+          "titel": "So rechnest du",
+          "zeilen": [
+            "Rechteck 6 mal 8 cm: d = 10 cm. Quader 3, 4, 12 cm: d = 5 cm, e = 13 cm."
+          ]
+        },
+        {
+          "t": "achtung",
+          "titel": "Häufiger Fehler - diese Aussage ist falsch",
+          "text": "Die Diagonale eines Rechtecks ist immer die Summe seiner Seitenlängen."
         }
       ]
     },
     {
-      "id": "merkblatt", "titel": "Merkblatt: alles auf einen Blick", "lernziele": [],
+      "id": "merkblatt",
+      "titel": "Merkblatt: alles auf einen Blick",
+      "lernziele": [],
       "bloecke": [
-        { "t": "formel", "text": "a² + b² = c²", "notiz": "a, b: Katheten am 90°-Winkel · c: Hypotenuse, längste Seite" },
-        { "t": "tabelle", "kopf": ["Gesucht", "Formel", "Merke"], "zeilen": [
-          ["Hypotenuse c", "c = √(a² + b²)", "Quadrate addieren"],
-          ["Kathete a", "a = √(c² − b²)", "Quadrate subtrahieren"],
-          ["Kathete b", "b = √(c² − a²)", "Quadrate subtrahieren"]
-        ] },
-        { "t": "p", "text": "**So rechnest du:** Skizze → rechten Winkel markieren → Seiten zuordnen → Formel wählen → einsetzen → quadrieren → addieren/subtrahieren → Wurzel ziehen." },
-        { "t": "spalten", "spalten": [
-          [{ "t": "liste", "items": ["Gleiche Längeneinheit einsetzen.", "Wurzel ziehen, erst am Ende runden.", "Hypotenuse = längste Seite.", "Längen: cm; Flächen: cm²."] }],
-          [{ "t": "liste", "items": ["Rechteck: d = √(a² + b²)", "Quadrat: d = s · √2", "Dreiecksfläche: A = g · h : 2", "α + β = 90°, wenn γ = 90°"] }]
-        ] }
+        {
+          "t": "formel",
+          "text": "a² + b² = c²",
+          "notiz": "a, b: Katheten am 90°-Winkel · c: Hypotenuse, längste Seite"
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Gesucht",
+            "Formel",
+            "Merke"
+          ],
+          "zeilen": [
+            [
+              "Hypotenuse c",
+              "c = √(a² + b²)",
+              "Quadrate addieren"
+            ],
+            [
+              "Kathete a",
+              "a = √(c² − b²)",
+              "Quadrate subtrahieren"
+            ],
+            [
+              "Kathete b",
+              "b = √(c² − a²)",
+              "Quadrate subtrahieren"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "**So rechnest du:** Skizze → rechten Winkel markieren → Seiten zuordnen → Formel wählen → einsetzen → quadrieren → addieren/subtrahieren → Wurzel ziehen."
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "liste",
+                "items": [
+                  "Gleiche Längeneinheit einsetzen.",
+                  "Wurzel ziehen, erst am Ende runden.",
+                  "Hypotenuse = längste Seite.",
+                  "Längen: cm; Flächen: cm²."
+                ]
+              }
+            ],
+            [
+              {
+                "t": "liste",
+                "items": [
+                  "Rechteck: d = √(a² + b²)",
+                  "Quadrat: d = s · √2",
+                  "Dreiecksfläche: A = g · h : 2",
+                  "α + β = 90°, wenn γ = 90°"
+                ]
+              }
+            ]
+          ]
+        }
       ]
     }
   ],
-
   "karten": [
-    { "vorne": "Wie heissen die Seiten, die den rechten Winkel bilden?", "hinten": "Katheten" },
-    { "vorne": "Welche Seite liegt dem rechten Winkel gegenüber?", "hinten": "Die Hypotenuse – die längste Seite." },
-    { "vorne": "Satz des Pythagoras (Formel)", "hinten": "a² + b² = c²  (nur im rechtwinkligen Dreieck)" },
-    { "vorne": "Formel für die Hypotenuse c", "hinten": "c = √(a² + b²)" },
-    { "vorne": "Formel für die Kathete b", "hinten": "b = √(c² − a²)" },
-    { "vorne": "Satz von Thales", "hinten": "Liegt C auf dem Halbkreis über AB, ist der Winkel bei C 90°." },
-    { "vorne": "Diagonale im Quadrat mit Seite s", "hinten": "d = s · √2" },
-    { "vorne": "Strecke AB im Koordinatensystem", "hinten": "AB = √(Δx² + Δy²)" },
-    { "vorne": "Höhe im gleichschenkligen Dreieck", "hinten": "h = √(Schenkel² − (Basis : 2)²)" },
-    { "vorne": "Wie prüfst du, ob ein Dreieck rechtwinklig ist?", "hinten": "Umkehrung: Längste Seite als c nehmen. Gilt a² + b² = c², ist es rechtwinklig." },
-    { "vorne": "Wann wird gerundet?", "hinten": "Erst ganz am Schluss." },
-    { "vorne": "√72 exakt vereinfachen", "hinten": "√(36 · 2) = 6√2 ≈ 8.5" }
+    {
+      "vorne": "Wie heissen die Seiten, die den rechten Winkel bilden?",
+      "hinten": "Katheten"
+    },
+    {
+      "vorne": "Welche Seite liegt dem rechten Winkel gegenüber?",
+      "hinten": "Die Hypotenuse – die längste Seite."
+    },
+    {
+      "vorne": "Satz des Pythagoras (Formel)",
+      "hinten": "a² + b² = c²  (nur im rechtwinkligen Dreieck)"
+    },
+    {
+      "vorne": "Formel für die Hypotenuse c",
+      "hinten": "c = √(a² + b²)"
+    },
+    {
+      "vorne": "Formel für die Kathete b",
+      "hinten": "b = √(c² − a²)"
+    },
+    {
+      "vorne": "Satz von Thales",
+      "hinten": "Liegt C auf dem Halbkreis über AB, ist der Winkel bei C 90°."
+    },
+    {
+      "vorne": "Diagonale im Quadrat mit Seite s",
+      "hinten": "d = s · √2"
+    },
+    {
+      "vorne": "Strecke AB im Koordinatensystem",
+      "hinten": "AB = √(Δx² + Δy²)"
+    },
+    {
+      "vorne": "Höhe im gleichschenkligen Dreieck",
+      "hinten": "h = √(Schenkel² − (Basis : 2)²)"
+    },
+    {
+      "vorne": "Wie prüfst du, ob ein Dreieck rechtwinklig ist?",
+      "hinten": "Umkehrung: Längste Seite als c nehmen. Gilt a² + b² = c², ist es rechtwinklig."
+    },
+    {
+      "vorne": "Wann wird gerundet?",
+      "hinten": "Erst ganz am Schluss."
+    },
+    {
+      "vorne": "√72 exakt vereinfachen",
+      "hinten": "√(36 · 2) = 6√2 ≈ 8.5"
+    },
+    {
+      "vorne": "Katheten und Hypotenuse erkennen",
+      "hinten": "Bei einem 3-4-5-Dreieck sind 3 und 4 die Katheten; 5 ist die Hypotenuse.",
+      "id": "grundlagen-k0"
+    },
+    {
+      "vorne": "Den Satz des Pythagoras mit Flächen erklären",
+      "hinten": "3² + 4² = 9 + 16 = 25 = 5².",
+      "id": "grundlagen-k1"
+    },
+    {
+      "vorne": "Die Hypotenuse berechnen",
+      "hinten": "a = 5, b = 12: c = √(25 + 144) = √169 = 13.",
+      "id": "grundlagen-k2"
+    },
+    {
+      "vorne": "Eine fehlende Kathete berechnen",
+      "hinten": "c = 10, b = 6: a = √(100 - 36) = √64 = 8.",
+      "id": "grundlagen-k3"
+    },
+    {
+      "vorne": "Rechtwinkligkeit durch Rechnen prüfen",
+      "hinten": "6² + 8² = 100 = 10²: rechtwinklig. 6² + 7² = 85 ≠ 100: nicht rechtwinklig.",
+      "id": "grundlagen-k4"
+    },
+    {
+      "vorne": "Den Satz des Thales anwenden",
+      "hinten": "AB = 10 cm: Kreisradius 5 cm. Ein weiterer Punkt C auf dem Kreis liefert bei C 90°.",
+      "id": "grundlagen-k5"
+    },
+    {
+      "vorne": "Pythagoras in Rechtecken und Körpern einsetzen",
+      "hinten": "Rechteck 6 mal 8 cm: d = 10 cm. Quader 3, 4, 12 cm: d = 5 cm, e = 13 cm.",
+      "id": "grundlagen-k6"
+    },
+    {
+      "vorne": "Textaufgaben mit einer Skizze lösen",
+      "hinten": "Leiter 5 m, Abstand zur Wand 3 m: Höhe h = √(25 - 9) = 4 m.",
+      "id": "grundlagen-k7"
+    },
+    {
+      "vorne": "Hypotenuse",
+      "hinten": "Seite gegenüber dem rechten Winkel; längste Dreiecksseite.",
+      "id": "grundlagen-k8"
+    },
+    {
+      "vorne": "Katheten",
+      "hinten": "Die beiden Seiten, die den rechten Winkel einschliessen.",
+      "id": "grundlagen-k9"
+    },
+    {
+      "vorne": "Quadratfläche",
+      "hinten": "A = Seitenlänge²; Flächeneinheit z.B. cm².",
+      "id": "grundlagen-k10"
+    },
+    {
+      "vorne": "Umkehrung",
+      "hinten": "Gilt a² + b² = c² für die längste Seite c, ist das Dreieck rechtwinklig.",
+      "id": "grundlagen-k11"
+    }
   ],
-
   "uebungen": [
-    { "id": "u1", "lernziel": "1", "typ": "mc", "frage": "Im Dreieck DEF liegt der rechte Winkel bei E. Welche Seite ist die Hypotenuse?", "optionen": ["DF", "DE", "EF", "Es gibt keine Hypotenuse."], "richtig": 0, "erklaerung": "Die Hypotenuse liegt dem rechten Winkel gegenüber – also die Seite, die E nicht berührt: DF." },
-    { "id": "u2", "lernziel": "1", "typ": "zuordnen", "frage": "Ordne zu.", "paare": [["Katheten", "bilden den rechten Winkel"], ["Hypotenuse", "liegt dem rechten Winkel gegenüber"], ["rechter Winkel", "genau 90°"]], "ablenker": ["grösser als 90°"] },
-    { "id": "u3", "lernziel": "1", "typ": "mc", "frage": "Welche Aussagen stimmen für jedes rechtwinklige Dreieck?", "optionen": ["Die Hypotenuse ist die längste Seite.", "Die beiden anderen Winkel sind kleiner als 90°.", "Die Hypotenuse liegt immer unten.", "Die Katheten sind immer gleich lang."], "richtig": [0, 1], "erklaerung": "Lage und Buchstaben spielen keine Rolle; Katheten können verschieden lang sein." },
-    { "id": "u4", "lernziel": "2", "typ": "zahl", "frage": "Rechtwinkliges Dreieck: α = 36°, γ = 90°. Wie gross ist β?", "vor": "β =", "antwort": 54, "einheit": "°", "toleranz": 0, "erklaerung": "β = 90° − 36° = 54°" },
-    { "id": "u5", "lernziel": "2", "typ": "zahl", "frage": "Ein Dreieck ist rechtwinklig und gleichschenklig. Wie gross ist α?", "vor": "α =", "antwort": 45, "einheit": "°", "toleranz": 0, "erklaerung": "Die beiden spitzen Winkel sind gleich: (180° − 90°) : 2 = 45°." },
-    { "id": "u6", "lernziel": "2", "typ": "mc", "frage": "C liegt auf dem Halbkreis über dem Durchmesser AB. Was gilt?", "optionen": ["Der Winkel bei C ist 90°.", "Der Winkel bei A ist 90°.", "AC und BC sind immer gleich lang.", "Der Winkel bei C ist 60°."], "richtig": 0, "erklaerung": "Das ist der Satz von Thales." },
-    { "id": "u7", "lernziel": "2", "typ": "reihenfolge", "frage": "Bringe die Konstruktion mit dem Thaleskreis in die richtige Reihenfolge.", "items": ["Strecke AB zeichnen", "Mitte M bestimmen", "Halbkreis mit Radius MA zeichnen", "Punkt C auf dem Halbkreis wählen und mit A und B verbinden"] },
-    { "id": "u8", "lernziel": "2", "typ": "zahl", "frage": "C liegt auf dem Thaleskreis über AB. Der Winkel bei A ist 63°. Wie gross ist der Winkel bei B?", "vor": "β =", "antwort": 27, "einheit": "°", "toleranz": 0, "erklaerung": "γ = 90° (Thales), β = 180° − 90° − 63° = 27°." },
-    { "id": "u9", "lernziel": "3", "typ": "luecke", "frage": "Ergänze den Satz.", "text": "Die Flächen der beiden {{0}}quadrate ergeben zusammen die Fläche des {{1}}quadrats. Das gilt nur im {{2}} Dreieck.", "luecken": [["Katheten", "Kathete"], ["Hypotenusen", "Hypotenuse"], ["rechtwinkligen", "rechtwinkligem"]] },
-    { "id": "u10", "lernziel": "3", "typ": "zahl", "frage": "Die beiden Kathetenquadrate haben 36 cm² und 64 cm². Wie gross ist das Hypotenusenquadrat?", "antwort": 100, "einheit": "cm²", "toleranz": 0, "erklaerung": "36 + 64 = 100 cm². Die Hypotenuse ist also √100 = 10 cm lang." },
-    { "id": "u11", "lernziel": "3", "typ": "mc", "frage": "Katheten 3 cm und 4 cm. Lena sagt: «Die Hypotenuse ist 7 cm.» Was ist falsch?", "optionen": ["Sie hat die Seitenlängen addiert statt der Quadrate.", "Sie hätte subtrahieren müssen.", "Nichts, 7 cm stimmt.", "Sie hat die Einheit vergessen."], "richtig": 0, "erklaerung": "c = √(9 + 16) = √25 = 5 cm." },
-    { "id": "u12", "lernziel": "4", "typ": "zahl", "frage": "Katheten a = 9 cm und b = 12 cm. Berechne c.", "vor": "c =", "antwort": 15, "einheit": "cm", "hilfe": "Hypotenuse gesucht → Quadrate addieren.", "erklaerung": "c² = 81 + 144 = 225 → c = 15 cm" },
-    { "id": "u13", "lernziel": "4", "typ": "zahl", "frage": "Hypotenuse c = 17 cm, Kathete a = 8 cm. Berechne b.", "vor": "b =", "antwort": 15, "einheit": "cm", "hilfe": "Kathete gesucht → Quadrate subtrahieren.", "erklaerung": "b² = 289 − 64 = 225 → b = 15 cm" },
-    { "id": "u14", "lernziel": "4", "typ": "zahl", "frage": "Katheten a = 12 cm und b = 16 cm. Berechne die Hypotenuse.", "vor": "c =", "antwort": 20, "einheit": "cm", "erklaerung": "c² = 144 + 256 = 400 → c = 20 cm" },
-    { "id": "u15", "lernziel": "4", "typ": "zahl", "frage": "Hypotenuse 13 cm, Kathete 5 cm. Berechne die zweite Kathete.", "antwort": 12, "einheit": "cm", "erklaerung": "b² = 169 − 25 = 144 → b = 12 cm" },
-    { "id": "u16", "lernziel": "4", "typ": "zahl", "frage": "Katheten 5 cm und 7 cm. Berechne c auf eine Dezimalstelle.", "vor": "c ≈", "antwort": 8.6, "einheit": "cm", "erklaerung": "c = √(25 + 49) = √74 ≈ 8.6 cm" },
-    { "id": "u17", "lernziel": "4", "typ": "zuordnen", "frage": "Welche Formel passt?", "paare": [["Hypotenuse c gesucht", "c = √(a² + b²)"], ["Kathete a gesucht", "a = √(c² − b²)"], ["Kathete b gesucht", "b = √(c² − a²)"]], "ablenker": ["c = a + b", "b = √(c² + a²)"] },
-    { "id": "u18", "lernziel": "5", "typ": "zahl", "frage": "Katheten a = 0.6 m und b = 80 cm. Berechne c in cm.", "vor": "c =", "antwort": 100, "einheit": "cm", "hilfe": "Zuerst 0.6 m in cm umrechnen.", "erklaerung": "0.6 m = 60 cm; c² = 3600 + 6400 = 10 000 → c = 100 cm = 1 m" },
-    { "id": "u19", "lernziel": "5", "typ": "reihenfolge", "frage": "Bringe den Rechenplan in die richtige Reihenfolge.", "items": ["Skizze zeichnen", "Rechten Winkel markieren", "Hypotenuse und Katheten zuordnen", "Gleichung aufschreiben und umstellen", "Rechnen, Einheit ergänzen und prüfen"] },
-    { "id": "u20", "lernziel": "5", "typ": "mc", "frage": "Wann rundest du bei mehrstufigen Aufgaben?", "optionen": ["Erst ganz am Schluss.", "Nach jedem Schritt.", "Gar nie.", "Nur bei der ersten Wurzel."], "richtig": 0 },
-    { "id": "u21", "lernziel": "6", "typ": "zahl", "frage": "Ein Rechteck ist 5 cm breit und 12 cm lang. Berechne die Diagonale.", "vor": "d =", "antwort": 13, "einheit": "cm", "erklaerung": "d = √(25 + 144) = √169 = 13 cm" },
-    { "id": "u22", "lernziel": "6", "typ": "zahl", "frage": "Eine Rechteckseite ist 9 cm lang, die Diagonale 15 cm. Berechne die andere Seite.", "antwort": 12, "einheit": "cm", "erklaerung": "b = √(225 − 81) = √144 = 12 cm" },
-    { "id": "u23", "lernziel": "6", "typ": "zahl", "frage": "Ein Quadrat hat die Seite 6 cm. Berechne die Diagonale auf eine Dezimalstelle.", "vor": "d ≈", "antwort": 8.5, "einheit": "cm", "erklaerung": "d = √72 = 6√2 ≈ 8.5 cm" },
-    { "id": "u24", "lernziel": "7", "typ": "zahl", "frage": "Gleichschenkliges Dreieck: Basis 8 cm, Schenkel 5 cm. Berechne die Höhe h.", "vor": "h =", "antwort": 3, "einheit": "cm", "hilfe": "Die Höhe halbiert die Basis: 4 cm.", "erklaerung": "h = √(25 − 16) = √9 = 3 cm" },
-    { "id": "u25", "lernziel": "7", "typ": "zahl", "frage": "Gleiches Dreieck (Basis 8 cm, h = 3 cm): Berechne die Fläche.", "vor": "A =", "antwort": 12, "einheit": "cm²", "erklaerung": "A = 8 · 3 : 2 = 12 cm²" },
-    { "id": "u26", "lernziel": "7", "typ": "zahl", "frage": "Gleichseitiges Dreieck mit s = 6 cm. Berechne die Höhe auf eine Dezimalstelle.", "vor": "h ≈", "antwort": 5.2, "einheit": "cm", "erklaerung": "h = √(36 − 9) = √27 ≈ 5.2 cm" },
-    { "id": "u27", "lernziel": "7", "typ": "zahl", "frage": "Eine Höhe teilt die Grundseite in 9 cm und 5 cm. Die schrägen Seiten sind 15 cm und 13 cm. Berechne die gesamte Dreiecksfläche.", "vor": "A =", "antwort": 84, "einheit": "cm²", "hilfe": "h zuerst aus einem Teildreieck: √(15² − 9²).", "erklaerung": "h = √144 = 12 cm (beide Wege); g = 14 cm; A = 14 · 12 : 2 = 84 cm²" },
-    { "id": "u28", "lernziel": "8", "typ": "zahl", "frage": "A(1/5), B(4/1). Wie lang ist AB?", "vor": "AB =", "antwort": 5, "einheit": "LE", "erklaerung": "Δx = 3, Δy = −4 → √(9 + 16) = 5 LE" },
-    { "id": "u29", "lernziel": "8", "typ": "zahl", "frage": "A(2/6), B(7/8). Berechne AB auf eine Dezimalstelle.", "vor": "AB ≈", "antwort": 5.4, "einheit": "LE", "erklaerung": "√(5² + 2²) = √29 ≈ 5.4 LE" },
-    { "id": "u30", "lernziel": "8", "typ": "mc", "frage": "Warum ist die Strecke von A(1/5) nach B(4/1) nicht 3 + 4 = 7 LE lang?", "optionen": ["3 und 4 sind der Umweg entlang der Gitterlinien – gesucht ist die direkte Verbindung.", "Weil man immer subtrahieren muss.", "Weil Koordinaten keine Längen haben.", "Doch, sie ist 7 LE lang."], "richtig": 0 },
-    { "id": "u31", "lernziel": "9", "typ": "zahl", "frage": "Rhombus mit Diagonalen 24 cm und 10 cm. Wie lang ist eine Seite?", "vor": "s =", "antwort": 13, "einheit": "cm", "hilfe": "Halbe Diagonalen: 12 und 5.", "erklaerung": "s = √(144 + 25) = √169 = 13 cm" },
-    { "id": "u32", "lernziel": "9", "typ": "luecke", "frage": "Vereinfache exakt.", "text": "√72 = √(36 · 2) = {{0}}√2", "luecken": [["6"]] },
-    { "id": "u33", "lernziel": "9", "typ": "luecke", "frage": "Katheten 3k und 4k (k > 0).", "text": "c² = 9k² + 16k² = {{0}}k², also c = {{1}}k", "luecken": [["25"], ["5"]] },
-    { "id": "u34", "lernziel": "10", "typ": "mc", "frage": "Ist ein Dreieck mit den Seiten 6 cm, 8 cm und 11 cm rechtwinklig?", "optionen": ["Nein, denn 6² + 8² = 100, aber 11² = 121.", "Ja, denn 6 + 8 > 11.", "Ja, das sieht man.", "Nein, weil 11 eine Primzahl ist."], "richtig": 0 },
-    { "id": "u35", "lernziel": "10", "typ": "mc", "frage": "Ist ein Dreieck mit den Seiten 5, 12 und 13 rechtwinklig?", "optionen": ["Ja, denn 25 + 144 = 169 = 13².", "Nein.", "Man kann das nicht berechnen."], "richtig": 0 },
-    { "id": "u36", "lernziel": "10", "typ": "offen", "frage": "Max rechnet: c² = 100, also c = 100 cm. Erkläre den Fehler und gib das richtige Ergebnis an.", "musterloesung": ["Max hat vergessen, die Wurzel zu ziehen.", "c = √100 = 10 cm"], "kriterien": [{ "text": "Fehler erkannt: Wurzel vergessen", "punkte": 1 }, { "text": "Richtiges Ergebnis c = 10 cm", "punkte": 1 }] },
-    { "id": "u37", "lernziel": "5", "typ": "offen", "frage": "Eine Schülerin rechnet mit den Katheten 30 cm und 0.4 m: c = √(30² + 0.4²) ≈ 30.0 cm. Erkläre den Fehler und rechne richtig (Ergebnis in cm und m).", "musterloesung": ["Fehler: verschiedene Längeneinheiten eingesetzt.", "0.4 m = 40 cm", "c = √(30² + 40²) = √2500 = 50 cm = 0.5 m"], "kriterien": [{ "text": "Fehler (Einheiten) erklärt", "punkte": 2 }, { "text": "0.4 m = 40 cm umgerechnet", "punkte": 1 }, { "text": "c = 50 cm = 0.5 m", "punkte": 1 }] },
-    {"id": "u38", "lernziel": "2", "typ": "zahl", "frage": "C liegt auf dem Thaleskreis über AB. Der Winkel bei A ist 38°. Berechne β bei B.", "antwort": 52, "einheit": "°", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-thales.svg", "erklaerung": "γ = 90° (Thales). β = 180° - 90° - 38° = 52°."},
-    {"id": "u39", "lernziel": "2", "typ": "zahl", "frage": "AB ist der Durchmesser des Kreises und C liegt auf dem Kreis. Wie gross ist γ bei C?", "antwort": 90, "einheit": "°", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-thales.svg", "erklaerung": "Der Satz von Thales liefert bei C einen rechten Winkel."},
-    {"id": "u40", "lernziel": "2", "typ": "luecke", "frage": "AC ist ein Durchmesser. Bestimme die vier unbekannten Winkel.", "bild": "content/img/mathe-pythagoras/pruefung-thales-doppelt.svg", "text": "α = {{0}}°, β = {{1}}°, γ = {{2}}°, δ = {{3}}°", "luecken": [["26"], ["43"], ["90"], ["90"]], "erklaerung": "γ und δ sind nach Thales 90°. α = 90° - 64° = 26°, β = 90° - 47° = 43°."},
-    {"id": "u41", "lernziel": "2", "typ": "mc", "frage": "Jedes Dreieck mit drei Eckpunkten auf einem Kreis ist rechtwinklig. Stimmt das?", "optionen": ["Nein. Eine Seite muss ein Durchmesser sein.", "Ja. Drei Punkte auf einem Kreis ergeben immer 90°."], "richtig": 0, "erklaerung": "Drei beliebige Kreispunkte genügen nicht. Beim Thaleskreis ist eine Dreiecksseite der Durchmesser."},
-    {"id": "u42", "lernziel": "2", "typ": "offen", "frage": "ABC hat bei C einen rechten Winkel. Beschreibe Mittelpunkt und Radius des Thaleskreises über AB.", "musterloesung": ["M liegt in der Mitte von AB.", "Der Radius ist die Hälfte von AB."], "kriterien": [{"text": "Mitte von AB als Mittelpunkt", "punkte": 1}, {"text": "Halbe Länge AB als Radius", "punkte": 1}]},
-    {"id": "u43", "lernziel": "4", "typ": "zahl", "frage": "Katheten a = 7 cm und b = 10 cm. Berechne c auf zwei Dezimalstellen.", "antwort": 12.21, "einheit": "cm", "toleranz": 0.01, "erklaerung": "c = √(7² + 10²) = √149 ≈ 12,21 cm."},
-    {"id": "u44", "lernziel": "8", "typ": "zahl", "frage": "A(1|1), B(5|4). Eine Einheit entspricht 1 cm. Berechne die Streckenlänge auf zwei Dezimalstellen.", "antwort": 5, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg", "erklaerung": "Δx = 4, Δy = 3: √(4² + 3²) = 5 cm."},
-    {"id": "u45", "lernziel": "8", "typ": "zahl", "frage": "C(2|8), D(8|6). Eine Einheit entspricht 1 cm. Berechne die Streckenlänge auf zwei Dezimalstellen.", "antwort": 6.32, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg", "erklaerung": "Δx = 6, Δy = 2: √40 ≈ 6,32 cm."},
-    {"id": "u46", "lernziel": "8", "typ": "zahl", "frage": "E(7|1), F(10|7). Eine Einheit entspricht 1 cm. Berechne die Streckenlänge auf zwei Dezimalstellen.", "antwort": 6.71, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg", "erklaerung": "Δx = 3, Δy = 6: √45 ≈ 6,71 cm."},
-    {"id": "u47", "lernziel": "11", "typ": "zuordnen", "frage": "Jede Würfelkante ist 2 cm lang. Ordne die Kantenlängen zu.", "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg", "paare": [["AB", "8 cm"], ["BC", "4 cm"], ["CD", "4 cm"]], "ablenker": ["2 cm", "16 cm"], "erklaerung": "AB zählt 4 Kanten, BC und CD jeweils 2 Kanten."},
-    {"id": "u48", "lernziel": "11", "typ": "zahl", "frage": "Würfelkörper: kleine Kanten 2 cm; AB = 8 cm und BC = 4 cm. Berechne AC.", "antwort": 8.94, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg", "erklaerung": "Rechter Winkel bei B. AC = √(8² + 4²) = √80 ≈ 8,94 cm."},
-    {"id": "u49", "lernziel": "11", "typ": "zahl", "frage": "Würfelkörper: AB = 8 cm, BC = 4 cm, CD = 4 cm. Berechne AD.", "antwort": 9.8, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg", "erklaerung": "Zuerst AC² = 80. Dann AD = √(80 + 4²) = √96 ≈ 9,80 cm. Zwischenergebnisse nicht runden."},
-    {"id": "u50", "lernziel": "11", "typ": "mc", "frage": "Warum werden für eine Raumdiagonale drei Seitenlängen quadriert?", "optionen": ["Die Formel fasst zwei rechtwinklige Dreiecke zusammen: zuerst Bodenstrecke, dann Höhe.", "Pythagoras gilt für jedes beliebige Dreieck mit drei Seiten.", "Man muss immer alle sichtbaren Kanten addieren."], "richtig": 0},
-    {"id": "u51", "lernziel": "11", "typ": "zahl", "frage": "Quader: AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne die Bodendiagonale AC.", "antwort": 15, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-quader.svg", "erklaerung": "AC = √(12² + 9²) = √225 = 15 cm."},
-    {"id": "u52", "lernziel": "11", "typ": "zahl", "frage": "Quader: AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne die Raumdiagonale AD.", "antwort": 17, "einheit": "cm", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-quader.svg", "erklaerung": "AD = √(12² + 9² + 8²) = √289 = 17 cm."},
-    {"id": "u53", "lernziel": "5", "typ": "zahl", "frage": "Eine 5 m lange Leiter erreicht an einer senkrechten Wand 4,60 m Höhe. Wie weit steht der Fuss von der Wand entfernt?", "antwort": 1.96, "einheit": "m", "toleranz": 0.01, "hilfe": "Die Leiter ist die Hypotenuse.", "erklaerung": "x = √(5² - 4,60²) = √3,84 ≈ 1,96 m."},
-    {"id": "u54", "lernziel": "7", "typ": "zahl", "frage": "Symmetrische Bockleiter: L = 2,50 m und h = 2,40 m. Berechne die gesamte Ausladung A.", "antwort": 1.4, "einheit": "m", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg", "erklaerung": "Halbe Ausladung = √(2,50² - 2,40²) = 0,70 m. A = 2 · 0,70 = 1,40 m."},
-    {"id": "u55", "lernziel": "7", "typ": "zahl", "frage": "Symmetrische Bockleiter: h = 1,80 m und gesamte Ausladung A = 1,50 m. Berechne L.", "antwort": 1.95, "einheit": "m", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg", "erklaerung": "A : 2 = 0,75 m. L = √(1,80² + 0,75²) = 1,95 m."},
-    {"id": "u56", "lernziel": "7", "typ": "mc", "frage": "Welche Gleichung gilt für eine symmetrische Bockleiter mit gesamter Ausladung A?", "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg", "optionen": ["L² = h² + (A : 2)²", "L² = h² + A²", "h² = L² + A²"], "richtig": 0, "erklaerung": "Die Höhe teilt die Bockleiter in zwei rechtwinklige Dreiecke mit der waagrechten Kathete A : 2."},
-    {"id": "u57", "lernziel": "7", "typ": "offen", "frage": "Warum ist die Arbeitshöhe grösser als die senkrechte Höhe der Leiter?", "musterloesung": "Die Arbeitshöhe beschreibt ungefähr, wie hoch eine Person beim sicheren Stehen auf der Leiter mit den Händen reichen kann. Körpergrösse und Reichweite kommen hinzu.", "kriterien": [{"text": "Zusätzliche Reichweite der Person erklärt", "punkte": 1}]},
-    {"id": "u58", "lernziel": "11", "typ": "zahl", "frage": "Ein Tor ist 7,32 m breit. Der Elfmeterpunkt liegt mittig davor. Wie gross ist der seitliche Abstand zur Torecke?", "antwort": 3.66, "einheit": "m", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg", "erklaerung": "Halbe Torbreite: 7,32 : 2 = 3,66 m."},
-    {"id": "u59", "lernziel": "11", "typ": "zahl", "frage": "Elfmeter: 11 m bis zur Torlinie und 3,66 m seitlich. Berechne die Bodenstrecke zum Pfosten.", "antwort": 11.59, "einheit": "m", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg", "erklaerung": "d = √(11² + 3,66²) = √134,3956 ≈ 11,59 m."},
-    {"id": "u60", "lernziel": "11", "typ": "zahl", "frage": "Elfmeter: Torbreite 7,32 m, Höhe 2,44 m, mittiger Abstand 11 m. Berechne die geradlinige Flugbahn in die obere Ecke.", "antwort": 11.85, "einheit": "m", "toleranz": 0.01, "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg", "erklaerung": "f = √(11² + 3,66² + 2,44²) = √140,3492 ≈ 11,85 m."},
-    {"id": "u61", "lernziel": "5", "typ": "zahl", "frage": "Der Ball fliegt geradlinig √140,3492 m mit konstant 25 m/s. Wie lange dauert der Flug?", "antwort": 0.47, "einheit": "s", "toleranz": 0.01, "erklaerung": "t = Strecke : Geschwindigkeit = √140,3492 : 25 ≈ 0,47 s."},
-    {"id": "u62", "lernziel": "5", "typ": "offen", "frage": "Ein Elfmeter erreicht das Tor nach etwa 0,47 s. Was bedeutet das für den Torhüter?", "musterloesung": ["Für Wahrnehmen, Reaktion und Bewegung bleibt sehr wenig Zeit.", "Er muss die Richtung möglichst früh einschätzen und die Bewegung früh beginnen."], "kriterien": [{"text": "Sehr kurze verfügbare Reaktions- und Bewegungszeit erklärt", "punkte": 1}, {"text": "Frühes Einschätzen und Bewegen genannt", "punkte": 1}]},
-    {"id": "u63", "lernziel": "11", "typ": "zahl", "frage": "Eine Schachtel hat die Innenmasse 400 mm × 300 mm × 200 mm. Berechne die längste gerade Strecke im Inneren.", "antwort": 538.52, "einheit": "mm", "toleranz": 0.01, "erklaerung": "Raumdiagonale: √(400² + 300² + 200²) = √290000 ≈ 538,52 mm."},
-    {"id": "u64", "lernziel": "11", "typ": "mc", "frage": "Passt ein sehr dünner, gerader Stab mit 550 mm Länge in eine Schachtel mit Raumdiagonale 538,52 mm?", "optionen": ["Nein, weil 550 mm länger als die Raumdiagonale sind.", "Ja, weil die drei Kanten zusammen mehr als 550 mm ergeben."], "richtig": 0, "erklaerung": "Die Raumdiagonale ist die längste gerade Strecke im Inneren."},
+    {
+      "id": "u1",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "Im Dreieck DEF liegt der rechte Winkel bei E. Welche Seite ist die Hypotenuse?",
+      "optionen": [
+        "DF",
+        "DE",
+        "EF",
+        "Es gibt keine Hypotenuse."
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Hypotenuse liegt dem rechten Winkel gegenüber – also die Seite, die E nicht berührt: DF."
+    },
+    {
+      "id": "u2",
+      "lernziel": "1",
+      "typ": "zuordnen",
+      "frage": "Ordne zu.",
+      "paare": [
+        [
+          "Katheten",
+          "bilden den rechten Winkel"
+        ],
+        [
+          "Hypotenuse",
+          "liegt dem rechten Winkel gegenüber"
+        ],
+        [
+          "rechter Winkel",
+          "genau 90°"
+        ]
+      ],
+      "ablenker": [
+        "grösser als 90°"
+      ]
+    },
+    {
+      "id": "u3",
+      "lernziel": "1",
+      "typ": "mc",
+      "frage": "Welche Aussagen stimmen für jedes rechtwinklige Dreieck?",
+      "optionen": [
+        "Die Hypotenuse ist die längste Seite.",
+        "Die beiden anderen Winkel sind kleiner als 90°.",
+        "Die Hypotenuse liegt immer unten.",
+        "Die Katheten sind immer gleich lang."
+      ],
+      "richtig": [
+        0,
+        1
+      ],
+      "erklaerung": "Lage und Buchstaben spielen keine Rolle; Katheten können verschieden lang sein."
+    },
+    {
+      "id": "u4",
+      "lernziel": "2",
+      "typ": "zahl",
+      "frage": "Rechtwinkliges Dreieck: α = 36°, γ = 90°. Wie gross ist β?",
+      "vor": "β =",
+      "antwort": 54,
+      "einheit": "°",
+      "toleranz": 0,
+      "erklaerung": "β = 90° − 36° = 54°"
+    },
+    {
+      "id": "u5",
+      "lernziel": "2",
+      "typ": "zahl",
+      "frage": "Ein Dreieck ist rechtwinklig und gleichschenklig. Wie gross ist α?",
+      "vor": "α =",
+      "antwort": 45,
+      "einheit": "°",
+      "toleranz": 0,
+      "erklaerung": "Die beiden spitzen Winkel sind gleich: (180° − 90°) : 2 = 45°."
+    },
+    {
+      "id": "u6",
+      "lernziel": "2",
+      "typ": "mc",
+      "frage": "C liegt auf dem Halbkreis über dem Durchmesser AB. Was gilt?",
+      "optionen": [
+        "Der Winkel bei C ist 90°.",
+        "Der Winkel bei A ist 90°.",
+        "AC und BC sind immer gleich lang.",
+        "Der Winkel bei C ist 60°."
+      ],
+      "richtig": 0,
+      "erklaerung": "Das ist der Satz von Thales."
+    },
+    {
+      "id": "u7",
+      "lernziel": "2",
+      "typ": "reihenfolge",
+      "frage": "Bringe die Konstruktion mit dem Thaleskreis in die richtige Reihenfolge.",
+      "items": [
+        "Strecke AB zeichnen",
+        "Mitte M bestimmen",
+        "Halbkreis mit Radius MA zeichnen",
+        "Punkt C auf dem Halbkreis wählen und mit A und B verbinden"
+      ]
+    },
+    {
+      "id": "u8",
+      "lernziel": "2",
+      "typ": "zahl",
+      "frage": "C liegt auf dem Thaleskreis über AB. Der Winkel bei A ist 63°. Wie gross ist der Winkel bei B?",
+      "vor": "β =",
+      "antwort": 27,
+      "einheit": "°",
+      "toleranz": 0,
+      "erklaerung": "γ = 90° (Thales), β = 180° − 90° − 63° = 27°."
+    },
+    {
+      "id": "u9",
+      "lernziel": "3",
+      "typ": "luecke",
+      "frage": "Ergänze den Satz.",
+      "text": "Die Flächen der beiden {{0}}quadrate ergeben zusammen die Fläche des {{1}}quadrats. Das gilt nur im {{2}} Dreieck.",
+      "luecken": [
+        [
+          "Katheten",
+          "Kathete"
+        ],
+        [
+          "Hypotenusen",
+          "Hypotenuse"
+        ],
+        [
+          "rechtwinkligen",
+          "rechtwinkligem"
+        ]
+      ]
+    },
+    {
+      "id": "u10",
+      "lernziel": "3",
+      "typ": "zahl",
+      "frage": "Die beiden Kathetenquadrate haben 36 cm² und 64 cm². Wie gross ist das Hypotenusenquadrat?",
+      "antwort": 100,
+      "einheit": "cm²",
+      "toleranz": 0,
+      "erklaerung": "36 + 64 = 100 cm². Die Hypotenuse ist also √100 = 10 cm lang."
+    },
+    {
+      "id": "u11",
+      "lernziel": "3",
+      "typ": "mc",
+      "frage": "Katheten 3 cm und 4 cm. Lena sagt: «Die Hypotenuse ist 7 cm.» Was ist falsch?",
+      "optionen": [
+        "Sie hat die Seitenlängen addiert statt der Quadrate.",
+        "Sie hätte subtrahieren müssen.",
+        "Nichts, 7 cm stimmt.",
+        "Sie hat die Einheit vergessen."
+      ],
+      "richtig": 0,
+      "erklaerung": "c = √(9 + 16) = √25 = 5 cm."
+    },
+    {
+      "id": "u12",
+      "lernziel": "4",
+      "typ": "zahl",
+      "frage": "Katheten a = 9 cm und b = 12 cm. Berechne c.",
+      "vor": "c =",
+      "antwort": 15,
+      "einheit": "cm",
+      "hilfe": "Hypotenuse gesucht → Quadrate addieren.",
+      "erklaerung": "c² = 81 + 144 = 225 → c = 15 cm"
+    },
+    {
+      "id": "u13",
+      "lernziel": "4",
+      "typ": "zahl",
+      "frage": "Hypotenuse c = 17 cm, Kathete a = 8 cm. Berechne b.",
+      "vor": "b =",
+      "antwort": 15,
+      "einheit": "cm",
+      "hilfe": "Kathete gesucht → Quadrate subtrahieren.",
+      "erklaerung": "b² = 289 − 64 = 225 → b = 15 cm"
+    },
+    {
+      "id": "u14",
+      "lernziel": "4",
+      "typ": "zahl",
+      "frage": "Katheten a = 12 cm und b = 16 cm. Berechne die Hypotenuse.",
+      "vor": "c =",
+      "antwort": 20,
+      "einheit": "cm",
+      "erklaerung": "c² = 144 + 256 = 400 → c = 20 cm"
+    },
+    {
+      "id": "u15",
+      "lernziel": "4",
+      "typ": "zahl",
+      "frage": "Hypotenuse 13 cm, Kathete 5 cm. Berechne die zweite Kathete.",
+      "antwort": 12,
+      "einheit": "cm",
+      "erklaerung": "b² = 169 − 25 = 144 → b = 12 cm"
+    },
+    {
+      "id": "u16",
+      "lernziel": "4",
+      "typ": "zahl",
+      "frage": "Katheten 5 cm und 7 cm. Berechne c auf eine Dezimalstelle.",
+      "vor": "c ≈",
+      "antwort": 8.6,
+      "einheit": "cm",
+      "erklaerung": "c = √(25 + 49) = √74 ≈ 8.6 cm"
+    },
+    {
+      "id": "u17",
+      "lernziel": "4",
+      "typ": "zuordnen",
+      "frage": "Welche Formel passt?",
+      "paare": [
+        [
+          "Hypotenuse c gesucht",
+          "c = √(a² + b²)"
+        ],
+        [
+          "Kathete a gesucht",
+          "a = √(c² − b²)"
+        ],
+        [
+          "Kathete b gesucht",
+          "b = √(c² − a²)"
+        ]
+      ],
+      "ablenker": [
+        "c = a + b",
+        "b = √(c² + a²)"
+      ]
+    },
+    {
+      "id": "u18",
+      "lernziel": "5",
+      "typ": "zahl",
+      "frage": "Katheten a = 0.6 m und b = 80 cm. Berechne c in cm.",
+      "vor": "c =",
+      "antwort": 100,
+      "einheit": "cm",
+      "hilfe": "Zuerst 0.6 m in cm umrechnen.",
+      "erklaerung": "0.6 m = 60 cm; c² = 3600 + 6400 = 10 000 → c = 100 cm = 1 m"
+    },
+    {
+      "id": "u19",
+      "lernziel": "5",
+      "typ": "reihenfolge",
+      "frage": "Bringe den Rechenplan in die richtige Reihenfolge.",
+      "items": [
+        "Skizze zeichnen",
+        "Rechten Winkel markieren",
+        "Hypotenuse und Katheten zuordnen",
+        "Gleichung aufschreiben und umstellen",
+        "Rechnen, Einheit ergänzen und prüfen"
+      ]
+    },
+    {
+      "id": "u20",
+      "lernziel": "5",
+      "typ": "mc",
+      "frage": "Wann rundest du bei mehrstufigen Aufgaben?",
+      "optionen": [
+        "Erst ganz am Schluss.",
+        "Nach jedem Schritt.",
+        "Gar nie.",
+        "Nur bei der ersten Wurzel."
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "u21",
+      "lernziel": "6",
+      "typ": "zahl",
+      "frage": "Ein Rechteck ist 5 cm breit und 12 cm lang. Berechne die Diagonale.",
+      "vor": "d =",
+      "antwort": 13,
+      "einheit": "cm",
+      "erklaerung": "d = √(25 + 144) = √169 = 13 cm"
+    },
+    {
+      "id": "u22",
+      "lernziel": "6",
+      "typ": "zahl",
+      "frage": "Eine Rechteckseite ist 9 cm lang, die Diagonale 15 cm. Berechne die andere Seite.",
+      "antwort": 12,
+      "einheit": "cm",
+      "erklaerung": "b = √(225 − 81) = √144 = 12 cm"
+    },
+    {
+      "id": "u23",
+      "lernziel": "6",
+      "typ": "zahl",
+      "frage": "Ein Quadrat hat die Seite 6 cm. Berechne die Diagonale auf eine Dezimalstelle.",
+      "vor": "d ≈",
+      "antwort": 8.5,
+      "einheit": "cm",
+      "erklaerung": "d = √72 = 6√2 ≈ 8.5 cm"
+    },
+    {
+      "id": "u24",
+      "lernziel": "7",
+      "typ": "zahl",
+      "frage": "Gleichschenkliges Dreieck: Basis 8 cm, Schenkel 5 cm. Berechne die Höhe h.",
+      "vor": "h =",
+      "antwort": 3,
+      "einheit": "cm",
+      "hilfe": "Die Höhe halbiert die Basis: 4 cm.",
+      "erklaerung": "h = √(25 − 16) = √9 = 3 cm"
+    },
+    {
+      "id": "u25",
+      "lernziel": "7",
+      "typ": "zahl",
+      "frage": "Gleiches Dreieck (Basis 8 cm, h = 3 cm): Berechne die Fläche.",
+      "vor": "A =",
+      "antwort": 12,
+      "einheit": "cm²",
+      "erklaerung": "A = 8 · 3 : 2 = 12 cm²"
+    },
+    {
+      "id": "u26",
+      "lernziel": "7",
+      "typ": "zahl",
+      "frage": "Gleichseitiges Dreieck mit s = 6 cm. Berechne die Höhe auf eine Dezimalstelle.",
+      "vor": "h ≈",
+      "antwort": 5.2,
+      "einheit": "cm",
+      "erklaerung": "h = √(36 − 9) = √27 ≈ 5.2 cm"
+    },
+    {
+      "id": "u27",
+      "lernziel": "7",
+      "typ": "zahl",
+      "frage": "Eine Höhe teilt die Grundseite in 9 cm und 5 cm. Die schrägen Seiten sind 15 cm und 13 cm. Berechne die gesamte Dreiecksfläche.",
+      "vor": "A =",
+      "antwort": 84,
+      "einheit": "cm²",
+      "hilfe": "h zuerst aus einem Teildreieck: √(15² − 9²).",
+      "erklaerung": "h = √144 = 12 cm (beide Wege); g = 14 cm; A = 14 · 12 : 2 = 84 cm²"
+    },
+    {
+      "id": "u28",
+      "lernziel": "8",
+      "typ": "zahl",
+      "frage": "A(1/5), B(4/1). Wie lang ist AB?",
+      "vor": "AB =",
+      "antwort": 5,
+      "einheit": "LE",
+      "erklaerung": "Δx = 3, Δy = −4 → √(9 + 16) = 5 LE"
+    },
+    {
+      "id": "u29",
+      "lernziel": "8",
+      "typ": "zahl",
+      "frage": "A(2/6), B(7/8). Berechne AB auf eine Dezimalstelle.",
+      "vor": "AB ≈",
+      "antwort": 5.4,
+      "einheit": "LE",
+      "erklaerung": "√(5² + 2²) = √29 ≈ 5.4 LE"
+    },
+    {
+      "id": "u30",
+      "lernziel": "8",
+      "typ": "mc",
+      "frage": "Warum ist die Strecke von A(1/5) nach B(4/1) nicht 3 + 4 = 7 LE lang?",
+      "optionen": [
+        "3 und 4 sind der Umweg entlang der Gitterlinien – gesucht ist die direkte Verbindung.",
+        "Weil man immer subtrahieren muss.",
+        "Weil Koordinaten keine Längen haben.",
+        "Doch, sie ist 7 LE lang."
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "u31",
+      "lernziel": "9",
+      "typ": "zahl",
+      "frage": "Rhombus mit Diagonalen 24 cm und 10 cm. Wie lang ist eine Seite?",
+      "vor": "s =",
+      "antwort": 13,
+      "einheit": "cm",
+      "hilfe": "Halbe Diagonalen: 12 und 5.",
+      "erklaerung": "s = √(144 + 25) = √169 = 13 cm"
+    },
+    {
+      "id": "u32",
+      "lernziel": "9",
+      "typ": "luecke",
+      "frage": "Vereinfache exakt.",
+      "text": "√72 = √(36 · 2) = {{0}}√2",
+      "luecken": [
+        [
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "u33",
+      "lernziel": "9",
+      "typ": "luecke",
+      "frage": "Katheten 3k und 4k (k > 0).",
+      "text": "c² = 9k² + 16k² = {{0}}k², also c = {{1}}k",
+      "luecken": [
+        [
+          "25"
+        ],
+        [
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "u34",
+      "lernziel": "10",
+      "typ": "mc",
+      "frage": "Ist ein Dreieck mit den Seiten 6 cm, 8 cm und 11 cm rechtwinklig?",
+      "optionen": [
+        "Nein, denn 6² + 8² = 100, aber 11² = 121.",
+        "Ja, denn 6 + 8 > 11.",
+        "Ja, das sieht man.",
+        "Nein, weil 11 eine Primzahl ist."
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "u35",
+      "lernziel": "10",
+      "typ": "mc",
+      "frage": "Ist ein Dreieck mit den Seiten 5, 12 und 13 rechtwinklig?",
+      "optionen": [
+        "Ja, denn 25 + 144 = 169 = 13².",
+        "Nein.",
+        "Man kann das nicht berechnen."
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "u36",
+      "lernziel": "10",
+      "typ": "offen",
+      "frage": "Max rechnet: c² = 100, also c = 100 cm. Erkläre den Fehler und gib das richtige Ergebnis an.",
+      "musterloesung": [
+        "Max hat vergessen, die Wurzel zu ziehen.",
+        "c = √100 = 10 cm"
+      ],
+      "kriterien": [
+        {
+          "text": "Fehler erkannt: Wurzel vergessen",
+          "punkte": 1
+        },
+        {
+          "text": "Richtiges Ergebnis c = 10 cm",
+          "punkte": 1
+        }
+      ]
+    },
+    {
+      "id": "u37",
+      "lernziel": "5",
+      "typ": "offen",
+      "frage": "Eine Schülerin rechnet mit den Katheten 30 cm und 0.4 m: c = √(30² + 0.4²) ≈ 30.0 cm. Erkläre den Fehler und rechne richtig (Ergebnis in cm und m).",
+      "musterloesung": [
+        "Fehler: verschiedene Längeneinheiten eingesetzt.",
+        "0.4 m = 40 cm",
+        "c = √(30² + 40²) = √2500 = 50 cm = 0.5 m"
+      ],
+      "kriterien": [
+        {
+          "text": "Fehler (Einheiten) erklärt",
+          "punkte": 2
+        },
+        {
+          "text": "0.4 m = 40 cm umgerechnet",
+          "punkte": 1
+        },
+        {
+          "text": "c = 50 cm = 0.5 m",
+          "punkte": 1
+        }
+      ]
+    },
+    {
+      "id": "u38",
+      "lernziel": "2",
+      "typ": "zahl",
+      "frage": "C liegt auf dem Thaleskreis über AB. Der Winkel bei A ist 38°. Berechne β bei B.",
+      "antwort": 52,
+      "einheit": "°",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-thales.svg",
+      "erklaerung": "γ = 90° (Thales). β = 180° - 90° - 38° = 52°."
+    },
+    {
+      "id": "u39",
+      "lernziel": "2",
+      "typ": "zahl",
+      "frage": "AB ist der Durchmesser des Kreises und C liegt auf dem Kreis. Wie gross ist γ bei C?",
+      "antwort": 90,
+      "einheit": "°",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-thales.svg",
+      "erklaerung": "Der Satz von Thales liefert bei C einen rechten Winkel."
+    },
+    {
+      "id": "u40",
+      "lernziel": "2",
+      "typ": "luecke",
+      "frage": "AC ist ein Durchmesser. Bestimme die vier unbekannten Winkel.",
+      "bild": "content/img/mathe-pythagoras/pruefung-thales-doppelt.svg",
+      "text": "α = {{0}}°, β = {{1}}°, γ = {{2}}°, δ = {{3}}°",
+      "luecken": [
+        [
+          "26"
+        ],
+        [
+          "43"
+        ],
+        [
+          "90"
+        ],
+        [
+          "90"
+        ]
+      ],
+      "erklaerung": "γ und δ sind nach Thales 90°. α = 90° - 64° = 26°, β = 90° - 47° = 43°."
+    },
+    {
+      "id": "u41",
+      "lernziel": "2",
+      "typ": "mc",
+      "frage": "Jedes Dreieck mit drei Eckpunkten auf einem Kreis ist rechtwinklig. Stimmt das?",
+      "optionen": [
+        "Nein. Eine Seite muss ein Durchmesser sein.",
+        "Ja. Drei Punkte auf einem Kreis ergeben immer 90°."
+      ],
+      "richtig": 0,
+      "erklaerung": "Drei beliebige Kreispunkte genügen nicht. Beim Thaleskreis ist eine Dreiecksseite der Durchmesser."
+    },
+    {
+      "id": "u42",
+      "lernziel": "2",
+      "typ": "offen",
+      "frage": "ABC hat bei C einen rechten Winkel. Beschreibe Mittelpunkt und Radius des Thaleskreises über AB.",
+      "musterloesung": [
+        "M liegt in der Mitte von AB.",
+        "Der Radius ist die Hälfte von AB."
+      ],
+      "kriterien": [
+        {
+          "text": "Mitte von AB als Mittelpunkt",
+          "punkte": 1
+        },
+        {
+          "text": "Halbe Länge AB als Radius",
+          "punkte": 1
+        }
+      ]
+    },
+    {
+      "id": "u43",
+      "lernziel": "4",
+      "typ": "zahl",
+      "frage": "Katheten a = 7 cm und b = 10 cm. Berechne c auf zwei Dezimalstellen.",
+      "antwort": 12.21,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "erklaerung": "c = √(7² + 10²) = √149 ≈ 12,21 cm."
+    },
+    {
+      "id": "u44",
+      "lernziel": "8",
+      "typ": "zahl",
+      "frage": "A(1|1), B(5|4). Eine Einheit entspricht 1 cm. Berechne die Streckenlänge auf zwei Dezimalstellen.",
+      "antwort": 5,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg",
+      "erklaerung": "Δx = 4, Δy = 3: √(4² + 3²) = 5 cm."
+    },
+    {
+      "id": "u45",
+      "lernziel": "8",
+      "typ": "zahl",
+      "frage": "C(2|8), D(8|6). Eine Einheit entspricht 1 cm. Berechne die Streckenlänge auf zwei Dezimalstellen.",
+      "antwort": 6.32,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg",
+      "erklaerung": "Δx = 6, Δy = 2: √40 ≈ 6,32 cm."
+    },
+    {
+      "id": "u46",
+      "lernziel": "8",
+      "typ": "zahl",
+      "frage": "E(7|1), F(10|7). Eine Einheit entspricht 1 cm. Berechne die Streckenlänge auf zwei Dezimalstellen.",
+      "antwort": 6.71,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg",
+      "erklaerung": "Δx = 3, Δy = 6: √45 ≈ 6,71 cm."
+    },
+    {
+      "id": "u47",
+      "lernziel": "11",
+      "typ": "zuordnen",
+      "frage": "Jede Würfelkante ist 2 cm lang. Ordne die Kantenlängen zu.",
+      "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg",
+      "paare": [
+        [
+          "AB",
+          "8 cm"
+        ],
+        [
+          "BC",
+          "4 cm"
+        ],
+        [
+          "CD",
+          "4 cm"
+        ]
+      ],
+      "ablenker": [
+        "2 cm",
+        "16 cm"
+      ],
+      "erklaerung": "AB zählt 4 Kanten, BC und CD jeweils 2 Kanten."
+    },
+    {
+      "id": "u48",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Würfelkörper: kleine Kanten 2 cm; AB = 8 cm und BC = 4 cm. Berechne AC.",
+      "antwort": 8.94,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg",
+      "erklaerung": "Rechter Winkel bei B. AC = √(8² + 4²) = √80 ≈ 8,94 cm."
+    },
+    {
+      "id": "u49",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Würfelkörper: AB = 8 cm, BC = 4 cm, CD = 4 cm. Berechne AD.",
+      "antwort": 9.8,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg",
+      "erklaerung": "Zuerst AC² = 80. Dann AD = √(80 + 4²) = √96 ≈ 9,80 cm. Zwischenergebnisse nicht runden."
+    },
+    {
+      "id": "u50",
+      "lernziel": "11",
+      "typ": "mc",
+      "frage": "Warum werden für eine Raumdiagonale drei Seitenlängen quadriert?",
+      "optionen": [
+        "Die Formel fasst zwei rechtwinklige Dreiecke zusammen: zuerst Bodenstrecke, dann Höhe.",
+        "Pythagoras gilt für jedes beliebige Dreieck mit drei Seiten.",
+        "Man muss immer alle sichtbaren Kanten addieren."
+      ],
+      "richtig": 0
+    },
+    {
+      "id": "u51",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Quader: AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne die Bodendiagonale AC.",
+      "antwort": 15,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-quader.svg",
+      "erklaerung": "AC = √(12² + 9²) = √225 = 15 cm."
+    },
+    {
+      "id": "u52",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Quader: AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne die Raumdiagonale AD.",
+      "antwort": 17,
+      "einheit": "cm",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-quader.svg",
+      "erklaerung": "AD = √(12² + 9² + 8²) = √289 = 17 cm."
+    },
+    {
+      "id": "u53",
+      "lernziel": "5",
+      "typ": "zahl",
+      "frage": "Eine 5 m lange Leiter erreicht an einer senkrechten Wand 4,60 m Höhe. Wie weit steht der Fuss von der Wand entfernt?",
+      "antwort": 1.96,
+      "einheit": "m",
+      "toleranz": 0.01,
+      "hilfe": "Die Leiter ist die Hypotenuse.",
+      "erklaerung": "x = √(5² - 4,60²) = √3,84 ≈ 1,96 m."
+    },
+    {
+      "id": "u54",
+      "lernziel": "7",
+      "typ": "zahl",
+      "frage": "Symmetrische Bockleiter: L = 2,50 m und h = 2,40 m. Berechne die gesamte Ausladung A.",
+      "antwort": 1.4,
+      "einheit": "m",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg",
+      "erklaerung": "Halbe Ausladung = √(2,50² - 2,40²) = 0,70 m. A = 2 · 0,70 = 1,40 m."
+    },
+    {
+      "id": "u55",
+      "lernziel": "7",
+      "typ": "zahl",
+      "frage": "Symmetrische Bockleiter: h = 1,80 m und gesamte Ausladung A = 1,50 m. Berechne L.",
+      "antwort": 1.95,
+      "einheit": "m",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg",
+      "erklaerung": "A : 2 = 0,75 m. L = √(1,80² + 0,75²) = 1,95 m."
+    },
+    {
+      "id": "u56",
+      "lernziel": "7",
+      "typ": "mc",
+      "frage": "Welche Gleichung gilt für eine symmetrische Bockleiter mit gesamter Ausladung A?",
+      "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg",
+      "optionen": [
+        "L² = h² + (A : 2)²",
+        "L² = h² + A²",
+        "h² = L² + A²"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Höhe teilt die Bockleiter in zwei rechtwinklige Dreiecke mit der waagrechten Kathete A : 2."
+    },
+    {
+      "id": "u57",
+      "lernziel": "7",
+      "typ": "offen",
+      "frage": "Warum ist die Arbeitshöhe grösser als die senkrechte Höhe der Leiter?",
+      "musterloesung": "Die Arbeitshöhe beschreibt ungefähr, wie hoch eine Person beim sicheren Stehen auf der Leiter mit den Händen reichen kann. Körpergrösse und Reichweite kommen hinzu.",
+      "kriterien": [
+        {
+          "text": "Zusätzliche Reichweite der Person erklärt",
+          "punkte": 1
+        }
+      ]
+    },
+    {
+      "id": "u58",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Ein Tor ist 7,32 m breit. Der Elfmeterpunkt liegt mittig davor. Wie gross ist der seitliche Abstand zur Torecke?",
+      "antwort": 3.66,
+      "einheit": "m",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg",
+      "erklaerung": "Halbe Torbreite: 7,32 : 2 = 3,66 m."
+    },
+    {
+      "id": "u59",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Elfmeter: 11 m bis zur Torlinie und 3,66 m seitlich. Berechne die Bodenstrecke zum Pfosten.",
+      "antwort": 11.59,
+      "einheit": "m",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg",
+      "erklaerung": "d = √(11² + 3,66²) = √134,3956 ≈ 11,59 m."
+    },
+    {
+      "id": "u60",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Elfmeter: Torbreite 7,32 m, Höhe 2,44 m, mittiger Abstand 11 m. Berechne die geradlinige Flugbahn in die obere Ecke.",
+      "antwort": 11.85,
+      "einheit": "m",
+      "toleranz": 0.01,
+      "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg",
+      "erklaerung": "f = √(11² + 3,66² + 2,44²) = √140,3492 ≈ 11,85 m."
+    },
+    {
+      "id": "u61",
+      "lernziel": "5",
+      "typ": "zahl",
+      "frage": "Der Ball fliegt geradlinig √140,3492 m mit konstant 25 m/s. Wie lange dauert der Flug?",
+      "antwort": 0.47,
+      "einheit": "s",
+      "toleranz": 0.01,
+      "erklaerung": "t = Strecke : Geschwindigkeit = √140,3492 : 25 ≈ 0,47 s."
+    },
+    {
+      "id": "u62",
+      "lernziel": "5",
+      "typ": "offen",
+      "frage": "Ein Elfmeter erreicht das Tor nach etwa 0,47 s. Was bedeutet das für den Torhüter?",
+      "musterloesung": [
+        "Für Wahrnehmen, Reaktion und Bewegung bleibt sehr wenig Zeit.",
+        "Er muss die Richtung möglichst früh einschätzen und die Bewegung früh beginnen."
+      ],
+      "kriterien": [
+        {
+          "text": "Sehr kurze verfügbare Reaktions- und Bewegungszeit erklärt",
+          "punkte": 1
+        },
+        {
+          "text": "Frühes Einschätzen und Bewegen genannt",
+          "punkte": 1
+        }
+      ]
+    },
+    {
+      "id": "u63",
+      "lernziel": "11",
+      "typ": "zahl",
+      "frage": "Eine Schachtel hat die Innenmasse 400 mm × 300 mm × 200 mm. Berechne die längste gerade Strecke im Inneren.",
+      "antwort": 538.52,
+      "einheit": "mm",
+      "toleranz": 0.01,
+      "erklaerung": "Raumdiagonale: √(400² + 300² + 200²) = √290000 ≈ 538,52 mm."
+    },
+    {
+      "id": "u64",
+      "lernziel": "11",
+      "typ": "mc",
+      "frage": "Passt ein sehr dünner, gerader Stab mit 550 mm Länge in eine Schachtel mit Raumdiagonale 538,52 mm?",
+      "optionen": [
+        "Nein, weil 550 mm länger als die Raumdiagonale sind.",
+        "Ja, weil die drei Kanten zusammen mehr als 550 mm ergeben."
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Raumdiagonale ist die längste gerade Strecke im Inneren."
+    },
     {
       "id": "testtraining-1",
       "nr": "1",
@@ -993,391 +2501,750 @@
       ],
       "zeilen": 6,
       "skizze": true
-    }
-  ],
-
-  "pruefungen": [
-{
-  "id": "probe-b-40",
-  "titel": "Probeprüfung B: Thales, Pythagoras und Körper - 40 Punkte",
-  "richtzeit": 50,
-  "hinweis": "Neue Aufgaben im Stil der Schulprüfung. Papier, Taschenrechner, Zirkel und Geodreieck bereitlegen. Beschrifte Skizzen, zeige Rechenwege und rechne mit exakten Werten weiter. Runde erst das Schlussresultat wie verlangt. Die Lösungen erscheinen nach der Abgabe; bewerte danach jeden Rechenschritt mit den Kriterien. Prüfung und Lösungen kannst du in der Übersicht getrennt ausdrucken.",
-  "aufgaben": [
+    },
     {
-      "id": "probe-b-1",
-      "nr": "1",
-      "titel": "Zwei Thaleskreise: gemeinsamer Bereich",
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Die Hypotenuse liegt gegenüber dem rechten Winkel. Die Katheten bilden den rechten Winkel.",
+        "Die untere Seite eines Dreiecks ist immer die Hypotenuse."
+      ],
+      "richtig": 0,
+      "id": "u1-1",
+      "lernziel": "1",
+      "punkte": 1,
+      "erklaerung": "Die Hypotenuse liegt gegenüber dem rechten Winkel. Die Katheten bilden den rechten Winkel. Beispiel: Bei einem 3-4-5-Dreieck sind 3 und 4 die Katheten; 5 ist die Hypotenuse."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Ein rechtwinkliges Dreieck hat Seiten 5, 12 und 13 cm. Wie lang ist die Hypotenuse?",
+      "antwort": 13,
+      "toleranz": 0.015,
+      "einheit": "cm",
+      "id": "u1-2",
+      "lernziel": "1",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 13 cm. Die Hypotenuse liegt gegenüber dem rechten Winkel. Die Katheten bilden den rechten Winkel."
+    },
+    {
+      "id": "u1-3",
+      "typ": "offen",
+      "lernziel": "1",
+      "frage": "Zeichne ein rechtwinkliges Dreieck. Markiere den rechten Winkel und beschrifte a, b und c.",
+      "musterloesung": "a und b treffen sich am rechten Winkel; c liegt gegenüber.",
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
+          "punkte": 1
+        },
+        {
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
+          "punkte": 1
+        }
+      ],
+      "skizze": true,
+      "zeilen": 5,
+      "hilfe": "Die Hypotenuse liegt gegenüber dem rechten Winkel. Die Katheten bilden den rechten Winkel."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Im rechtwinkligen Dreieck gilt a² + b² = c². Die Flächen der Kathetenquadrate ergeben zusammen die Fläche des Hypotenusenquadrats.",
+        "Für jedes beliebige Dreieck gilt a² + b² = c²."
+      ],
+      "richtig": 0,
+      "id": "u2-1",
+      "lernziel": "3",
+      "punkte": 1,
+      "erklaerung": "Im rechtwinkligen Dreieck gilt a² + b² = c². Die Flächen der Kathetenquadrate ergeben zusammen die Fläche des Hypotenusenquadrats. Beispiel: 3² + 4² = 9 + 16 = 25 = 5²."
+    },
+    {
+      "typ": "zahl",
+      "frage": "a = 6 cm, b = 8 cm. Wie gross ist a² + b²?",
+      "antwort": 100,
+      "toleranz": 0.015,
+      "einheit": "cm²",
+      "id": "u2-2",
+      "lernziel": "3",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 100 cm². Im rechtwinkligen Dreieck gilt a² + b² = c². Die Flächen der Kathetenquadrate ergeben zusammen die Fläche des Hypotenusenquadrats."
+    },
+    {
+      "id": "u2-3",
+      "typ": "offen",
+      "lernziel": "3",
+      "frage": "Zeichne zu einem rechtwinkligen Dreieck ein Quadrat über jeder Seite und schreibe die Flächenformel dazu.",
+      "musterloesung": "Quadrate nach aussen über den drei Seiten; a² + b² = c².",
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
+          "punkte": 1
+        },
+        {
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
+          "punkte": 1
+        }
+      ],
+      "skizze": true,
+      "zeilen": 5,
+      "hilfe": "Im rechtwinkligen Dreieck gilt a² + b² = c². Die Flächen der Kathetenquadrate ergeben zusammen die Fläche des Hypotenusenquadrats."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Sind beide Katheten bekannt, gilt c = √(a² + b²).",
+        "c = a + b ist die Formel für die Hypotenuse."
+      ],
+      "richtig": 0,
+      "id": "u3-1",
+      "lernziel": "4",
+      "punkte": 1,
+      "erklaerung": "Sind beide Katheten bekannt, gilt c = √(a² + b²). Beispiel: a = 5, b = 12: c = √(25 + 144) = √169 = 13."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Katheten 9 und 12 cm: Wie lang ist c?",
+      "antwort": 15,
+      "toleranz": 0.015,
+      "einheit": "cm",
+      "id": "u3-2",
+      "lernziel": "4",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 15 cm. Sind beide Katheten bekannt, gilt c = √(a² + b²)."
+    },
+    {
+      "id": "u3-3",
+      "typ": "offen",
+      "lernziel": "4",
+      "frage": "Berechne c für a = 8 cm und b = 15 cm mit vollständigem Rechenweg.",
+      "musterloesung": "c = √(64 + 225) = √289 = 17 cm.",
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
+          "punkte": 1
+        },
+        {
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
+          "punkte": 1
+        }
+      ],
+      "skizze": false,
+      "zeilen": 5,
+      "hilfe": "Sind beide Katheten bekannt, gilt c = √(a² + b²)."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Bei bekannter Hypotenuse gilt a = √(c² - b²) oder b = √(c² - a²).",
+        "Eine fehlende Kathete berechnet man mit √(c² + b²)."
+      ],
+      "richtig": 0,
+      "id": "u4-1",
+      "lernziel": "4",
+      "punkte": 1,
+      "erklaerung": "Bei bekannter Hypotenuse gilt a = √(c² - b²) oder b = √(c² - a²). Beispiel: c = 10, b = 6: a = √(100 - 36) = √64 = 8."
+    },
+    {
+      "typ": "zahl",
+      "frage": "c = 13 cm und b = 5 cm. Wie lang ist a?",
+      "antwort": 12,
+      "toleranz": 0.015,
+      "einheit": "cm",
+      "id": "u4-2",
+      "lernziel": "4",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 12 cm. Bei bekannter Hypotenuse gilt a = √(c² - b²) oder b = √(c² - a²)."
+    },
+    {
+      "id": "u4-3",
+      "typ": "offen",
+      "lernziel": "4",
+      "frage": "Berechne b für c = 17 cm und a = 8 cm.",
+      "musterloesung": "b = √(289 - 64) = √225 = 15 cm.",
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
+          "punkte": 1
+        },
+        {
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
+          "punkte": 1
+        }
+      ],
+      "skizze": false,
+      "zeilen": 5,
+      "hilfe": "Bei bekannter Hypotenuse gilt a = √(c² - b²) oder b = √(c² - a²)."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Die längste Seite als c einsetzen. Wenn a² + b² = c² gilt, ist das Dreieck rechtwinklig.",
+        "Es reicht, wenn die längste Seite grösser als jede andere Seite ist."
+      ],
+      "richtig": 0,
+      "id": "u5-1",
+      "lernziel": "10",
+      "punkte": 1,
+      "erklaerung": "Die längste Seite als c einsetzen. Wenn a² + b² = c² gilt, ist das Dreieck rechtwinklig. Beispiel: 6² + 8² = 100 = 10²: rechtwinklig. 6² + 7² = 85 ≠ 100: nicht rechtwinklig."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Seiten 8, 15, 17: Berechne 8² + 15² - 17².",
+      "antwort": 0,
+      "toleranz": 0.015,
+      "einheit": "",
+      "id": "u5-2",
+      "lernziel": "10",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 0 . Die längste Seite als c einsetzen. Wenn a² + b² = c² gilt, ist das Dreieck rechtwinklig."
+    },
+    {
+      "id": "u5-3",
+      "typ": "offen",
+      "lernziel": "10",
+      "frage": "Prüfe ein Dreieck mit Seiten 7, 8 und 10 cm auf Rechtwinkligkeit.",
+      "musterloesung": "49 + 64 = 113; 10² = 100. Nicht rechtwinklig.",
+      "punkte": 2,
+      "kriterien": [
+        {
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
+          "punkte": 1
+        },
+        {
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
+          "punkte": 1
+        }
+      ],
+      "skizze": false,
+      "zeilen": 5,
+      "hilfe": "Die längste Seite als c einsetzen. Wenn a² + b² = c² gilt, ist das Dreieck rechtwinklig."
+    },
+    {
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Liegt C auf dem Kreis mit Durchmesser AB, dann ist der Winkel ACB ein rechter Winkel; C ist verschieden von A und B.",
+        "Beim Thaleskreis liegt der rechte Winkel immer im Kreismittelpunkt."
+      ],
+      "richtig": 0,
+      "id": "u6-1",
+      "lernziel": "2",
+      "punkte": 1,
+      "erklaerung": "Liegt C auf dem Kreis mit Durchmesser AB, dann ist der Winkel ACB ein rechter Winkel; C ist verschieden von A und B. Beispiel: AB = 10 cm: Kreisradius 5 cm. Ein weiterer Punkt C auf dem Kreis liefert bei C 90°."
+    },
+    {
+      "typ": "zahl",
+      "frage": "AB ist Durchmesser und C ein weiterer Punkt auf dem Kreis. Wie gross ist Winkel ACB?",
+      "antwort": 90,
+      "toleranz": 0.015,
+      "einheit": "°",
+      "id": "u6-2",
+      "lernziel": "2",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 90 °. Liegt C auf dem Kreis mit Durchmesser AB, dann ist der Winkel ACB ein rechter Winkel; C ist verschieden von A und B."
+    },
+    {
+      "id": "u6-3",
       "typ": "offen",
       "lernziel": "2",
-      "frage": "Zeichne die Thaleskreise über AB und BC. Markiere im Innern des Vierecks alle Punkte P, für die ∠APB stumpf und gleichzeitig ∠BPC spitz ist. Begründe, ob die Kreislinien dazugehören.",
-      "punkte": 4,
-      "musterloesung": [
-        "∠APB ist stumpf: P liegt innerhalb des Kreises mit Durchmesser AB.",
-        "∠BPC ist spitz: P liegt ausserhalb des Kreises mit Durchmesser BC.",
-        "Markiere nur die Schnittmenge dieser Bereiche im Viereck. Punkte auf den Kreislinien und auf den Geraden AB oder BC sind ausgeschlossen."
-      ],
-      "kriterien": [
-        {
-          "text": "Thaleskreis über AB korrekt",
-          "punkte": 1
-        },
-        {
-          "text": "Thaleskreis über BC korrekt",
-          "punkte": 1
-        },
-        {
-          "text": "Gemeinsamer Bereich im Viereck richtig markiert",
-          "punkte": 1
-        },
-        {
-          "text": "Kreislinien ausgeschlossen und mit 90° begründet",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true,
-      "bild": "content/img/mathe-pythagoras/testtraining/region.svg",
-      "bildAlt": "Zwei Thaleskreise: gemeinsamer Bereich",
-      "erklaerung": "Beide Bedingungen müssen am selben Punkt erfüllt sein. Prüfe einen Punkt in deiner markierten Fläche.",
-      "loesungBild": "content/img/mathe-pythagoras/probe-b/region-loesung.svg"
-    },
-    {
-      "id": "probe-b-2",
-      "nr": "2",
-      "titel": "Winkel begründen",
-      "typ": "offen",
-      "lernziel": "2",
-      "frage": "AB ist ein Kreisdurchmesser, M der Mittelpunkt und C liegt auf dem oberen Halbkreis. a) ∠CAB = 32°. Berechne ∠ACB und ∠ABC. b) In einer zweiten Figur gilt ∠ACM = 28°. Berechne ∠MAC und ∠ABC. Zeichne beide Figuren selbst.",
-      "punkte": 4,
-      "musterloesung": [
-        "a) ∠ACB = 90° nach Thales; ∠ABC = 180° - 90° - 32° = 58°.",
-        "b) MA = MC (Radien). Deshalb ist ∠MAC = 28°. ∠ABC = 180° - 90° - 28° = 62°."
-      ],
-      "kriterien": [
-        {
-          "text": "a) 90° mit Thales begründet",
-          "punkte": 1
-        },
-        {
-          "text": "a) 58° mit Winkelsumme",
-          "punkte": 1
-        },
-        {
-          "text": "b) 28° mit gleichen Radien begründet",
-          "punkte": 1
-        },
-        {
-          "text": "b) 62° mit Thales und Winkelsumme",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true
-    },
-    {
-      "id": "probe-b-3",
-      "nr": "3",
-      "titel": "Rechteckdiagonale",
-      "typ": "offen",
-      "lernziel": "6",
-      "frage": "Ein Rechteck ist 8 cm lang und 15 cm breit. Berechne die Diagonale.",
+      "frage": "Zeichne AB = 6 cm und einen Thales-Halbkreis. Wähle C auf dem Bogen und verbinde A-C-B.",
+      "musterloesung": "M liegt in der Mitte bei 3 cm; Halbkreisradius 3 cm. Winkel ACB = 90°.",
       "punkte": 2,
-      "musterloesung": [
-        "d² = 8² + 15² = 289; d = √289 = 17 cm."
-      ],
       "kriterien": [
         {
-          "text": "Ansatz mit beiden Seitenquadraten",
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
           "punkte": 1
         },
         {
-          "text": "d = 17 cm",
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
           "punkte": 1
         }
       ],
-      "zeilen": 6,
-      "skizze": true
+      "skizze": true,
+      "zeilen": 5,
+      "hilfe": "Liegt C auf dem Kreis mit Durchmesser AB, dann ist der Winkel ACB ein rechter Winkel; C ist verschieden von A und B."
     },
     {
-      "id": "probe-b-4",
-      "nr": "4",
-      "titel": "Würfel: Fläche oder Körper?",
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Die Rechteckdiagonale bildet mit zwei benachbarten Seiten ein rechtwinkliges Dreieck. Bei Körpern rechnest du bei Bedarf in zwei Schritten.",
+        "Die Diagonale eines Rechtecks ist immer die Summe seiner Seitenlängen."
+      ],
+      "richtig": 0,
+      "id": "u7-1",
+      "lernziel": "11",
+      "punkte": 1,
+      "erklaerung": "Die Rechteckdiagonale bildet mit zwei benachbarten Seiten ein rechtwinkliges Dreieck. Bei Körpern rechnest du bei Bedarf in zwei Schritten. Beispiel: Rechteck 6 mal 8 cm: d = 10 cm. Quader 3, 4, 12 cm: d = 5 cm, e = 13 cm."
+    },
+    {
+      "typ": "zahl",
+      "frage": "Rechteck 12 cm mal 16 cm: Wie lang ist die Diagonale?",
+      "antwort": 20,
+      "toleranz": 0.015,
+      "einheit": "cm",
+      "id": "u7-2",
+      "lernziel": "11",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 20 cm. Die Rechteckdiagonale bildet mit zwei benachbarten Seiten ein rechtwinkliges Dreieck. Bei Körpern rechnest du bei Bedarf in zwei Schritten."
+    },
+    {
+      "id": "u7-3",
       "typ": "offen",
       "lernziel": "11",
-      "frage": "Ein Würfel hat die Kantenlänge √6 cm. Berechne zuerst die Flächendiagonale d und dann die Körperdiagonale r. Gib beide exakt und mit vereinfachten Wurzeln an.",
-      "punkte": 3,
-      "musterloesung": [
-        "d = √((√6)² + (√6)²) = √12 = 2√3 cm.",
-        "r = √(d² + (√6)²) = √18 = 3√2 cm."
-      ],
-      "kriterien": [
-        {
-          "text": "Flächendiagonale d = 2√3 cm",
-          "punkte": 1
-        },
-        {
-          "text": "Körperdiagonale mit d² und dritter Kante angesetzt",
-          "punkte": 1
-        },
-        {
-          "text": "r = 3√2 cm exakt",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true,
-      "erklaerung": "Die Körperdiagonale führt durch das Innere des Würfels. Sie ist länger als die Flächendiagonale."
-    },
-    {
-      "id": "probe-b-5",
-      "nr": "5",
-      "titel": "Gleichseitiges Dreieck: exakt rechnen",
-      "typ": "offen",
-      "lernziel": "7",
-      "frage": "Ein gleichseitiges Dreieck hat Seiten von 12 cm. Berechne die Höhe exakt und vereinfache die Wurzel.",
+      "frage": "Skizziere einen Quader mit l = 3, b = 4 und h = 12 cm. Berechne Boden- und Raumdiagonale.",
+      "musterloesung": "Bodendiagonale √(9 + 16) = 5 cm; Raumdiagonale √(25 + 144) = 13 cm.",
       "punkte": 2,
-      "musterloesung": [
-        "Die Höhe halbiert die Basis: 12 : 2 = 6 cm.",
-        "h = √(12² - 6²) = √108 = 6√3 cm."
-      ],
       "kriterien": [
         {
-          "text": "Halbe Basis 6 cm und Subtraktion",
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
           "punkte": 1
         },
         {
-          "text": "h = 6√3 cm, ohne Dezimalnäherung",
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
           "punkte": 1
         }
       ],
-      "zeilen": 6,
-      "skizze": true
-    },
-    {
-      "id": "probe-b-6",
-      "nr": "6",
-      "titel": "Höhe und Fläche mit Einheiten",
-      "typ": "offen",
-      "lernziel": [
-        "5",
-        "7"
-      ],
-      "frage": "Ein gleichschenkliges Dreieck hat Basis 8 m und Schenkel von je 7 m. Berechne die Höhe auf cm genau und die Fläche auf 0.01 m². Verwende für die Fläche die ungerundete Höhe.",
-      "punkte": 3,
-      "musterloesung": [
-        "Halbe Basis = 4 m. h = √(7² - 4²) = √33 m.",
-        "h ≈ 5.74 m = 574 cm (auf cm genau).",
-        "A = 8 × √33 : 2 = 4√33 m² ≈ 22.98 m²."
-      ],
-      "kriterien": [
-        {
-          "text": "Halbe Basis und h = √33 m",
-          "punkte": 1
-        },
-        {
-          "text": "h ≈ 5.74 m = 574 cm",
-          "punkte": 1
-        },
-        {
-          "text": "Fläche aus exakter Höhe: 22.98 m²",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true
-    },
-    {
-      "id": "probe-b-7",
-      "nr": "7",
-      "titel": "Umfang im Koordinatensystem",
-      "typ": "offen",
-      "lernziel": "8",
-      "frage": "Berechne den Umfang von A(-2|-1), B(0|5), C(5|1). Gib ihn zuerst als exakten Wurzelausdruck und dann auf 0.01 LE an. Eine Gittereinheit entspricht einer Längeneinheit.",
-      "punkte": 4,
-      "musterloesung": [
-        "AB = √(2² + 6²) = √40 = 2√10 LE.",
-        "BC = √(5² + (-4)²) = √41 LE; CA = √((-7)² + (-2)²) = √53 LE.",
-        "U = √40 + √41 + √53 LE ≈ 20.01 LE."
-      ],
-      "kriterien": [
-        {
-          "text": "AB = √40 LE",
-          "punkte": 1
-        },
-        {
-          "text": "BC = √41 und CA = √53 LE",
-          "punkte": 1
-        },
-        {
-          "text": "Exakter Umfang als Wurzelsumme",
-          "punkte": 1
-        },
-        {
-          "text": "Erst die Summe gerundet: 20.01 LE",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
       "skizze": true,
-      "bild": "content/img/mathe-pythagoras/probe-b/koordinaten.svg",
-      "bildAlt": "Umfang im Koordinatensystem"
+      "zeilen": 5,
+      "hilfe": "Die Rechteckdiagonale bildet mit zwei benachbarten Seiten ein rechtwinkliges Dreieck. Bei Körpern rechnest du bei Bedarf in zwei Schritten."
     },
     {
-      "id": "probe-b-8",
-      "nr": "8",
-      "titel": "Buchstaben und Flächen",
-      "typ": "offen",
-      "lernziel": "9",
-      "frage": "x und y sind positiv. a) Berechne die Fläche eines rechtwinkligen Dreiecks mit Katheten 5y und 12y. b) Berechne die Hypotenuse eines rechtwinkligen Dreiecks mit Katheten 15x und 20x.",
-      "punkte": 3,
-      "musterloesung": [
-        "a) A = (5y × 12y) : 2 = 30y².",
-        "b) c = √((15x)² + (20x)²) = √(625x²) = 25x."
+      "typ": "mc",
+      "frage": "Welche Aussage ist richtig?",
+      "optionen": [
+        "Skizze zeichnen, rechten Winkel markieren, bekannte und gesuchte Seite eintragen, passende Formel wählen und Ergebnis prüfen.",
+        "Bei einer Leiteraufgabe ist die Wandhöhe immer die Hypotenuse."
       ],
-      "kriterien": [
-        {
-          "text": "a) Fläche 30y²",
-          "punkte": 1
-        },
-        {
-          "text": "b) Seiten vollständig quadriert",
-          "punkte": 1
-        },
-        {
-          "text": "b) Hypotenuse 25x",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true
+      "richtig": 0,
+      "id": "u8-1",
+      "lernziel": "5",
+      "punkte": 1,
+      "erklaerung": "Skizze zeichnen, rechten Winkel markieren, bekannte und gesuchte Seite eintragen, passende Formel wählen und Ergebnis prüfen. Beispiel: Leiter 5 m, Abstand zur Wand 3 m: Höhe h = √(25 - 9) = 4 m."
     },
     {
-      "id": "probe-b-9",
-      "nr": "9",
-      "titel": "Würfelgitter: zwei Hilfsdreiecke",
-      "typ": "offen",
-      "lernziel": "11",
-      "frage": "Jede kleine Würfelkante ist 1 cm lang. Lies Länge, Tiefe und Höhe aus der Zeichnung ab. x = AB ist die Diagonale am Boden; y = AC führt durch den Körper. Berechne x und y exakt.",
-      "punkte": 5,
-      "musterloesung": [
-        "Länge = 3 cm, Tiefe = 2 cm, Höhe = 4 cm.",
-        "x² = 3² + 2² = 13; x = √13 cm.",
-        "y² = x² + 4² = 13 + 16 = 29; y = √29 cm."
-      ],
-      "kriterien": [
-        {
-          "text": "Drei Kantenlängen 3, 2, 4 abgelesen",
-          "punkte": 1
-        },
-        {
-          "text": "Bodendreieck richtig angesetzt",
-          "punkte": 1
-        },
-        {
-          "text": "x = √13 cm",
-          "punkte": 1
-        },
-        {
-          "text": "Zweites Dreieck mit Höhe 4 angesetzt",
-          "punkte": 1
-        },
-        {
-          "text": "y = √29 cm",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true,
-      "bild": "content/img/mathe-pythagoras/probe-b/raum.svg",
-      "bildAlt": "Würfelgitter: zwei Hilfsdreiecke"
+      "typ": "zahl",
+      "frage": "Eine 10-m-Leiter steht 6 m von der Wand. Welche Höhe erreicht sie?",
+      "antwort": 8,
+      "toleranz": 0.015,
+      "einheit": "m",
+      "id": "u8-2",
+      "lernziel": "5",
+      "punkte": 1,
+      "erklaerung": "Ergebnis: 8 m. Skizze zeichnen, rechten Winkel markieren, bekannte und gesuchte Seite eintragen, passende Formel wählen und Ergebnis prüfen."
     },
     {
-      "id": "probe-b-10",
-      "nr": "10",
-      "titel": "Pyramide: Mantelfläche",
-      "typ": "offen",
-      "lernziel": [
-        "7",
-        "11"
-      ],
-      "frage": "Eine gerade Pyramide hat eine quadratische Grundfläche mit Kantenlänge 18 m. Die Spitze liegt senkrecht 12 m über der Grundflächenmitte. Alle vier Seitenflächen werden gestrichen, der Boden bleibt frei. Berechne die benötigte Fläche.",
-      "punkte": 6,
-      "musterloesung": [
-        "Von der Grundflächenmitte zur Mitte einer Grundkante: 18 : 2 = 9 m.",
-        "Seitenflächenhöhe hₛ = √(12² + 9²) = √225 = 15 m.",
-        "Eine Dreiecksfläche: A₁ = 18 × 15 : 2 = 135 m².",
-        "Vier Seitenflächen: M = 4 × 135 = 540 m²."
-      ],
-      "kriterien": [
-        {
-          "text": "Halbe Grundkante 9 m",
-          "punkte": 1
-        },
-        {
-          "text": "Rechtwinkliges Dreieck mit Katheten 12 m und 9 m",
-          "punkte": 1
-        },
-        {
-          "text": "Seitenflächenhöhe 15 m",
-          "punkte": 1
-        },
-        {
-          "text": "Eine Dreiecksfläche 135 m²",
-          "punkte": 1
-        },
-        {
-          "text": "Alle vier Seitenflächen, Boden weggelassen",
-          "punkte": 1
-        },
-        {
-          "text": "Mantelfläche 540 m²",
-          "punkte": 1
-        }
-      ],
-      "zeilen": 6,
-      "skizze": true,
-      "bild": "content/img/mathe-pythagoras/probe-b/pyramide.svg",
-      "bildAlt": "Pyramide: Mantelfläche",
-      "erklaerung": "Für eine Fläche brauchst du eine Dreiecksfläche, nicht bloss eine schräge Länge. Körperhöhe, Seitenflächenhöhe und Seitenkante sind verschiedene Strecken."
-    },
-    {
-      "id": "probe-b-11",
-      "nr": "11",
-      "titel": "Abgeknickter Baum: richtig runden",
+      "id": "u8-3",
       "typ": "offen",
       "lernziel": "5",
-      "frage": "Ein Baum bricht 3 m über dem Boden ab. Seine Spitze berührt den waagrechten Boden 12 m vom Stamm entfernt. Berechne die ursprüngliche Höhe in Metern auf cm genau.",
-      "punkte": 4,
-      "musterloesung": [
-        "Der abgeknickte Teil ist die Hypotenuse: l = √(3² + 12²) = √153 m.",
-        "Ursprüngliche Höhe: H = 3 + √153 m ≈ 15.3693169 m.",
-        "Auf cm genau: H ≈ 15.37 m."
-      ],
+      "frage": "Eine Rampe ist 13 m lang und überwindet 5 m Höhe. Skizziere und berechne den waagrechten Abstand.",
+      "musterloesung": "Die Rampe ist Hypotenuse: Abstand = √(169 - 25) = 12 m.",
+      "punkte": 2,
       "kriterien": [
         {
-          "text": "Abgeknickten Teil als Hypotenuse erkannt",
+          "text": "Ansatz, Modell oder Skizze passend zur Aufgabe.",
           "punkte": 1
         },
         {
-          "text": "l = √153 m korrekt",
-          "punkte": 1
-        },
-        {
-          "text": "Stammrest 3 m addiert",
-          "punkte": 1
-        },
-        {
-          "text": "Erst am Schluss auf cm gerundet: 15.37 m",
+          "text": "Ergebnis und nötige Einheiten beziehungsweise Beschriftungen korrekt.",
           "punkte": 1
         }
       ],
-      "zeilen": 6,
       "skizze": true,
-      "bild": "content/img/mathe-pythagoras/probe-b/baum.svg",
-      "bildAlt": "Abgeknickter Baum: richtig runden"
+      "zeilen": 5,
+      "hilfe": "Skizze zeichnen, rechten Winkel markieren, bekannte und gesuchte Seite eintragen, passende Formel wählen und Ergebnis prüfen."
     }
-  ]
-},
+  ],
+  "pruefungen": [
+    {
+      "id": "probe-b-40",
+      "titel": "Probeprüfung B: Thales, Pythagoras und Körper - 40 Punkte",
+      "richtzeit": 50,
+      "hinweis": "Neue Aufgaben im Stil der Schulprüfung. Papier, Taschenrechner, Zirkel und Geodreieck bereitlegen. Beschrifte Skizzen, zeige Rechenwege und rechne mit exakten Werten weiter. Runde erst das Schlussresultat wie verlangt. Die Lösungen erscheinen nach der Abgabe; bewerte danach jeden Rechenschritt mit den Kriterien. Prüfung und Lösungen kannst du in der Übersicht getrennt ausdrucken.",
+      "aufgaben": [
+        {
+          "id": "probe-b-1",
+          "nr": "1",
+          "titel": "Zwei Thaleskreise: gemeinsamer Bereich",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Zeichne die Thaleskreise über AB und BC. Markiere im Innern des Vierecks alle Punkte P, für die ∠APB stumpf und gleichzeitig ∠BPC spitz ist. Begründe, ob die Kreislinien dazugehören.",
+          "punkte": 4,
+          "musterloesung": [
+            "∠APB ist stumpf: P liegt innerhalb des Kreises mit Durchmesser AB.",
+            "∠BPC ist spitz: P liegt ausserhalb des Kreises mit Durchmesser BC.",
+            "Markiere nur die Schnittmenge dieser Bereiche im Viereck. Punkte auf den Kreislinien und auf den Geraden AB oder BC sind ausgeschlossen."
+          ],
+          "kriterien": [
+            {
+              "text": "Thaleskreis über AB korrekt",
+              "punkte": 1
+            },
+            {
+              "text": "Thaleskreis über BC korrekt",
+              "punkte": 1
+            },
+            {
+              "text": "Gemeinsamer Bereich im Viereck richtig markiert",
+              "punkte": 1
+            },
+            {
+              "text": "Kreislinien ausgeschlossen und mit 90° begründet",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true,
+          "bild": "content/img/mathe-pythagoras/testtraining/region.svg",
+          "bildAlt": "Zwei Thaleskreise: gemeinsamer Bereich",
+          "erklaerung": "Beide Bedingungen müssen am selben Punkt erfüllt sein. Prüfe einen Punkt in deiner markierten Fläche.",
+          "loesungBild": "content/img/mathe-pythagoras/probe-b/region-loesung.svg"
+        },
+        {
+          "id": "probe-b-2",
+          "nr": "2",
+          "titel": "Winkel begründen",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "AB ist ein Kreisdurchmesser, M der Mittelpunkt und C liegt auf dem oberen Halbkreis. a) ∠CAB = 32°. Berechne ∠ACB und ∠ABC. b) In einer zweiten Figur gilt ∠ACM = 28°. Berechne ∠MAC und ∠ABC. Zeichne beide Figuren selbst.",
+          "punkte": 4,
+          "musterloesung": [
+            "a) ∠ACB = 90° nach Thales; ∠ABC = 180° - 90° - 32° = 58°.",
+            "b) MA = MC (Radien). Deshalb ist ∠MAC = 28°. ∠ABC = 180° - 90° - 28° = 62°."
+          ],
+          "kriterien": [
+            {
+              "text": "a) 90° mit Thales begründet",
+              "punkte": 1
+            },
+            {
+              "text": "a) 58° mit Winkelsumme",
+              "punkte": 1
+            },
+            {
+              "text": "b) 28° mit gleichen Radien begründet",
+              "punkte": 1
+            },
+            {
+              "text": "b) 62° mit Thales und Winkelsumme",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true
+        },
+        {
+          "id": "probe-b-3",
+          "nr": "3",
+          "titel": "Rechteckdiagonale",
+          "typ": "offen",
+          "lernziel": "6",
+          "frage": "Ein Rechteck ist 8 cm lang und 15 cm breit. Berechne die Diagonale.",
+          "punkte": 2,
+          "musterloesung": [
+            "d² = 8² + 15² = 289; d = √289 = 17 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Ansatz mit beiden Seitenquadraten",
+              "punkte": 1
+            },
+            {
+              "text": "d = 17 cm",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true
+        },
+        {
+          "id": "probe-b-4",
+          "nr": "4",
+          "titel": "Würfel: Fläche oder Körper?",
+          "typ": "offen",
+          "lernziel": "11",
+          "frage": "Ein Würfel hat die Kantenlänge √6 cm. Berechne zuerst die Flächendiagonale d und dann die Körperdiagonale r. Gib beide exakt und mit vereinfachten Wurzeln an.",
+          "punkte": 3,
+          "musterloesung": [
+            "d = √((√6)² + (√6)²) = √12 = 2√3 cm.",
+            "r = √(d² + (√6)²) = √18 = 3√2 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Flächendiagonale d = 2√3 cm",
+              "punkte": 1
+            },
+            {
+              "text": "Körperdiagonale mit d² und dritter Kante angesetzt",
+              "punkte": 1
+            },
+            {
+              "text": "r = 3√2 cm exakt",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true,
+          "erklaerung": "Die Körperdiagonale führt durch das Innere des Würfels. Sie ist länger als die Flächendiagonale."
+        },
+        {
+          "id": "probe-b-5",
+          "nr": "5",
+          "titel": "Gleichseitiges Dreieck: exakt rechnen",
+          "typ": "offen",
+          "lernziel": "7",
+          "frage": "Ein gleichseitiges Dreieck hat Seiten von 12 cm. Berechne die Höhe exakt und vereinfache die Wurzel.",
+          "punkte": 2,
+          "musterloesung": [
+            "Die Höhe halbiert die Basis: 12 : 2 = 6 cm.",
+            "h = √(12² - 6²) = √108 = 6√3 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Halbe Basis 6 cm und Subtraktion",
+              "punkte": 1
+            },
+            {
+              "text": "h = 6√3 cm, ohne Dezimalnäherung",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true
+        },
+        {
+          "id": "probe-b-6",
+          "nr": "6",
+          "titel": "Höhe und Fläche mit Einheiten",
+          "typ": "offen",
+          "lernziel": [
+            "5",
+            "7"
+          ],
+          "frage": "Ein gleichschenkliges Dreieck hat Basis 8 m und Schenkel von je 7 m. Berechne die Höhe auf cm genau und die Fläche auf 0.01 m². Verwende für die Fläche die ungerundete Höhe.",
+          "punkte": 3,
+          "musterloesung": [
+            "Halbe Basis = 4 m. h = √(7² - 4²) = √33 m.",
+            "h ≈ 5.74 m = 574 cm (auf cm genau).",
+            "A = 8 × √33 : 2 = 4√33 m² ≈ 22.98 m²."
+          ],
+          "kriterien": [
+            {
+              "text": "Halbe Basis und h = √33 m",
+              "punkte": 1
+            },
+            {
+              "text": "h ≈ 5.74 m = 574 cm",
+              "punkte": 1
+            },
+            {
+              "text": "Fläche aus exakter Höhe: 22.98 m²",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true
+        },
+        {
+          "id": "probe-b-7",
+          "nr": "7",
+          "titel": "Umfang im Koordinatensystem",
+          "typ": "offen",
+          "lernziel": "8",
+          "frage": "Berechne den Umfang von A(-2|-1), B(0|5), C(5|1). Gib ihn zuerst als exakten Wurzelausdruck und dann auf 0.01 LE an. Eine Gittereinheit entspricht einer Längeneinheit.",
+          "punkte": 4,
+          "musterloesung": [
+            "AB = √(2² + 6²) = √40 = 2√10 LE.",
+            "BC = √(5² + (-4)²) = √41 LE; CA = √((-7)² + (-2)²) = √53 LE.",
+            "U = √40 + √41 + √53 LE ≈ 20.01 LE."
+          ],
+          "kriterien": [
+            {
+              "text": "AB = √40 LE",
+              "punkte": 1
+            },
+            {
+              "text": "BC = √41 und CA = √53 LE",
+              "punkte": 1
+            },
+            {
+              "text": "Exakter Umfang als Wurzelsumme",
+              "punkte": 1
+            },
+            {
+              "text": "Erst die Summe gerundet: 20.01 LE",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true,
+          "bild": "content/img/mathe-pythagoras/probe-b/koordinaten.svg",
+          "bildAlt": "Umfang im Koordinatensystem"
+        },
+        {
+          "id": "probe-b-8",
+          "nr": "8",
+          "titel": "Buchstaben und Flächen",
+          "typ": "offen",
+          "lernziel": "9",
+          "frage": "x und y sind positiv. a) Berechne die Fläche eines rechtwinkligen Dreiecks mit Katheten 5y und 12y. b) Berechne die Hypotenuse eines rechtwinkligen Dreiecks mit Katheten 15x und 20x.",
+          "punkte": 3,
+          "musterloesung": [
+            "a) A = (5y × 12y) : 2 = 30y².",
+            "b) c = √((15x)² + (20x)²) = √(625x²) = 25x."
+          ],
+          "kriterien": [
+            {
+              "text": "a) Fläche 30y²",
+              "punkte": 1
+            },
+            {
+              "text": "b) Seiten vollständig quadriert",
+              "punkte": 1
+            },
+            {
+              "text": "b) Hypotenuse 25x",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true
+        },
+        {
+          "id": "probe-b-9",
+          "nr": "9",
+          "titel": "Würfelgitter: zwei Hilfsdreiecke",
+          "typ": "offen",
+          "lernziel": "11",
+          "frage": "Jede kleine Würfelkante ist 1 cm lang. Lies Länge, Tiefe und Höhe aus der Zeichnung ab. x = AB ist die Diagonale am Boden; y = AC führt durch den Körper. Berechne x und y exakt.",
+          "punkte": 5,
+          "musterloesung": [
+            "Länge = 3 cm, Tiefe = 2 cm, Höhe = 4 cm.",
+            "x² = 3² + 2² = 13; x = √13 cm.",
+            "y² = x² + 4² = 13 + 16 = 29; y = √29 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Drei Kantenlängen 3, 2, 4 abgelesen",
+              "punkte": 1
+            },
+            {
+              "text": "Bodendreieck richtig angesetzt",
+              "punkte": 1
+            },
+            {
+              "text": "x = √13 cm",
+              "punkte": 1
+            },
+            {
+              "text": "Zweites Dreieck mit Höhe 4 angesetzt",
+              "punkte": 1
+            },
+            {
+              "text": "y = √29 cm",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true,
+          "bild": "content/img/mathe-pythagoras/probe-b/raum.svg",
+          "bildAlt": "Würfelgitter: zwei Hilfsdreiecke"
+        },
+        {
+          "id": "probe-b-10",
+          "nr": "10",
+          "titel": "Pyramide: Mantelfläche",
+          "typ": "offen",
+          "lernziel": [
+            "7",
+            "11"
+          ],
+          "frage": "Eine gerade Pyramide hat eine quadratische Grundfläche mit Kantenlänge 18 m. Die Spitze liegt senkrecht 12 m über der Grundflächenmitte. Alle vier Seitenflächen werden gestrichen, der Boden bleibt frei. Berechne die benötigte Fläche.",
+          "punkte": 6,
+          "musterloesung": [
+            "Von der Grundflächenmitte zur Mitte einer Grundkante: 18 : 2 = 9 m.",
+            "Seitenflächenhöhe hₛ = √(12² + 9²) = √225 = 15 m.",
+            "Eine Dreiecksfläche: A₁ = 18 × 15 : 2 = 135 m².",
+            "Vier Seitenflächen: M = 4 × 135 = 540 m²."
+          ],
+          "kriterien": [
+            {
+              "text": "Halbe Grundkante 9 m",
+              "punkte": 1
+            },
+            {
+              "text": "Rechtwinkliges Dreieck mit Katheten 12 m und 9 m",
+              "punkte": 1
+            },
+            {
+              "text": "Seitenflächenhöhe 15 m",
+              "punkte": 1
+            },
+            {
+              "text": "Eine Dreiecksfläche 135 m²",
+              "punkte": 1
+            },
+            {
+              "text": "Alle vier Seitenflächen, Boden weggelassen",
+              "punkte": 1
+            },
+            {
+              "text": "Mantelfläche 540 m²",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true,
+          "bild": "content/img/mathe-pythagoras/probe-b/pyramide.svg",
+          "bildAlt": "Pyramide: Mantelfläche",
+          "erklaerung": "Für eine Fläche brauchst du eine Dreiecksfläche, nicht bloss eine schräge Länge. Körperhöhe, Seitenflächenhöhe und Seitenkante sind verschiedene Strecken."
+        },
+        {
+          "id": "probe-b-11",
+          "nr": "11",
+          "titel": "Abgeknickter Baum: richtig runden",
+          "typ": "offen",
+          "lernziel": "5",
+          "frage": "Ein Baum bricht 3 m über dem Boden ab. Seine Spitze berührt den waagrechten Boden 12 m vom Stamm entfernt. Berechne die ursprüngliche Höhe in Metern auf cm genau.",
+          "punkte": 4,
+          "musterloesung": [
+            "Der abgeknickte Teil ist die Hypotenuse: l = √(3² + 12²) = √153 m.",
+            "Ursprüngliche Höhe: H = 3 + √153 m ≈ 15.3693169 m.",
+            "Auf cm genau: H ≈ 15.37 m."
+          ],
+          "kriterien": [
+            {
+              "text": "Abgeknickten Teil als Hypotenuse erkannt",
+              "punkte": 1
+            },
+            {
+              "text": "l = √153 m korrekt",
+              "punkte": 1
+            },
+            {
+              "text": "Stammrest 3 m addiert",
+              "punkte": 1
+            },
+            {
+              "text": "Erst am Schluss auf cm gerundet: 15.37 m",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 6,
+          "skizze": true,
+          "bild": "content/img/mathe-pythagoras/probe-b/baum.svg",
+          "bildAlt": "Abgeknickter Baum: richtig runden"
+        }
+      ]
+    },
     {
       "id": "probe",
       "titel": "Probeprüfung nach Schultest - 40 Punkte",
@@ -1682,19 +3549,1028 @@
       "richtzeit": 30,
       "hinweis": "Rechne auf einem Notizblatt und trage nur die Ergebnisse ein. Falls nichts anderes steht: auf eine Dezimalstelle runden. Dezimalkomma oder -punkt sind beide erlaubt.",
       "aufgaben": [
-        { "id": "s1", "lernziel": "1", "typ": "mc", "punkte": 1, "frage": "Im Dreieck PQR liegt der rechte Winkel bei Q. Welche Seite ist die Hypotenuse?", "optionen": ["PR", "PQ", "QR"], "richtig": 0 },
-        { "id": "s2", "lernziel": "2", "typ": "zahl", "punkte": 2, "frage": "Rechtwinkliges Dreieck mit γ = 90° und α = 58°. Berechne β.", "vor": "β =", "antwort": 32, "einheit": "°", "toleranz": 0 },
-        { "id": "s3", "lernziel": "4", "typ": "zahl", "punkte": 3, "frage": "Katheten 7 cm und 24 cm. Berechne die Hypotenuse.", "vor": "c =", "antwort": 25, "einheit": "cm", "erklaerung": "√(49 + 576) = √625 = 25 cm" },
-        { "id": "s4", "lernziel": "4", "typ": "zahl", "punkte": 3, "frage": "Hypotenuse 26 cm, Kathete 10 cm. Berechne die andere Kathete.", "vor": "b =", "antwort": 24, "einheit": "cm", "erklaerung": "√(676 − 100) = √576 = 24 cm" },
-        { "id": "s5", "lernziel": "5", "typ": "zahl", "punkte": 3, "frage": "Katheten 1.2 m und 50 cm. Berechne die Hypotenuse in cm.", "vor": "c =", "antwort": 130, "einheit": "cm", "erklaerung": "1.2 m = 120 cm; √(14 400 + 2500) = √16 900 = 130 cm" },
-        { "id": "s6", "lernziel": "4", "typ": "zahl", "punkte": 3, "frage": "Katheten 4 cm und 6 cm. Berechne die Hypotenuse auf eine Dezimalstelle.", "vor": "c ≈", "antwort": 7.2, "einheit": "cm", "erklaerung": "√(16 + 36) = √52 ≈ 7.2 cm" },
-        { "id": "s7", "lernziel": "6", "typ": "zahl", "punkte": 3, "frage": "Rechteck 9 cm × 12 cm. Berechne die Diagonale.", "vor": "d =", "antwort": 15, "einheit": "cm", "erklaerung": "√(81 + 144) = √225 = 15 cm" },
-        { "id": "s8", "lernziel": "6", "typ": "zahl", "punkte": 3, "frage": "Quadrat mit Seite 10 cm. Berechne die Diagonale auf eine Dezimalstelle.", "vor": "d ≈", "antwort": 14.1, "einheit": "cm", "erklaerung": "d = 10√2 ≈ 14.1 cm" },
-        { "id": "s9", "lernziel": "7", "typ": "zahl", "punkte": 3, "frage": "Gleichschenkliges Dreieck: Basis 16 cm, Schenkel 10 cm. Berechne die Höhe.", "vor": "h =", "antwort": 6, "einheit": "cm", "erklaerung": "h = √(100 − 64) = 6 cm" },
-        { "id": "s10", "lernziel": "8", "typ": "zahl", "punkte": 3, "frage": "A(1/2), B(9/8). Berechne die Länge AB.", "vor": "AB =", "antwort": 10, "einheit": "LE", "erklaerung": "Δx = 8, Δy = 6 → √100 = 10 LE" },
-        { "id": "s11", "lernziel": "10", "typ": "mc", "punkte": 3, "frage": "Ist ein Dreieck mit den Seiten 7 cm, 24 cm und 25 cm rechtwinklig?", "optionen": ["Ja, denn 7² + 24² = 625 = 25².", "Nein, denn 7 + 24 ≠ 25.", "Nein, denn 25² ist grösser als 7² + 24²."], "richtig": 0 }
+        {
+          "id": "s1",
+          "lernziel": "1",
+          "typ": "mc",
+          "punkte": 1,
+          "frage": "Im Dreieck PQR liegt der rechte Winkel bei Q. Welche Seite ist die Hypotenuse?",
+          "optionen": [
+            "PR",
+            "PQ",
+            "QR"
+          ],
+          "richtig": 0
+        },
+        {
+          "id": "s2",
+          "lernziel": "2",
+          "typ": "zahl",
+          "punkte": 2,
+          "frage": "Rechtwinkliges Dreieck mit γ = 90° und α = 58°. Berechne β.",
+          "vor": "β =",
+          "antwort": 32,
+          "einheit": "°",
+          "toleranz": 0
+        },
+        {
+          "id": "s3",
+          "lernziel": "4",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Katheten 7 cm und 24 cm. Berechne die Hypotenuse.",
+          "vor": "c =",
+          "antwort": 25,
+          "einheit": "cm",
+          "erklaerung": "√(49 + 576) = √625 = 25 cm"
+        },
+        {
+          "id": "s4",
+          "lernziel": "4",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Hypotenuse 26 cm, Kathete 10 cm. Berechne die andere Kathete.",
+          "vor": "b =",
+          "antwort": 24,
+          "einheit": "cm",
+          "erklaerung": "√(676 − 100) = √576 = 24 cm"
+        },
+        {
+          "id": "s5",
+          "lernziel": "5",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Katheten 1.2 m und 50 cm. Berechne die Hypotenuse in cm.",
+          "vor": "c =",
+          "antwort": 130,
+          "einheit": "cm",
+          "erklaerung": "1.2 m = 120 cm; √(14 400 + 2500) = √16 900 = 130 cm"
+        },
+        {
+          "id": "s6",
+          "lernziel": "4",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Katheten 4 cm und 6 cm. Berechne die Hypotenuse auf eine Dezimalstelle.",
+          "vor": "c ≈",
+          "antwort": 7.2,
+          "einheit": "cm",
+          "erklaerung": "√(16 + 36) = √52 ≈ 7.2 cm"
+        },
+        {
+          "id": "s7",
+          "lernziel": "6",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Rechteck 9 cm × 12 cm. Berechne die Diagonale.",
+          "vor": "d =",
+          "antwort": 15,
+          "einheit": "cm",
+          "erklaerung": "√(81 + 144) = √225 = 15 cm"
+        },
+        {
+          "id": "s8",
+          "lernziel": "6",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Quadrat mit Seite 10 cm. Berechne die Diagonale auf eine Dezimalstelle.",
+          "vor": "d ≈",
+          "antwort": 14.1,
+          "einheit": "cm",
+          "erklaerung": "d = 10√2 ≈ 14.1 cm"
+        },
+        {
+          "id": "s9",
+          "lernziel": "7",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "Gleichschenkliges Dreieck: Basis 16 cm, Schenkel 10 cm. Berechne die Höhe.",
+          "vor": "h =",
+          "antwort": 6,
+          "einheit": "cm",
+          "erklaerung": "h = √(100 − 64) = 6 cm"
+        },
+        {
+          "id": "s10",
+          "lernziel": "8",
+          "typ": "zahl",
+          "punkte": 3,
+          "frage": "A(1/2), B(9/8). Berechne die Länge AB.",
+          "vor": "AB =",
+          "antwort": 10,
+          "einheit": "LE",
+          "erklaerung": "Δx = 8, Δy = 6 → √100 = 10 LE"
+        },
+        {
+          "id": "s11",
+          "lernziel": "10",
+          "typ": "mc",
+          "punkte": 3,
+          "frage": "Ist ein Dreieck mit den Seiten 7 cm, 24 cm und 25 cm rechtwinklig?",
+          "optionen": [
+            "Ja, denn 7² + 24² = 625 = 25².",
+            "Nein, denn 7 + 24 ≠ 25.",
+            "Nein, denn 25² ist grösser als 7² + 24²."
+          ],
+          "richtig": 0
+        }
       ]
     },
-    {"id": "uebungspruefung-60", "titel": "Übungsprüfung Thales und Pythagoras - 60 Punkte", "richtzeit": 60, "hinweis": "Passend zur fünfseitigen PDF-Prüfung unter Material. Taschenrechner, Lineal und Geodreieck erlaubt. Rechenwege notieren; Skizzen auf Papier zeichnen. Längen und Zeiten auf zwei Dezimalstellen runden, vorher ungerundet weiterrechnen. Offene Aufgaben anhand der Lösungen und Kriterien selbst bewerten.", "aufgaben": [{"id": "up60-1a", "nr": "1a", "lernziel": "2", "typ": "offen", "titel": "Thales und Winkel", "frage": "AB ist ein Durchmesser; C liegt auf dem Kreis. Berechne β und γ.", "punkte": 2, "musterloesung": ["γ = 90° nach Thales.", "β = 180° - 90° - 38° = 52°."], "kriterien": [{"text": "γ = 90°", "punkte": 1}, {"text": "β = 52°", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-thales.svg"}, {"id": "up60-1b", "nr": "1b", "lernziel": "2", "typ": "offen", "titel": "Zwei Thalesdreiecke", "frage": "AC ist ein Durchmesser. B und D liegen auf dem Kreis. Berechne α, β, γ und δ.", "punkte": 4, "musterloesung": ["γ = δ = 90° (Thales).", "α = 90° - 64° = 26°.", "β = 90° - 47° = 43°."], "kriterien": [{"text": "α = 26°", "punkte": 1}, {"text": "β = 43°", "punkte": 1}, {"text": "γ = 90°", "punkte": 1}, {"text": "δ = 90°", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-thales-doppelt.svg"}, {"id": "up60-1c", "nr": "1c", "lernziel": "2", "typ": "offen", "titel": "Richtig oder falsch?", "frage": "Begründe beide Aussagen: 1. Jedes Dreieck mit drei Eckpunkten auf einem Kreis ist rechtwinklig. 2. Die Hypotenuse liegt dem rechten Winkel gegenüber.", "punkte": 4, "musterloesung": ["1. Falsch: Eine Dreiecksseite muss ein Durchmesser sein.", "2. Richtig: Die dem rechten Winkel gegenüberliegende Seite heisst Hypotenuse."], "kriterien": [{"text": "Erste Aussage falsch und begründet", "punkte": 2}, {"text": "Zweite Aussage richtig und begründet", "punkte": 2}], "zeilen": 4}, {"id": "up60-1d", "nr": "1d", "lernziel": "2", "typ": "offen", "titel": "Thaleskreis beschreiben", "frage": "ABC hat bei C einen rechten Winkel. Beschreibe Mittelpunkt und Radius des Thaleskreises über AB.", "punkte": 2, "musterloesung": ["M ist die Mitte von AB.", "Radius = AB : 2."], "kriterien": [{"text": "Mittelpunkt in der Mitte von AB", "punkte": 1}, {"text": "Radius ist halbe Länge AB", "punkte": 1}], "zeilen": 4}, {"id": "up60-2a", "nr": "2a", "lernziel": "4", "typ": "offen", "titel": "Seiten im rechtwinkligen Dreieck", "frage": "c ist die Hypotenuse. a = 9 cm; b = 12 cm; c gesucht.", "punkte": 2, "musterloesung": ["c = √(9² + 12²) = √225 = 15 cm."], "kriterien": [{"text": "Passender Ansatz", "punkte": 1}, {"text": "Richtiges Ergebnis mit Einheit", "punkte": 1}], "zeilen": 4}, {"id": "up60-2b", "nr": "2b", "lernziel": "4", "typ": "offen", "titel": "Seiten im rechtwinkligen Dreieck", "frage": "c ist die Hypotenuse. c = 13 cm; a = 5 cm; b gesucht.", "punkte": 2, "musterloesung": ["b = √(13² - 5²) = √144 = 12 cm."], "kriterien": [{"text": "Passender Ansatz", "punkte": 1}, {"text": "Richtiges Ergebnis mit Einheit", "punkte": 1}], "zeilen": 4}, {"id": "up60-2c", "nr": "2c", "lernziel": "4", "typ": "offen", "titel": "Seiten im rechtwinkligen Dreieck", "frage": "c ist die Hypotenuse. a = 7 cm; b = 10 cm; c gesucht.", "punkte": 2, "musterloesung": ["c = √149 ≈ 12,21 cm."], "kriterien": [{"text": "Passender Ansatz", "punkte": 1}, {"text": "Richtiges Ergebnis mit Einheit", "punkte": 1}], "zeilen": 4}, {"id": "up60-3a", "nr": "3a", "lernziel": "8", "typ": "offen", "titel": "Strecke im Koordinatensystem", "frage": "Zeichne die Punkte A(1|1) und B(5|4) und ihre Verbindungsstrecke ein. Berechne die Länge. Eine Einheit entspricht 1 cm.", "punkte": 2, "musterloesung": ["Δx = 4, Δy = 3; AB = √25 = 5 cm."], "kriterien": [{"text": "Strecke korrekt eingezeichnet", "punkte": 1}, {"text": "Länge mit Pythagoras richtig berechnet", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg", "skizze": true}, {"id": "up60-3b", "nr": "3b", "lernziel": "8", "typ": "offen", "titel": "Strecke im Koordinatensystem", "frage": "Zeichne die Punkte C(2|8) und D(8|6) und ihre Verbindungsstrecke ein. Berechne die Länge. Eine Einheit entspricht 1 cm.", "punkte": 2, "musterloesung": ["Δx = 6, Δy = 2; CD = √40 ≈ 6,32 cm."], "kriterien": [{"text": "Strecke korrekt eingezeichnet", "punkte": 1}, {"text": "Länge mit Pythagoras richtig berechnet", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg", "skizze": true}, {"id": "up60-3c", "nr": "3c", "lernziel": "8", "typ": "offen", "titel": "Strecke im Koordinatensystem", "frage": "Zeichne die Punkte E(7|1) und F(10|7) und ihre Verbindungsstrecke ein. Berechne die Länge. Eine Einheit entspricht 1 cm.", "punkte": 2, "musterloesung": ["Δx = 3, Δy = 6; EF = √45 ≈ 6,71 cm."], "kriterien": [{"text": "Strecke korrekt eingezeichnet", "punkte": 1}, {"text": "Länge mit Pythagoras richtig berechnet", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg", "skizze": true}, {"id": "up60-4a", "nr": "4a", "lernziel": "11", "typ": "offen", "titel": "Würfelkörper", "frage": "Jeder kleine Würfel hat 2 cm Kantenlänge. Bestimme AB, BC und CD.", "punkte": 3, "musterloesung": ["AB = 8 cm, BC = 4 cm, CD = 4 cm."], "kriterien": [{"text": "AB = 8 cm", "punkte": 1}, {"text": "BC = 4 cm", "punkte": 1}, {"text": "CD = 4 cm", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg"}, {"id": "up60-4b", "nr": "4b", "lernziel": "11", "typ": "offen", "titel": "Bodendreieck", "frage": "Am Würfelkörper gilt AB = 8 cm, BC = CD = 4 cm. Zeichne das Dreieck ABC ein, markiere den rechten Winkel und berechne AC.", "punkte": 2, "musterloesung": ["Rechter Winkel bei B.", "AC = √(8² + 4²) = √80 ≈ 8,94 cm."], "kriterien": [{"text": "Dreieck ABC und rechter Winkel bei B", "punkte": 1}, {"text": "AC ≈ 8,94 cm mit Rechnung", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg", "skizze": true}, {"id": "up60-4c", "nr": "4c", "lernziel": "11", "typ": "offen", "titel": "Raumdreieck", "frage": "Am Würfelkörper gilt AB = 8 cm, BC = CD = 4 cm. Zeichne das Dreieck ACD ein. Berechne AD und erkläre, warum du Pythagoras zweimal brauchst.", "punkte": 3, "musterloesung": ["Rechter Winkel bei C.", "AD = √(80 + 4²) = √96 ≈ 9,80 cm.", "Zuerst die Bodenstrecke AC, danach die räumliche Diagonale AD unter Einbezug der Höhe."], "kriterien": [{"text": "Dreieck ACD richtig eingezeichnet", "punkte": 1}, {"text": "AD ≈ 9,80 cm mit Rechnung", "punkte": 1}, {"text": "Zwei rechtwinklige Dreiecke erklärt", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg", "skizze": true}, {"id": "up60-5a", "nr": "5a", "lernziel": "11", "typ": "offen", "titel": "Quader skizzieren", "frage": "Quader mit AB = 12 cm, BC = 9 cm und CD = 8 cm. Zeichne AC und AD sowie die zugehörigen rechten Winkel ein.", "punkte": 2, "musterloesung": ["AC ist die Bodendiagonale; rechter Winkel in ABC bei B.", "AD ist die Raumdiagonale; rechter Winkel in ACD bei C."], "kriterien": [{"text": "AC und rechter Winkel bei B", "punkte": 1}, {"text": "AD und rechter Winkel bei C", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-quader.svg", "skizze": true}, {"id": "up60-5b", "nr": "5b", "lernziel": "11", "typ": "offen", "titel": "Quader: Bodendiagonale", "frage": "AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne AC.", "punkte": 2, "musterloesung": ["AC = √(12² + 9²) = √225 = 15 cm."], "kriterien": [{"text": "Ansatz", "punkte": 1}, {"text": "Ergebnis 15 cm", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-quader.svg"}, {"id": "up60-5c", "nr": "5c", "lernziel": "11", "typ": "offen", "titel": "Quader: Raumdiagonale", "frage": "AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne AD.", "punkte": 2, "musterloesung": ["AD = √(12² + 9² + 8²) = √289 = 17 cm."], "kriterien": [{"text": "Ansatz", "punkte": 1}, {"text": "Ergebnis 17 cm", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-quader.svg"}, {"id": "up60-6a", "nr": "6a", "lernziel": "5", "typ": "offen", "titel": "Anlegeleiter", "frage": "Eine 5 m lange Leiter erreicht an einer senkrechten Wand 4,60 m Höhe. Zeichne eine Skizze und berechne den Abstand des Leiterfusses zur Wand.", "punkte": 3, "musterloesung": ["Leiter = Hypotenuse.", "x = √(5² - 4,60²) = √3,84 ≈ 1,96 m."], "kriterien": [{"text": "Passende rechtwinklige Skizze", "punkte": 1}, {"text": "Ansatz mit Subtraktion", "punkte": 1}, {"text": "Ergebnis ≈ 1,96 m", "punkte": 1}], "zeilen": 4, "skizze": true}, {"id": "up60-6b1", "nr": "6b1", "lernziel": "7", "typ": "offen", "titel": "Bockleiter: Ausladung", "frage": "Symmetrische Bockleiter: L = 2,50 m, h = 2,40 m. Berechne die gesamte Ausladung A.", "punkte": 3, "musterloesung": ["A : 2 = √(2,50² - 2,40²) = 0,70 m.", "A = 1,40 m."], "kriterien": [{"text": "Halbe Ausladung verwendet", "punkte": 1}, {"text": "Passender Ansatz", "punkte": 1}, {"text": "Ergebnis A = 1,40 m", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg"}, {"id": "up60-6b2", "nr": "6b2", "lernziel": "7", "typ": "offen", "titel": "Bockleiter: Leiterseite", "frage": "Symmetrische Bockleiter: h = 1,80 m, gesamte Ausladung A = 1,50 m. Berechne L.", "punkte": 3, "musterloesung": ["A : 2 = 0,75 m.", "L = √(1,80² + 0,75²) = 1,95 m."], "kriterien": [{"text": "Halbe Ausladung 0,75 m", "punkte": 1}, {"text": "Passender Ansatz", "punkte": 1}, {"text": "Ergebnis L = 1,95 m", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg"}, {"id": "up60-6c", "nr": "6c", "lernziel": "7", "typ": "offen", "titel": "Arbeitshöhe", "frage": "Warum ist die Arbeitshöhe grösser als die senkrechte Höhe der Leiter?", "punkte": 1, "musterloesung": ["Körpergrösse und Reichweite der Person kommen hinzu."], "kriterien": [{"text": "Zusätzliche Reichweite erklärt", "punkte": 1}], "zeilen": 4}, {"id": "up60-7a", "nr": "7a", "lernziel": "11", "typ": "offen", "titel": "Elfmeter in die obere Ecke", "frage": "Tor: 7,32 m breit, 2,44 m hoch. Ball: mittig 11 m vor der Torlinie. Berechne zuerst die Bodenstrecke zum Pfosten, dann die geradlinige Flugbahn zur oberen Ecke.", "punkte": 4, "musterloesung": ["Seitlicher Abstand: 7,32 : 2 = 3,66 m.", "d² = 11² + 3,66² = 134,3956 → d ≈ 11,59 m.", "f² = d² + 2,44² = 140,3492 → f ≈ 11,85 m."], "kriterien": [{"text": "Halbe Torbreite 3,66 m", "punkte": 1}, {"text": "Bodenstrecke ≈ 11,59 m", "punkte": 1}, {"text": "Passender Ansatz für die Flugbahn", "punkte": 1}, {"text": "Flugbahn ≈ 11,85 m", "punkte": 1}], "zeilen": 4, "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg"}, {"id": "up60-7b", "nr": "7b", "lernziel": "5", "typ": "offen", "titel": "Flugzeit", "frage": "Berechne bei der geradlinigen Flugbahn √140,3492 m und einer konstanten Ballgeschwindigkeit von 25 m/s die Flugzeit.", "punkte": 2, "musterloesung": ["t = Strecke : Geschwindigkeit = √140,3492 : 25 ≈ 0,47 s."], "kriterien": [{"text": "Zeit = Strecke : Geschwindigkeit", "punkte": 1}, {"text": "Ergebnis ≈ 0,47 s", "punkte": 1}], "zeilen": 4}, {"id": "up60-7c", "nr": "7c", "lernziel": "5", "typ": "offen", "titel": "Torhüter", "frage": "Welche Schwierigkeit ergibt sich aus einer Flugzeit von etwa 0,47 s? Was muss der Torhüter deshalb tun?", "punkte": 2, "musterloesung": ["Sehr wenig Zeit für Wahrnehmen, Reaktion und Bewegung.", "Die Richtung früh einschätzen und die Bewegung früh beginnen."], "kriterien": [{"text": "Kurze Reaktions- und Bewegungszeit erklärt", "punkte": 1}, {"text": "Frühes Einschätzen und Bewegen genannt", "punkte": 1}], "zeilen": 4}, {"id": "up60-8", "nr": "8", "lernziel": "11", "typ": "offen", "titel": "Stab in der Schachtel", "frage": "Eine Schachtel hat die Innenmasse 400 mm × 300 mm × 200 mm. Ein sehr dünner, gerader Stab ist 550 mm lang. Passt er vollständig hinein? Berechne die längste mögliche Strecke und begründe.", "punkte": 4, "musterloesung": ["r = √(400² + 300² + 200²) = √290000 ≈ 538,52 mm.", "550 mm > 538,52 mm: Der Stab passt nicht vollständig hinein."], "kriterien": [{"text": "Raumdiagonale als Ansatz", "punkte": 1}, {"text": "Korrekte Rechnung", "punkte": 1}, {"text": "Ergebnis ≈ 538,52 mm", "punkte": 1}, {"text": "Begründetes Nein", "punkte": 1}], "zeilen": 4}]}
-  ]
+    {
+      "id": "uebungspruefung-60",
+      "titel": "Übungsprüfung Thales und Pythagoras - 60 Punkte",
+      "richtzeit": 60,
+      "hinweis": "Passend zur fünfseitigen PDF-Prüfung unter Material. Taschenrechner, Lineal und Geodreieck erlaubt. Rechenwege notieren; Skizzen auf Papier zeichnen. Längen und Zeiten auf zwei Dezimalstellen runden, vorher ungerundet weiterrechnen. Offene Aufgaben anhand der Lösungen und Kriterien selbst bewerten.",
+      "aufgaben": [
+        {
+          "id": "up60-1a",
+          "nr": "1a",
+          "lernziel": "2",
+          "typ": "offen",
+          "titel": "Thales und Winkel",
+          "frage": "AB ist ein Durchmesser; C liegt auf dem Kreis. Berechne β und γ.",
+          "punkte": 2,
+          "musterloesung": [
+            "γ = 90° nach Thales.",
+            "β = 180° - 90° - 38° = 52°."
+          ],
+          "kriterien": [
+            {
+              "text": "γ = 90°",
+              "punkte": 1
+            },
+            {
+              "text": "β = 52°",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-thales.svg"
+        },
+        {
+          "id": "up60-1b",
+          "nr": "1b",
+          "lernziel": "2",
+          "typ": "offen",
+          "titel": "Zwei Thalesdreiecke",
+          "frage": "AC ist ein Durchmesser. B und D liegen auf dem Kreis. Berechne α, β, γ und δ.",
+          "punkte": 4,
+          "musterloesung": [
+            "γ = δ = 90° (Thales).",
+            "α = 90° - 64° = 26°.",
+            "β = 90° - 47° = 43°."
+          ],
+          "kriterien": [
+            {
+              "text": "α = 26°",
+              "punkte": 1
+            },
+            {
+              "text": "β = 43°",
+              "punkte": 1
+            },
+            {
+              "text": "γ = 90°",
+              "punkte": 1
+            },
+            {
+              "text": "δ = 90°",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-thales-doppelt.svg"
+        },
+        {
+          "id": "up60-1c",
+          "nr": "1c",
+          "lernziel": "2",
+          "typ": "offen",
+          "titel": "Richtig oder falsch?",
+          "frage": "Begründe beide Aussagen: 1. Jedes Dreieck mit drei Eckpunkten auf einem Kreis ist rechtwinklig. 2. Die Hypotenuse liegt dem rechten Winkel gegenüber.",
+          "punkte": 4,
+          "musterloesung": [
+            "1. Falsch: Eine Dreiecksseite muss ein Durchmesser sein.",
+            "2. Richtig: Die dem rechten Winkel gegenüberliegende Seite heisst Hypotenuse."
+          ],
+          "kriterien": [
+            {
+              "text": "Erste Aussage falsch und begründet",
+              "punkte": 2
+            },
+            {
+              "text": "Zweite Aussage richtig und begründet",
+              "punkte": 2
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-1d",
+          "nr": "1d",
+          "lernziel": "2",
+          "typ": "offen",
+          "titel": "Thaleskreis beschreiben",
+          "frage": "ABC hat bei C einen rechten Winkel. Beschreibe Mittelpunkt und Radius des Thaleskreises über AB.",
+          "punkte": 2,
+          "musterloesung": [
+            "M ist die Mitte von AB.",
+            "Radius = AB : 2."
+          ],
+          "kriterien": [
+            {
+              "text": "Mittelpunkt in der Mitte von AB",
+              "punkte": 1
+            },
+            {
+              "text": "Radius ist halbe Länge AB",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-2a",
+          "nr": "2a",
+          "lernziel": "4",
+          "typ": "offen",
+          "titel": "Seiten im rechtwinkligen Dreieck",
+          "frage": "c ist die Hypotenuse. a = 9 cm; b = 12 cm; c gesucht.",
+          "punkte": 2,
+          "musterloesung": [
+            "c = √(9² + 12²) = √225 = 15 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Passender Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiges Ergebnis mit Einheit",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-2b",
+          "nr": "2b",
+          "lernziel": "4",
+          "typ": "offen",
+          "titel": "Seiten im rechtwinkligen Dreieck",
+          "frage": "c ist die Hypotenuse. c = 13 cm; a = 5 cm; b gesucht.",
+          "punkte": 2,
+          "musterloesung": [
+            "b = √(13² - 5²) = √144 = 12 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Passender Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiges Ergebnis mit Einheit",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-2c",
+          "nr": "2c",
+          "lernziel": "4",
+          "typ": "offen",
+          "titel": "Seiten im rechtwinkligen Dreieck",
+          "frage": "c ist die Hypotenuse. a = 7 cm; b = 10 cm; c gesucht.",
+          "punkte": 2,
+          "musterloesung": [
+            "c = √149 ≈ 12,21 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Passender Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Richtiges Ergebnis mit Einheit",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-3a",
+          "nr": "3a",
+          "lernziel": "8",
+          "typ": "offen",
+          "titel": "Strecke im Koordinatensystem",
+          "frage": "Zeichne die Punkte A(1|1) und B(5|4) und ihre Verbindungsstrecke ein. Berechne die Länge. Eine Einheit entspricht 1 cm.",
+          "punkte": 2,
+          "musterloesung": [
+            "Δx = 4, Δy = 3; AB = √25 = 5 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Strecke korrekt eingezeichnet",
+              "punkte": 1
+            },
+            {
+              "text": "Länge mit Pythagoras richtig berechnet",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg",
+          "skizze": true
+        },
+        {
+          "id": "up60-3b",
+          "nr": "3b",
+          "lernziel": "8",
+          "typ": "offen",
+          "titel": "Strecke im Koordinatensystem",
+          "frage": "Zeichne die Punkte C(2|8) und D(8|6) und ihre Verbindungsstrecke ein. Berechne die Länge. Eine Einheit entspricht 1 cm.",
+          "punkte": 2,
+          "musterloesung": [
+            "Δx = 6, Δy = 2; CD = √40 ≈ 6,32 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Strecke korrekt eingezeichnet",
+              "punkte": 1
+            },
+            {
+              "text": "Länge mit Pythagoras richtig berechnet",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg",
+          "skizze": true
+        },
+        {
+          "id": "up60-3c",
+          "nr": "3c",
+          "lernziel": "8",
+          "typ": "offen",
+          "titel": "Strecke im Koordinatensystem",
+          "frage": "Zeichne die Punkte E(7|1) und F(10|7) und ihre Verbindungsstrecke ein. Berechne die Länge. Eine Einheit entspricht 1 cm.",
+          "punkte": 2,
+          "musterloesung": [
+            "Δx = 3, Δy = 6; EF = √45 ≈ 6,71 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Strecke korrekt eingezeichnet",
+              "punkte": 1
+            },
+            {
+              "text": "Länge mit Pythagoras richtig berechnet",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-koordinaten.svg",
+          "skizze": true
+        },
+        {
+          "id": "up60-4a",
+          "nr": "4a",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Würfelkörper",
+          "frage": "Jeder kleine Würfel hat 2 cm Kantenlänge. Bestimme AB, BC und CD.",
+          "punkte": 3,
+          "musterloesung": [
+            "AB = 8 cm, BC = 4 cm, CD = 4 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "AB = 8 cm",
+              "punkte": 1
+            },
+            {
+              "text": "BC = 4 cm",
+              "punkte": 1
+            },
+            {
+              "text": "CD = 4 cm",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg"
+        },
+        {
+          "id": "up60-4b",
+          "nr": "4b",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Bodendreieck",
+          "frage": "Am Würfelkörper gilt AB = 8 cm, BC = CD = 4 cm. Zeichne das Dreieck ABC ein, markiere den rechten Winkel und berechne AC.",
+          "punkte": 2,
+          "musterloesung": [
+            "Rechter Winkel bei B.",
+            "AC = √(8² + 4²) = √80 ≈ 8,94 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Dreieck ABC und rechter Winkel bei B",
+              "punkte": 1
+            },
+            {
+              "text": "AC ≈ 8,94 cm mit Rechnung",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg",
+          "skizze": true
+        },
+        {
+          "id": "up60-4c",
+          "nr": "4c",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Raumdreieck",
+          "frage": "Am Würfelkörper gilt AB = 8 cm, BC = CD = 4 cm. Zeichne das Dreieck ACD ein. Berechne AD und erkläre, warum du Pythagoras zweimal brauchst.",
+          "punkte": 3,
+          "musterloesung": [
+            "Rechter Winkel bei C.",
+            "AD = √(80 + 4²) = √96 ≈ 9,80 cm.",
+            "Zuerst die Bodenstrecke AC, danach die räumliche Diagonale AD unter Einbezug der Höhe."
+          ],
+          "kriterien": [
+            {
+              "text": "Dreieck ACD richtig eingezeichnet",
+              "punkte": 1
+            },
+            {
+              "text": "AD ≈ 9,80 cm mit Rechnung",
+              "punkte": 1
+            },
+            {
+              "text": "Zwei rechtwinklige Dreiecke erklärt",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-wuerfelkoerper.svg",
+          "skizze": true
+        },
+        {
+          "id": "up60-5a",
+          "nr": "5a",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Quader skizzieren",
+          "frage": "Quader mit AB = 12 cm, BC = 9 cm und CD = 8 cm. Zeichne AC und AD sowie die zugehörigen rechten Winkel ein.",
+          "punkte": 2,
+          "musterloesung": [
+            "AC ist die Bodendiagonale; rechter Winkel in ABC bei B.",
+            "AD ist die Raumdiagonale; rechter Winkel in ACD bei C."
+          ],
+          "kriterien": [
+            {
+              "text": "AC und rechter Winkel bei B",
+              "punkte": 1
+            },
+            {
+              "text": "AD und rechter Winkel bei C",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-quader.svg",
+          "skizze": true
+        },
+        {
+          "id": "up60-5b",
+          "nr": "5b",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Quader: Bodendiagonale",
+          "frage": "AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne AC.",
+          "punkte": 2,
+          "musterloesung": [
+            "AC = √(12² + 9²) = √225 = 15 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis 15 cm",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-quader.svg"
+        },
+        {
+          "id": "up60-5c",
+          "nr": "5c",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Quader: Raumdiagonale",
+          "frage": "AB = 12 cm, BC = 9 cm, CD = 8 cm. Berechne AD.",
+          "punkte": 2,
+          "musterloesung": [
+            "AD = √(12² + 9² + 8²) = √289 = 17 cm."
+          ],
+          "kriterien": [
+            {
+              "text": "Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis 17 cm",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-quader.svg"
+        },
+        {
+          "id": "up60-6a",
+          "nr": "6a",
+          "lernziel": "5",
+          "typ": "offen",
+          "titel": "Anlegeleiter",
+          "frage": "Eine 5 m lange Leiter erreicht an einer senkrechten Wand 4,60 m Höhe. Zeichne eine Skizze und berechne den Abstand des Leiterfusses zur Wand.",
+          "punkte": 3,
+          "musterloesung": [
+            "Leiter = Hypotenuse.",
+            "x = √(5² - 4,60²) = √3,84 ≈ 1,96 m."
+          ],
+          "kriterien": [
+            {
+              "text": "Passende rechtwinklige Skizze",
+              "punkte": 1
+            },
+            {
+              "text": "Ansatz mit Subtraktion",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis ≈ 1,96 m",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "skizze": true
+        },
+        {
+          "id": "up60-6b1",
+          "nr": "6b1",
+          "lernziel": "7",
+          "typ": "offen",
+          "titel": "Bockleiter: Ausladung",
+          "frage": "Symmetrische Bockleiter: L = 2,50 m, h = 2,40 m. Berechne die gesamte Ausladung A.",
+          "punkte": 3,
+          "musterloesung": [
+            "A : 2 = √(2,50² - 2,40²) = 0,70 m.",
+            "A = 1,40 m."
+          ],
+          "kriterien": [
+            {
+              "text": "Halbe Ausladung verwendet",
+              "punkte": 1
+            },
+            {
+              "text": "Passender Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis A = 1,40 m",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg"
+        },
+        {
+          "id": "up60-6b2",
+          "nr": "6b2",
+          "lernziel": "7",
+          "typ": "offen",
+          "titel": "Bockleiter: Leiterseite",
+          "frage": "Symmetrische Bockleiter: h = 1,80 m, gesamte Ausladung A = 1,50 m. Berechne L.",
+          "punkte": 3,
+          "musterloesung": [
+            "A : 2 = 0,75 m.",
+            "L = √(1,80² + 0,75²) = 1,95 m."
+          ],
+          "kriterien": [
+            {
+              "text": "Halbe Ausladung 0,75 m",
+              "punkte": 1
+            },
+            {
+              "text": "Passender Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis L = 1,95 m",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-bockleiter.svg"
+        },
+        {
+          "id": "up60-6c",
+          "nr": "6c",
+          "lernziel": "7",
+          "typ": "offen",
+          "titel": "Arbeitshöhe",
+          "frage": "Warum ist die Arbeitshöhe grösser als die senkrechte Höhe der Leiter?",
+          "punkte": 1,
+          "musterloesung": [
+            "Körpergrösse und Reichweite der Person kommen hinzu."
+          ],
+          "kriterien": [
+            {
+              "text": "Zusätzliche Reichweite erklärt",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-7a",
+          "nr": "7a",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Elfmeter in die obere Ecke",
+          "frage": "Tor: 7,32 m breit, 2,44 m hoch. Ball: mittig 11 m vor der Torlinie. Berechne zuerst die Bodenstrecke zum Pfosten, dann die geradlinige Flugbahn zur oberen Ecke.",
+          "punkte": 4,
+          "musterloesung": [
+            "Seitlicher Abstand: 7,32 : 2 = 3,66 m.",
+            "d² = 11² + 3,66² = 134,3956 → d ≈ 11,59 m.",
+            "f² = d² + 2,44² = 140,3492 → f ≈ 11,85 m."
+          ],
+          "kriterien": [
+            {
+              "text": "Halbe Torbreite 3,66 m",
+              "punkte": 1
+            },
+            {
+              "text": "Bodenstrecke ≈ 11,59 m",
+              "punkte": 1
+            },
+            {
+              "text": "Passender Ansatz für die Flugbahn",
+              "punkte": 1
+            },
+            {
+              "text": "Flugbahn ≈ 11,85 m",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4,
+          "bild": "content/img/mathe-pythagoras/pruefung-elfmeter.svg"
+        },
+        {
+          "id": "up60-7b",
+          "nr": "7b",
+          "lernziel": "5",
+          "typ": "offen",
+          "titel": "Flugzeit",
+          "frage": "Berechne bei der geradlinigen Flugbahn √140,3492 m und einer konstanten Ballgeschwindigkeit von 25 m/s die Flugzeit.",
+          "punkte": 2,
+          "musterloesung": [
+            "t = Strecke : Geschwindigkeit = √140,3492 : 25 ≈ 0,47 s."
+          ],
+          "kriterien": [
+            {
+              "text": "Zeit = Strecke : Geschwindigkeit",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis ≈ 0,47 s",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-7c",
+          "nr": "7c",
+          "lernziel": "5",
+          "typ": "offen",
+          "titel": "Torhüter",
+          "frage": "Welche Schwierigkeit ergibt sich aus einer Flugzeit von etwa 0,47 s? Was muss der Torhüter deshalb tun?",
+          "punkte": 2,
+          "musterloesung": [
+            "Sehr wenig Zeit für Wahrnehmen, Reaktion und Bewegung.",
+            "Die Richtung früh einschätzen und die Bewegung früh beginnen."
+          ],
+          "kriterien": [
+            {
+              "text": "Kurze Reaktions- und Bewegungszeit erklärt",
+              "punkte": 1
+            },
+            {
+              "text": "Frühes Einschätzen und Bewegen genannt",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        },
+        {
+          "id": "up60-8",
+          "nr": "8",
+          "lernziel": "11",
+          "typ": "offen",
+          "titel": "Stab in der Schachtel",
+          "frage": "Eine Schachtel hat die Innenmasse 400 mm × 300 mm × 200 mm. Ein sehr dünner, gerader Stab ist 550 mm lang. Passt er vollständig hinein? Berechne die längste mögliche Strecke und begründe.",
+          "punkte": 4,
+          "musterloesung": [
+            "r = √(400² + 300² + 200²) = √290000 ≈ 538,52 mm.",
+            "550 mm > 538,52 mm: Der Stab passt nicht vollständig hinein."
+          ],
+          "kriterien": [
+            {
+              "text": "Raumdiagonale als Ansatz",
+              "punkte": 1
+            },
+            {
+              "text": "Korrekte Rechnung",
+              "punkte": 1
+            },
+            {
+              "text": "Ergebnis ≈ 538,52 mm",
+              "punkte": 1
+            },
+            {
+              "text": "Begründetes Nein",
+              "punkte": 1
+            }
+          ],
+          "zeilen": 4
+        }
+      ]
+    },
+    {
+      "id": "grundlagentest-32",
+      "titel": "Thales und Pythagoras - Grundlagentest III",
+      "richtzeit": 45,
+      "hinweis": "32 Punkte. Zeichnungen auf Papier, offene Aufgaben mit Kriterien selbst bewerten. Taschenrechner, Lineal und Zirkel erlaubt; ohne Dossier. Bei Kreisen π-Taste nutzen und auf zwei Dezimalstellen runden. Eigene Lernziele; schulische Prüfungsziele noch nicht abgeglichen.",
+      "aufgaben": [
+        {
+          "id": "p1",
+          "nr": "1",
+          "typ": "offen",
+          "lernziel": "1",
+          "titel": "Katheten und Hypotenuse erkennen",
+          "frage": "Zeichne ein rechtwinkliges Dreieck und beschrifte beide Katheten sowie die Hypotenuse c.",
+          "punkte": 4,
+          "musterloesung": "Geschlossenes Dreieck\nRechter Winkel korrekt markiert\nKatheten korrekt bezeichnet\nHypotenuse gegenüber dem rechten Winkel",
+          "kriterien": [
+            {
+              "text": "Geschlossenes Dreieck",
+              "punkte": 1
+            },
+            {
+              "text": "Rechter Winkel korrekt markiert",
+              "punkte": 1
+            },
+            {
+              "text": "Katheten korrekt bezeichnet",
+              "punkte": 1
+            },
+            {
+              "text": "Hypotenuse gegenüber dem rechten Winkel",
+              "punkte": 1
+            }
+          ],
+          "skizze": true,
+          "zeilen": 6
+        },
+        {
+          "id": "p2",
+          "nr": "2",
+          "typ": "offen",
+          "lernziel": "3",
+          "titel": "Den Satz des Pythagoras mit Flächen erklären",
+          "frage": "Skizziere ein 3-4-5-Dreieck mit drei Seitenquadraten und beschrifte deren Flächen.",
+          "punkte": 4,
+          "musterloesung": "Rechtwinkliges Dreieck\nKathetenquadrate 9 und 16 cm²\nHypotenusenquadrat 25 cm²\n9 + 16 = 25",
+          "kriterien": [
+            {
+              "text": "Rechtwinkliges Dreieck",
+              "punkte": 1
+            },
+            {
+              "text": "Kathetenquadrate 9 und 16 cm²",
+              "punkte": 1
+            },
+            {
+              "text": "Hypotenusenquadrat 25 cm²",
+              "punkte": 1
+            },
+            {
+              "text": "9 + 16 = 25",
+              "punkte": 1
+            }
+          ],
+          "skizze": true,
+          "zeilen": 6
+        },
+        {
+          "id": "p3",
+          "nr": "3",
+          "typ": "offen",
+          "lernziel": "4",
+          "titel": "Die Hypotenuse berechnen",
+          "frage": "Berechne c bei a = 7 cm und b = 24 cm. Prüfe, ob das Ergebnis plausibel ist.",
+          "punkte": 4,
+          "musterloesung": "c² = 7² + 24²\nc² = 625\nc = 25 cm\n25 ist grösser als 7 und 24",
+          "kriterien": [
+            {
+              "text": "c² = 7² + 24²",
+              "punkte": 1
+            },
+            {
+              "text": "c² = 625",
+              "punkte": 1
+            },
+            {
+              "text": "c = 25 cm",
+              "punkte": 1
+            },
+            {
+              "text": "25 ist grösser als 7 und 24",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 6
+        },
+        {
+          "id": "p4",
+          "nr": "4",
+          "typ": "offen",
+          "lernziel": "4",
+          "titel": "Eine fehlende Kathete berechnen",
+          "frage": "Berechne a bei c = 15 cm und b = 9 cm. Schreibe Formel und Rechenweg.",
+          "punkte": 4,
+          "musterloesung": "a² = c² - b²\na² = 225 - 81\na = √144\na = 12 cm",
+          "kriterien": [
+            {
+              "text": "a² = c² - b²",
+              "punkte": 1
+            },
+            {
+              "text": "a² = 225 - 81",
+              "punkte": 1
+            },
+            {
+              "text": "a = √144",
+              "punkte": 1
+            },
+            {
+              "text": "a = 12 cm",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 6
+        },
+        {
+          "id": "p5",
+          "nr": "5",
+          "typ": "offen",
+          "lernziel": "10",
+          "titel": "Rechtwinkligkeit durch Rechnen prüfen",
+          "frage": "Prüfe die Seiten 9, 12 und 15 cm auf Rechtwinkligkeit.",
+          "punkte": 4,
+          "musterloesung": "15 als längste Seite gewählt\n9² + 12² = 225\n15² = 225\nGleichheit, also rechtwinklig",
+          "kriterien": [
+            {
+              "text": "15 als längste Seite gewählt",
+              "punkte": 1
+            },
+            {
+              "text": "9² + 12² = 225",
+              "punkte": 1
+            },
+            {
+              "text": "15² = 225",
+              "punkte": 1
+            },
+            {
+              "text": "Gleichheit, also rechtwinklig",
+              "punkte": 1
+            }
+          ],
+          "skizze": false,
+          "zeilen": 6
+        },
+        {
+          "id": "p6",
+          "nr": "6",
+          "typ": "offen",
+          "lernziel": "2",
+          "titel": "Den Satz des Thales anwenden",
+          "frage": "Konstruiere über AB = 8 cm einen Thales-Halbkreis. Wähle C und markiere den rechten Winkel.",
+          "punkte": 4,
+          "musterloesung": "AB = 8 cm\nMittelpunkt und Radius 4 cm\nC auf dem Bogen und Verbindungen\nRechter Winkel bei C",
+          "kriterien": [
+            {
+              "text": "AB = 8 cm",
+              "punkte": 1
+            },
+            {
+              "text": "Mittelpunkt und Radius 4 cm",
+              "punkte": 1
+            },
+            {
+              "text": "C auf dem Bogen und Verbindungen",
+              "punkte": 1
+            },
+            {
+              "text": "Rechter Winkel bei C",
+              "punkte": 1
+            }
+          ],
+          "skizze": true,
+          "zeilen": 6
+        },
+        {
+          "id": "p7",
+          "nr": "7",
+          "typ": "offen",
+          "lernziel": "11",
+          "titel": "Pythagoras in Rechtecken und Körpern einsetzen",
+          "frage": "Zeichne ein Rechteck 5 cm mal 12 cm mit Diagonale und berechne deren Länge.",
+          "punkte": 4,
+          "musterloesung": "Rechteck mit Massen\nDiagonale eingezeichnet\nd² = 25 + 144\nd = 13 cm",
+          "kriterien": [
+            {
+              "text": "Rechteck mit Massen",
+              "punkte": 1
+            },
+            {
+              "text": "Diagonale eingezeichnet",
+              "punkte": 1
+            },
+            {
+              "text": "d² = 25 + 144",
+              "punkte": 1
+            },
+            {
+              "text": "d = 13 cm",
+              "punkte": 1
+            }
+          ],
+          "skizze": true,
+          "zeilen": 6
+        },
+        {
+          "id": "p8",
+          "nr": "8",
+          "typ": "offen",
+          "lernziel": "5",
+          "titel": "Textaufgaben mit einer Skizze lösen",
+          "frage": "Ein 15 m langes Seil reicht vom Boden zu einem Mast. Der Bodenabstand beträgt 9 m. Skizziere und berechne die Höhe.",
+          "punkte": 4,
+          "musterloesung": "Rechtwinklige Skizze mit Seil als Hypotenuse\nh² = 15² - 9²\nh = √144 = 12\nHöhe 12 m mit Antwortsatz",
+          "kriterien": [
+            {
+              "text": "Rechtwinklige Skizze mit Seil als Hypotenuse",
+              "punkte": 1
+            },
+            {
+              "text": "h² = 15² - 9²",
+              "punkte": 1
+            },
+            {
+              "text": "h = √144 = 12",
+              "punkte": 1
+            },
+            {
+              "text": "Höhe 12 m mit Antwortsatz",
+              "punkte": 1
+            }
+          ],
+          "skizze": true,
+          "zeilen": 6
+        }
+      ]
+    }
+  ],
+  "referenzen": [
+    {
+      "titel": "LMVZ: öffentliche Themenübersicht Mathematik 2",
+      "url": "https://003.lmvz.ch/lehrmittelsites/mathe_sek/de/m2/index.html"
+    },
+    {
+      "titel": "Arbeitsheft III: Produkt und Niveau",
+      "url": "https://shop.lmvz.ch/de/Katalog/Mathematik-Sekundarstufe-I/Mathematik-2-Sekundarstufe-I-Arbeitsheft-III-6722.html"
+    }
+  ],
+  "lernzielBasis": "selbst-formuliert"
 }

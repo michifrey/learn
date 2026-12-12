@@ -685,21 +685,21 @@
       ]
     },
     {
-      "id": "mathe2-thales-pythagoras",
+      "id": "mathe-pythagoras",
       "fach": "mathe",
       "klasse": 8,
       "stufen": [],
-      "mathematik2Kapitel": 2,
-      "kapitel": "Mathematik 2 · Kapitel 2 · Niveau III",
       "titel": "Thales und Pythagoras",
-      "untertitel": "Rechtwinklige Dreiecke erkennen, zeichnen und berechnen · Grundlagen III",
-      "datei": "themen/mathe2-thales-pythagoras.json",
-      "lernzielBasis": "selbst-formuliert",
+      "untertitel": "Grundlagen, Simulatoren, Übungen und Prüfungsvorbereitung",
+      "datei": "themen/mathe-pythagoras.json",
       "angebot": [
-        "9 Kapitel",
-        "24 Übungen",
-        "1 Prüfung"
-      ]
+        "14 Kapitel",
+        "106 Übungen",
+        "5 Prüfungen"
+      ],
+      "mathematik2Kapitel": 2,
+      "kapitel": "Mathematik 2 · Kapitel 2",
+      "lernzielBasis": "selbst-formuliert"
     },
     {
       "id": "mathe2-zuordnungen-proportionalitaet",
@@ -818,20 +818,6 @@
         "9 Kapitel",
         "24 Übungen",
         "1 Prüfung"
-      ]
-    },
-    {
-      "id": "mathe-pythagoras",
-      "fach": "mathe",
-      "klasse": 8,
-      "stufen": [],
-      "titel": "Satz des Pythagoras",
-      "untertitel": "Thales und Pythagoras - Probeprüfung und Training passend zum Schultest",
-      "datei": "themen/mathe-pythagoras.json",
-      "angebot": [
-        "14 Kapitel",
-        "82 Übungen",
-        "4 Prüfungen"
       ]
     },
     {
@@ -1216,5 +1202,53 @@
         "url": "https://www.sbfi.admin.ch/de/berufsmaturitaet"
       }
     }
-  ]
+  ],
+  "themenAliase": {
+    "mathe2-thales-pythagoras": {
+      "ziel": "mathe-pythagoras",
+      "lernziele": {
+        "1": "1",
+        "2": "3",
+        "3": "4",
+        "4": "4",
+        "5": "10",
+        "6": "2",
+        "7": "11",
+        "8": "5"
+      },
+      "kapitel": {
+        "lz-1": "dreieck",
+        "lz-2": "flaechensatz",
+        "lz-3": "hypotenuse",
+        "lz-4": "kathete",
+        "lz-5": "fehler",
+        "lz-6": "thales",
+        "lz-7": "pythagoras-im-raum",
+        "lz-8": "rechenplan",
+        "lernspick": "merkblatt"
+      },
+      "karten": {
+        "k0": "grundlagen-k0",
+        "k1": "grundlagen-k1",
+        "k2": "grundlagen-k2",
+        "k3": "grundlagen-k3",
+        "k4": "grundlagen-k4",
+        "k5": "grundlagen-k5",
+        "k6": "grundlagen-k6",
+        "k7": "grundlagen-k7",
+        "k8": "grundlagen-k8",
+        "k9": "grundlagen-k9",
+        "k10": "grundlagen-k10",
+        "k11": "grundlagen-k11",
+        "lz-1": "lz-1",
+        "lz-2": "lz-3",
+        "lz-3": "lz-4",
+        "lz-4": "lz-4",
+        "lz-5": "lz-10",
+        "lz-6": "lz-2",
+        "lz-7": "lz-11",
+        "lz-8": "lz-5"
+      }
+    }
+  }
 }
