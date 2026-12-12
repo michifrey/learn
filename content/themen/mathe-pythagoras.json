@@ -62,6 +62,72 @@
   ],
 
   "lernen": [
+{
+  "id": "pruefung-nachbesprechen",
+  "titel": "Prüfung nachbesprechen: die nächsten Schritte",
+  "lernziele": [
+    "2",
+    "5",
+    "7",
+    "8",
+    "10",
+    "11"
+  ],
+  "intro": "Suche die Ursache eines Fehlers und übe dann genau diesen Schritt. Die neue Probeprüfung B findest du unter Testprüfung.",
+  "bloecke": [
+    {
+      "t": "tabelle",
+      "kopf": [
+        "Fehlerbild",
+        "So gehst du vor"
+      ],
+      "zeilen": [
+        [
+          "Thalesbereiche passen nicht zu beiden Bedingungen",
+          "Für jede Strecke einen Kreis zeichnen. Stumpf: innerhalb. Spitz: ausserhalb. Dann nur den gemeinsamen Bereich markieren."
+        ],
+        [
+          "Flächendiagonale statt Körperdiagonale berechnet",
+          "Bodendreieck zeichnen und danach die Höhe ergänzen: r² = Länge² + Tiefe² + Höhe²."
+        ],
+        [
+          "Wurzel zu früh gerundet",
+          "Exakt bedeutet: √48 = 4√3 stehen lassen. Ist eine Näherung verlangt, erst das Schlussresultat runden."
+        ],
+        [
+          "Eine Höhe berechnet, die Fläche vergessen",
+          "Jeden Teilauftrag abhaken: h bestimmen; danach A = g × h / 2. Längen in m, Flächen in m²."
+        ],
+        [
+          "Pyramidenkante mit Flächenhöhe verwechselt",
+          "Grundflächenmitte mit der Seitenmitte verbinden: hₛ = √(h² + (a/2)²). Danach M = 4 × a × hₛ / 2."
+        ],
+        [
+          "Seiten gefunden, Umfang falsch addiert",
+          "Alle drei Längen ungerundet addieren. Erst die Summe runden und mit einer Überschlagsrechnung prüfen."
+        ],
+        [
+          "Baumhöhe nur ungefähr angegeben",
+          "Stammrest zur Länge des abgeknickten Teils addieren. Auf cm genau in Metern heisst: zwei Nachkommastellen."
+        ]
+      ]
+    },
+    {
+      "t": "schritte",
+      "titel": "Drei kurze Trainingsrunden",
+      "items": [
+        "10 Minuten: Thaleskreise und Winkel. Begründe jeden Winkel mit einem Satz.",
+        "15 Minuten: Flächendiagonale, Körperdiagonale und Pyramide. Zeichne jeweils das verwendete rechtwinklige Dreieck.",
+        "10 Minuten: exakte Wurzeln, Einheiten und Runden. Danach Probeprüfung B ohne Unterlagen in 50 Minuten lösen."
+      ]
+    },
+    {
+      "t": "merke",
+      "titel": "Vor der Abgabe",
+      "text": "Habe ich alle Teilaufträge gelöst? Ist meine Hypotenuse die längste Seite? Passen Länge und Flächeneinheit? Habe ich die verlangte Genauigkeit eingehalten?"
+    }
+  ]
+},
     {
       "id": "dreieck", "titel": "Das rechtwinklige Dreieck", "lernziele": ["1"],
       "intro": "Zuerst den rechten Winkel finden. Erst danach die Seiten zuordnen.",
@@ -931,6 +997,387 @@
   ],
 
   "pruefungen": [
+{
+  "id": "probe-b-40",
+  "titel": "Probeprüfung B: Thales, Pythagoras und Körper - 40 Punkte",
+  "richtzeit": 50,
+  "hinweis": "Neue Aufgaben im Stil der Schulprüfung. Papier, Taschenrechner, Zirkel und Geodreieck bereitlegen. Beschrifte Skizzen, zeige Rechenwege und rechne mit exakten Werten weiter. Runde erst das Schlussresultat wie verlangt. Die Lösungen erscheinen nach der Abgabe; bewerte danach jeden Rechenschritt mit den Kriterien. Prüfung und Lösungen kannst du in der Übersicht getrennt ausdrucken.",
+  "aufgaben": [
+    {
+      "id": "probe-b-1",
+      "nr": "1",
+      "titel": "Zwei Thaleskreise: gemeinsamer Bereich",
+      "typ": "offen",
+      "lernziel": "2",
+      "frage": "Zeichne die Thaleskreise über AB und BC. Markiere im Innern des Vierecks alle Punkte P, für die ∠APB stumpf und gleichzeitig ∠BPC spitz ist. Begründe, ob die Kreislinien dazugehören.",
+      "punkte": 4,
+      "musterloesung": [
+        "∠APB ist stumpf: P liegt innerhalb des Kreises mit Durchmesser AB.",
+        "∠BPC ist spitz: P liegt ausserhalb des Kreises mit Durchmesser BC.",
+        "Markiere nur die Schnittmenge dieser Bereiche im Viereck. Punkte auf den Kreislinien und auf den Geraden AB oder BC sind ausgeschlossen."
+      ],
+      "kriterien": [
+        {
+          "text": "Thaleskreis über AB korrekt",
+          "punkte": 1
+        },
+        {
+          "text": "Thaleskreis über BC korrekt",
+          "punkte": 1
+        },
+        {
+          "text": "Gemeinsamer Bereich im Viereck richtig markiert",
+          "punkte": 1
+        },
+        {
+          "text": "Kreislinien ausgeschlossen und mit 90° begründet",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true,
+      "bild": "content/img/mathe-pythagoras/testtraining/region.svg",
+      "bildAlt": "Zwei Thaleskreise: gemeinsamer Bereich",
+      "erklaerung": "Beide Bedingungen müssen am selben Punkt erfüllt sein. Prüfe einen Punkt in deiner markierten Fläche.",
+      "loesungBild": "content/img/mathe-pythagoras/probe-b/region-loesung.svg"
+    },
+    {
+      "id": "probe-b-2",
+      "nr": "2",
+      "titel": "Winkel begründen",
+      "typ": "offen",
+      "lernziel": "2",
+      "frage": "AB ist ein Kreisdurchmesser, M der Mittelpunkt und C liegt auf dem oberen Halbkreis. a) ∠CAB = 32°. Berechne ∠ACB und ∠ABC. b) In einer zweiten Figur gilt ∠ACM = 28°. Berechne ∠MAC und ∠ABC. Zeichne beide Figuren selbst.",
+      "punkte": 4,
+      "musterloesung": [
+        "a) ∠ACB = 90° nach Thales; ∠ABC = 180° - 90° - 32° = 58°.",
+        "b) MA = MC (Radien). Deshalb ist ∠MAC = 28°. ∠ABC = 180° - 90° - 28° = 62°."
+      ],
+      "kriterien": [
+        {
+          "text": "a) 90° mit Thales begründet",
+          "punkte": 1
+        },
+        {
+          "text": "a) 58° mit Winkelsumme",
+          "punkte": 1
+        },
+        {
+          "text": "b) 28° mit gleichen Radien begründet",
+          "punkte": 1
+        },
+        {
+          "text": "b) 62° mit Thales und Winkelsumme",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true
+    },
+    {
+      "id": "probe-b-3",
+      "nr": "3",
+      "titel": "Rechteckdiagonale",
+      "typ": "offen",
+      "lernziel": "6",
+      "frage": "Ein Rechteck ist 8 cm lang und 15 cm breit. Berechne die Diagonale.",
+      "punkte": 2,
+      "musterloesung": [
+        "d² = 8² + 15² = 289; d = √289 = 17 cm."
+      ],
+      "kriterien": [
+        {
+          "text": "Ansatz mit beiden Seitenquadraten",
+          "punkte": 1
+        },
+        {
+          "text": "d = 17 cm",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true
+    },
+    {
+      "id": "probe-b-4",
+      "nr": "4",
+      "titel": "Würfel: Fläche oder Körper?",
+      "typ": "offen",
+      "lernziel": "11",
+      "frage": "Ein Würfel hat die Kantenlänge √6 cm. Berechne zuerst die Flächendiagonale d und dann die Körperdiagonale r. Gib beide exakt und mit vereinfachten Wurzeln an.",
+      "punkte": 3,
+      "musterloesung": [
+        "d = √((√6)² + (√6)²) = √12 = 2√3 cm.",
+        "r = √(d² + (√6)²) = √18 = 3√2 cm."
+      ],
+      "kriterien": [
+        {
+          "text": "Flächendiagonale d = 2√3 cm",
+          "punkte": 1
+        },
+        {
+          "text": "Körperdiagonale mit d² und dritter Kante angesetzt",
+          "punkte": 1
+        },
+        {
+          "text": "r = 3√2 cm exakt",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true,
+      "erklaerung": "Die Körperdiagonale führt durch das Innere des Würfels. Sie ist länger als die Flächendiagonale."
+    },
+    {
+      "id": "probe-b-5",
+      "nr": "5",
+      "titel": "Gleichseitiges Dreieck: exakt rechnen",
+      "typ": "offen",
+      "lernziel": "7",
+      "frage": "Ein gleichseitiges Dreieck hat Seiten von 12 cm. Berechne die Höhe exakt und vereinfache die Wurzel.",
+      "punkte": 2,
+      "musterloesung": [
+        "Die Höhe halbiert die Basis: 12 : 2 = 6 cm.",
+        "h = √(12² - 6²) = √108 = 6√3 cm."
+      ],
+      "kriterien": [
+        {
+          "text": "Halbe Basis 6 cm und Subtraktion",
+          "punkte": 1
+        },
+        {
+          "text": "h = 6√3 cm, ohne Dezimalnäherung",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true
+    },
+    {
+      "id": "probe-b-6",
+      "nr": "6",
+      "titel": "Höhe und Fläche mit Einheiten",
+      "typ": "offen",
+      "lernziel": [
+        "5",
+        "7"
+      ],
+      "frage": "Ein gleichschenkliges Dreieck hat Basis 8 m und Schenkel von je 7 m. Berechne die Höhe auf cm genau und die Fläche auf 0.01 m². Verwende für die Fläche die ungerundete Höhe.",
+      "punkte": 3,
+      "musterloesung": [
+        "Halbe Basis = 4 m. h = √(7² - 4²) = √33 m.",
+        "h ≈ 5.74 m = 574 cm (auf cm genau).",
+        "A = 8 × √33 : 2 = 4√33 m² ≈ 22.98 m²."
+      ],
+      "kriterien": [
+        {
+          "text": "Halbe Basis und h = √33 m",
+          "punkte": 1
+        },
+        {
+          "text": "h ≈ 5.74 m = 574 cm",
+          "punkte": 1
+        },
+        {
+          "text": "Fläche aus exakter Höhe: 22.98 m²",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true
+    },
+    {
+      "id": "probe-b-7",
+      "nr": "7",
+      "titel": "Umfang im Koordinatensystem",
+      "typ": "offen",
+      "lernziel": "8",
+      "frage": "Berechne den Umfang von A(-2|-1), B(0|5), C(5|1). Gib ihn zuerst als exakten Wurzelausdruck und dann auf 0.01 LE an. Eine Gittereinheit entspricht einer Längeneinheit.",
+      "punkte": 4,
+      "musterloesung": [
+        "AB = √(2² + 6²) = √40 = 2√10 LE.",
+        "BC = √(5² + (-4)²) = √41 LE; CA = √((-7)² + (-2)²) = √53 LE.",
+        "U = √40 + √41 + √53 LE ≈ 20.01 LE."
+      ],
+      "kriterien": [
+        {
+          "text": "AB = √40 LE",
+          "punkte": 1
+        },
+        {
+          "text": "BC = √41 und CA = √53 LE",
+          "punkte": 1
+        },
+        {
+          "text": "Exakter Umfang als Wurzelsumme",
+          "punkte": 1
+        },
+        {
+          "text": "Erst die Summe gerundet: 20.01 LE",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true,
+      "bild": "content/img/mathe-pythagoras/probe-b/koordinaten.svg",
+      "bildAlt": "Umfang im Koordinatensystem"
+    },
+    {
+      "id": "probe-b-8",
+      "nr": "8",
+      "titel": "Buchstaben und Flächen",
+      "typ": "offen",
+      "lernziel": "9",
+      "frage": "x und y sind positiv. a) Berechne die Fläche eines rechtwinkligen Dreiecks mit Katheten 5y und 12y. b) Berechne die Hypotenuse eines rechtwinkligen Dreiecks mit Katheten 15x und 20x.",
+      "punkte": 3,
+      "musterloesung": [
+        "a) A = (5y × 12y) : 2 = 30y².",
+        "b) c = √((15x)² + (20x)²) = √(625x²) = 25x."
+      ],
+      "kriterien": [
+        {
+          "text": "a) Fläche 30y²",
+          "punkte": 1
+        },
+        {
+          "text": "b) Seiten vollständig quadriert",
+          "punkte": 1
+        },
+        {
+          "text": "b) Hypotenuse 25x",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true
+    },
+    {
+      "id": "probe-b-9",
+      "nr": "9",
+      "titel": "Würfelgitter: zwei Hilfsdreiecke",
+      "typ": "offen",
+      "lernziel": "11",
+      "frage": "Jede kleine Würfelkante ist 1 cm lang. Lies Länge, Tiefe und Höhe aus der Zeichnung ab. x = AB ist die Diagonale am Boden; y = AC führt durch den Körper. Berechne x und y exakt.",
+      "punkte": 5,
+      "musterloesung": [
+        "Länge = 3 cm, Tiefe = 2 cm, Höhe = 4 cm.",
+        "x² = 3² + 2² = 13; x = √13 cm.",
+        "y² = x² + 4² = 13 + 16 = 29; y = √29 cm."
+      ],
+      "kriterien": [
+        {
+          "text": "Drei Kantenlängen 3, 2, 4 abgelesen",
+          "punkte": 1
+        },
+        {
+          "text": "Bodendreieck richtig angesetzt",
+          "punkte": 1
+        },
+        {
+          "text": "x = √13 cm",
+          "punkte": 1
+        },
+        {
+          "text": "Zweites Dreieck mit Höhe 4 angesetzt",
+          "punkte": 1
+        },
+        {
+          "text": "y = √29 cm",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true,
+      "bild": "content/img/mathe-pythagoras/probe-b/raum.svg",
+      "bildAlt": "Würfelgitter: zwei Hilfsdreiecke"
+    },
+    {
+      "id": "probe-b-10",
+      "nr": "10",
+      "titel": "Pyramide: Mantelfläche",
+      "typ": "offen",
+      "lernziel": [
+        "7",
+        "11"
+      ],
+      "frage": "Eine gerade Pyramide hat eine quadratische Grundfläche mit Kantenlänge 18 m. Die Spitze liegt senkrecht 12 m über der Grundflächenmitte. Alle vier Seitenflächen werden gestrichen, der Boden bleibt frei. Berechne die benötigte Fläche.",
+      "punkte": 6,
+      "musterloesung": [
+        "Von der Grundflächenmitte zur Mitte einer Grundkante: 18 : 2 = 9 m.",
+        "Seitenflächenhöhe hₛ = √(12² + 9²) = √225 = 15 m.",
+        "Eine Dreiecksfläche: A₁ = 18 × 15 : 2 = 135 m².",
+        "Vier Seitenflächen: M = 4 × 135 = 540 m²."
+      ],
+      "kriterien": [
+        {
+          "text": "Halbe Grundkante 9 m",
+          "punkte": 1
+        },
+        {
+          "text": "Rechtwinkliges Dreieck mit Katheten 12 m und 9 m",
+          "punkte": 1
+        },
+        {
+          "text": "Seitenflächenhöhe 15 m",
+          "punkte": 1
+        },
+        {
+          "text": "Eine Dreiecksfläche 135 m²",
+          "punkte": 1
+        },
+        {
+          "text": "Alle vier Seitenflächen, Boden weggelassen",
+          "punkte": 1
+        },
+        {
+          "text": "Mantelfläche 540 m²",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true,
+      "bild": "content/img/mathe-pythagoras/probe-b/pyramide.svg",
+      "bildAlt": "Pyramide: Mantelfläche",
+      "erklaerung": "Für eine Fläche brauchst du eine Dreiecksfläche, nicht bloss eine schräge Länge. Körperhöhe, Seitenflächenhöhe und Seitenkante sind verschiedene Strecken."
+    },
+    {
+      "id": "probe-b-11",
+      "nr": "11",
+      "titel": "Abgeknickter Baum: richtig runden",
+      "typ": "offen",
+      "lernziel": "5",
+      "frage": "Ein Baum bricht 3 m über dem Boden ab. Seine Spitze berührt den waagrechten Boden 12 m vom Stamm entfernt. Berechne die ursprüngliche Höhe in Metern auf cm genau.",
+      "punkte": 4,
+      "musterloesung": [
+        "Der abgeknickte Teil ist die Hypotenuse: l = √(3² + 12²) = √153 m.",
+        "Ursprüngliche Höhe: H = 3 + √153 m ≈ 15.3693169 m.",
+        "Auf cm genau: H ≈ 15.37 m."
+      ],
+      "kriterien": [
+        {
+          "text": "Abgeknickten Teil als Hypotenuse erkannt",
+          "punkte": 1
+        },
+        {
+          "text": "l = √153 m korrekt",
+          "punkte": 1
+        },
+        {
+          "text": "Stammrest 3 m addiert",
+          "punkte": 1
+        },
+        {
+          "text": "Erst am Schluss auf cm gerundet: 15.37 m",
+          "punkte": 1
+        }
+      ],
+      "zeilen": 6,
+      "skizze": true,
+      "bild": "content/img/mathe-pythagoras/probe-b/baum.svg",
+      "bildAlt": "Abgeknickter Baum: richtig runden"
+    }
+  ]
+},
     {
       "id": "probe",
       "titel": "Probeprüfung nach Schultest - 40 Punkte",
