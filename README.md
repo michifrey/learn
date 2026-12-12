@@ -16,7 +16,7 @@ Lern-App für die 1. bis 9. Klasse (Primar · Bez · Sek · Real). Aus hochgelad
 
 ## Mathe-Tricks
 
-Der Bereich **[Mathe-Tricks](https://michifrey.github.io/learn/#/mathe-tricks)** ist unabhängig von der Klassenwahl auf der Startseite und über die Navigation erreichbar. Er enthält 12 eigene Rechentricks zu Kopfrechnen, Brüchen und Prozenten mit Beispielen, Begründungen, Anwendungsgrenzen und 36 Mini-Übungen. Filter unterscheiden Bereich und Lernstand (Start, Aufbau, Knobel). Ein interaktiver Prozentrechner zeigt `a % von b = b % von a`; `%` bedeutet «von hundert». Selbst gelöste Aufgaben bleiben im Browser gespeichert; aufgedeckte Lösungen zählen nicht dazu. Inhalte: `content/mathe-tricks.json`, Oberfläche: `assets/mathe-tricks.js`. Prüfung: `node tools/test_mathe_tricks.cjs`.
+Der Bereich **[Mathe-Tricks](https://michifrey.github.io/learn/#/mathe-tricks)** ist unabhängig von der Klassenwahl auf der Startseite und über die Navigation erreichbar. Er enthält 24 eigene Rechentricks zu Kopfrechnen, Brüchen, Prozenten und Zahlenmustern mit Beispielen, Begründungen, Anwendungsgrenzen und 72 Mini-Übungen. Filter unterscheiden Bereich und Lernstand (Start, Aufbau, Knobel). Ein interaktiver Prozentrechner zeigt `a % von b = b % von a`; `%` bedeutet «von hundert». Selbst gelöste Aufgaben bleiben im Browser gespeichert; aufgedeckte Lösungen zählen nicht dazu. Inhalte: `content/mathe-tricks.json`, Oberfläche: `assets/mathe-tricks.js`. Prüfung: `node tools/test_mathe_tricks.cjs`.
 
 ## Neues Material → neuer Lerninhalt
 
