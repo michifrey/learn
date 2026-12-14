@@ -196,3 +196,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Geo Explorer
 
 [Koordinaten](https://michifrey.github.io/learn/#/geoexplorer/coordinates), [Kontinente und Ozeane](https://michifrey.github.io/learn/#/geoexplorer/world) und [Zeitzonen](https://michifrey.github.io/learn/#/geoexplorer/time): Natural-Earth-Karte mit Gradnetz, Kartenpunkte und Schieberegler, feste UTC-Offsets und gesetzliche Ortszeiten an zwei Beispieldaten. Drei Runden zu je fünf Missionen; vorhandener Zeitzonen-Simulator bleibt verlinkt. Klima, Schweiz und Europa folgen separat.
+
+### Geo Explorer – Klima und Schweiz
+
+[Klima und Vegetation](https://michifrey.github.io/learn/#/geoexplorer/climate): fünf vereinfachte Klimazonen, sieben synthetische Klimadiagramme. [Schweiz](https://michifrey.github.io/learn/#/geoexplorer/swiss): 26 Kantone, Hauptorte und Kürzel, freie Erkundung und je fünf Missionen. Quellen: SRF school (Klimazonen), BFS (Kantone und Hauptorte, Stand 1.1.2026). Keine echten Klimastationsdaten. Europa sowie Flüsse und Gebirge bleiben offen.
