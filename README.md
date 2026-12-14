@@ -164,3 +164,7 @@ Drei Arbeitsbereiche: [Learn](https://michifrey.github.io/learn/#/), [Family](ht
 ### Lernmissionen
 
 [Lernmissionen](https://michifrey.github.io/learn/#/missionen): freiwillige Tagesziele (3, 5 oder 8 unterschiedliche Aufgaben/Rechenarten), Wiederholungen, Lernvorschläge und eine lokale Sieben-Tage-Übersicht. Keine Rangliste, Streaks oder Belohnung für wiederholtes Klicken. Test: `node tools/test_learning_missions.cjs`.
+
+### Learning Game Engine
+
+[Lernspiele](https://michifrey.github.io/learn/#/lernspiele): Match Master, Memory und Quiz Adventure aus geeigneten vorhandenen Lernkarten und eindeutigen Multiple-Choice-Aufgaben. Abgeschlossene Runden werden lokal gespeichert und zählen einmal pro Lernpaket und Tag in den Lernmissionen. Bestehende Fachspiele und Lernnachweise bleiben unverändert. Test: `node tools/test_learning_games.cjs`.
