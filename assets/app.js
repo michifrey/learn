@@ -50,7 +50,12 @@ const STORE_KEY = "learn:v1";
 const store = (() => {
   let mem = {};
   try { mem = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { mem = {}; }
-  const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(mem)); } catch { /* privat/voll */ } };
+  // Persist only changed keys to avoid overwriting unrelated learner records.
+  const save = (...keys) => { try {
+    const disk = JSON.parse(localStorage.getItem(STORE_KEY)) || {};
+    for (const key of keys) disk[key] = mem[key];
+    localStorage.setItem(STORE_KEY, JSON.stringify(disk));
+  } catch { /* privat/voll */ } };
   // The original unprefixed namespace remains the first (legacy) learner.
   // Capture the active learner for this page lifetime: pending async work cannot
   // write to a different learner when switching; switching reloads the page.
@@ -60,23 +65,23 @@ const store = (() => {
   const scoped = k => k === "theme" || active === "legacy" ? k : `learner:${active}:${k}`;
   return {
     get: (k, d) => Object.prototype.hasOwnProperty.call(mem, scoped(k)) ? mem[scoped(k)] : d,
-    set: (k, v) => { mem[scoped(k)] = v; save(); },
+    set: (k, v) => { mem[scoped(k)] = v; save(scoped(k)); },
     learners: () => learners.map(p => ({ ...p })),
     active: () => active,
     rename: name => {
       const p = learners.find(p => p.id === active);
       if (!name.trim()) return false;
-      p.name = name.trim().slice(0, 40); mem.learnersV2 = learners; save(); return true;
+      p.name = name.trim().slice(0, 40); mem.learnersV2 = learners; save("learnersV2"); return true;
     },
     addLearner: name => {
       if (!name.trim() || learners.length >= 20) return null;
       let n = 1; while (learners.some(p => p.id === "p" + n)) n++;
       const p = { id: "p" + n, name: name.trim().slice(0, 40) };
-      learners.push(p); mem.learnersV2 = learners; save(); return p.id;
+      learners.push(p); mem.learnersV2 = learners; save("learnersV2"); return p.id;
     },
     switchLearner: id => {
       if (!learners.some(p => p.id === id)) return false;
-      mem.activeLearnerV2 = id; save(); return true;
+      mem.activeLearnerV2 = id; save("activeLearnerV2"); return true;
     },
   };
 })();
