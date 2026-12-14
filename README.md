@@ -196,3 +196,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Geo Explorer
 
 [Koordinaten](https://michifrey.github.io/learn/#/geoexplorer/coordinates), [Kontinente und Ozeane](https://michifrey.github.io/learn/#/geoexplorer/world) und [Zeitzonen](https://michifrey.github.io/learn/#/geoexplorer/time): Natural-Earth-Karte mit Gradnetz, Kartenpunkte und Schieberegler, feste UTC-Offsets und gesetzliche Ortszeiten an zwei Beispieldaten. Drei Runden zu je fünf Missionen; vorhandener Zeitzonen-Simulator bleibt verlinkt. Klima, Schweiz und Europa folgen separat.
+
+### Schweiz entdecken
+
+[Schweizer Kantone und Hauptorte](https://michifrey.github.io/learn/#/schweiz): 26 Kantone, Kürzel, Hauptorte, durchsuchbares Lexikon und drei Quizmodi mit je fünf Fragen. Quelle: [BFS, Karte 1.1.2026](https://statistik.admin.ch/de/asset/36390092). Die amtliche Grenzkarte ist verlinkt. Runden zählen als Geo-Grundlagen im Lernprofil. Flüsse, Gebirge, Klima und Europa folgen separat.
