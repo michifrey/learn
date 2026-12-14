@@ -152,3 +152,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Elternübersicht und Profilsicherung (Phase 4a)
 
 [Elternübersicht](https://michifrey.github.io/learn/#/eltern) und [Profilsicherung](https://michifrey.github.io/learn/#/sicherung): lokale Lernstände pro Profil, Prüfungstermine und Lernzeitkonflikte. Passwortverschlüsselte Profil-Backups (AES-256-GCM), Wiederherstellung als neues Profil. Keine Cloud-Synchronisation oder Zugangskontrolle. Redaktionelle Entwürfe sind separat zu exportieren. Test: `node tools/test_family_backup.cjs`.
+
+### Persönlicher Lerncoach (Phase 4b)
+
+[Lerncoach](https://michifrey.github.io/learn/#/coach): lokale Tagesempfehlungen aus Prüfungskalender, offenen Wiederholungen und bisherigen Lernnachweisen; gezielte Links zu Erklärungen und Aufgaben, Hinweise zur Unterstützung durch Eltern. Regelbasiert, keine KI-API oder Notenprognose. Test: `node tools/test_learning_coach.cjs`.
