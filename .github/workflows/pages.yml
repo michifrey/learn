@@ -51,6 +51,8 @@ jobs:
         run: node tools/test_space_explorer.cjs
       - name: Check Geo Explorer coordinates and time arithmetic
         run: node tools/test_geo_explorer.cjs
+      - name: Check Swiss canton trainer
+        run: node tools/test_swiss_explorer.cjs
       - name: Check Physics Explorer optics and acoustics
         run: node tools/test_physics_explorer.cjs
       - name: Check Plant Explorer models and missions
