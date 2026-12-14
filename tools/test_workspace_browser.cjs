@@ -79,6 +79,41 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const event of order){await page.locator('[data-event="'+event.id+'"]').click();await page.locator('#lg-next').click();}
    await page.locator('#lg-game h2').filter({hasText:'Runde abgeschlossen'}).waitFor({state:'visible'});
    const timelineRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(timelineRound.mode,'timeline');assert.equal(timelineRound.correct,6);
+   await page.goto(origin+'/#/science/atom');await check('learn','trainieren','Atom- und Periodensystem-Labor');
+   await page.locator('#sx-drawing svg').waitFor({state:'visible'});
+   await page.locator('[data-value="p"]').fill('8');
+   assert((await page.locator('#sx-element-name').textContent()).includes('Sauerstoff'));
+   await page.locator('[data-value="n"]').fill('8');
+   await page.locator('[data-value="e"]').fill('8');
+   assert((await page.locator('#sx-mass').textContent()).includes('A = 16'));
+   assert((await page.locator('#sx-charge').textContent()).includes('Ladung: 0'));
+   await page.locator('[data-lab="pse"]').click();
+   assert.equal(await page.locator('[data-element]').count(),18);
+   await page.locator('[data-element="11"]').click();
+   assert((await page.locator('#sx-main').textContent()).includes('Natrium'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const ms=await page.evaluate(async()=>{const {makeMissions}=await import('./assets/science-explorer.js?v=2');return makeMissions('pse',()=>0.1);});
+   await page.locator('#sx-start').click();
+   for(const m of ms){
+    if(m.type==='element')await page.locator('[data-element="'+m.answer+'"]').click();
+    else await page.locator('[data-option="'+m.options.indexOf(m.answer)+'"]').click();
+    await page.locator('#sx-next').click();
+   }
+   await page.locator('#sx-main h2').filter({hasText:'Alle fünf Missionen geschafft'}).waitFor({state:'visible'});
+   const science=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(science.mode,'science');assert.equal(science.correct,5);
+   await page.goto(origin+'/#/chemielabor/molecule');await check('learn','trainieren','Chemielabor');
+   await page.locator('#ch-selection').selectOption('3');
+   await page.locator('[data-atom="H"][data-change="1"]').click();await page.locator('[data-atom="H"][data-change="1"]').click();await page.locator('[data-atom="O"][data-change="1"]').click();
+   await page.locator('#ch-check').click();assert.equal(await page.locator('.sx-feedback').textContent(),'Richtig!');
+   await page.locator('[data-ch-mode="balance"]').click();
+   await page.locator('[data-cidx="0"][data-change="1"]').click();await page.locator('[data-cidx="2"][data-change="1"]').click();
+   await page.locator('#ch-check').click();assert.equal(await page.locator('.sx-feedback').textContent(),'Richtig!');
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const chem=await page.evaluate(async()=>{const {sampleLab}=await import('./assets/chemistry-lab.js?v=1');return sampleLab('balance',()=>0.1);});
+   await page.locator('#ch-start').click();
+   for(const r of chem){for(let i=0;i<r.solution.length;i++)for(let n=1;n<r.solution[i];n++)await page.locator('[data-cidx="'+i+'"][data-change="1"]').click();await page.locator('#ch-check').click();await page.locator('#ch-next').click();}
+   await page.locator('#ch-main h2').filter({hasText:'Alle fünf Chemie-Missionen geschafft'}).waitFor({state:'visible'});
+   const chemRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(chemRound.mode,'chemistry');assert.equal(chemRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
