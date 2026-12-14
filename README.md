@@ -188,3 +188,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Pflanzenlabor
 
 [Pflanzenlabor](https://michifrey.github.io/learn/#/pflanzenlabor): vier qualitative Modelle (Fotosynthese, Osmose, Xylem/Wassertransport und Wachstumsvergleich über 0–14 Modelltage), je fünf Lernmissionen und Anbindung an Prisma 2 Thema 8. Keine realen Messwerte oder biologischen Prognosen.
+
+### Physiklabor
+
+[Reflexion](https://michifrey.github.io/learn/#/physiklabor/reflection), [Brechung](https://michifrey.github.io/learn/#/physiklabor/refraction) und [Akustik](https://michifrey.github.io/learn/#/physiklabor/sound): idealisierte Strahlenmodelle und relative Druckschwankungen, je fünf Lernmissionen zu Prisma 2 Thema 15. Keine Audioausgabe, keine reale Messung. Mechanik und Elektrizität sind nicht Teil dieser Version.

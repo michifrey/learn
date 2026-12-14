@@ -93,3 +93,7 @@ Three modes with five tasks each, mapped to primary NMG Mission Weltraum goals 4
 ## Plant Explorer
 
 Four free exploration modes and five curated, shuffled missions each. Goal mappings: photosynthesis 7/8/10, osmosis 3, water 4/14, growth 7/9/11. Ordinal input levels 0–3; photosynthesis is a limiting-factor model, not net carbon assimilation; osmosis initial direction at equal pressure and impermeable solute; water demand/transport simplified by minima, not a hydraulic simulation; growth compares fixed high-resource reference A with adjustable B over 0–14 days, arbitrary potential points, not biomass or height. Changing conditions recalculates the entire interval. All missions refer to a resettable initial scenario, allow retries, save a completed five-task round in bounded profile-local games:v1 and backup. No change to independent evidence.
+
+## Physics Explorer v1
+
+Three models for existing Prisma 2 topic 15 goals 4, 6 and 7. Reflection angle equals incidence angle; refraction uses Snell's law for approximate refractive indices 1, 1.33 and 1.5 and detects total internal reflection. Sound is a normalized 10 ms temporal pressure waveform (not a spatial transverse wave); vacuum has no propagation, amplitude is relative, no audio output. Three banks of five curated missions. Profile-local game rounds and backup validation. Mechanics, lenses and electricity remain open. No changes to regular task evidence.
