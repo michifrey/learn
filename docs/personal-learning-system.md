@@ -89,3 +89,7 @@ Seven molecular composition examples and six curated symbolic reactions. Build a
 ## Space Explorer
 
 Three modes with five tasks each, mapped to primary NMG Mission Weltraum goals 4, 5, 8, 11. Planet ordering is schematic; the existing solar system simulator remains linked. Moon phase fraction = (1−cos phase angle)/2 with eight discrete positions. Season geometry uses declination 0, ±23.5 degrees and theoretical sunrise/sunset without atmosphere; pole/equinox convention 12h and negative noon altitude means Sun below horizon. Four idealized seasonal positions; no current ephemeris, no eclipse simulator. Local game history mode space, bounded to 100, counted by missions and backed up. No grade or independent evidence.
+
+## Plant Explorer
+
+Four free exploration modes and five curated, shuffled missions each. Goal mappings: photosynthesis 7/8/10, osmosis 3, water 4/14, growth 7/9/11. Ordinal input levels 0–3; photosynthesis is a limiting-factor model, not net carbon assimilation; osmosis initial direction at equal pressure and impermeable solute; water demand/transport simplified by minima, not a hydraulic simulation; growth compares fixed high-resource reference A with adjustable B over 0–14 days, arbitrary potential points, not biomass or height. Changing conditions recalculates the entire interval. All missions refer to a resettable initial scenario, allow retries, save a completed five-task round in bounded profile-local games:v1 and backup. No change to independent evidence.
