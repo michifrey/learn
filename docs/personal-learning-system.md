@@ -101,3 +101,7 @@ Three models for existing Prisma 2 topic 15 goals 4, 6 and 7. Reflection angle e
 ## Geo Explorer v1
 
 Three modes: coordinate placement on existing equirectangular Natural Earth map, continent/ocean recognition using representative interior points (seven-continent/five-ocean convention), and UTC offset arithmetic with previous/next-day rollover. The existing civilTimeState and timeOffsetLabel functions provide example legal local times on 15 January and July 2026, not live times. Coordinate and world rounds use standalone supplementary topic geo-grundlagen; time rounds reference existing RZG goal 4 in rzg-sonnensystem-erde-9. Both use profile-local games:v1 history, mission deduplication and encrypted backup. No political boundaries, climate or regional atlas quizzes yet; no formal curriculum mapping for supplementary geography. Coordinates use a 15-degree grid; map selection snaps to grid. No independent evidence or grades.
+
+## Regional Geo Explorer
+
+Routes climate and swiss extend Geo Explorer with seven illustrative monthly temperature/precipitation profiles for five school climate zones and a canton reference bank covering 26 cantons (names, capital, code). Climate charts use separate axes, not Walter-Lieth scaling; no real station measurements or classification of locations by latitude alone. Five randomized missions per round, immediate feedback. Swiss source BFS map, climate context SRF school. Existing geo-grundlagen game history and profile backup reused; not an independent competency record. No map polygons for canton identification yet.
