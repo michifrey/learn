@@ -200,3 +200,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Geo Explorer – Klima und Schweiz
 
 [Klima und Vegetation](https://michifrey.github.io/learn/#/geoexplorer/climate): fünf vereinfachte Klimazonen, sieben synthetische Klimadiagramme. [Schweiz](https://michifrey.github.io/learn/#/geoexplorer/swiss): 26 Kantone, Hauptorte und Kürzel, freie Erkundung und je fünf Missionen. Quellen: SRF school (Klimazonen), BFS (Kantone und Hauptorte, Stand 1.1.2026). Keine echten Klimastationsdaten. Europa sowie Flüsse und Gebirge bleiben offen.
+
+### Schweiz-Kartentrainer, Aarau und Planeten-Steckbriefe
+
+[Schweiz-Kartentrainer](https://michifrey.github.io/learn/#/geoexplorer/cantons): 26 Kantone und Hauptorte, 9 Flüsse, 14 Seen, 14 Berge. Generalisierte BFS-Grenzen Stand 1.1.2025 (vor Kantonswechsel Moutier); Flüsse und Seen als repräsentative Punkte. [NMG-Spezial Meine Stadt Aarau](https://michifrey.github.io/learn/#/t/nmg-aarau/lernpfad): acht eigene Lernziele, 24 Karten, 24 Übungen, 16 Prüfungsfragen, [Aarau-Kartentrainer](https://michifrey.github.io/learn/#/geoexplorer/aarau) mit sieben ungefähren Ortspositionen. [Mission Weltraum: acht Planeten-Steckbriefe](https://michifrey.github.io/learn/#/t/nmg-mission-weltraum/lernen/lz-5) mit eigenen Skizzen und gerundeten NASA-Daten. Bestehende Schulziele und Probeprüfung unverändert.
