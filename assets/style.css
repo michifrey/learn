@@ -1195,3 +1195,6 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 /* Geo Explorer – map and local times */
 .gx-map-wrap{max-width:850px}.gx-map-wrap svg{display:block;width:100%;height:auto;max-width:100%;border-radius:8px}.gx-times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.gx-times>div{display:flex;flex-direction:column;gap:3px;border:1px solid var(--border);border-radius:8px;padding:10px;min-width:0;overflow-wrap:anywhere}.gx-times small{color:var(--muted)}
 @media(max-width:650px){.gx-times{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:360px){.gx-times{grid-template-columns:minmax(0,1fr)}}
+
+/* Swiss geography reference */
+.sw-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.9rem;margin:14px 0}.sw-table th,.sw-table td{padding:8px 5px;text-align:left;border-bottom:1px solid var(--border);overflow-wrap:anywhere}.sw-table th:first-child{width:19%}#sw-search{width:100%;min-height:44px;box-sizing:border-box;color:var(--text);background:var(--surface);border:1px solid var(--border);padding:8px;border-radius:8px}#sw-main .sx-tabs{flex-wrap:wrap}
