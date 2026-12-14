@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),app=read('assets/app.js'),html=read('index.html');
 const start=app.indexOf('function workspaceRoute('),end=app.indexOf('function renderWorkspaceNav(',start);
 const c=vm.createContext({});vm.runInContext(app.slice(start,end)+'\nthis.route=workspaceRoute;',c);
-for(const [area,routes] of Object.entries({learn:['','t','alle','bildung','mein-lernen','missionen','coach','lernplan','wiederholen','training','mathe-tricks','trainieren','lernspiele','science'],family:['family','eltern','profile','sicherung'],studio:['redaktion','curriculum','studio','designer','material']})){
+for(const [area,routes] of Object.entries({learn:['','t','alle','bildung','mein-lernen','missionen','coach','lernplan','wiederholen','training','mathe-tricks','trainieren','lernspiele','science','chemielabor'],family:['family','eltern','profile','sicherung'],studio:['redaktion','curriculum','studio','designer','material']})){
  for(const a of routes){const result=c.route(a);assert.equal(result.area,area,a);assert(html.includes('data-nav="'+result.nav+'"'),a);}
 }
 assert.equal(c.route('unknown').area,'learn');
