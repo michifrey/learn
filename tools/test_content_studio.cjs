@@ -14,4 +14,8 @@ draft.uebungen[0].id='changed';assert(validateDraft(draft,base).errors.some(e=>e
 assert.equal(appendEntry({...base,aktiv:{typ:'pythagoras'}},'lernziele'),null);
 assert.equal(nextId([{id:'x1'},{id:'x2'}],'x'),'x3');
 assert(read('assets/app.js').includes('a === "studio"'));assert(read('index.html').includes('data-nav="studio"'));
+const index=JSON.parse(read('content/index.json'));
+const paths=[...new Set(index.themen.filter(t=>t.status!=='geplant'&&t.datei).map(t=>t.datei))];
+for(const p of paths){const raw=JSON.parse(read('content/'+p));for(const k of ['lernziele','lernen','karten','uebungen','pruefungen'])raw[k]??=[];assert.equal(validateDraft(raw,raw).errors.length,0,p);}
+console.log('✓ '+paths.length+' existing source files accepted without edits.');
 console.log('✓ Content Studio: structured edits, stable IDs, additions, reference validation, preservation of unknown fields and navigation.');
