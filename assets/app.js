@@ -409,7 +409,7 @@ function parseHash() {
 function workspaceRoute(a){
   if(["family","eltern","profile","sicherung"].includes(a))return {area:"family",nav:a};
   if(["redaktion","curriculum","studio","designer","material"].includes(a))return {area:"studio",nav:a};
-  if(["training","mathe-tricks","trainieren","lernspiele","science","chemielabor","weltraumlabor","pflanzenlabor","physiklabor","geoexplorer"].includes(a))return {area:"learn",nav:"trainieren"};
+  if(["training","mathe-tricks","trainieren","lernspiele","science","chemielabor","weltraumlabor","pflanzenlabor","physiklabor","geoexplorer","schweiz"].includes(a))return {area:"learn",nav:"trainieren"};
   if(["mein-lernen","missionen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
   return {area:"learn",nav:"home"};
 }
@@ -498,8 +498,13 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "schweiz") {
+      const {renderSwiss}=await import("./swiss-explorer.js?v=1");
+      if(parseHash()[0]!=="schweiz")return;
+      renderSwiss(view,{esc,store});
+    }
     else if (a === "geoexplorer") {
-      const [{renderGeo},timeEngine]=await Promise.all([import("./geo-explorer.js?v=1"),import("./zeitzonen-modell.js?v=2")]);
+      const [{renderGeo},timeEngine]=await Promise.all([import("./geo-explorer.js?v=2"),import("./zeitzonen-modell.js?v=2")]);
       if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
       renderGeo(view,{esc,store,initial:b,timeEngine});
     }
