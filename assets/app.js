@@ -390,8 +390,15 @@ async function route() {
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
+    else if (a === "lernplan") {
+      const { renderPlanner } = await import("./exam-planner.js?v=1");
+      if (parseHash()[0] !== "lernplan" || parseHash()[1] !== b) return;
+      const p = profile();
+      const ready = INDEX.themen.filter(t => t.status !== "geplant" && (!p || topicMatchesProfile(t,p) || t.id === b));
+      await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
+    }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=2");
+      const { renderDashboard } = await import("./learning-path.js?v=3");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -732,7 +739,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=2");
+    const { renderLearningPath } = await import("./learning-path.js?v=3");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
@@ -1222,10 +1229,14 @@ async function tabLernspiel(topic, body) {
 
 function tabUeben(topic, body, lzFilter) {
   const lzSel = lzFilter ? decodeURIComponent(lzFilter) : "";
-  const pool = topic.uebungen.filter((a) => !lzSel || lzList(a).includes(lzSel));
+  let plannedIds = null;
+  if (lzSel.startsWith("plan:")) {
+    try { const ids=JSON.parse(lzSel.slice(5)); if(Array.isArray(ids)&&ids.every(id=>typeof id==="string")) plannedIds=ids; else plannedIds=[]; } catch { plannedIds=[]; }
+  }
+  const pool = plannedIds ? plannedIds.map(id=>topic.uebungen.find(a=>a.id===id)).filter(Boolean) : topic.uebungen.filter((a) => !lzSel || lzList(a).includes(lzSel));
   const prog = getProgress(topic.id);
   const lzOptions = topic.lernziele.filter((lz) => topic.uebungen.some((a) => lzList(a).includes(lz.id)));
-  let mode = store.get("uebenModus", "alle");
+  let mode = plannedIds ? "alle" : store.get("uebenModus", "alle");
   const pick = () => {
     let list = pool;
     if (mode === "offen") list = pool.filter((a) => !prog.aufgaben[a.id]?.ok);
@@ -1238,7 +1249,7 @@ function tabUeben(topic, body, lzFilter) {
   const header = () => `
     <div class="toolbar">
       <label class="select">Lernziel
-        <select id="lz-filter"><option value="">Alle Lernziele (${topic.uebungen.length})</option>
+        <select id="lz-filter">${plannedIds ? `<option value="${esc(lzSel)}" selected>Geplante Aufgaben (${pool.length})</option>` : ""}<option value="">Alle Lernziele (${topic.uebungen.length})</option>
           ${lzOptions.map((lz) => `<option value="${esc(lz.id)}" ${lz.id === lzSel ? "selected" : ""}>${esc(lz.nr ?? lz.id)}. ${esc(lz.kurz ?? lz.text).slice(0, 60)}</option>`).join("")}
         </select></label>
       <div class="segmented" role="group" aria-label="Reihenfolge">
@@ -1249,7 +1260,7 @@ function tabUeben(topic, body, lzFilter) {
   const draw = () => {
     const a = list[i];
     const done = pool.filter((x) => prog.aufgaben[x.id]?.ok).length;
-    body.innerHTML = `${header()}
+    body.innerHTML = `${plannedIds ? '<p><a class="link" href="#/lernplan">‹ Zum Lernplan</a></p>' : ""}${header()}
       <div class="practice">
         <div class="practice__bar"><span class="progress"><span style="width:${list.length ? (100 * i) / list.length : 100}%"></span></span>
           <span class="muted small">${Math.min(i + 1, list.length)} / ${list.length} · insgesamt ${done}/${pool.length} gekonnt</span></div>
