@@ -49,6 +49,8 @@ jobs:
         run: node tools/test_science_explorer.cjs
       - name: Check Space Explorer geometry and missions
         run: node tools/test_space_explorer.cjs
+      - name: Check Plant Explorer models and missions
+        run: node tools/test_plant_explorer.cjs
       - name: Check shared learning game engine
         run: node tools/test_learning_games.cjs
       - name: Check voluntary learning missions and daily goals
