@@ -41,3 +41,7 @@ All old deep links, materials and topic features remain; existing local data is 
 - Intervals 1/3/7/14 days, advance only after a due independent success; wrong and hint-assisted answers are due immediately, self-assessed success after one day without advancing the independent streak. “Independent” means no in-app hint, not verified absence of external help.
 - Review center groups existing exercise banks by topic and goal, shows seven evidence categories, provides exact batches of up to five due tasks, and links to pilot generators separately. Goals without linked exercises remain unassessed. Multiple goal links are deduplicated in topic totals. Profile storage and prior progress are preserved. No server, tracking or official mastery scores.
 - Next: verified curriculum mapping, export/import, and richer reporting; review evidence for learning cards and exams can be added separately.
+
+## Phase 3a – Curriculum Center
+
+Curated AG Volksschule (August 2022) reference subset with 21 official competency-stage codes, source URLs and partial editorial mappings to eight existing topic packages and their stable goal IDs. Source checked 2026-12-14. Four selected reference stages remain unmapped; this is not a complete curriculum inventory. Subject/cycle filters and unmapped/planned topic lists are editorial tools, not individual competency assessments. Sek II requires separate curricula. Next: expand official reference inventory subject by subject and introduce authoring/validation of LearnBlocks; no generated or guessed official codes.
