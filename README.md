@@ -176,3 +176,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Science Explorer
 
 [Atomlabor](https://michifrey.github.io/learn/#/science/atom) und [Periodensystem-Labor](https://michifrey.github.io/learn/#/science/pse): frei erkunden und je fünf generierte Lernmissionen zu Teilchenzahlen, Isotopen, Ionen, Hauptgruppen, Aussenelektronen und Flammenfärbung. Erste 18 Elemente, vereinfachtes Schalenmodell; abgeschlossene Runden zählen in Lernmissionen und Profilsicherung. Keine realen Experimente und kein Kompetenznachweis.
+
+### Chemielabor
+
+[Molekülbau](https://michifrey.github.io/learn/#/chemielabor/molecule) und [Reaktionsgleichungen](https://michifrey.github.io/learn/#/chemielabor/balance): sieben Molekülzusammensetzungen, sechs symbolische Reaktionen, Live-Atombilanz und Prüfung der kleinsten ganzzahligen Koeffizienten. Je fünf Missionen, freie Erkundung und lokale Lernspielhistorie. Keine realen Versuchsanleitungen.
