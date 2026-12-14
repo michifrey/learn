@@ -183,11 +183,25 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#gx-season').selectOption('july');
    assert((await page.locator('#gx-visual').textContent()).includes('2026-07-15'));
    await page.evaluate(()=>{Math.random=()=>0.1;});
-   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=1');return makeGeoMissions('time',()=>0.1);});
+   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=2');return makeGeoMissions('time',()=>0.1);});
    await page.locator('#gx-start').click();
    for(const q of geo){await page.locator('[data-gx-time="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gx-next').click();}
    await page.locator('#gx-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
    const geoRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(geoRound.mode,'geo');assert.equal(geoRound.correct,5);
+   await page.goto(origin+'/#/geoexplorer/climate');await check('learn','trainieren','Klima und Schweiz');
+   await page.locator('#gr-climate').selectOption('3');
+   assert((await page.locator('#gr-main').textContent()).includes('Wüste mit sehr spärlichem Bewuchs'));
+   await page.locator('[data-gr-mode="swiss"]').click();
+   await page.locator('#gr-canton').selectOption('18');
+   assert((await page.locator('#gr-main').textContent()).includes('Aarau'));
+   await page.locator('#gr-main details summary').click();
+   assert.equal(await page.locator('#gr-main tbody tr').count(),26);
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const regions=await page.evaluate(async()=>{const {makeRegionalMissions}=await import('./assets/geo-regions.js?v=1');return makeRegionalMissions('swiss',()=>0.1);});
+   await page.locator('#gr-start').click();
+   for(const q of regions){await page.locator('[data-gr-answer="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gr-next').click();}
+   await page.locator('#gr-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
+   const regionalRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(regionalRound.mode,'geo');assert.equal(regionalRound.topic,'geo-grundlagen');assert.equal(regionalRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
