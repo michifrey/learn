@@ -4809,4 +4809,141 @@
       ]
     }
   ]
+,
+  "lernPfad": {
+    "version": 1,
+    "topic": "prisma-atombau-periodensystem",
+    "title": "Atombau – Modelle, Reaktion und PSE (Auswahl)",
+    "stations": [
+      {
+        "blockId": "goals",
+        "level": "all",
+        "minutes": 3,
+        "requires": []
+      },
+      {
+        "blockId": "read:einfach-erklaert",
+        "level": "start",
+        "minutes": 5,
+        "requires": [
+          "goals"
+        ]
+      },
+      {
+        "blockId": "read:schulziel-1",
+        "level": "start",
+        "minutes": 5,
+        "requires": [
+          "read:einfach-erklaert"
+        ]
+      },
+      {
+        "blockId": "practice:schule-1",
+        "level": "start",
+        "minutes": 5,
+        "requires": [
+          "read:schulziel-1"
+        ],
+        "taskIds": [
+          "schulziel-1-u1",
+          "schulziel-1-u2"
+        ]
+      },
+      {
+        "blockId": "read:schulziel-2",
+        "level": "start",
+        "minutes": 5,
+        "requires": [
+          "practice:schule-1"
+        ]
+      },
+      {
+        "blockId": "practice:schule-2",
+        "level": "start",
+        "minutes": 6,
+        "requires": [
+          "read:schulziel-2"
+        ],
+        "taskIds": [
+          "einstieg-1",
+          "schulziel-2-u1",
+          "schulziel-2-u2"
+        ]
+      },
+      {
+        "blockId": "read:schulziel-3",
+        "level": "aufbau",
+        "minutes": 5,
+        "requires": [
+          "practice:schule-2"
+        ]
+      },
+      {
+        "blockId": "practice:schule-3",
+        "level": "aufbau",
+        "minutes": 5,
+        "requires": [
+          "read:schulziel-3"
+        ],
+        "taskIds": [
+          "schulziel-3-u1",
+          "schulziel-3-u2"
+        ]
+      },
+      {
+        "blockId": "read:schulziel-6",
+        "level": "aufbau",
+        "minutes": 5,
+        "requires": [
+          "practice:schule-3"
+        ]
+      },
+      {
+        "blockId": "practice:schule-6",
+        "level": "aufbau",
+        "minutes": 5,
+        "requires": [
+          "read:schulziel-6"
+        ],
+        "taskIds": [
+          "schulziel-6-u1",
+          "schulziel-6-u2"
+        ]
+      },
+      {
+        "blockId": "read:schulziel-10",
+        "level": "transfer",
+        "minutes": 5,
+        "requires": [
+          "practice:schule-2"
+        ]
+      },
+      {
+        "blockId": "practice:schule-10",
+        "level": "transfer",
+        "minutes": 6,
+        "requires": [
+          "read:schulziel-10"
+        ],
+        "taskIds": [
+          "einstieg-2",
+          "einstieg-3",
+          "schulziel-10-u1"
+        ]
+      },
+      {
+        "blockId": "read:lernspick",
+        "level": "all",
+        "minutes": 5,
+        "requires": []
+      },
+      {
+        "blockId": "exam:wissenstest-22",
+        "level": "all",
+        "minutes": 20,
+        "requires": [],
+        "title": "Freiwilliger Wissenstest zum gesamten Thema"
+      }
+    ]
+  }
 }
