@@ -183,11 +183,21 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#gx-season').selectOption('july');
    assert((await page.locator('#gx-visual').textContent()).includes('2026-07-15'));
    await page.evaluate(()=>{Math.random=()=>0.1;});
-   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=1');return makeGeoMissions('time',()=>0.1);});
+   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=2');return makeGeoMissions('time',()=>0.1);});
    await page.locator('#gx-start').click();
    for(const q of geo){await page.locator('[data-gx-time="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gx-next').click();}
    await page.locator('#gx-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
    const geoRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(geoRound.mode,'geo');assert.equal(geoRound.correct,5);
+   await page.goto(origin+'/#/geoexplorer/climate');await check('learn','trainieren','Geografielabor');
+   await page.locator('[data-gx-climate="2"]').click();
+   assert((await page.locator('#gx-climate').textContent()).includes('Zentrale Sahara'));
+   assert((await page.locator('#gx-climate').textContent()).includes('Wüste'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const climate=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=2');return makeGeoMissions('climate',()=>0.1);});
+   await page.locator('#gx-start').click();
+   for(const q of climate){await page.locator('[data-gx-time="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gx-next').click();}
+   await page.locator('#gx-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
+   const climateRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(climateRound.mode,'geo');assert.equal(climateRound.topic,'geo-grundlagen');
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
