@@ -168,6 +168,26 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const q of physics){await page.locator('[data-px-answer="'+q.answer+'"]').click();await page.locator('#px-next').click();}
    await page.locator('#px-main h2').filter({hasText:'Alle fünf Physik-Missionen geschafft'}).waitFor({state:'visible'});
    const physicsRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(physicsRound.mode,'physics');assert.equal(physicsRound.correct,5);
+   await page.goto(origin+'/#/geoexplorer/coordinates');await check('learn','trainieren','Geografielabor');
+   await page.locator('#geo-map').waitFor({state:'visible'});
+   await page.locator('[data-gx-range="lat"]').fill('30');
+   await page.locator('[data-gx-range="lon"]').fill('-45');
+   assert((await page.locator('#gx-visual').textContent()).includes('30° N / 45° W'));
+   await page.locator('[data-gx-mode="world"]').click();
+   await page.locator('[data-gx-world="9"]').click();
+   assert((await page.locator('#gx-visual').textContent()).includes('Indischer Ozean'));
+   await page.locator('[data-gx-mode="time"]').click();
+   await page.locator('[data-gx-range="minutes"]').fill('1380');
+   await page.locator('[data-gx-range="offset"]').fill('120');
+   assert((await page.locator('#gx-visual').textContent()).includes('01:00 · Folgetag'));
+   await page.locator('#gx-season').selectOption('july');
+   assert((await page.locator('#gx-visual').textContent()).includes('2026-07-15'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=1');return makeGeoMissions('time',()=>0.1);});
+   await page.locator('#gx-start').click();
+   for(const q of geo){await page.locator('[data-gx-time="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gx-next').click();}
+   await page.locator('#gx-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
+   const geoRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(geoRound.mode,'geo');assert.equal(geoRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }

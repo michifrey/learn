@@ -97,3 +97,7 @@ Four free exploration modes and five curated, shuffled missions each. Goal mappi
 ## Physics Explorer v1
 
 Three models for existing Prisma 2 topic 15 goals 4, 6 and 7. Reflection angle equals incidence angle; refraction uses Snell's law for approximate refractive indices 1, 1.33 and 1.5 and detects total internal reflection. Sound is a normalized 10 ms temporal pressure waveform (not a spatial transverse wave); vacuum has no propagation, amplitude is relative, no audio output. Three banks of five curated missions. Profile-local game rounds and backup validation. Mechanics, lenses and electricity remain open. No changes to regular task evidence.
+
+## Geo Explorer v1
+
+Three modes: coordinate placement on existing equirectangular Natural Earth map, continent/ocean recognition using representative interior points (seven-continent/five-ocean convention), and UTC offset arithmetic with previous/next-day rollover. The existing civilTimeState and timeOffsetLabel functions provide example legal local times on 15 January and July 2026, not live times. Coordinate and world rounds use standalone supplementary topic geo-grundlagen; time rounds reference existing RZG goal 4 in rzg-sonnensystem-erde-9. Both use profile-local games:v1 history, mission deduplication and encrypted backup. No political boundaries, climate or regional atlas quizzes yet; no formal curriculum mapping for supplementary geography. Coordinates use a 15-degree grid; map selection snaps to grid. No independent evidence or grades.
