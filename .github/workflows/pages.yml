@@ -37,6 +37,8 @@ jobs:
         run: node tools/test_exam_planner.cjs
       - name: Check cross-subject learning evidence and review
         run: node tools/test_learning_review.cjs
+      - name: Check profile backup encryption and family dashboard
+        run: node tools/test_family_backup.cjs
       - name: Check authored learning paths and prerequisites
         run: node tools/test_path_designer.cjs
       - name: Check content studio draft validation

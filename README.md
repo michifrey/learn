@@ -148,3 +148,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Learning Path Designer (Phase 3d)
 
 [Designer](https://michifrey.github.io/learn/#/designer): bestehende Lernstationen auswählen, anordnen, mit Voraussetzungen, Niveau und Zeitbudget konfigurieren; gezielte Aufgabenauswahl, lokale Vorschau und JSON-Import/Export. Redaktionelle Pilotpfade sind in Pythagoras und Atombau wählbar, automatische Pfade bleiben Standard. Test: `node tools/test_path_designer.cjs`.
+
+### Elternübersicht und Profilsicherung (Phase 4a)
+
+[Elternübersicht](https://michifrey.github.io/learn/#/eltern) und [Profilsicherung](https://michifrey.github.io/learn/#/sicherung): lokale Lernstände pro Profil, Prüfungstermine und Lernzeitkonflikte. Passwortverschlüsselte Profil-Backups (AES-256-GCM), Wiederherstellung als neues Profil. Keine Cloud-Synchronisation oder Zugangskontrolle. Redaktionelle Entwürfe sind separat zu exportieren. Test: `node tools/test_family_backup.cjs`.
