@@ -188,6 +188,18 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const q of geo){await page.locator('[data-gx-time="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gx-next').click();}
    await page.locator('#gx-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
    const geoRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(geoRound.mode,'geo');assert.equal(geoRound.correct,5);
+   await page.goto(origin+'/#/schweiz');await check('learn','trainieren','Schweiz entdecken');
+   await page.locator('#sw-rows tr').first().waitFor({state:'visible'});
+   assert.equal(await page.locator('#sw-rows tr').count(),26);
+   await page.locator('#sw-search').fill('Aarau');
+   assert.equal(await page.locator('#sw-rows tr').count(),1);
+   assert((await page.locator('#sw-rows').textContent()).includes('Aargau'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const swiss=await page.evaluate(async()=>{const {questions}=await import('./assets/swiss-explorer.js?v=1');return questions('capital',()=>0.1);});
+   await page.locator('#sw-start').click();
+   for(const q of swiss){await page.locator('[data-sw-answer="'+q.answer+'"]').click();await page.locator('#sw-next').click();}
+   await page.locator('#sw-main h2').filter({hasText:'Alle fünf Schweiz-Missionen geschafft'}).waitFor({state:'visible'});
+   const swissRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(swissRound.topic,'geo-grundlagen');assert.equal(swissRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
