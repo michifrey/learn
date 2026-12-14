@@ -45,7 +45,7 @@ export async function renderDesigner(root,{esc,store,topics,preselect,loadTopic,
     });
     const save=activate=>{if(validatePath(draft,topic,blocks).length)return;store.set(customPathKey(topic.id),clone(draft));dirty=false;status("Lernpfad lokal gespeichert.");if(activate){store.set(pathModeKey(topic.id),"local");location.hash="#/t/"+encodeURIComponent(topic.id)+"/lernpfad";}};
     $("#pd-save").onclick=()=>save(false);$("#pd-use").onclick=()=>save(true);$("#pd-export").onclick=()=>{if(!validatePath(draft,topic,blocks).length)download();};
-    $("#pd-import").addEventListener("change",async e=>{const file=e.target.files?.[0],current=topic.id;if(!file||!guard())return;try{if(file.size>500000)throw Error("Datei zu gross.");const config=JSON.parse(await file.text());if(!stillHere()||topic.id!==current)return;const errs=validatePath(config,topic,blocks);if(errs.length)throw Error(errs.join(" "));draft=clone(config);change();draw();}catch(e){status("Import nicht möglich: "+e.message);}});
+    $("#pd-import").addEventListener("change",async e=>{const file=e.target.files?.[0],current=topic?.id;if(!file||!guard())return;try{if(file.size>500000)throw Error("Datei zu gross.");const config=JSON.parse(await file.text());if(!stillHere()||topic?.id!==current)return;const errs=validatePath(config,topic,blocks);if(errs.length)throw Error(errs.join(" "));draft=clone(config);change();draw();}catch(e){status("Import nicht möglich: "+e.message);}});
     check();
   };
   const load=async()=>{
