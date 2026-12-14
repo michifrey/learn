@@ -14,11 +14,10 @@ export const CLIMATES=[
  {id:"med",name:"Mittelmeerraum (Sizilien)",lat:37.5,lon:14,zone:"Subtropen",vegetation:"Hartlaubvegetation",climate:"Trockene Sommer, mildere und feuchtere Winter",why:"Viele Pflanzen besitzen harte, kleine oder ledrige Blätter, die Wasserverlust begrenzen."},
  {id:"forest",name:"Mitteleuropäisches Tiefland",lat:49,lon:9,zone:"Gemässigte Zone",vegetation:"Laub- und Mischwald",climate:"Ausgeprägte Jahreszeiten, ausreichend Niederschlag",why:"Viele Laubbäume werfen im Herbst ihre Blätter ab."},
  {id:"steppe",name:"Nordkasachstan",lat:51,lon:69,zone:"Gemässigte Zone",vegetation:"Steppe",climate:"Kontinental, relativ trocken",why:"Geringerer Niederschlag begünstigt Grasland statt dichtem Wald."},
- {id:"taiga",name:"Mittelsibirische Taiga",lat:60,lon:100,zone:"Kalte Mittelbreiten",vegetation:"Borealer Nadelwald",climate:"Lange kalte Winter, kurzer Sommer",why:"Viele Nadelbäume sind an lange Kälteperioden angepasst."},
+ {id:"taiga",name:"Mittelsibirische Taiga",lat:60,lon:100,zone:"Gemässigte Zone (kaltgemässigte Breiten)",vegetation:"Borealer Nadelwald",climate:"Lange kalte Winter, kurzer Sommer",why:"Viele Nadelbäume sind an lange Kälteperioden angepasst."},
  {id:"tundra",name:"Nordalaska",lat:70,lon:-153,zone:"Subpolare Zone",vegetation:"Tundra",climate:"Sehr kurzer kühler Sommer, langer Winter",why:"Niedrige Sträucher, Moose und Flechten; Bäume fehlen weitgehend."},
  {id:"polar",name:"Inneres der Antarktis",lat:-82,lon:60,zone:"Polare Zone",vegetation:"Eiswüste",climate:"Ganzjährig sehr kalt und niederschlagsarm",why:"Dauerhaftes Eis und extreme Kälte verhindern fast überall Pflanzenwachstum."}
 ];
-export const CLIMATE_ZONES=["Tropen","Subtropen","Gemässigte Zone","Subpolare Zone","Polare Zone"];
 export function climateMissions(rng=Math.random){
  const pool=[...CLIMATES];for(let i=pool.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
  return pool.slice(0,5).map(p=>{
