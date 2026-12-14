@@ -1581,4 +1581,109 @@
       "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806"
     }
   ]
+,
+  "spielChronologie": [
+    {
+      "id": "geburt",
+      "date": "1769-08-15",
+      "title": "Geburt Napoleons auf Korsika",
+      "goal": "1"
+    },
+    {
+      "id": "italien",
+      "date": "1796",
+      "title": "Übernahme des Oberbefehls in Italien",
+      "goal": "1"
+    },
+    {
+      "id": "aegypten",
+      "date": "1798",
+      "title": "Beginn des Ägyptenfeldzugs",
+      "goal": "2"
+    },
+    {
+      "id": "konsulat",
+      "date": "1799-11-09",
+      "title": "Staatsstreich des 18. Brumaire beginnt",
+      "goal": "3"
+    },
+    {
+      "id": "konkordat",
+      "date": "1801",
+      "title": "Konkordat mit der katholischen Kirche",
+      "goal": "3"
+    },
+    {
+      "id": "lebenszeit",
+      "date": "1802",
+      "title": "Konsul auf Lebenszeit",
+      "goal": "3"
+    },
+    {
+      "id": "kaiser",
+      "date": "1804-12-02",
+      "title": "Kaiserkrönung in Paris",
+      "goal": "5"
+    },
+    {
+      "id": "trafalgar",
+      "date": "1805-10-21",
+      "title": "Schlacht von Trafalgar",
+      "goal": "7"
+    },
+    {
+      "id": "austerlitz",
+      "date": "1805-12-02",
+      "title": "Schlacht von Austerlitz",
+      "goal": "7"
+    },
+    {
+      "id": "sperre",
+      "date": "1806",
+      "title": "Beginn der Kontinentalsperre",
+      "goal": "8"
+    },
+    {
+      "id": "tilsit",
+      "date": "1807",
+      "title": "Frieden von Tilsit",
+      "goal": "9"
+    },
+    {
+      "id": "hochzeit",
+      "date": "1810",
+      "title": "Heirat mit Marie-Louise",
+      "goal": "10"
+    },
+    {
+      "id": "russland",
+      "date": "1812",
+      "title": "Russlandfeldzug",
+      "goal": "11"
+    },
+    {
+      "id": "leipzig",
+      "date": "1813",
+      "title": "Niederlage bei Leipzig",
+      "goal": "12"
+    },
+    {
+      "id": "elba",
+      "date": "1814",
+      "title": "Abdankung und Verbannung nach Elba",
+      "goal": "12"
+    },
+    {
+      "id": "waterloo",
+      "date": "1815-06-18",
+      "title": "Schlacht bei Waterloo",
+      "goal": "12"
+    },
+    {
+      "id": "tod",
+      "date": "1821",
+      "title": "Tod auf St. Helena",
+      "goal": "12"
+    }
+  ]
 }

@@ -1171,3 +1171,9 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 /* Keep native topic selectors inside narrow game layouts. */
 .lg-controls,.lg-controls label,.lg-controls select{min-width:0;max-width:100%}.lg-controls label{grid-template-columns:minmax(0,1fr)}.lg-controls select{width:100%;box-sizing:border-box}
 .lg-play .row,.lg-menu .row{flex-wrap:wrap}.lg-menu .btn,.lg-play .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* Word Builder and Timeline Challenge */
+.lg-word-context{font-size:1.15rem;font-weight:700;white-space:pre-wrap;overflow-wrap:anywhere}
+.lg-word-form{display:grid;gap:12px;max-width:560px}.lg-word-form label{display:grid;gap:5px;min-width:0}.lg-word-form input{width:100%;min-width:0;box-sizing:border-box;min-height:44px;font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px}
+.lg-timeline{list-style:none;padding:0 0 0 10px;margin:14px 0;border-left:3px solid var(--accent);display:grid;gap:10px}.lg-timeline li{display:grid;grid-template-columns:minmax(80px,105px) minmax(0,1fr);gap:10px;background:var(--surface-2);border-radius:8px;padding:10px;overflow-wrap:anywhere}.lg-timeline strong{color:var(--accent)}.lg-timeline span{min-width:0}
+@media(max-width:420px){.lg-timeline li{grid-template-columns:minmax(0,1fr);gap:3px}}

@@ -440,7 +440,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
-    ["#/lernspiele","Lernspiele","Memory, Zuordnungen und Quiz mit deinen Lernpaketen.","play"],
+    ["#/lernspiele","Lernspiele","Memory, Zuordnungen, Quiz, Schreibtraining und Zeitstrahl.","play"],
     ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
     ["#/training/mathe-tricks","Math-Challenge","5-Minuten-Training, Einstiegscheck und adaptive Wiederholung.","play"],
     ["#/training/pythagoras","Pythagoras-Training","Grundlagen, Anwendung, Transfer und neue Aufgaben.","mathe"],
@@ -493,7 +493,7 @@ async function route() {
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
     else if (a === "lernspiele") {
-      const {renderGames}=await import("./learning-games.js?v=1");
+      const {renderGames}=await import("./learning-games.js?v=2");
       if(parseHash()[0]!=="lernspiele"||parseHash()[1]!==b)return;
       await renderGames(view,{esc,store,topics:INDEX.themen,loadTopic,deck,topicMatchesProfile,preselect:b,stillHere:()=>parseHash()[0]==="lernspiele"&&parseHash()[1]===b});
     }
@@ -513,7 +513,7 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=3");
+      const {renderBackup}=await import("./profile-backup.js?v=4");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }

@@ -168,3 +168,7 @@ Drei Arbeitsbereiche: [Learn](https://michifrey.github.io/learn/#/), [Family](ht
 ### Learning Game Engine
 
 [Lernspiele](https://michifrey.github.io/learn/#/lernspiele): Match Master, Memory und Quiz Adventure aus geeigneten vorhandenen Lernkarten und eindeutigen Multiple-Choice-Aufgaben. Abgeschlossene Runden werden lokal gespeichert und zählen einmal pro Lernpaket und Tag in den Lernmissionen. Bestehende Fachspiele und Lernnachweise bleiben unverändert. Test: `node tools/test_learning_games.cjs`.
+
+### Word Builder und Timeline Challenge
+
+Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortschatz und geeigneten Lückentexten sowie chronologisches Einordnen historischer Ereignisse. 24 redaktionell hinterlegte Ereignisse in Napoleon und Französische Revolution. Schreibweisen behalten Akzente und Gross-/Kleinschreibung; die hinterlegten Varianten werden akzeptiert. Beide Modi zählen als abgeschlossene Lernspielrunde, nicht als Kompetenznachweis.
