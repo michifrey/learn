@@ -8,7 +8,7 @@ const validReview=r=>object(r)&&["correct","wrong","assisted","self"].includes(r
 const validAttempt=r=>object(r)&&typeof r.ok==="boolean"&&validStamp(r.t)&&(r.review===undefined||validReview(r.review)&&Array.isArray(r.review.history)&&r.review.history.length<=12&&r.review.history.every(h=>object(h)&&validStamp(h.t)&&["correct","wrong","assisted","self"].includes(h.outcome)));
 const validProgress=p=>object(p)&&mapOf(p.aufgaben,validAttempt)&&mapOf(p.karten,x=>Number.isInteger(x)&&x>=0&&x<=3)&&mapOf(p.pruefungen,rs=>Array.isArray(rs)&&rs.every(r=>object(r)&&validStamp(r.id)&&finite(r.punkte)&&finite(r.max)&&finite(r.note)&&finite(r.min)));
 export function backupKey(k){
- return ["profile","mathTricks","examPlanner:v1","uebenModus","homeFilter"].includes(k)||/^(p:|migration:topic:|lp:(marks|custom|mode):|training:v1:)[a-zA-Z0-9_.:-]+$/.test(k);
+ return ["profile","mathTricks","examPlanner:v1","uebenModus","homeFilter","missions:v1"].includes(k)||/^(p:|migration:topic:|lp:(marks|custom|mode):|training:v1:)[a-zA-Z0-9_.:-]+$/.test(k);
 }
 function safeTree(x,depth=0){
  if(depth>35)return false;
@@ -32,6 +32,7 @@ export function validateBackup(payload){
   else if(k.startsWith("lp:custom:"))ok=object(v)&&v.version===1&&v.topic===k.slice(10)&&text(v.title)&&Array.isArray(v.stations)&&v.stations.every(s=>object(s)&&text(s.blockId)&&Array.isArray(s.requires)&&s.requires.every(text)&&finite(s.minutes)&&text(s.level)&&(s.taskIds===undefined||Array.isArray(s.taskIds)&&s.taskIds.every(text)));
   else if(k==="examPlanner:v1")ok=validPlan(v);
   else if(k.startsWith("training:v1:"))ok=validTraining(v);
+  else if(k==="missions:v1")ok=object(v)&&Object.keys(v).length===1&&[3,5,8].includes(v.target);
   else if(k==="uebenModus")ok=["alle","offen","mix"].includes(v);
   else if(k==="homeFilter")ok=object(v)&&["fach","stand","ansicht"].every(k=>text(v[k]))&&typeof v.geplant==="boolean";
   if(!ok)throw Error("Ungültige Profildaten: "+k);
