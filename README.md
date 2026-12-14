@@ -180,3 +180,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Chemielabor
 
 [Molekülbau](https://michifrey.github.io/learn/#/chemielabor/molecule) und [Reaktionsgleichungen](https://michifrey.github.io/learn/#/chemielabor/balance): sieben Molekülzusammensetzungen, sechs symbolische Reaktionen, Live-Atombilanz und Prüfung der kleinsten ganzzahligen Koeffizienten. Je fünf Missionen, freie Erkundung und lokale Lernspielhistorie. Keine realen Versuchsanleitungen.
+
+### Weltraumlabor
+
+[Weltraumlabor](https://michifrey.github.io/learn/#/weltraumlabor): Planetenreihenfolge, acht Mondphasen und vier Jahrespositionen mit Breitengradregler, theoretischer Sonnenhöhe und Tageslänge. Drei Modi mit je fünf Lernmissionen, lokale Lernspielhistorie und Links zu den bestehenden detaillierten Simulatoren.
