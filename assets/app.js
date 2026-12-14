@@ -410,7 +410,7 @@ function workspaceRoute(a){
   if(["family","eltern","profile","sicherung"].includes(a))return {area:"family",nav:a};
   if(["redaktion","curriculum","studio","designer","material"].includes(a))return {area:"studio",nav:a};
   if(["training","mathe-tricks","trainieren"].includes(a))return {area:"learn",nav:"trainieren"};
-  if(["mein-lernen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
+  if(["mein-lernen","missionen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
   return {area:"learn",nav:"home"};
 }
 function renderWorkspaceNav(a){
@@ -491,6 +491,11 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "missionen") {
+      const [{renderMissions},review,planner,coachEngine]=await Promise.all([import("./learning-missions.js?v=1"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1"),import("./learning-coach.js?v=1")]);
+      if(parseHash()[0]!=="missionen")return;
+      await renderMissions(view,{esc,store,topics:INDEX.themen,loadTopic,topicMatchesProfile,review,planner,coachEngine,stillHere:()=>parseHash()[0]==="missionen"});
+    }
     else if (a === "coach") {
       const [{renderCoach},review,planner]=await Promise.all([import("./learning-coach.js?v=1"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1")]);
       if(parseHash()[0]!=="coach")return;
@@ -502,12 +507,12 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=1");
+      const {renderBackup}=await import("./profile-backup.js?v=2");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }
     else if (a === "designer") {
-      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=10"),import("./path-designer.js?v=2")]);
+      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=11"),import("./path-designer.js?v=2")]);
       if(parseHash()[0]!=="designer"||parseHash()[1]!==b)return;
       await renderDesigner(view,{esc,store,topics:INDEX.themen,preselect:b,loadTopic,deck,engine,stillHere:()=>parseHash()[0]==="designer"&&parseHash()[1]===b});
     }
@@ -536,7 +541,7 @@ async function route() {
       await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
     }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=10");
+      const { renderDashboard } = await import("./learning-path.js?v=11");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -568,7 +573,7 @@ const angebotSum = (topics, word) => topics.reduce((sum, t) => {
 }, 0);
 
 function learningDashboardEntry() {
-  return `<section class="ux-start"><h2>Dein Lernbereich</h2><div class="ux-quick-grid"><a class="card ux-quick" href="#/coach"><span class="ux-action__icon">${icon("play")}</span><strong>Heute lernen</strong><span class="muted small">Dein nächster Lernschritt</span></a><a class="card ux-quick" href="#/mein-lernen"><span class="ux-action__icon">${icon("book")}</span><strong>Mein Lernen</strong><span class="muted small">Lernstand und Lernpfade</span></a><a class="card ux-quick" href="#/lernplan"><span class="ux-action__icon">${icon("file")}</span><strong>Prüfungen</strong><span class="muted small">Termine und Lernplan</span></a><a class="card ux-quick" href="#/wiederholen"><span class="ux-action__icon">${icon("mathe")}</span><strong>Wiederholen</strong><span class="muted small">Fällige Aufgaben</span></a></div></section>`;
+  return `<section class="ux-start"><h2>Dein Lernbereich</h2><div class="ux-quick-grid"><a class="card ux-quick" href="#/missionen"><span class="ux-action__icon">${icon("play")}</span><strong>Heute lernen</strong><span class="muted small">Deine Lernmissionen</span></a><a class="card ux-quick" href="#/mein-lernen"><span class="ux-action__icon">${icon("book")}</span><strong>Mein Lernen</strong><span class="muted small">Lernstand und Lernpfade</span></a><a class="card ux-quick" href="#/lernplan"><span class="ux-action__icon">${icon("file")}</span><strong>Prüfungen</strong><span class="muted small">Termine und Lernplan</span></a><a class="card ux-quick" href="#/wiederholen"><span class="ux-action__icon">${icon("mathe")}</span><strong>Wiederholen</strong><span class="muted small">Fällige Aufgaben</span></a></div></section>`;
 }
 function mathTricksEntry() {
   return `<section class="card math-tricks-entry"><div><p class="eyebrow">Mathematik · für verschiedene Lernstände</p><h2>Mathe-Tricks</h2><p>Schneller im Kopf rechnen: Rechentricks mit Erklärung und Mini-Übungen. Entdecke zum Beispiel, warum 8 % von 50 dasselbe ist wie 50 % von 8.</p></div><a class="btn" href="#/mathe-tricks">Tricks entdecken ${icon("next")}</a></section>`;
@@ -877,7 +882,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=10");
+    const { renderLearningPath } = await import("./learning-path.js?v=11");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
