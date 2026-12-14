@@ -1086,3 +1086,6 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 /* Cross-subject learning evidence */
 .lr-intro,.lr-topic{margin:16px 0}.lr-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:10px}.lr-counts>div{border:1px solid var(--border);border-radius:10px;padding:12px}.lr-counts strong{display:block;font-size:1.5rem}.lr-counts span{font-size:.82rem;color:var(--muted)}.lr-intro select{padding:8px;background:var(--surface);border:1px solid var(--border);border-radius:8px;color:var(--text)}.lr-topic h3{margin:4px 0}.lr-topic details{margin-top:16px}.lr-topic summary{cursor:pointer}.lr-goals{display:grid;gap:10px;margin-top:10px}.lr-goals section{border-top:1px solid var(--border);padding-top:10px}.lr-goals p{margin:4px 0}
+
+/* Curriculum Center */
+.cc-intro,.cc-ref{margin:16px 0}.cc-filters{align-items:end;margin-top:16px}.cc-filters label{display:grid;gap:4px}.cc-filters select{max-width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}.cc-ref h3,.cc-ref p{margin:4px 0 8px}.cc-links{padding-left:20px}.cc-links li{margin:10px 0}.cc-intro details{margin-top:12px}.cc-intro summary{cursor:pointer}
