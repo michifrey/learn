@@ -149,6 +149,25 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const q of plant){await page.locator('[data-pl-answer="'+q.answer+'"]').click();await page.locator('#pl-next').click();}
    await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
+   await page.goto(origin+'/#/physiklabor/reflection');await check('learn','trainieren','Physiklabor');
+   await page.locator('[data-px-range="angle"]').fill('60');
+   assert((await page.locator('#px-visual').textContent()).includes('Reflexionswinkel: 60°'));
+   await page.locator('[data-px-mode="refraction"]').click();
+   await page.locator('[data-px-select="from"]').selectOption('Glas');
+   await page.locator('[data-px-select="to"]').selectOption('Luft');
+   await page.locator('[data-px-range="angle"]').fill('60');
+   assert((await page.locator('#px-visual').textContent()).includes('Totalreflexion'));
+   await page.locator('[data-px-mode="sound"]').click();
+   await page.locator('[data-px-range="frequency"]').fill('800');
+   assert((await page.locator('#px-visual').textContent()).includes('8.0 Schwingungen'));
+   await page.locator('[data-px-select="medium"]').selectOption('Vakuum');
+   assert((await page.locator('#px-visual').textContent()).includes('Keine Schallausbreitung im Vakuum'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const physics=await page.evaluate(async()=>{const {makePhysicsMissions}=await import('./assets/physics-explorer.js?v=1');return makePhysicsMissions('sound',()=>0.1);});
+   await page.locator('#px-start').click();
+   for(const q of physics){await page.locator('[data-px-answer="'+q.answer+'"]').click();await page.locator('#px-next').click();}
+   await page.locator('#px-main h2').filter({hasText:'Alle fünf Physik-Missionen geschafft'}).waitFor({state:'visible'});
+   const physicsRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(physicsRound.mode,'physics');assert.equal(physicsRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
