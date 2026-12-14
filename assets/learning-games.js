@@ -14,7 +14,8 @@ export const spelling=x=>typeof x==="string"?x.normalize("NFC").replace(/[’‘
 const wordAnswer=x=>typeof x==="string"&&x.length<=100&&/^[\p{L}\p{M}]+(?:[ ’'ʼ-][\p{L}\p{M}]+)*[’'ʼ]?$/u.test(x.trim());
 export function wordBank(topic){
  const bank=[],byPrompt=new Map();
- for(const pack of arr(topic.lernspiel?.pakete))for(const w of arr(pack.words)){
+ for(const pack of arr(topic.id==="prisma-atombau-periodensystem"?'<p><a class="btn" href="#/science">Science Explorer · Atom- und Periodensystem-Labor</a></p>':"")+
+   (topic.lernspiel?.pakete))for(const w of arr(pack.words)){
   const prompt=clean(w.de),answers=[w.foreign,...arr(w.alternatives)].filter(wordAnswer);
   if(!prompt||prompt.length>180||!answers.length)continue;
   const key=spelling(prompt);
