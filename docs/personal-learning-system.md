@@ -28,3 +28,9 @@ All old deep links, materials and topic features remain; existing local data is 
 - Profile-scoped records: last 300 attempts, last 60 completed/ended sessions, skill review dates. Independent success schedules 1, 3, 7, 14 days; early practice does not advance the schedule; wrong or assisted resets to due now. Dates are skill-level recommendations, not mastery evidence. History is separate from legacy exercise progress; no double counting.
 - Timed rounds are optional; ending or leaving does not mark unanswered tasks wrong. Answers are persisted immediately. Browser-only; no sync or external AI.
 - Remaining Phase 2: exam planner, generic differentiated LearnBlocks per school goal, spaced review across the existing topic exercise banks and richer progress reporting.
+
+## Phase 2b – local exam calendar and daily planner
+
+- Profile-local exam CRUD, topic and optional goal scope, civil dates up to 180 days, shared daily budget (5–120 min) and manually entered already used time. Existing exam topics remain visible after education selection changes. No real calendar integration or notifications.
+- Recomputed plans link to exact existing task IDs via the practice renderer, omit last-correct tasks, prioritize groups with recorded errors, include unfinished reading and one shortest full-topic mock only if the scope is full. Estimates: 2 min numeric/other task, 5 min open task, 3–5 min reading/recap. Mock stays indivisible. Earlier deadlines take precedence; each exam is scheduled independently within one shared capacity. No work is scheduled on or after its exam day. Unscheduled work is shown explicitly. Manual reading/recap completion counts estimated minutes today; actual exercise time must be entered by the learner. The plan is dynamic and not a fixed timetable or a competence measurement.
+- Next: fächerübergreifendes Wiederholungssystem (existing exercise banks), validated curriculum mappings, richer progress reporting and Content Studio.
