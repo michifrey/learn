@@ -9,7 +9,7 @@ const e={id:'e1',topic:'demo',title:'Prüfung',date:'2026-12-18',created:100,goa
 assert(validExam(e,today));assert(!validExam({...e,date:'2026-12-13'},today));
 const progress={aufgaben:{'1':{ok:true},'3':{ok:false}}};
 const units=makeUnits(e,topic,progress,{},10);
-const practice=units.filter(u=>u.type==='practice');const ids=practice.flatMap(u=>Array.from(u.taskIds));assert.deepEqual(ids.sort(),['2','3','4']);assert(practice[0].review);assert(!makeUnits({...e,goals:['a']},topic,progress,{},10).some(u=>u.type==='exam'));
+const practice=units.filter(u=>u.type==='practice');const ids=Array.from(practice).flatMap(u=>Array.from(u.taskIds));assert.deepEqual(ids.sort(),['2','3','4']);assert(practice[0].review);assert(!makeUnits({...e,goals:['a']},topic,progress,{},10).some(u=>u.type==='exam'));
 assert.equal(decodeURIComponent(practiceHref(topic,['1','2']).split('/').at(-1)),'plan:["1","2"]');
 const p=buildPlan({exams:[e,{...e,id:'e2',date:'2026-12-17'}],topics:{demo:topic},progress:{demo:progress},today,budget:10,spent:8});
 assert(p.days.every(d=>d.minutes<=d.capacity));assert(p.days.every(d=>d.items.every(u=>d.date<(u.exam==='e1'?e.date:'2026-12-17'))));assert(p.unscheduled.some(u=>u.type==='exam'));assert(p.days.filter(d=>d.date===today).every(d=>d.minutes<=2));
