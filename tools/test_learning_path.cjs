@@ -29,5 +29,6 @@ assert.equal(second.get('profile',null),null);assert.equal(second.get('p:demo',n
 second.set('profile',{klasse:5});second.set('p:demo',{aufgaben:{y:{ok:true}}});
 old.set('p:late',{value:1});assert.equal(second.get('p:late',null),null);assert(second.switchLearner('legacy'));
 const again=open();assert.equal(again.get('profile').klasse,8);assert.equal(again.get('p:demo').aufgaben.x.ok,true);assert.equal(again.get('p:late').value,1);assert.equal(again.learners().length,2);
+assert(again.switchLearner(id));const reopened=open();assert.equal(reopened.get('profile').klasse,5);assert.equal(reopened.get('p:demo').aufgaben.y.ok,true);
 assert(app.includes('a === "mein-lernen"'));assert(app.includes('tab === "lernpfad"'));assert(read('index.html').includes('data-nav="mein-lernen"'));
 console.log('Learning paths, all existing topic references, recommendations, legacy migration and local profile separation verified.');
