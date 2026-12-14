@@ -1,0 +1,93 @@
+/* LearnBlocks v1: derived, stable references into existing topic content.
+   No runtime AI, external service or personal data in content files. */
+const arr = x => Array.isArray(x) ? x : [];
+const goalIds = x => Array.isArray(x?.lernziel) ? x.lernziel.map(String) : x?.lernziel == null ? [] : [String(x.lernziel)];
+const route = (topic, tab, sub) => "#/t/" + encodeURIComponent(topic.id) + "/" + tab + (sub == null ? "" : "/" + encodeURIComponent(sub));
+export function buildBlocks(topic, cards = []) {
+  if (!topic || topic.status === "geplant") return [];
+  const blocks = [], add = (id, type, title, goals, href, minutes, taskIds = []) => blocks.push({id,type,title,goals,href,minutes,taskIds});
+  const goals = arr(topic.lernziele).map(g => String(g.id));
+  const chapters = arr(topic.lernen), tasks = arr(topic.uebungen);
+  if (goals.length) add("goals", "orient", "Lernziele ansehen", goals, route(topic,"ziele"), 3);
+  for (const c of chapters) add("read:"+c.id,"read",c.titel,arr(c.lernziele).map(String),route(topic,"lernen",c.id),4);
+  if (topic.aktiv) add("active","explore","Interaktiv entdecken",goals,route(topic,"aktiv"),5);
+  if (cards.length) add("cards","cards","Lernkarten wiederholen",goals,route(topic,"karten"),5,cards.map(c=>c.id));
+  for (const g of arr(topic.lernziele)) {
+    const ids = tasks.filter(t => goalIds(t).includes(String(g.id))).map(t=>t.id);
+    if (ids.length) add("practice:"+g.id,"practice",g.kurz ?? g.text,[String(g.id)],route(topic,"ueben",g.id),Math.max(3,ids.length*2),ids);
+  }
+  const unassigned = tasks.filter(t=>!goalIds(t).some(id=>goals.includes(id)));
+  if (unassigned.length) add("practice:all","practice","Weitere Übungen",[],route(topic,"ueben"),Math.max(3,unassigned.length*2),unassigned.map(t=>t.id));
+  if (topic.lernspiel) add("game","explore","Lernspiel",goals,route(topic,"spiel"),5);
+  for (const e of arr(topic.pruefungen)) add("exam:"+e.id,"exam",e.titel,goals,route(topic,"pruefung",e.id),e.richtzeit || 20,[e.id]);
+  return blocks;
+}
+export function blockState(block, progress = {}, self = {}) {
+  if (block.type === "practice") {
+    const records = block.taskIds.map(id=>progress.aufgaben?.[id]);
+    const done = records.filter(r=>r?.ok===true).length;
+    return { done, total:records.length, complete:records.length>0 && done===records.length, review:records.some(r=>r?.ok===false), started:records.some(Boolean), label:done+"/"+records.length+" richtig" };
+  }
+  if (block.type === "cards") {
+    const done = block.taskIds.filter(id=>(progress.karten?.[id]??0)>=3).length;
+    return {done,total:block.taskIds.length,complete:block.taskIds.length>0 && done===block.taskIds.length,review:block.taskIds.some(id=>progress.karten?.[id]===1),started:block.taskIds.some(id=>progress.karten?.[id]>0),label:done+"/"+block.taskIds.length+" in Box «Sitzt»"};
+  }
+  if (block.type === "exam") {
+    const runs=arr(progress.pruefungen?.[block.taskIds[0]]);
+    const last=runs.at(-1);
+    return {complete:!!last,started:!!last,review:false,label:last?"Abgegeben · "+last.punkte+"/"+last.max+" P":"Noch nicht abgegeben"};
+  }
+  const complete=self[block.id]===true;
+  return {complete,started:complete,review:false,label:complete?"Selbst als bearbeitet markiert":"Noch offen"};
+}
+export function recommend(blocks, progress, self) {
+  const states=blocks.map(b=>({block:b,state:blockState(b,progress,self)}));
+  // A recorded mistake takes priority; otherwise follow the learning path.
+  return states.find(x=>x.state.review && !x.state.complete) ?? states.find(x=>!x.state.complete) ?? null;
+}
+export function summarizeTopic(topic, progress = {}) {
+  const tasks=arr(topic.uebungen), tried=tasks.filter(t=>progress.aufgaben?.[t.id]), correct=tried.filter(t=>progress.aufgaben[t.id].ok===true);
+  const goals=arr(topic.lernziele).map(g=>{
+    const pool=tasks.filter(t=>goalIds(t).includes(String(g.id)));
+    return {id:g.id,title:g.kurz??g.text,total:pool.length,correct:pool.filter(t=>progress.aufgaben?.[t.id]?.ok===true).length,wrong:pool.filter(t=>progress.aufgaben?.[t.id]?.ok===false).length};
+  });
+  return {total:tasks.length,tried:tried.length,correct:correct.length,goals,wrong:tried.length-correct.length};
+}
+const labels={orient:"Orientieren",read:"Verstehen",explore:"Entdecken",cards:"Erinnern",practice:"Üben",exam:"Überprüfen"};
+const markKey=id=>"lp:marks:"+id;
+export function renderLearningPath(root,topic,{esc,store,getProgress,deck}) {
+  const blocks=buildBlocks(topic,deck(topic)), marks=store.get(markKey(topic.id),{});
+  const draw=()=>{
+    const progress=getProgress(topic.id), next=recommend(blocks,progress,marks);
+    const completed=blocks.filter(b=>blockState(b,progress,marks).complete).length;
+    root.innerHTML='<section class="card lp-intro"><p class="eyebrow">Dein Lernpfad</p><h2>Schritt für Schritt zum Lernziel</h2><p>Wähle eine Station oder folge der Empfehlung. Lesen und Entdecken markierst du selbst. Übungen, Karten und abgegebene Prüfungen werden aus deinen Lernaktivitäten übernommen. Bearbeitet bedeutet nicht automatisch beherrscht.</p><p><strong>'+completed+' von '+blocks.length+' Stationen bearbeitet</strong></p><progress max="'+Math.max(1,blocks.length)+'" value="'+completed+'" aria-label="Bearbeitete Lernstationen"></progress>'+(next?'<p><strong>Empfohlen:</strong> '+esc(next.block.title)+'</p><a class="btn" href="'+esc(next.block.href)+'">'+(next.state.review?'Gezielt wiederholen':'Weiterlernen')+'</a>':'<p>Alle Stationen bearbeitet. Du kannst jederzeit wiederholen.</p>')+'</section><ol class="lp-stations">'+blocks.map((b,i)=>{
+      const s=blockState(b,progress,marks), manual=["orient","read","explore"].includes(b.type);
+      return '<li class="card lp-station"><span class="lp-number">'+(i+1)+'</span><div><p class="eyebrow">'+labels[b.type]+' · ca. '+b.minutes+' Min.</p><h3>'+esc(b.title)+'</h3><p class="small '+(s.complete?'lp-done':'muted')+'">'+esc(s.label)+(s.review?' · Wiederholen empfohlen':'')+'</p><div class="row"><a class="btn btn--ghost" href="'+esc(b.href)+'">Öffnen</a>'+(manual?'<button class="btn btn--ghost" type="button" data-mark="'+i+'" aria-pressed="'+s.complete+'">'+(s.complete?'Markierung zurücknehmen':'Als bearbeitet markieren')+'</button>':'')+'</div></div></li>';
+    }).join("")+'</ol>';
+    root.querySelectorAll("[data-mark]").forEach(button=>button.addEventListener("click",()=>{const b=blocks[Number(button.dataset.mark)]; marks[b.id]=marks[b.id]!==true;store.set(markKey(topic.id),marks);draw();}));
+  };
+  draw();
+}
+export async function renderDashboard(root,{esc,store,profile,profileLabel,chooseEducation,topics,loadTopic,getProgress,stillHere}) {
+  document.title="Mein Lernen · Lernen";
+  const learners=store.learners(), active=learners.find(p=>p.id===store.active());
+  root.innerHTML='<a class="back" href="#/">‹ Zur Themenübersicht</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Personal Learning System</p><h1>Mein Lernen</h1><p class="hero-banner__lead">'+esc(active.name)+' · '+esc(profileLabel)+'</p></div></header><section class="card lp-profiles"><h2>Lernprofile</h2><p class="muted small">Profile, Bildungsweg und Fortschritt bleiben nur in diesem Browser. Das ursprüngliche Profil behält alle bisherigen Daten. Neue Profile beginnen leer. Keine Anmeldung oder Synchronisation.</p><div class="row"><label>Aktives Profil <select id="lp-person">'+learners.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===active.id?'selected':'')+'>'+esc(p.name)+'</option>').join("")+'</select></label><button class="btn btn--ghost" id="lp-education">Bildungsweg wählen</button></div><form id="lp-profile-form" class="row"><label>Profilname <input maxlength="40" id="lp-name" required placeholder="z. B. Lernprofil 2"></label><button class="btn" type="submit">Neues Profil anlegen</button><button class="btn btn--ghost" type="button" id="lp-rename">Aktives Profil umbenennen</button></form><p id="lp-profile-status" role="status"></p></section><section id="lp-dashboard-data" aria-live="polite"><p>Lernstand wird geladen …</p></section>';
+  const $=s=>root.querySelector(s);
+  const switchTo=id=>{if(store.switchLearner(id)) location.reload();};
+  $("#lp-person").addEventListener("change",e=>switchTo(e.target.value));
+  $("#lp-education").addEventListener("click",chooseEducation);
+  $("#lp-profile-form").addEventListener("submit",e=>{e.preventDefault();const id=store.addLearner($("#lp-name").value);if(id)switchTo(id);else $("#lp-profile-status").textContent="Bitte einen Namen eingeben (maximal 20 Profile).";});
+  $("#lp-rename").addEventListener("click",()=>{if(store.rename($("#lp-name").value))location.reload();else $("#lp-profile-status").textContent="Bitte einen Profilnamen eingeben.";});
+  const target=$("#lp-dashboard-data");
+  if (!profile) {target.innerHTML='<section class="card"><h2>Wähle deinen Bildungsweg</h2><p>Danach erscheinen hier deine passenden Themen und Lernpfade.</p></section>';return;}
+  const loaded=await Promise.allSettled(topics.map(t=>loadTopic(t.id)));
+  if (!stillHere() || !target.isConnected) return;
+  const rows=loaded.filter(r=>r.status==="fulfilled" && r.value).map(r=>({topic:r.value,stats:summarizeTopic(r.value,getProgress(r.value.id))}));
+  const sum=k=>rows.reduce((n,r)=>n+r.stats[k],0);
+  const goals=rows.flatMap(r=>r.stats.goals.filter(g=>g.wrong>0).map(g=>({...g,topic:r.topic}))).sort((a,b)=>b.wrong-a.wrong);
+  const ongoing=rows.filter(r=>r.stats.tried>0 && r.stats.correct<r.stats.total);
+  const suggestion=ongoing[0]??rows.find(r=>r.stats.tried===0)??rows[0];
+  target.innerHTML='<div class="lp-stats"><div class="card"><strong>'+rows.length+'</strong><span>Lernpakete</span></div><div class="card"><strong>'+sum("correct")+' / '+sum("total")+'</strong><span>Übungen zuletzt richtig</span></div><div class="card"><strong>'+sum("wrong")+'</strong><span>Zuletzt falsch</span></div></div>'+
+    (loaded.some(r=>r.status==="rejected")?'<p class="muted">Einige Lernpakete konnten nicht geladen werden.</p>':'')+
+    '<section class="card lp-section"><h2>Für dich empfohlen</h2>'+(goals.length?goals.slice(0,5).map(g=>'<p><a class="link" href="'+esc(route(g.topic,"ueben",g.id))+'">'+esc(g.topic.titel)+' · '+esc(g.title)+'</a> <span class="muted small">'+g.wrong+' zuletzt falsch</span></p>').join(""):suggestion?'<p>Beginne oder vertiefe deinen Lernpfad: '+esc(suggestion.topic.titel)+'</p><a class="btn" href="'+esc(route(suggestion.topic,"lernpfad"))+'">Lernpfad öffnen</a>':'<p>Für dieses Profil sind noch keine Lernpakete vorhanden.</p>')+'<p><a class="link" href="#/mathe-tricks">Mathe-Tricks trainieren</a></p></section><section class="lp-section"><h2>Deine Lernpfade</h2><div class="lp-topic-grid">'+rows.map(({topic,stats})=>'<a class="card lp-topic" href="'+esc(route(topic,"lernpfad"))+'"><strong>'+esc(topic.titel)+'</strong><span class="muted small">'+stats.correct+' / '+stats.total+' Übungen richtig · '+stats.tried+' versucht</span><progress max="'+Math.max(1,stats.total)+'" value="'+stats.correct+'" aria-label="Richtig gelöste Übungen"></progress></a>').join("")+'</div></section>';
+}
