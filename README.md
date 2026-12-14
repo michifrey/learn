@@ -184,3 +184,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Weltraumlabor
 
 [Weltraumlabor](https://michifrey.github.io/learn/#/weltraumlabor): Planetenreihenfolge, acht Mondphasen und vier Jahrespositionen mit Breitengradregler, theoretischer Sonnenhöhe und Tageslänge. Drei Modi mit je fünf Lernmissionen, lokale Lernspielhistorie und Links zu den bestehenden detaillierten Simulatoren.
+
+### Pflanzenlabor
+
+[Pflanzenlabor](https://michifrey.github.io/learn/#/pflanzenlabor): vier qualitative Modelle (Fotosynthese, Osmose, Xylem/Wassertransport und Wachstumsvergleich über 0–14 Modelltage), je fünf Lernmissionen und Anbindung an Prisma 2 Thema 8. Keine realen Messwerte oder biologischen Prognosen.
