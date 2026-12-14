@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "canton": "AG",
+  "edition": "August 2022",
+  "checked": "2026-12-14",
+  "scope": "Ausgewählte Kompetenzstufen, keine vollständige Lehrplanabdeckung. Redaktionelle Teilzuordnungen, keine amtliche Anerkennung.",
+  "references": [
+    {
+      "code": "MA.2.A.3.g",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Flächen und Volumen durch Zerlegen und Berechnen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C1%7C3",
+      "mappings": [
+        {
+          "topic": "mathe2-prisma-pyramide",
+          "goals": [
+            "3",
+            "4",
+            "5"
+          ],
+          "note": "Quader und gerade Prismen; nicht alle Teilanforderungen."
+        }
+      ]
+    },
+    {
+      "code": "MA.2.A.3.h",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Längen und Flächen mit Pythagoras",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C1%7C3",
+      "mappings": [
+        {
+          "topic": "mathe-pythagoras",
+          "goals": [
+            "4",
+            "6",
+            "7",
+            "8",
+            "11"
+          ],
+          "note": "Berechnungen; Einsatz von Tabellenkalkulation nicht nachgewiesen."
+        }
+      ]
+    },
+    {
+      "code": "MA.2.A.3.i",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Kreis, gerade Prismen und Zylinder",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C1%7C3",
+      "mappings": [
+        {
+          "topic": "mathe2-kreis-kreissektor",
+          "goals": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "note": "Kreisberechnungen."
+        },
+        {
+          "topic": "mathe2-prisma-pyramide",
+          "goals": [
+            "4",
+            "5"
+          ],
+          "note": "Gerade Prismen."
+        },
+        {
+          "topic": "mathe2-zylinder",
+          "goals": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "note": "Zylinder; Volumenschätzung nicht belegt."
+        }
+      ]
+    },
+    {
+      "code": "MA.2.A.3.j",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Pyramiden, Kegel, Kugeln und geometrische Winkel",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C1%7C3",
+      "mappings": [
+        {
+          "topic": "mathe-pythagoras",
+          "goals": [
+            "2"
+          ],
+          "note": "Winkel und Thales."
+        },
+        {
+          "topic": "mathe2-prisma-pyramide",
+          "goals": [
+            "6",
+            "7"
+          ],
+          "note": "Pyramiden; Kegel und Kugeln hier nicht zugeordnet."
+        }
+      ]
+    },
+    {
+      "code": "MA.2.A.3.k",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Ähnlichkeit von Figuren und Körpern",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C1%7C3",
+      "mappings": []
+    },
+    {
+      "code": "MA.2.B.2.f",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Geometrische Eigenschaften anhand von Beispielen erklären",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C2%7C2",
+      "mappings": [
+        {
+          "topic": "mathe-pythagoras",
+          "goals": [
+            "3",
+            "10",
+            "11"
+          ],
+          "note": "Flächensatz, Fehlerkontrolle und räumliche Diagonalen."
+        }
+      ]
+    },
+    {
+      "code": "MA.2.B.2.g",
+      "subject": "mathe",
+      "cycle": 3,
+      "title": "Geometrische Sätze und Volumenformeln begründen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C5%7C0%7C2%7C2%7C2",
+      "mappings": [
+        {
+          "topic": "mathe-pythagoras",
+          "goals": [
+            "2",
+            "3"
+          ],
+          "note": "Thales und Pythagoras; Begründungen teilweise."
+        }
+      ]
+    },
+    {
+      "code": "NT.3.2.a",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Periodensystem: Entwicklung und Informationen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C2",
+      "mappings": [
+        {
+          "topic": "prisma-atombau-periodensystem",
+          "goals": [
+            "schule-9",
+            "schule-10",
+            "schule-11"
+          ],
+          "note": "Geschichte und Lesen des PSE."
+        }
+      ]
+    },
+    {
+      "code": "NT.3.2.b",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Reaktionen im Teilchenmodell und Energiediagramme",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C2",
+      "mappings": [
+        {
+          "topic": "prisma-atombau-periodensystem",
+          "goals": [
+            "schule-6"
+          ],
+          "note": "Neuanordnung der Atome."
+        },
+        {
+          "topic": "prisma-chemische-reaktionen",
+          "goals": [
+            "5",
+            "6"
+          ],
+          "note": "Energie bei Reaktionen; Diagrammkompetenz nicht vollständig belegt."
+        }
+      ]
+    },
+    {
+      "code": "NT.3.2.c",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Kern-Hülle-Modell und Atomaufbau",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C2",
+      "mappings": [
+        {
+          "topic": "prisma-atombau-periodensystem",
+          "goals": [
+            "schule-1",
+            "schule-2",
+            "schule-3",
+            "schule-5",
+            "schule-10"
+          ],
+          "note": "Atommodelle, Isotope und PSE."
+        }
+      ]
+    },
+    {
+      "code": "NT.3.2.d",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Schalenmodell, PSE und chemische Bindungen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C2",
+      "mappings": []
+    },
+    {
+      "code": "NT.3.2.e",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Stoffeigenschaften und Gesetzmässigkeiten mit Modellen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C2",
+      "mappings": [
+        {
+          "topic": "prisma-chemische-reaktionen",
+          "goals": [
+            "3"
+          ],
+          "note": "Massenerhaltung; Bindungsarten und Reaktionsgeschwindigkeit nicht vollständig."
+        }
+      ]
+    },
+    {
+      "code": "NT.3.1.1b",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Stoffumwandlungen beobachten und beschreiben",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C1",
+      "mappings": [
+        {
+          "topic": "prisma-chemische-reaktionen",
+          "goals": [
+            "1",
+            "2",
+            "4",
+            "5",
+            "8"
+          ],
+          "note": "Theorie und Versuchsplanung; praktische Beobachtung nicht nachgewiesen."
+        },
+        {
+          "topic": "prisma-atombau-periodensystem",
+          "goals": [
+            "schule-7",
+            "schule-8"
+          ],
+          "note": "Reaktionsschema und Stoffbegriffe."
+        }
+      ]
+    },
+    {
+      "code": "NT.3.1.2b",
+      "subject": "bio",
+      "cycle": 3,
+      "title": "Saure, neutrale und basische Lösungen untersuchen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C2%7C3%7C0%7C1",
+      "mappings": [
+        {
+          "topic": "prisma-chemische-reaktionen",
+          "goals": [
+            "7"
+          ],
+          "note": "pH-Einordnung; Laborhandlung und Neutralisation nicht belegt."
+        }
+      ]
+    },
+    {
+      "code": "NMG.4.5.c",
+      "subject": "nmg",
+      "cycle": 2,
+      "title": "Fragen zu Erde und Himmelskörpern bearbeiten",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C1%7C4%7C0%7C5",
+      "mappings": [
+        {
+          "topic": "nmg-mission-weltraum",
+          "goals": [
+            "2",
+            "4",
+            "5",
+            "7",
+            "10"
+          ],
+          "note": "Fachwissen; eigenständige Recherche nicht nachgewiesen."
+        }
+      ]
+    },
+    {
+      "code": "NMG.4.5.d",
+      "subject": "nmg",
+      "cycle": 2,
+      "title": "Himmelsbeobachtungen über längere Zeit",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C1%7C4%7C0%7C5",
+      "mappings": []
+    },
+    {
+      "code": "NMG.4.5.e",
+      "subject": "nmg",
+      "cycle": 2,
+      "title": "Bewegungen und Phänomene mit Modellen erklären",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C1%7C4%7C0%7C5",
+      "mappings": [
+        {
+          "topic": "nmg-mission-weltraum",
+          "goals": [
+            "6",
+            "8",
+            "9",
+            "11",
+            "13"
+          ],
+          "note": "Modelle zu Jahreszeiten, Mond und Finsternissen."
+        }
+      ]
+    },
+    {
+      "code": "NMG.4.5.f",
+      "subject": "nmg",
+      "cycle": 2,
+      "title": "Erkenntnisse zu Erde und Universum darstellen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C1%7C4%7C0%7C5",
+      "mappings": [
+        {
+          "topic": "nmg-mission-weltraum",
+          "goals": [
+            "3",
+            "4",
+            "5",
+            "16",
+            "17"
+          ],
+          "note": "Inhaltliche Grundlagen; Recherche und Darstellung nicht vollständig."
+        }
+      ]
+    },
+    {
+      "code": "RZG.1.1.a",
+      "subject": "rzg",
+      "cycle": 3,
+      "title": "Merkmale der Erde als Planet",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C4%7C1%7C0%7C1",
+      "mappings": [
+        {
+          "topic": "rzg-sonnensystem-erde-9",
+          "goals": [
+            "4",
+            "5"
+          ],
+          "note": "Rotation, Revolution und Erdachse."
+        }
+      ]
+    },
+    {
+      "code": "RZG.1.1.b",
+      "subject": "rzg",
+      "cycle": 3,
+      "title": "Jahreszeiten, Tageslängen und Zeitzonen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C4%7C1%7C0%7C1",
+      "mappings": [
+        {
+          "topic": "rzg-sonnensystem-erde-9",
+          "goals": [
+            "4",
+            "5"
+          ],
+          "note": "Zeitverschiebung, Jahreszeiten, Polartag und Polarnacht."
+        }
+      ]
+    },
+    {
+      "code": "RZG.1.1.c",
+      "subject": "rzg",
+      "cycle": 3,
+      "title": "Weltbilder zeitlich und räumlich einordnen",
+      "source": "https://ag.lehrplan.ch/index.php?code=a%7C6%7C4%7C1%7C0%7C1",
+      "mappings": []
+    }
+  ]
+}
