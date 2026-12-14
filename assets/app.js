@@ -50,10 +50,39 @@ const STORE_KEY = "learn:v1";
 const store = (() => {
   let mem = {};
   try { mem = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { mem = {}; }
-  const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(mem)); } catch { /* privat/voll */ } };
+  // Persist only changed keys to avoid overwriting unrelated learner records.
+  const save = (...keys) => { try {
+    const disk = JSON.parse(localStorage.getItem(STORE_KEY)) || {};
+    for (const key of keys) disk[key] = mem[key];
+    localStorage.setItem(STORE_KEY, JSON.stringify(disk));
+  } catch { /* privat/voll */ } };
+  // The original unprefixed namespace remains the first (legacy) learner.
+  // Capture the active learner for this page lifetime: pending async work cannot
+  // write to a different learner when switching; switching reloads the page.
+  const learners = Array.isArray(mem.learnersV2) && mem.learnersV2.some(p => p.id === "legacy")
+    ? mem.learnersV2 : [{ id: "legacy", name: "Mein Profil" }];
+  const active = learners.some(p => p.id === mem.activeLearnerV2) ? mem.activeLearnerV2 : "legacy";
+  const scoped = k => k === "theme" || active === "legacy" ? k : `learner:${active}:${k}`;
   return {
-    get: (k, d) => (k in mem ? mem[k] : d),
-    set: (k, v) => { mem[k] = v; save(); },
+    get: (k, d) => Object.prototype.hasOwnProperty.call(mem, scoped(k)) ? mem[scoped(k)] : d,
+    set: (k, v) => { mem[scoped(k)] = v; save(scoped(k)); },
+    learners: () => learners.map(p => ({ ...p })),
+    active: () => active,
+    rename: name => {
+      const p = learners.find(p => p.id === active);
+      if (!name.trim()) return false;
+      p.name = name.trim().slice(0, 40); mem.learnersV2 = learners; save("learnersV2"); return true;
+    },
+    addLearner: name => {
+      if (!name.trim() || learners.length >= 20) return null;
+      let n = 1; while (learners.some(p => p.id === "p" + n)) n++;
+      const p = { id: "p" + n, name: name.trim().slice(0, 40) };
+      learners.push(p); mem.learnersV2 = learners; save("learnersV2"); return p.id;
+    },
+    switchLearner: id => {
+      if (!learners.some(p => p.id === id)) return false;
+      mem.activeLearnerV2 = id; save("activeLearnerV2"); return true;
+    },
   };
 })();
 
@@ -241,7 +270,7 @@ function renderSek2Home(p) {
   const topics = INDEX.themen.filter(t => topicMatchesProfile(t, p)), ready = topics.filter(t => t.status !== 'geplant');
   const subjects = subjectsForProfile(p);
   view.innerHTML = `<a class="back" href="#/alle">${icon('back')} Alle Bildungswege</a><header class="hero-banner">${HERO_DECOR}<div class="hero-banner__body"><p class="hero-banner__eyebrow">${esc(profileLabel(p))}</p><h1>${esc(weg.label)}</h1><p class="hero-banner__lead">${ready.length ? `${ready.length} Lernpakete für dein Profil.` : 'Der Bereich ist vorbereitet. Das erste Lernpaket entsteht aus euren Unterlagen und Lernzielen.'}</p><button class="btn btn--light" id="sek2-profile">Ausbildung auswählen</button></div></header>
-    ${mathTricksEntry()}<section class="card sek2-intro"><h2>Prüfungsvorbereitung aus deinem Unterricht</h2><p>Ein Thema verbindet die schulischen Lernziele mit Erklärungen, Lernkarten, mehrschrittigen Übungen, Musterlösungen und einer Probeprüfung. Bei offenen Aufgaben helfen Bewertungskriterien beim Überprüfen.</p>${!ready.length ? '<p class="sek2-status"><strong>Noch keine ausgearbeiteten Lernpakete für dieses Profil.</strong> Fächer und Materialvorbereitung stehen bereit.</p>' : ''}<a class="btn" href="#/material/${p.bildungsweg}">${icon('file')} Erstes oder weiteres Lernpaket vorbereiten</a></section>
+    ${learningDashboardEntry()}${mathTricksEntry()}<section class="card sek2-intro"><h2>Prüfungsvorbereitung aus deinem Unterricht</h2><p>Ein Thema verbindet die schulischen Lernziele mit Erklärungen, Lernkarten, mehrschrittigen Übungen, Musterlösungen und einer Probeprüfung. Bei offenen Aufgaben helfen Bewertungskriterien beim Überprüfen.</p>${!ready.length ? '<p class="sek2-status"><strong>Noch keine ausgearbeiteten Lernpakete für dieses Profil.</strong> Fächer und Materialvorbereitung stehen bereit.</p>' : ''}<a class="btn" href="#/material/${p.bildungsweg}">${icon('file')} Erstes oder weiteres Lernpaket vorbereiten</a></section>
     <section class="home-section"><div class="home-section__head"><h2>Fächer und Lernpakete</h2></div><p class="muted">Die Auswahl ist ein Einstieg. Fächerangebot, Anforderungen und Reihenfolge richten sich nach Schule, Ausbildungsjahr und ${p.bildungsweg === 'bm' ? 'Ausrichtung' : 'Schwerpunktfach'}.</p><div class="sek2-subjects">${subjects.map(f => { const list = topics.filter(t => t.fach === f.id), count = list.filter(t => t.status !== 'geplant').length; return `<article class="card sek2-subject" style="--h:${f.hue}"><h3>${icon(f.icon ?? f.id)} ${esc(f.label)}</h3><p class="muted small">${count ? count + ' Lernpakete bereit' : 'Unterlagen noch ergänzen'}</p>${list.length ? list.map(topicRow).join('') : `<a class="link" href="#/material/${p.bildungsweg}/${f.id}">Material für dieses Fach vorbereiten</a>`}</article>`; }).join('')}</div></section>
     <section class="card"><h2>So starten wir mit einem Thema</h2><ol class="steps-list"><li>Ein aktuelles Dossier oder Skript und die Lernziele aus dem Unterricht zusammentragen.</li><li>Schule, Ausbildungsjahr, Fach und Prüfungsanforderungen in der Materialvorbereitung festhalten.</li><li>Unterlagen und vorbereitete Anfrage im Chat teilen. Daraus wird das Lernpaket erstellt und geprüft.</li></ol><p class="muted small">${p.bildungsweg === 'bm' ? 'BM 1 und BM 2 sowie die Ausrichtungen können getrennt zugeordnet werden.' : 'Ein Schwerpunktfach kannst du im Ausbildungsprofil ergänzen.'} Die Auswahl erstellt noch keine Lerninhalte automatisch.</p><a class="link" href="${esc(weg.quelle.url)}" target="_blank" rel="noopener noreferrer">${esc(weg.quelle.titel)}</a></section>`;
   $('#sek2-profile').addEventListener('click', () => openProfilePicker(p.bildungsweg === bildungsweg(profile()) ? undefined : p.bildungsweg));
@@ -356,6 +385,13 @@ async function route() {
       }
       await renderTopic(target.id, target.tab, target.sub);
     }
+    else if (a === "mein-lernen") {
+      const { renderDashboard } = await import("./learning-path.js?v=1");
+      if (parseHash()[0] !== "mein-lernen") return;
+      await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
+        chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
+        loadTopic, getProgress, stillHere: () => parseHash()[0] === "mein-lernen" });
+    }
     else if (a === "mathe-tricks") {
       const { renderMathTricks } = await import("./mathe-tricks.js?v=1");
       await renderMathTricks(view, { esc, fmt, store });
@@ -381,8 +417,11 @@ const angebotSum = (topics, word) => topics.reduce((sum, t) => {
   return sum + (hit ? parseInt(hit, 10) : 0);
 }, 0);
 
+function learningDashboardEntry() {
+  return `<section class="card lp-entry"><div><p class="eyebrow">Persönlicher Lernbereich</p><h2>Mein Lernen</h2><p>Deine Lernpfade, Übungsfortschritte und Empfehlungen. Wechsle zwischen lokalen Lernprofilen.</p></div><a class="btn" href="#/mein-lernen">Zum Lernbereich</a></section>`;
+}
 function mathTricksEntry() {
-  return `<section class="card math-tricks-entry"><div><p class="eyebrow">Mathematik · für verschiedene Lernstände</p><h2>Mathe-Tricks</h2><p>Schneller im Kopf rechnen: 12 Tricks mit Erklärung und Mini-Übungen. Entdecke zum Beispiel, warum 8 % von 50 dasselbe ist wie 50 % von 8.</p></div><a class="btn" href="#/mathe-tricks">Tricks entdecken ${icon("next")}</a></section>`;
+  return `<section class="card math-tricks-entry"><div><p class="eyebrow">Mathematik · für verschiedene Lernstände</p><h2>Mathe-Tricks</h2><p>Schneller im Kopf rechnen: Rechentricks mit Erklärung und Mini-Übungen. Entdecke zum Beispiel, warum 8 % von 50 dasselbe ist wie 50 % von 8.</p></div><a class="btn" href="#/mathe-tricks">Tricks entdecken ${icon("next")}</a></section>`;
 }
 
 function homeHighlights() {
@@ -410,7 +449,7 @@ function renderHome() {
         </div>
       </section>
       ${educationEntrypoints()}
-      ${mathTricksEntry()}${homeHighlights()}
+      ${learningDashboardEntry()}${mathTricksEntry()}${homeHighlights()}
       ${howItWorks()}`;
     $("#start").addEventListener("click", openProfilePicker);
     return;
@@ -453,7 +492,7 @@ function renderHome() {
       </div>
       ${stats.length ? `<div class="hero-stats">${stats.map((x) => `<div class="stat stat--${x.c}"><strong>${x.n}</strong><span>${x.l}</span></div>`).join("")}</div>` : ""}
     </section>
-    ${mathTricksEntry()}${homeHighlights()}
+    ${learningDashboardEntry()}${mathTricksEntry()}${homeHighlights()}
     <section id="home-continue" class="home-section" hidden></section>
     ${topics.length ? `
     <section class="home-section">
@@ -653,6 +692,7 @@ async function renderTopic(id, tab, sub) {
     return;
   }
   const counts = {
+    lernpfad: topic.lernziele.length || topic.lernen.length || topic.uebungen.length || topic.pruefungen.length || topic.karten.length || topic.aktiv || topic.lernspiel ? 1 : 0,
     lernen: topic.lernen.length,
     ziele: topic.lernziele.length,
     karten: deck(topic).length,
@@ -680,11 +720,18 @@ async function renderTopic(id, tab, sub) {
         </div>
       </header>
       <nav class="tabs" role="tablist">
+        ${counts.lernpfad ? `<a role="tab" class="tab ${tab === "lernpfad" ? "is-on" : ""}" aria-selected="${tab === "lernpfad"}" href="#/t/${topic.id}/lernpfad">${icon("target")}<span>Lernpfad</span></a>` : ""}
         ${TABS.filter((t) => counts[t.id]).map((t) => `<a role="tab" class="tab ${t.id === tab ? "is-on" : ""}" aria-selected="${t.id === tab}" href="#/t/${topic.id}/${t.id}">${icon(t.icon)}<span>${t.label}</span>${["ziele", "karten", "ueben"].includes(t.id) ? `<span class="tab__n">${counts[t.id]}</span>` : ""}</a>`).join("")}
       </nav>
       <div id="tab-body" class="tab-body"></div>
     </div>`;
   const body = $("#tab-body");
+  if (tab === "lernpfad") {
+    const { renderLearningPath } = await import("./learning-path.js?v=1");
+    if (!body.isConnected) return;
+    renderLearningPath(body, topic, { esc, store, getProgress, deck });
+    return;
+  }
   const renderers = { lernen: tabLernen, ziele: tabZiele, karten: tabKarten, ueben: tabUeben, pruefung: tabPruefung, material: tabMaterial, spiel: tabLernspiel, aktiv: tabAktiv };
   (renderers[tab] ?? tabLernen)(topic, body, sub);
 }
