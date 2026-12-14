@@ -40,9 +40,9 @@ function moonSVG(i){
  const waxing=i<4,term=17*Math.abs(Math.cos(s.angle));
  let light;
  if(i===0)light="";
- else if(i===4)light='<circle cx="270" cy="120" r="17" fill="#f8e7b5"/>';
- else{const side=waxing?1:0,inner=i===2||i===6?'L270 103':('A'+term.toFixed(3)+' 17 0 0 '+(i<2||i>6?side:1-side)+' 270 103');light='<path d="M270 103 A17 17 0 0 '+side+' 270 137 '+inner+' Z" fill="#f8e7b5"/>';}
- return '<svg viewBox="0 0 320 240" role="img" aria-label="Sonne links, Erde in der Mitte, Mond auf gewählter Bahnposition. Rechts Ansicht von der Erde."><rect width="320" height="240" rx="10" fill="#101e33"/><circle cx="160" cy="120" r="91" stroke="#55708e" fill="none"/><circle cx="20" cy="120" r="17" fill="#f3ba43"/><text x="20" y="150" fill="#fff" text-anchor="middle" font-size="10">Sonne</text><path d="M42 105h23 M42 120h23 M42 135h23" stroke="#e9b949" stroke-width="2"/><circle cx="160" cy="120" r="22" fill="#265d98"/><path d="M160 98 A22 22 0 0 0 160 142 Z" fill="#75a4db"/><circle cx="'+s.x+'" cy="'+s.y+'" r="11" fill="#3a475d"/><path d="M'+s.x+' '+(s.y-11)+' A11 11 0 0 0 '+s.x+' '+(s.y+11)+' Z" fill="#f8e7b5"/><text x="270" y="91" fill="#fff" text-anchor="middle" font-size="10">Von Erde</text><circle cx="270" cy="120" r="17" fill="#334155"/>'+light+'</svg>';
+ else if(i===4)light='<circle cx="350" cy="120" r="17" fill="#f8e7b5"/>';
+ else{const side=waxing?1:0,inner=i===2||i===6?'L350 103':('A'+term.toFixed(3)+' 17 0 0 '+(i<2||i>6?1-side:side)+' 350 103');light='<path d="M350 103 A17 17 0 0 '+side+' 350 137 '+inner+' Z" fill="#f8e7b5"/>';}
+ return '<svg viewBox="0 0 400 240" role="img" aria-label="Sonne links, Erde in der Mitte, Mond auf gewählter Bahnposition. Rechts Ansicht von der Erde."><rect width="400" height="240" rx="10" fill="#101e33"/><circle cx="160" cy="120" r="91" stroke="#55708e" fill="none"/><circle cx="20" cy="120" r="17" fill="#f3ba43"/><text x="20" y="150" fill="#fff" text-anchor="middle" font-size="10">Sonne</text><path d="M42 105h23 M42 120h23 M42 135h23" stroke="#e9b949" stroke-width="2"/><circle cx="160" cy="120" r="22" fill="#265d98"/><path d="M160 98 A22 22 0 0 0 160 142 Z" fill="#75a4db"/><circle cx="'+s.x+'" cy="'+s.y+'" r="11" fill="#3a475d"/><path d="M'+s.x+' '+(s.y-11)+' A11 11 0 0 0 '+s.x+' '+(s.y+11)+' Z" fill="#f8e7b5"/><text x="350" y="91" fill="#fff" text-anchor="middle" font-size="10">Von Erde</text><circle cx="350" cy="120" r="17" fill="#334155"/>'+light+'</svg>';
 }
 function seasonSVG(i){
  const d=[0,23.5,0,-23.5][i],rad=d*Math.PI/180,dx=Math.sin(rad)*43,dy=Math.cos(rad)*43;
