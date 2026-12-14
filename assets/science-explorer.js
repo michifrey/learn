@@ -18,7 +18,7 @@ const pick=(xs,rng)=>xs[Math.floor(rng()*xs.length)];
 export function makeMissions(mode,rng=Math.random){
  const sample=()=>pick(ELEMENTS.slice(2),rng);
  if(mode==="atom"){
-  const a=sample(),b=sample(),c=pick([ELEMENTS[5],ELEMENTS[7],ELEMENTS[16]],rng),d=sample(),f=sample();
+  const a=sample(),b=sample(),c=pick([ELEMENTS[5],ELEMENTS[7],ELEMENTS[16]],rng),d=pick([ELEMENTS[2],ELEMENTS[10]],rng),f=sample();
   return [
    {type:"build",goal:"schule-2",title:"Baue ein neutrales "+a.name+"-"+a.mass,q:"Z = "+a.z+", A = "+a.mass+". Stelle Protonen, Neutronen und Elektronen ein.",answer:{p:a.z,n:a.mass-a.z,e:a.z},hint:"Z = Protonen; N = A − Z; bei neutralem Atom gilt E = Z."},
    {type:"build",goal:"schule-2",title:"Teilchenzahlen bestimmen",q:"Baue "+b.symbol+" mit Ordnungszahl "+b.z+" und Massenzahl "+b.mass+" als neutrales Atom.",answer:{p:b.z,n:b.mass-b.z,e:b.z},hint:"Die Massenzahl zählt nur Kernteilchen."},
@@ -57,7 +57,7 @@ export function renderScience(root,{esc,store,initial}){
  root.innerHTML='<a class="back" href="#/lernspiele/'+TOPIC+'">‹ Lernspiele</a><header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn · Science Explorer</p><h1>Atom- und Periodensystem-Labor</h1><p class="hero-banner__lead">Ausprobieren, beobachten, erklären.</p></div></header><div id="sx-main"></div>';
  const body=root.querySelector("#sx-main");
  function start(m){mode=m;explore=false;missions=makeMissions(mode);index=0;attempts=0;feedback=null;finished=false;chosen=null;atom={p:1,n:0,e:1};draw();}
- function model(m){const a=atomState(atom.p,atom.n,atom.e);return '<div class="sx-model"><div>'+shellSVG(a)+'</div><div><h3>'+esc(a.element.name)+' · '+a.element.symbol+'-'+a.mass+'</h3><p>Ordnungszahl Z = '+a.p+' · Massenzahl A = '+a.mass+'</p><p>Ladung: '+(a.charge>0?"+":"")+a.charge+' · Schalen: '+a.shells.join(" / ")+'</p>'+[["p","Protonen",1,18],["n","Neutronen",0,24],["e","Elektronen",0,18]].map(([k,label,min,max])=>'<label class="sx-control"><span>'+label+'</span><button class="btn btn--ghost" data-delta="-1" data-particle="'+k+'" aria-label="'+label+' verringern" '+(atom[k]<=min||feedback==="correct"?"disabled":"")+'>−</button><input type="number" min="'+min+'" max="'+max+'" step="1" data-value="'+k+'" aria-label="'+label+'" value="'+atom[k]+'" '+(feedback==="correct"?"disabled":"")+'><button class="btn btn--ghost" data-delta="1" data-particle="'+k+'" aria-label="'+label+' erhöhen" '+(atom[k]>=max||feedback==="correct"?"disabled":"")+'>+</button></label>').join("")+'</div></div><p class="muted small">Vereinfachtes Schalenmodell, nicht massstabsgetreu; Elektronen sind keine Teilchen auf festen Kreisbahnen. Eingestellte Kombinationen müssen nicht als stabile Isotope oder typische Ionen existieren.</p>';}
+ function model(m){const a=atomState(atom.p,atom.n,atom.e);return '<div class="sx-model"><div id="sx-drawing">'+shellSVG(a)+'</div><div><h3 id="sx-element-name">'+esc(a.element.name)+' · '+a.element.symbol+'-'+a.mass+'</h3><p id="sx-mass">Ordnungszahl Z = '+a.p+' · Massenzahl A = '+a.mass+'</p><p id="sx-charge">Ladung: '+(a.charge>0?"+":"")+a.charge+' · Schalen: '+a.shells.join(" / ")+'</p>'+[["p","Protonen",1,18],["n","Neutronen",0,24],["e","Elektronen",0,18]].map(([k,label,min,max])=>'<div class="sx-control" role="group" aria-label="'+label+'"><span>'+label+'</span><button class="btn btn--ghost" data-delta="-1" data-particle="'+k+'" aria-label="'+label+' verringern" '+(atom[k]<=min||feedback==="correct"?"disabled":"")+'>−</button><input type="number" min="'+min+'" max="'+max+'" step="1" data-value="'+k+'" aria-label="'+label+'" value="'+atom[k]+'" '+(feedback==="correct"?"disabled":"")+'><button class="btn btn--ghost" data-delta="1" data-particle="'+k+'" aria-label="'+label+' erhöhen" '+(atom[k]>=max||feedback==="correct"?"disabled":"")+'>+</button></div>').join("")+'</div></div><p class="muted small">Vereinfachtes Schalenmodell, nicht massstabsgetreu; Elektronen sind keine Teilchen auf festen Kreisbahnen. Eingestellte Kombinationen müssen nicht als stabile Isotope oder typische Ionen existieren.</p>';}
  function table(){return '<div class="sx-pse" aria-label="Periodensystem: erste 18 Elemente"><span></span>'+GROUPS.map(g=>'<small>'+g+'</small>').join("")+[1,2,3].map(period=>'<small>'+period+'</small>'+GROUPS.map(group=>{const e=ELEMENTS.find(x=>x.group===group&&x.period===period);return e?'<button class="sx-element" data-element="'+e.z+'" aria-label="'+esc(e.name)+', Ordnungszahl '+e.z+'" aria-pressed="'+(chosen===e.z)+'" '+(feedback==="correct"?"disabled":"")+'><small>'+e.z+'</small><strong>'+e.symbol+'</strong></button>':'<span></span>';}).join("")).join("")+'</div>';}
  function check(value){if(explore||finished||feedback==="correct")return;attempts++;feedback=checkMission(missions[index],value)?"correct":"wrong";draw();}
  function draw(){
@@ -76,7 +76,20 @@ export function renderScience(root,{esc,store,initial}){
   body.querySelector("#sx-start").onclick=()=>{if(explore||finished||confirm("Neue Runde beginnen?"))start(mode);};
   const update=(k,value)=>{const max=k==="n"?24:18,min=k==="p"?1:0;if(!Number.isInteger(value)||value<min||value>max){draw();return;}atom[k]=value;feedback=null;draw();};
   body.querySelectorAll("[data-delta]").forEach(b=>b.onclick=()=>update(b.dataset.particle,atom[b.dataset.particle]+Number(b.dataset.delta)));
-  body.querySelectorAll("[data-value]").forEach(b=>b.onchange=()=>update(b.dataset.value,b.value===""?NaN:Number(b.value)));
+  body.querySelectorAll("[data-value]").forEach(b=>b.oninput=()=>{
+   const k=b.dataset.value,value=b.value===""?NaN:Number(b.value),min=k==="p"?1:0,max=k==="n"?24:18;
+   if(Number.isInteger(value)&&value>=min&&value<=max)atom[k]=value;
+   const valid=[...body.querySelectorAll("[data-value]")].every(i=>i.value!==""&&i.checkValidity());
+   const checkButton=body.querySelector("#sx-check");if(checkButton)checkButton.disabled=!valid;
+   if(!valid)return;
+   const a=atomState(atom.p,atom.n,atom.e);
+   body.querySelector("#sx-drawing").innerHTML=shellSVG(a);
+   body.querySelector("#sx-element-name").textContent=a.element.name+" · "+a.element.symbol+"-"+a.mass;
+   body.querySelector("#sx-mass").textContent="Ordnungszahl Z = "+a.p+" · Massenzahl A = "+a.mass;
+   body.querySelector("#sx-charge").textContent="Ladung: "+(a.charge>0?"+":"")+a.charge+" · Schalen: "+a.shells.join(" / ");
+   body.querySelectorAll("[data-delta]").forEach(btn=>{const k=btn.dataset.particle,v=atom[k]+Number(btn.dataset.delta);btn.disabled=v<(k==="p"?1:0)||v>(k==="n"?24:18);});
+   feedback=null;body.querySelector(".sx-feedback")?.remove();
+  });
   body.querySelectorAll("[data-element]").forEach(b=>b.onclick=()=>{chosen=Number(b.dataset.element);if(explore)draw();else check(chosen);});
   body.querySelectorAll("[data-option]").forEach(b=>b.onclick=()=>check(m.options[Number(b.dataset.option)]));
   body.querySelector("#sx-check")?.addEventListener("click",()=>check(atom));
