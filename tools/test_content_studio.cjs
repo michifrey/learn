@@ -1,0 +1,17 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const ctx=vm.createContext({});vm.runInContext(read('assets/content-studio.js').replace(/export /g,'')+'\nthis.api={validateDraft,appendEntry,updateFields,nextId};',ctx);
+const {validateDraft,appendEntry,updateFields,nextId}=ctx.api;
+const base={lernziele:[{id:'a',text:'Ziel',antwort:'Antwort'}],lernen:[{id:'c',titel:'Kapitel',lernziele:['a'],bloecke:[{t:'p',text:'Text'}]}],karten:[{vorne:'Frage',hinten:'Antwort'}],uebungen:[{id:'u',typ:'zahl',frage:'2+2?',antwort:4,lernziel:'a',extra:'keep'}],pruefungen:[],aktiv:{typ:'other',extra:'keep'}};
+const draft=JSON.parse(JSON.stringify(base));assert.equal(validateDraft(draft,base).errors.length,0);
+const i=appendEntry(draft,'uebungen','mc');assert.equal(i,1);assert(validateDraft(draft,base).errors.length>0);
+draft.uebungen[i]=updateFields(draft.uebungen[i],'uebungen',{frage:'2+3?',erklaerung:'5',goals:['a'],optionen:'4\n5',richtig:'1'});
+assert.equal(validateDraft(draft,base).errors.length,0);
+draft.uebungen[0]=updateFields(draft.uebungen[0],'uebungen',{frage:'2+2?',erklaerung:'4',goals:['a'],antwort:'4',toleranz:'0'});assert.equal(draft.uebungen[0].extra,'keep');assert.equal(draft.uebungen[0].id,'u');
+draft.uebungen[i].richtig=-1;assert(validateDraft(draft,base).errors.length>0);draft.uebungen[i].richtig=1;
+draft.uebungen[i].lernziel='missing';assert(validateDraft(draft,base).errors.length>0);draft.uebungen[i].lernziel='a';
+draft.uebungen[0].id='changed';assert(validateDraft(draft,base).errors.some(e=>e.includes('IDs')));
+assert.equal(appendEntry({...base,aktiv:{typ:'pythagoras'}},'lernziele'),null);
+assert.equal(nextId([{id:'x1'},{id:'x2'}],'x'),'x3');
+assert(read('assets/app.js').includes('a === "studio"'));assert(read('index.html').includes('data-nav="studio"'));
+console.log('✓ Content Studio: structured edits, stable IDs, additions, reference validation, preservation of unknown fields and navigation.');
