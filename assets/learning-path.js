@@ -111,7 +111,7 @@ export function renderLearningPath(root,topic,{esc,store,getProgress,deck}) {
   const local=store.get(customPathKey(topic.id),null),published=topic.lernPfad??null;
   const alternatives={local:resolvePath(local,topic,standard),published:resolvePath(published,topic,standard)};
   let mode=store.get(pathModeKey(topic.id),"auto");
-  if(mode!=="auto"&&!alternatives[mode])mode="auto";
+  if(!["auto","local","published"].includes(mode)||(mode!=="auto"&&!alternatives[mode]))mode="auto";
   const draw=()=>{
     const blocks=mode==="auto"?standard:alternatives[mode],progress=getProgress(topic.id);
     const rows=guidedStates(blocks,progress,marks),next=mode==="auto"?recommend(blocks,progress,marks):guidedRecommendation(rows);
