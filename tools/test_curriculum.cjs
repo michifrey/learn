@@ -1,0 +1,8 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),data=JSON.parse(read('content/curriculum-ag.json')),index=JSON.parse(read('content/index.json')).themen;
+const ctx=vm.createContext({});vm.runInContext(read('assets/curriculum.js').replace(/export /g,'')+'\nthis.stats=curriculumStats;',ctx);
+const codes=new Set(),mapped=new Set();
+for(const r of data.references){assert(!codes.has(r.code));codes.add(r.code);assert(/^https:\/\/ag\.lehrplan\.ch\/index\.php\?code=/.test(r.source));assert([1,2,3].includes(r.cycle));for(const m of r.mappings){const t=index.find(t=>t.id===m.topic);assert(t&&t.status!=='geplant');assert.equal(t.fach,r.subject);assert.equal(t.klasse<=2?1:t.klasse<=6?2:3,r.cycle);const content=JSON.parse(read('content/'+t.datei));for(const g of m.goals)assert(content.lernziele.some(l=>String(l.id)===g),r.code+' '+m.topic+' '+g);assert(m.note);mapped.add(t.id);}}
+const all=ctx.stats(data,index);assert.equal(all.refs.length,21);assert.equal(all.mappedReady.length,8);assert.equal(all.open.length,4);assert.equal(all.linked.length+all.open.length,all.refs.length);assert.equal(all.mappedReady.length+all.unmapped.length,all.ready.length);assert(ctx.stats(data,index,'mathe','3').refs.every(r=>r.subject==='mathe'&&r.cycle===3));assert.equal(ctx.stats(data,index,'deutsch','2').refs.length,0);
+assert(read('index.html').includes('data-nav="curriculum"'));assert(read('assets/app.js').includes('a === "curriculum"'));
+console.log('✓ Curriculum: unique source codes, exact topic and goal references, subject/cycle filters, explicitly unmapped content.');
