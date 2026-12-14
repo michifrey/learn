@@ -128,3 +128,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Differenziertes Training (Phase 2a)
 
 [Math-Challenge](https://michifrey.github.io/learn/#/training/mathe-tricks) und [Pythagoras-Training](https://michifrey.github.io/learn/#/training/pythagoras): je neun Rechenarten, drei Niveaus, Einstiegscheck, freiwillige 5-Minuten-Runde, neue Aufgaben und lokale Wiederholungsplanung. Test: `node tools/test_learning_training.cjs`.
+
+### Prüfungskalender und Lernplanung (Phase 2b)
+
+[Mein Lernplan](https://michifrey.github.io/learn/#/lernplan): Prüfungen pro lokalem Lernprofil mit Thema, Datum und optionalen Lernzielen erfassen. Gemeinsames Tagesbudget, offene Aufgaben, Lerntexte, Probeprüfung und Wiederholung werden vor dem Prüfungsdatum verteilt. Zeitkonflikte bleiben sichtbar. Test: `node tools/test_exam_planner.cjs`.
