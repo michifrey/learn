@@ -77,7 +77,7 @@ export function buildPlan({exams,topics,progress={},marks={},today,budget=25,spe
     for(const unit of makeUnits(ex,t,progress[ex.topic],marks[ex.topic],budget)){
       if(unit.minutes>budget){unscheduled.push({...unit,reason:"Benötigt einen längeren zusammenhängenden Zeitblock."});continue;}
       // Recap preferably on the last day; other stations preserve sequence.
-      const candidates=unit.type==="recap"?Array.from({length:Math.max(0,deadline-start)},(_,i)=>deadline-1-i):Array.from({length:Math.max(0,deadline-earliest)},(_,i)=>earliest+i);
+      const candidates=unit.type==="recap"?Array.from({length:Math.max(0,deadline-earliest)},(_,i)=>deadline-1-i):Array.from({length:Math.max(0,deadline-earliest)},(_,i)=>earliest+i);
       const n=candidates.find(n=>{const d=calendar.get(n);return d&&d.minutes+unit.minutes<=d.capacity;});
       if(n===undefined){unscheduled.push({...unit,reason:deadline===start?"Prüfung ist heute; kein Vortag mehr verfügbar.":"Nicht genügend freie Lernzeit vor der Prüfung."});continue;}
       const d=calendar.get(n);d.items.push(unit);d.minutes+=unit.minutes;if(unit.type!=="recap")earliest=n;
