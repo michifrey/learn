@@ -409,7 +409,7 @@ function parseHash() {
 function workspaceRoute(a){
   if(["family","eltern","profile","sicherung"].includes(a))return {area:"family",nav:a};
   if(["redaktion","curriculum","studio","designer","material"].includes(a))return {area:"studio",nav:a};
-  if(["training","mathe-tricks","trainieren","lernspiele","science"].includes(a))return {area:"learn",nav:"trainieren"};
+  if(["training","mathe-tricks","trainieren","lernspiele","science","chemielabor"].includes(a))return {area:"learn",nav:"trainieren"};
   if(["mein-lernen","missionen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
   return {area:"learn",nav:"home"};
 }
@@ -441,6 +441,7 @@ const workspaceCards={
   ],
   train:[
     ["#/science","Science Explorer","Atome bauen und die ersten 18 Elemente erforschen.","nmg"],
+    ["#/chemielabor","Chemielabor","Moleküle zusammensetzen und Reaktionsgleichungen ausgleichen.","nmg"],
     ["#/lernspiele","Lernspiele","Memory, Zuordnungen, Quiz, Schreibtraining und Zeitstrahl.","play"],
     ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
     ["#/training/mathe-tricks","Math-Challenge","5-Minuten-Training, Einstiegscheck und adaptive Wiederholung.","play"],
@@ -493,8 +494,13 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "chemielabor") {
+      const {renderChemistry}=await import("./chemistry-lab.js?v=1");
+      if(parseHash()[0]!=="chemielabor"||parseHash()[1]!==b)return;
+      renderChemistry(view,{esc,store,initial:b});
+    }
     else if (a === "science") {
-      const {renderScience}=await import("./science-explorer.js?v=1");
+      const {renderScience}=await import("./science-explorer.js?v=2");
       if(parseHash()[0]!=="science"||parseHash()[1]!==b)return;
       renderScience(view,{esc,store,initial:b});
     }
