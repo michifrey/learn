@@ -1101,3 +1101,41 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 /* Personal Learning Coach */
 .lc-card{margin:16px 0}.lc-list{padding:0;list-style:none}.lc-item{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--border);padding:12px 0}.lc-item>div{min-width:0;flex:1}.lc-item p{margin:0 0 4px}.lc-exam{border-top:1px solid var(--border);padding:12px 0}.lc-exam h3{margin:4px 0}.lc-exam .row{flex-wrap:wrap}.lc-card li{margin:6px 0}@media(max-width:480px){.lc-item{align-items:flex-start;flex-wrap:wrap}}
+
+/* Learn UX 2.0 — one shell, three workspaces, responsive sub-navigation */
+.skip-link {position:fixed;z-index:100;top:8px;left:8px;padding:10px 16px;background:var(--surface);color:var(--text);border-radius:8px;transform:translateY(-160%)}
+.skip-link:focus{transform:none}
+.ux-shell{display:block;padding:0 max(16px,calc((100vw - 1180px)/2));background:var(--surface);backdrop-filter:none}
+.ux-masthead{display:flex;align-items:center;gap:18px;min-height:64px;padding:8px 0}
+.ux-masthead .brand{flex:none;letter-spacing:-.03em;font-size:1.25rem}
+.ux-workspaces{display:flex;align-items:center;gap:3px;padding:4px;background:var(--surface-2);border-radius:12px}
+.ux-workspaces a{display:flex;align-items:center;justify-content:center;min-height:38px;padding:6px 17px;border-radius:9px;font-size:.88rem;font-weight:750;text-decoration:none;color:var(--muted);white-space:nowrap}
+.ux-workspaces a.is-on{background:var(--surface);color:var(--text);box-shadow:var(--shadow-sm)}
+.ux-workspaces a:hover{color:var(--text)}
+.ux-account{margin-left:auto;min-width:0;display:flex;align-items:center;gap:8px}
+.ux-account .profile-btn{margin-left:0;min-height:44px;padding:6px 12px;max-width:100%;border-radius:12px;text-align:left}
+.ux-account .icon-btn{flex:none;width:44px;height:44px;border-radius:12px}
+.ux-account .ux-profile-text{display:flex;flex-direction:column;gap:1px;max-width:min(28vw,260px);min-width:0;line-height:1.2}
+.ux-profile-text strong,.ux-profile-text small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ux-profile-text strong{font-size:.83rem}.ux-profile-text small{font-size:.7rem;color:var(--muted)}
+.ux-subnav.topnav{display:flex;flex-wrap:nowrap;margin:0;gap:4px;overflow-x:auto;scrollbar-width:thin;border-top:1px solid var(--border);padding:5px 0;min-width:0}
+.ux-subnav.topnav a{display:inline-flex;flex:none;align-items:center;min-height:44px;padding:8px 13px;border-radius:9px;white-space:nowrap;font-size:.88rem}
+.ux-subnav.topnav a.is-on{color:var(--accent);background:var(--accent-soft)}
+.ux-start{margin:20px 0}.ux-start h2{font-size:1.25rem;margin:0 0 12px}
+.ux-quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ux-quick{display:flex;flex-direction:column;gap:5px;min-width:0;padding:15px;text-decoration:none;overflow-wrap:anywhere}
+.ux-quick strong{font-size:1rem;line-height:1.3}.ux-quick:hover,.ux-action:hover{border-color:var(--accent)}
+.ux-action__icon{display:grid;place-items:center;width:40px;height:40px;background:var(--accent-soft);color:var(--accent);border-radius:11px;flex:none}
+.ux-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.ux-action{display:grid;grid-template-columns:44px minmax(0,1fr) 16px;gap:14px;align-items:start;text-decoration:none;min-height:132px}
+.ux-action h2{font-size:1.08rem;margin:3px 0 7px;overflow-wrap:anywhere}.ux-action p{font-size:.88rem;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.ux-action__arrow{font-size:1.5rem;color:var(--muted);line-height:1.4}
+.ux-learner,.ux-daily{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin:16px 0}
+.ux-learner label{display:grid;gap:4px}.ux-learner select{max-width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
+.ux-daily{border-left:4px solid var(--accent)}.ux-daily h2,.ux-daily p{margin:4px 0}.ux-daily>div{flex:1;min-width:min(100%,260px)}
+.ux-dashboard-shortcuts{margin:16px 0}.ux-profile-management{margin:16px 0}.ux-profile-management form{display:grid;gap:10px;max-width:520px}.ux-profile-management select,.ux-profile-management input{min-height:44px}
+.ux-hero{margin-bottom:20px}
+@media(min-width:901px){.toc{top:130px;max-height:calc(100vh - 146px)}}
+@media(max-width:900px){.ux-shell{position:static}.toc{top:12px;max-height:calc(100vh - 28px)}.ux-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ux-masthead{gap:10px}.ux-workspaces a{padding-inline:12px}}
+@media(max-width:600px){.ux-shell{padding-inline:12px}.ux-masthead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;padding:8px 0}.ux-account{grid-column:2;grid-row:1;justify-self:end;max-width:100%;margin:0}.ux-account .ux-profile-text{max-width:min(34vw,170px)}.ux-account .profile-btn{padding-inline:8px}.ux-workspaces{grid-column:1/-1;grid-row:2;width:100%}.ux-workspaces a{flex:1;min-height:44px}.ux-subnav.topnav a{padding-inline:11px}.ux-card-grid{grid-template-columns:minmax(0,1fr);gap:10px}.ux-action{min-height:104px;padding:15px}.ux-quick{padding:12px}.ux-daily .btn{width:100%}.ux-learner{align-items:stretch}.ux-learner>div{min-width:0;flex:1}.view{padding:16px 12px 32px}.card{max-width:100%}}
+@media print{.skip-link,.ux-shell{display:none!important}}
