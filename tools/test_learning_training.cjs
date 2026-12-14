@@ -19,7 +19,7 @@ for(const [domain,skills] of Object.entries(SKILLS)){
  const skill=skills[0][0];const review={[skill]:reviewUpdate(null,'wrong',100)};
  assert.equal(dueSkills(domain,review,100).length,1);assert(selectSkills(domain,2,'review',review,100,rng).every(s=>s===skill));
 }
-const day=86400000;let state=reviewUpdate(null,'correct',0);assert.equal(state.due,day);state=reviewUpdate(state,'correct',day);assert.equal(state.due,4*day);state=reviewUpdate(state,'assisted',4*day);assert.equal(state.streak,0);assert.equal(state.due,4*day);
+const day=86400000;let state=reviewUpdate(null,'correct',0);assert.equal(state.due,day);state=reviewUpdate(state,'correct',100);assert.equal(state.streak,1);assert.equal(state.due,day);state=reviewUpdate(state,'correct',day);assert.equal(state.due,4*day);state=reviewUpdate(state,'assisted',4*day);assert.equal(state.streak,0);assert.equal(state.due,4*day);
 for(const x of ['', '12cm','4/5','Infinity','1,2,3'])assert.equal(checkAnswer(x,12),null);
 assert.equal(checkAnswer('13',12),false);
 const app=read('assets/app.js');assert(app.includes('a === "training"'));assert(read('assets/mathe-tricks.js').includes('#/training/mathe-tricks'));assert(read('assets/learning-path.js').includes('#/training/pythagoras'));
