@@ -2790,4 +2790,49 @@
       ]
     }
   ]
+,
+  "spielChronologie": [
+    {
+      "id": "versailles",
+      "date": "1682",
+      "title": "Versailles wird wichtigster Hof- und Regierungssitz",
+      "goal": "4"
+    },
+    {
+      "id": "ludwig-tod",
+      "date": "1715",
+      "title": "Tod Ludwigs XIV.",
+      "goal": "12"
+    },
+    {
+      "id": "bastille",
+      "date": "1789-07-14",
+      "title": "Sturm auf die Bastille",
+      "goal": "12"
+    },
+    {
+      "id": "rechte",
+      "date": "1789-08-26",
+      "title": "Erklärung der Menschen- und Bürgerrechte",
+      "goal": "12"
+    },
+    {
+      "id": "monarchie",
+      "date": "1792",
+      "title": "Abschaffung der Monarchie",
+      "goal": "12"
+    },
+    {
+      "id": "ludwig-xvi",
+      "date": "1793-01-21",
+      "title": "Hinrichtung Ludwigs XVI.",
+      "goal": "12"
+    },
+    {
+      "id": "terror",
+      "date": "1794",
+      "title": "Ende der Schreckensherrschaft",
+      "goal": "12"
+    }
+  ]
 }
