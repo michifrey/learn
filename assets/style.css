@@ -1188,3 +1188,6 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 /* Space Explorer */
 .sp-visual{max-width:650px;margin:16px auto}.sp-visual svg{display:block;width:100%;height:auto}.sp-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}.sp-choices .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;font-size:.9rem}.sp-choices .btn[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}.sp-lat{display:grid;gap:6px;margin:16px 0}.sp-lat input{width:100%;accent-color:var(--accent)}@media(max-width:600px){.sp-choices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Plant Explorer */
+.pl-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.pl-control{display:grid;gap:5px;min-width:0;margin:8px 0}.pl-control select{min-width:0;width:100%;min-height:44px;font:inherit;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}.pl-visual{max-width:660px;margin:16px auto}.pl-visual svg{display:block;width:100%;height:auto}.pl-bg{fill:var(--surface-2)}.pl-visual p{overflow-wrap:anywhere}.pl-visual strong{font-weight:700}@media(max-width:480px){.pl-controls{grid-template-columns:minmax(0,1fr);gap:4px}}
