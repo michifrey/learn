@@ -59,5 +59,6 @@ const app=fs.readFileSync(path.join(root,'assets/app.js'),'utf8');
 assert(app.includes('a === "mathe-tricks"'));
 assert(app.includes('renderMathTricks(view'));
 assert.equal((app.match(/\$\{mathTricksEntry\(\)\}/g)||[]).length,3); // welcome, Volksschule, Sek II
-assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('data-nav="mathe-tricks"'));
+assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('data-nav="trainieren"')); // Training hub links to the preserved Mathe-Tricks route
+assert(app.includes('["#/mathe-tricks","Mathe-Tricks"'));
 console.log('✓ Mathe-Tricks: 24 complete tricks, 72 independent calculations, percentage symmetry, zero/decimals/limits, strict inputs and entrypoints for all pathways.');
