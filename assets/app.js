@@ -409,7 +409,7 @@ function parseHash() {
 function workspaceRoute(a){
   if(["family","eltern","profile","sicherung"].includes(a))return {area:"family",nav:a};
   if(["redaktion","curriculum","studio","designer","material"].includes(a))return {area:"studio",nav:a};
-  if(["training","mathe-tricks","trainieren"].includes(a))return {area:"learn",nav:"trainieren"};
+  if(["training","mathe-tricks","trainieren","lernspiele"].includes(a))return {area:"learn",nav:"trainieren"};
   if(["mein-lernen","missionen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
   return {area:"learn",nav:"home"};
 }
@@ -440,6 +440,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
+    ["#/lernspiele","Lernspiele","Memory, Zuordnungen und Quiz mit deinen Lernpaketen.","play"],
     ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
     ["#/training/mathe-tricks","Math-Challenge","5-Minuten-Training, Einstiegscheck und adaptive Wiederholung.","play"],
     ["#/training/pythagoras","Pythagoras-Training","Grundlagen, Anwendung, Transfer und neue Aufgaben.","mathe"],
@@ -491,8 +492,13 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "lernspiele") {
+      const {renderGames}=await import("./learning-games.js?v=1");
+      if(parseHash()[0]!=="lernspiele"||parseHash()[1]!==b)return;
+      await renderGames(view,{esc,store,topics:INDEX.themen,loadTopic,deck,topicMatchesProfile,preselect:b,stillHere:()=>parseHash()[0]==="lernspiele"&&parseHash()[1]===b});
+    }
     else if (a === "missionen") {
-      const [{renderMissions},review,planner,coachEngine]=await Promise.all([import("./learning-missions.js?v=1"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1"),import("./learning-coach.js?v=1")]);
+      const [{renderMissions},review,planner,coachEngine]=await Promise.all([import("./learning-missions.js?v=2"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1"),import("./learning-coach.js?v=1")]);
       if(parseHash()[0]!=="missionen")return;
       await renderMissions(view,{esc,store,topics:INDEX.themen,loadTopic,topicMatchesProfile,review,planner,coachEngine,stillHere:()=>parseHash()[0]==="missionen"});
     }
@@ -507,12 +513,12 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=2");
+      const {renderBackup}=await import("./profile-backup.js?v=3");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }
     else if (a === "designer") {
-      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=11"),import("./path-designer.js?v=2")]);
+      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=12"),import("./path-designer.js?v=2")]);
       if(parseHash()[0]!=="designer"||parseHash()[1]!==b)return;
       await renderDesigner(view,{esc,store,topics:INDEX.themen,preselect:b,loadTopic,deck,engine,stillHere:()=>parseHash()[0]==="designer"&&parseHash()[1]===b});
     }
@@ -541,7 +547,7 @@ async function route() {
       await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
     }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=11");
+      const { renderDashboard } = await import("./learning-path.js?v=12");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -882,7 +888,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=11");
+    const { renderLearningPath } = await import("./learning-path.js?v=12");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
