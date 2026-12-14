@@ -22,6 +22,7 @@ export async function renderMathTricks(root, { esc, fmt, store }) {
   let category = 'Alle', level = 'Alle';
   root.innerHTML = `<a class="back" href="#/">‹ Zur Startseite</a>
     <header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Entdecken · verstehen · ausprobieren</p><h1>Mathe-Tricks</h1><p class="hero-banner__lead">Kleine Abkürzungen, die du erklären kannst. Fürs Kopfrechnen, für Brüche, für Prozente und für Zahlenmuster.</p></div></header>
+    <section class="card lp-entry"><div><p class="eyebrow">Tägliches Training</p><h2>Math-Challenge</h2><p>Neue Aufgaben, drei Niveaus, freiwillige 5-Minuten-Runde und gezielte Wiederholung.</p></div><a class="btn" href="#/training/mathe-tricks">Training starten</a></section>
     <section class="card mt-lab" aria-labelledby="mt-lab-title"><p class="eyebrow">Interaktives Prozent-Labor</p><h2 id="mt-lab-title">Prozente dürfen die Plätze tauschen</h2>
       <p><strong>a % von b = b % von a.</strong> Nimm die Richtung, die sich leichter rechnen lässt.</p>
       <form id="mt-lab-form" class="row" novalidate><label>Prozentzahl<input id="mt-a" type="text" inputmode="decimal" value="8" autocomplete="off"></label><span aria-hidden="true">% von</span><label>Grundzahl<input id="mt-b" type="text" inputmode="decimal" value="50" autocomplete="off"></label><button class="btn" type="submit">Ausrechnen</button><button class="btn btn--ghost" type="button" id="mt-swap">Zahlen tauschen ⇄</button></form>
