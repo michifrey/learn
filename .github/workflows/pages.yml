@@ -37,6 +37,8 @@ jobs:
         run: node tools/test_exam_planner.cjs
       - name: Check cross-subject learning evidence and review
         run: node tools/test_learning_review.cjs
+      - name: Check content studio draft validation
+        run: node tools/test_content_studio.cjs
       - name: Check curriculum sources and goal references
         run: node tools/test_curriculum.cjs
       - name: Check learning paths and profile isolation
