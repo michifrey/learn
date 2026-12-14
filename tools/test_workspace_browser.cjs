@@ -1,0 +1,48 @@
+const {chromium}=require('playwright'),http=require('node:http'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg'};
+const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http://localhost'),file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));if(!file.startsWith(root+path.sep)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return;}res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);}catch{res.writeHead(404);res.end();}});
+(async()=>{
+ let browser;
+ try{
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const origin='http://127.0.0.1:'+server.address().port;
+  browser=await chromium.launch({channel:'chrome',headless:true,args:['--no-sandbox']});
+  for(const [width,height] of [[1440,900],[834,1112],[390,844],[320,720]]){
+   const page=await browser.newPage({viewport:{width,height},colorScheme:width===390?'dark':'light'});
+   // Test only local assets; no external font/video dependencies in smoke tests.
+   await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+   await page.addInitScript(()=>{if(!localStorage.getItem('learn:v1'))localStorage.setItem('learn:v1',JSON.stringify({profile:{klasse:8,stufe:'bez'},learnersV2:[{id:'legacy',name:'Testprofil'},{id:'p1',name:'Zweites Profil'}],'learner:p1:profile':{klasse:5}}));});
+   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   const check=async(area,nav,heading)=>{
+    await page.waitForFunction(({area,nav})=>document.documentElement.dataset.workspace===area&&document.querySelector('[data-workspace-nav="'+area+'"] [data-nav="'+nav+'"]')?.getAttribute('aria-current')==='page',{area,nav});
+    if(heading)await page.locator('#view h1').filter({hasText:heading}).first().waitFor({state:'visible'});
+    assert.equal(await page.locator('[data-workspace-nav]:visible').count(),1);
+    assert.equal(await page.locator('.ux-workspaces a[data-workspace="'+area+'"]').getAttribute('aria-current'),'true');
+    const size=await page.evaluate(()=>({actual:document.documentElement.scrollWidth,visible:innerWidth}));
+    assert(size.actual<=size.visible+2,'Horizontal page overflow at '+width+' '+area+'/'+nav+' '+JSON.stringify(size));
+    assert(await page.locator('[data-workspace-nav="'+area+'"] [data-nav="'+nav+'"]').isVisible());
+   };
+   await page.goto(origin+'/#/');await check('learn','home','Was lernst du heute');
+   await page.locator('[data-nav="mein-lernen"]').click();await check('learn','mein-lernen','Mein Lernen');
+   await page.locator('#lp-dashboard-data .lp-stats').waitFor({state:'visible'});
+   assert.equal(await page.locator('#view a[href="#/studio"],#view a[href="#/curriculum"],#view a[href="#/designer"],#view a[href="#/sicherung"]').count(),0);
+   await page.locator('.ux-workspaces a[data-workspace="family"]').click();await check('family','family','Deine Familie beim Lernen begleiten');
+   await page.locator('[data-nav="profile"]').click();await check('family','profile','Lernprofile');
+   assert.equal(await page.locator('#family-person option').count(),2);
+   await page.locator('[data-nav="sicherung"]').click();await check('family','sicherung','Profile sichern und wiederherstellen');
+   await page.locator('.ux-workspaces a[data-workspace="studio"]').click();await check('studio','redaktion','Lerninhalte gestalten');
+   await page.locator('[data-nav="curriculum"]').click();await check('studio','curriculum','Lehrplan und Lernpakete');
+   await page.locator('#cc-data .cc-ref').first().waitFor({state:'visible'});
+   await page.goBack();await check('studio','redaktion','Lerninhalte gestalten');
+   await page.goto(origin+'/#/t/mathe-pythagoras/lernpfad');await check('learn','home','Pythagoras');
+   await page.locator('#lp-mode').waitFor({state:'visible'});
+   await page.goto(origin+'/#/mathe-tricks');await check('learn','trainieren');
+   await page.locator('#view h1').waitFor({state:'visible'});
+   await page.locator('[data-nav="trainieren"]').click();await check('learn','trainieren','Training');
+   await page.locator('#view a[href="#/training/pythagoras"]').waitFor({state:'visible'});
+   assert.deepEqual(errors,[],'Browser exceptions at '+width);
+   await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
+  }
+ }finally{if(browser)await browser.close();server.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

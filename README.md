@@ -156,3 +156,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Persönlicher Lerncoach (Phase 4b)
 
 [Lerncoach](https://michifrey.github.io/learn/#/coach): lokale Tagesempfehlungen aus Prüfungskalender, offenen Wiederholungen und bisherigen Lernnachweisen; gezielte Links zu Erklärungen und Aufgaben, Hinweise zur Unterstützung durch Eltern. Regelbasiert, keine KI-API oder Notenprognose. Test: `node tools/test_learning_coach.cjs`.
+
+### Learn UX 2.0
+
+Drei Arbeitsbereiche: [Learn](https://michifrey.github.io/learn/#/), [Family](https://michifrey.github.io/learn/#/family) und [Studio](https://michifrey.github.io/learn/#/redaktion). Schülernavigation fokussiert Lerncoach, Themen, Prüfungen, Wiederholen und Training; Profilverwaltung und Datensicherung liegen in Family, Curriculum und Inhaltsredaktion in Studio. Bestehende Direktlinks und lokale Daten bleiben erhalten. Navigation ist keine Zugriffskontrolle.

@@ -12,27 +12,43 @@
   <link rel="stylesheet" href="assets/style.css?v=__VERSION__">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#/">
-      <span class="brand__mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3.5 6 3.5s6-1.8 6-3.5v-5"/></svg>
-      </span>
-      Lernen
-    </a>
-    <button class="profile-btn" id="profile-btn" type="button" aria-label="Bildungsweg und Klasse wählen"></button>
-    <nav class="topnav">
+  <a class="skip-link" href="#view" id="skip-content">Zum Inhalt</a>
+  <header class="topbar ux-shell">
+    <div class="ux-masthead">
+      <a class="brand" href="#/" aria-label="Learn – Themenübersicht">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/></svg></span>
+        Learn
+      </a>
+      <nav class="ux-workspaces" aria-label="Arbeitsbereiche">
+        <a href="#/" data-workspace="learn" class="is-on" aria-current="true">Learn</a>
+        <a href="#/family" data-workspace="family">Family</a>
+        <a href="#/redaktion" data-workspace="studio">Studio</a>
+      </nav>
+      <div class="ux-account">
+        <button class="profile-btn" id="profile-btn" type="button" aria-label="Bildungsweg und Klasse wählen"></button>
+        <button class="icon-btn" data-theme-toggle type="button" aria-label="Farbschema wechseln"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+      </div>
+    </div>
+    <nav class="topnav ux-subnav" aria-label="Schülerbereich" data-workspace-nav="learn">
+      <a href="#/" data-nav="home">Themen</a>
       <a href="#/mein-lernen" data-nav="mein-lernen">Mein Lernen</a>
       <a href="#/coach" data-nav="coach">Lerncoach</a>
       <a href="#/lernplan" data-nav="lernplan">Lernplan</a>
       <a href="#/wiederholen" data-nav="wiederholen">Wiederholen</a>
+      <a href="#/trainieren" data-nav="trainieren">Training</a>
+    </nav>
+    <nav class="topnav ux-subnav" aria-label="Familienbereich" data-workspace-nav="family" hidden>
+      <a href="#/family" data-nav="family">Übersicht</a>
+      <a href="#/eltern" data-nav="eltern">Lernstand</a>
+      <a href="#/profile" data-nav="profile">Lernprofile</a>
+      <a href="#/sicherung" data-nav="sicherung">Datensicherung</a>
+    </nav>
+    <nav class="topnav ux-subnav" aria-label="Redaktionsbereich" data-workspace-nav="studio" hidden>
+      <a href="#/redaktion" data-nav="redaktion">Übersicht</a>
       <a href="#/curriculum" data-nav="curriculum">Curriculum</a>
-      <a href="#/studio" data-nav="studio">Studio</a>
-      <a href="#/eltern" data-nav="eltern">Eltern</a>
-      <a href="#/mathe-tricks" data-nav="mathe-tricks">Mathe-Tricks</a>
+      <a href="#/studio" data-nav="studio">Content Studio</a>
+      <a href="#/designer" data-nav="designer">Lernpfade</a>
       <a href="#/material" data-nav="material">Material</a>
-      <button class="icon-btn" data-theme-toggle type="button" aria-label="Farbschema wechseln">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
-      </button>
     </nav>
   </header>
 
