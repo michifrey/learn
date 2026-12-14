@@ -50,8 +50,9 @@ export function checkAnswer(raw,expected){
   return Math.abs(Number(x)-expected)<1e-8;
 }
 export function reviewUpdate(old,outcome,now=Date.now()){
-  const streak=outcome==="correct"?Math.min(4,(old?.streak||0)+1):0;
-  return {streak,due:now+(streak?[1,3,7,14][streak-1]*DAY:0),last:outcome,t:now,attempts:(old?.attempts||0)+1};
+  const early=outcome==="correct" && old?.streak>0 && old.due>now;
+  const streak=outcome==="correct"?(early?old.streak:Math.min(4,(old?.streak||0)+1)):0;
+  return {streak,due:early?old.due:now+(streak?[1,3,7,14][streak-1]*DAY:0),last:outcome,t:now,attempts:(old?.attempts||0)+1};
 }
 export function dueSkills(domain,review,now=Date.now()){
   return (SKILLS[domain]||[]).filter(([id])=>review?.[id]&&review[id].due<=now).map(([id])=>id);
