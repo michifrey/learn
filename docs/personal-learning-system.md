@@ -81,3 +81,7 @@ Word mode builds questions from the existing foreign-language vocabulary package
 ## Science Explorer v1
 
 Standalone training route linked from the training hub and atom topic game menu. Two labs: editable schematic atom (p=1–18, n=0–24, e=0–18; Z=p, A=p+n, charge=p−e, simplified 2/8/8 filling); compact periodic table for periods 1–3 and groups 1, 2, 13–18. Free exploration and five generated tasks per lab linked to existing school goals 2, 5, 10, 11. Example isotope masses are integers, not average atomic weights. Model combinations need not be stable nuclei or typical ions. Flame colours are theoretical only. Correct completion (with retries) stores a bounded games:v1 science round, validated in encrypted backup and counted once per topic/day by missions. No changes to independent evidence or cards. Further labs: reactions, space and plants.
+
+## Science Explorer v2 – Chemistry lab
+
+Seven molecular composition examples and six curated symbolic reactions. Build atom counts (H/C/N/O), not molecular geometry or bonds. Reaction coefficients adjustable 1–8; compare element counts on both sides, distinguish balanced multiples from smallest integer ratios. Free exploration and five distinct sampled tasks per round; record completed rounds in games:v1 mode chemistry linked to prisma-chemische-reaktionen and integrate existing mission counts and backup. No physical experiments, synthesis instructions, or competence claims. Existing exercise banks and IDs unchanged.
