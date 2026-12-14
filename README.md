@@ -192,3 +192,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Physiklabor
 
 [Reflexion](https://michifrey.github.io/learn/#/physiklabor/reflection), [Brechung](https://michifrey.github.io/learn/#/physiklabor/refraction) und [Akustik](https://michifrey.github.io/learn/#/physiklabor/sound): idealisierte Strahlenmodelle und relative Druckschwankungen, je fünf Lernmissionen zu Prisma 2 Thema 15. Keine Audioausgabe, keine reale Messung. Mechanik und Elektrizität sind nicht Teil dieser Version.
+
+### Geo Explorer
+
+[Koordinaten](https://michifrey.github.io/learn/#/geoexplorer/coordinates), [Kontinente und Ozeane](https://michifrey.github.io/learn/#/geoexplorer/world) und [Zeitzonen](https://michifrey.github.io/learn/#/geoexplorer/time): Natural-Earth-Karte mit Gradnetz, Kartenpunkte und Schieberegler, feste UTC-Offsets und gesetzliche Ortszeiten an zwei Beispieldaten. Drei Runden zu je fünf Missionen; vorhandener Zeitzonen-Simulator bleibt verlinkt. Klima, Schweiz und Europa folgen separat.
