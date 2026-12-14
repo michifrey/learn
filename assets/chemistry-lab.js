@@ -47,7 +47,7 @@ export function recordChem(history,attempts,t=Date.now()){
 function atomGraphic(counts){
  const list=ATOMS.flatMap(el=>Array.from({length:counts[el]||0},()=>el));
  const palette={H:"#94a3b8",C:"#475569",N:"#2563eb",O:"#dc2626",Mg:"#0d9488",Fe:"#b45309",Na:"#7c3aed",Cl:"#15803d"};
- return '<svg viewBox="0 0 320 170" role="img" aria-label="Teilchenanzahl: '+list.join(", ")+'">'+list.map((el,i)=>{const x=28+(i%7)*44,y=28+Math.floor(i/7)*44;return '<circle cx="'+x+'" cy="'+y+'" r="17" fill="'+palette[el]+'"/><text x="'+x+'" y="'+(y+4)+'" fill="white" font-size="13" font-weight="700" text-anchor="middle">'+el+'</text>';}).join("")+'</svg>';
+ return '<svg viewBox="0 0 320 '+Math.max(126,Math.ceil(list.length/7)*44+18)+'" role="img" aria-label="Teilchenanzahl: '+list.join(", ")+'">'+list.map((el,i)=>{const x=28+(i%7)*44,y=28+Math.floor(i/7)*44;return '<circle cx="'+x+'" cy="'+y+'" r="17" fill="'+palette[el]+'"/><text x="'+x+'" y="'+(y+4)+'" fill="white" font-size="13" font-weight="700" text-anchor="middle">'+el+'</text>';}).join("")+'</svg>';
 }
 export function renderChemistry(root,{esc,store,initial}){
  document.title="Chemielabor · Learn";
