@@ -243,7 +243,8 @@ function profileLabel(p) {
 }
 function renderProfileBtn() {
   $('#profile-btn').setAttribute?.('aria-label', profile() ? `Bildungsweg wählen: ${profileLabel(profile())}` : 'Bildungsweg wählen');
-  $('#profile-btn').innerHTML = `${icon('nmg')}<span>${esc(profileLabel(profile()))}</span>`;
+  const person=store.learners().find(p=>p.id===store.active());
+  $('#profile-btn').innerHTML = `${icon('nmg')}<span class="ux-profile-text"><strong>${esc(person?.name??"Mein Profil")}</strong><small>${esc(profileLabel(profile()))}</small></span>`;
 }
 $('#profile-btn').addEventListener('click', () => openProfilePicker());
 
@@ -404,12 +405,73 @@ function parseHash() {
   return parts;
 }
 
+/* Workspaces are navigation, not access control. Existing hashes remain canonical. */
+function workspaceRoute(a){
+  if(["family","eltern","profile","sicherung"].includes(a))return {area:"family",nav:a};
+  if(["redaktion","curriculum","studio","designer","material"].includes(a))return {area:"studio",nav:a};
+  if(["training","mathe-tricks","trainieren"].includes(a))return {area:"learn",nav:"trainieren"};
+  if(["mein-lernen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
+  return {area:"learn",nav:"home"};
+}
+function renderWorkspaceNav(a){
+  const {area,nav}=workspaceRoute(a);
+  document.documentElement.dataset.workspace=area;
+  $("[data-workspace]").forEach(el=>{
+    const on=el.dataset.workspace===area;el.classList.toggle("is-on",on);
+    if(on)el.setAttribute("aria-current","true");else el.removeAttribute("aria-current");
+  });
+  $("[data-workspace-nav]").forEach(el=>{el.hidden=el.dataset.workspaceNav!==area;});
+  $(".topnav [data-nav]").forEach(el=>{
+    const on=el.dataset.nav===nav;el.classList.toggle("is-on",on);
+    if(on)el.setAttribute("aria-current","page");else el.removeAttribute("aria-current");
+  });
+}
+const workspaceCards={
+  family:[
+    ["#/eltern","Lernstand","Prüfungstermine, fällige Wiederholungen und Fortschritte pro Profil.","nmg"],
+    ["#/profile","Lernprofile","Profile wechseln, anlegen und umbenennen; Bildungsweg einstellen.","nmg"],
+    ["#/sicherung","Datensicherung","Verschlüsselte Profile exportieren und als neues Profil wiederherstellen.","file"],
+    ["#/lernplan","Prüfungskalender","Termine und tägliches Lernzeitbudget im aktiven Profil bearbeiten.","book"]
+  ],
+  studio:[
+    ["#/curriculum","Curriculum Center","Geprüfte Aargauer Lehrplanreferenzen und offene Zuordnungen.","book"],
+    ["#/studio","Content Studio","Lerninhalte bearbeiten, validieren und als JSON-Entwurf exportieren.","file"],
+    ["#/designer","Learning Path Designer","Lernstationen, Reihenfolge und Voraussetzungen gestalten.","play"],
+    ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
+  ],
+  train:[
+    ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
+    ["#/training/mathe-tricks","Math-Challenge","5-Minuten-Training, Einstiegscheck und adaptive Wiederholung.","play"],
+    ["#/training/pythagoras","Pythagoras-Training","Grundlagen, Anwendung, Transfer und neue Aufgaben.","mathe"],
+    ["#/wiederholen","Wiederholungszentrum","Fällige Aufgaben aus deinen Lernpaketen üben.","book"]
+  ]
+};
+function workspaceCardHTML(cards){
+  return '<div class="ux-card-grid">'+cards.map(([href,title,desc,symbol])=>'<a class="card ux-action" href="'+esc(href)+'"><span class="ux-action__icon">'+icon(symbol)+'</span><div><h2>'+esc(title)+'</h2><p>'+esc(desc)+'</p></div><span aria-hidden="true" class="ux-action__arrow">›</span></a>').join("")+'</div>';
+}
+function renderWorkspaceHome(area){
+  const data=area==="family"?["Family","Deine Familie beim Lernen begleiten","Lernprofile, Fortschritt und Datensicherung."]:area==="studio"?["Studio","Lerninhalte gestalten","Lehrplanreferenzen, Lernpakete und geführte Lernwege."]:["Learn","Training","Kurze Übungen, Rechentricks und Wiederholungen."];
+  document.title=data[0]+" · Learn";
+  view.innerHTML='<header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">'+data[0]+'</p><h1>'+data[1]+'</h1><p class="hero-banner__lead">'+data[2]+'</p></div></header>'+workspaceCardHTML(workspaceCards[area])+
+    (area==="family"?'<p class="muted small">Profile bleiben in diesem Browser. Family ist ein Navigationsbereich, kein geschützter Elternzugang.</p>':area==="studio"?'<p class="muted small">Redaktionelle Entwürfe bleiben lokal. Veröffentlichung nur nach fachlicher Freigabe und GitHub-CI. Dieser Bereich ist keine Zugriffssperre.</p>':'');
+}
+function renderProfileManagement(){
+  document.title="Lernprofile · Family";
+  const learners=store.learners(),active=learners.find(p=>p.id===store.active());
+  view.innerHTML='<a class="back" href="#/family">‹ Family</a><header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Family</p><h1>Lernprofile</h1><p class="hero-banner__lead">Ein persönlicher Lernstand pro Profil.</p></div></header><section class="card lp-profiles ux-profile-management"><h2>Aktives Profil</h2><p><strong>'+esc(active.name)+'</strong> · '+esc(profileLabel(profile()))+'</p><div class="row"><label>Profil wechseln <select id="family-person">'+learners.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===active.id?"selected":"")+'>'+esc(p.name)+'</option>').join("")+'</select></label><button class="btn btn--ghost" id="family-education">Bildungsweg wählen</button></div><form id="family-profile-form"><label>Profilname <input id="family-name" maxlength="40" required placeholder="Name oder Kürzel"></label><div class="row"><button class="btn" type="submit">Neues Profil anlegen</button><button class="btn btn--ghost" type="button" id="family-rename">Aktives Profil umbenennen</button></div></form><p id="family-status" role="status"></p><p class="muted small">Neue Profile starten ohne Lernfortschritt. Vorhandene Profile bleiben erhalten. Keine Anmeldung oder Synchronisation.</p><a class="link" href="#/sicherung">Profile sichern und wiederherstellen</a></section>';
+  const go=id=>{if(store.switchLearner(id))location.reload();};
+  $("#family-person").addEventListener("change",e=>go(e.target.value));
+  $("#family-education").addEventListener("click",()=>openProfilePicker());
+  $("#family-profile-form").addEventListener("submit",e=>{e.preventDefault();const id=store.addLearner($("#family-name").value);if(id)go(id);else $("#family-status").textContent="Bitte einen Namen eingeben (maximal 20 Profile).";});
+  $("#family-rename").addEventListener("click",()=>{if(store.rename($("#family-name").value))location.reload();else $("#family-status").textContent="Bitte einen Profilnamen eingeben.";});
+}
+
 async function route() {
   await loadIndex();
   document.title = "Lernen";
   renderProfileBtn();
   const [a, b, c, d] = parseHash();
-  $$(".topnav [data-nav]").forEach((n) => n.classList.toggle("is-on", n.dataset.nav === a));
+  renderWorkspaceNav(a);
   stopTimer();
   try {
     if (a === "t" && b) {
@@ -425,6 +487,10 @@ async function route() {
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
+    else if (a === "family") renderWorkspaceHome("family");
+    else if (a === "redaktion") renderWorkspaceHome("studio");
+    else if (a === "trainieren") renderWorkspaceHome("train");
+    else if (a === "profile") renderProfileManagement();
     else if (a === "coach") {
       const [{renderCoach},review,planner]=await Promise.all([import("./learning-coach.js?v=1"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1")]);
       if(parseHash()[0]!=="coach")return;
@@ -441,7 +507,7 @@ async function route() {
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }
     else if (a === "designer") {
-      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=9"),import("./path-designer.js?v=1")]);
+      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=10"),import("./path-designer.js?v=1")]);
       if(parseHash()[0]!=="designer"||parseHash()[1]!==b)return;
       await renderDesigner(view,{esc,store,topics:INDEX.themen,preselect:b,loadTopic,deck,engine,stillHere:()=>parseHash()[0]==="designer"&&parseHash()[1]===b});
     }
@@ -470,7 +536,7 @@ async function route() {
       await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
     }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=9");
+      const { renderDashboard } = await import("./learning-path.js?v=10");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -502,7 +568,7 @@ const angebotSum = (topics, word) => topics.reduce((sum, t) => {
 }, 0);
 
 function learningDashboardEntry() {
-  return `<section class="card lp-entry"><div><p class="eyebrow">Persönlicher Lernbereich</p><h2>Mein Lernen</h2><p>Deine Lernpfade, Übungsfortschritte und Empfehlungen. Wechsle zwischen lokalen Lernprofilen.</p></div><a class="btn" href="#/mein-lernen">Zum Lernbereich</a></section>`;
+  return `<section class="ux-start"><h2>Dein Lernbereich</h2><div class="ux-quick-grid"><a class="card ux-quick" href="#/coach"><span class="ux-action__icon">${icon("play")}</span><strong>Heute lernen</strong><span class="muted small">Dein nächster Lernschritt</span></a><a class="card ux-quick" href="#/mein-lernen"><span class="ux-action__icon">${icon("book")}</span><strong>Mein Lernen</strong><span class="muted small">Lernstand und Lernpfade</span></a><a class="card ux-quick" href="#/lernplan"><span class="ux-action__icon">${icon("file")}</span><strong>Prüfungen</strong><span class="muted small">Termine und Lernplan</span></a><a class="card ux-quick" href="#/wiederholen"><span class="ux-action__icon">${icon("mathe")}</span><strong>Wiederholen</strong><span class="muted small">Fällige Aufgaben</span></a></div></section>`;
 }
 function mathTricksEntry() {
   return `<section class="card math-tricks-entry"><div><p class="eyebrow">Mathematik · für verschiedene Lernstände</p><h2>Mathe-Tricks</h2><p>Schneller im Kopf rechnen: Rechentricks mit Erklärung und Mini-Übungen. Entdecke zum Beispiel, warum 8 % von 50 dasselbe ist wie 50 % von 8.</p></div><a class="btn" href="#/mathe-tricks">Tricks entdecken ${icon("next")}</a></section>`;
@@ -811,7 +877,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=9");
+    const { renderLearningPath } = await import("./learning-path.js?v=10");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
@@ -1659,6 +1725,8 @@ async function renderMaterial(path, fach) {
 }
 
 /* ---------- Start ---------- */
+
+$("#skip-content")?.addEventListener("click",e=>{e.preventDefault();view.focus();view.scrollIntoView({block:"start"});});
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && document.body.classList.contains("is-printing")) document.body.classList.remove("is-printing");
