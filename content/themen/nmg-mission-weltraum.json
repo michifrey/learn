@@ -59,6 +59,18 @@
     {
       "titel": "NASA: Apollo-11-Zeittafel",
       "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/ap11events.html"
+    },
+    {
+      "titel": "NASA: Planetenvergleich – mittlerer Sonnenabstand und Umlaufzeit",
+      "url": "https://solarsystem.nasa.gov/planet-compare/"
+    },
+    {
+      "titel": "NASA Planetary Fact Sheet – Äquatordurchmesser und Eigendrehung",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "titel": "NASA: Die acht Planeten",
+      "url": "https://science.nasa.gov/solar-system/planets/"
     }
   ],
   "hinweis": "Die 17 Lernziele folgen dem Dossier wörtlich. Die im Unterricht besprochenen Inhalte (Inputs und Videos) sind ebenfalls prüfungsrelevant. Eigene Erklärungen und Zeichnungen; fachliche Präzisierungen bei Mondwasser, Mondumlauf, Fixsternen und Sternentwicklung.",
@@ -540,6 +552,470 @@
               "Neptun",
               "blau",
               "Eisriese; äusserster der acht Planeten."
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Planeten-Steckbriefe – die acht Planeten im Detail"
+        },
+        {
+          "t": "p",
+          "text": "Die Zahlen sind gerundet. Durchmesser am Äquator; mittlerer Sonnenabstand. Ein Planetentag bezeichnet hier die Dauer einer Eigendrehung, nicht die Zeit zwischen zwei Sonnenaufgängen. Die Zeichnungen sind schematisch, nicht massstabsgetreu."
+        },
+        {
+          "t": "h",
+          "text": "1. Merkur"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-merkur.svg",
+                "alt": "Schematische Darstellung Merkur",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Gesteinsplanet"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 4'879 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 57,9 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "88 Tage"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "58,6 Erdtage"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "grau"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Kleinster Planet, viele Krater; fast keine Atmosphäre."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "2. Venus"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-venus.svg",
+                "alt": "Schematische Darstellung Venus",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Gesteinsplanet"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 12'104 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 108,2 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "225 Tage"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "243 Erdtage"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "gelblich-weiss"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Dichte Wolken und ein starker Treibhauseffekt machen sie zum heissesten Planeten."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "3. Erde"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-erde.svg",
+                "alt": "Schematische Darstellung Erde",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Gesteinsplanet"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 12'756 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 149,6 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "365 Tage"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "24 Stunden"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "blau, grün und weiss"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Flüssiges Wasser an der Oberfläche, Atmosphäre und bekanntes Leben."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "4. Mars"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-mars.svg",
+                "alt": "Schematische Darstellung Mars",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Gesteinsplanet"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 6'792 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 227,9 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "687 Tage"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "24,6 Stunden"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "rostrot"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Eisenoxid färbt den Boden rot. Zwei kleine Monde."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "5. Jupiter"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-jupiter.svg",
+                "alt": "Schematische Darstellung Jupiter",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Gasriese"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 142'984 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 778,3 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "11,9 Jahre"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "9,9 Stunden"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "beige-braun, gestreift"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Grösster Planet. Der Grosse Rote Fleck ist ein riesiger Sturm."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "6. Saturn"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-saturn.svg",
+                "alt": "Schematische Darstellung Saturn",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Gasriese"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 120'536 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 1426,7 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "29,4 Jahre"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "10,7 Stunden"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "gelblich-beige"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Auffällige Ringe aus Eis- und Gesteinsteilchen."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "7. Uranus"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-uranus.svg",
+                "alt": "Schematische Darstellung Uranus",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Eisriese"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 51'118 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 2870,7 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "84 Jahre"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "17,2 Stunden"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "türkis"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Seine Drehachse ist fast auf die Seite gekippt."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "8. Neptun"
+        },
+        {
+          "t": "spalten",
+          "spalten": [
+            [
+              {
+                "t": "bild",
+                "src": "content/img/nmg-weltraum/steckbrief-neptun.svg",
+                "alt": "Schematische Darstellung Neptun",
+                "caption": "Eigene Skizze, nicht massstabsgetreu."
+              }
+            ],
+            [
+              {
+                "t": "tabelle",
+                "kopf": [
+                  "Steckbrief",
+                  "Angabe"
+                ],
+                "zeilen": [
+                  [
+                    "Planetentyp",
+                    "Eisriese"
+                  ],
+                  [
+                    "Durchmesser",
+                    "ca. 49'528 km"
+                  ],
+                  [
+                    "Sonnenabstand",
+                    "ca. 4498,4 Mio. km"
+                  ],
+                  [
+                    "Umlaufzeit",
+                    "164,8 Jahre"
+                  ],
+                  [
+                    "Eigendrehung",
+                    "16,1 Stunden"
+                  ],
+                  [
+                    "Typische Farbe",
+                    "blau"
+                  ]
+                ]
+              },
+              {
+                "t": "merke",
+                "titel": "Besonderheit",
+                "text": "Äusserster der acht Planeten; sehr starke Winde."
+              }
             ]
           ]
         }
