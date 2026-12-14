@@ -47,6 +47,23 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#view h1').waitFor({state:'visible'});
    await page.locator('[data-nav="trainieren"]').click();await check('learn','trainieren','Training');
    await page.locator('#view a[href="#/training/pythagoras"]').waitFor({state:'visible'});
+   await page.goto(origin+'/#/lernspiele/englisch-double-decker-3-woerter');await check('learn','trainieren','Lernspiele');
+   await page.locator('[data-mode="match"]').click();
+   await page.locator('.lg-match').waitFor({state:'visible'});
+   const ids=await page.locator('[data-side="q"]').evaluateAll(els=>els.map(e=>e.dataset.tile));
+   assert(ids.length>=3);
+   for(const id of ids){
+    await page.locator('[data-side="q"][data-tile="'+id+'"]').click();
+    await page.locator('[data-side="a"][data-tile="'+id+'"]').click();
+    await page.locator('#lg-next').click();
+   }
+   await page.locator('#lg-game h2').filter({hasText:'Runde abgeschlossen'}).waitFor({state:'visible'});
+   const round=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(round.mode,'match');assert.equal(round.total,ids.length);
+   await page.locator('#lg-menu').click();await page.locator('[data-mode="memory"]').click();
+   assert.equal(await page.locator('.lg-memory .lg-tile').count(),8);
+   assert.equal(await page.locator('.lg-memory .lg-tile span').first().textContent(),'?');
+   await page.goto(origin+'/#/missionen');await page.locator('.mission-tile').filter({hasText:'Spielen'}).waitFor({state:'visible'});
+   assert.equal(await page.locator('.mission-tile').filter({hasText:'Spielen'}).locator('.mission-count').textContent(),'1');
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
