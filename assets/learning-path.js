@@ -53,17 +53,81 @@ export function summarizeTopic(topic, progress = {}) {
   });
   return {total:tasks.length,tried:tried.length,correct:correct.length,goals,wrong:tried.length-correct.length};
 }
+/* Authored learning paths use existing block IDs, not arbitrary routes. */
+export const PATH_LEVELS=[["all","Alle Niveaus"],["start","Grundlagen"],["aufbau","Anwendung"],["transfer","Transfer"]];
+export const customPathKey=id=>"lp:custom:"+id;
+export const pathModeKey=id=>"lp:mode:"+id;
+export function defaultPath(topic,blocks){
+  return {version:1,topic:topic.id,title:"Mein Lernpfad",stations:blocks.map(b=>({blockId:b.id,level:"all",minutes:b.minutes,requires:[]}))};
+}
+export function validatePath(config,topic,blocks){
+  const errors=[];
+  if(!config||typeof config!=="object"||config.version!==1||config.topic!==topic.id)return ["Version oder Themen-ID stimmt nicht."];
+  if(typeof config.title!=="string"||!config.title.trim()||config.title.length>100)errors.push("Lernpfadtitel: 1–100 Zeichen erforderlich.");
+  if(!Array.isArray(config.stations)||!config.stations.length)return [...errors,"Mindestens eine Station erforderlich."];
+  if(config.stations.length>blocks.length)errors.push("Zu viele Stationen.");
+  const known=new Map(blocks.map(b=>[b.id,b])),seen=new Set();
+  for(const [i,s] of config.stations.entries()){
+    const prefix="Station "+(i+1)+": ";
+    if(!s||typeof s!=="object"){errors.push(prefix+"Ungültige Station.");continue;}
+    const b=known.get(s.blockId);
+    if(!b)errors.push(prefix+"Unbekannter Lernbaustein "+String(s.blockId));
+    if(seen.has(s.blockId))errors.push(prefix+"Doppelte Station.");
+    if(!PATH_LEVELS.some(([id])=>id===s.level))errors.push(prefix+"Unbekanntes Niveau.");
+    if(!Number.isInteger(s.minutes)||s.minutes<1||s.minutes>480)errors.push(prefix+"Zeit muss zwischen 1 und 480 Minuten liegen.");
+    if(s.title!==undefined&&(typeof s.title!=="string"||s.title.length>160))errors.push(prefix+"Stationsname zu lang oder ungültig.");
+    if(!Array.isArray(s.requires)||new Set(s.requires).size!==s.requires.length||s.requires.some(id=>!seen.has(id)))errors.push(prefix+"Voraussetzungen müssen eindeutige, frühere Stationen sein.");
+    if(s.taskIds!==undefined&&(!b||b.type!=="practice"||!Array.isArray(s.taskIds)||!s.taskIds.length||new Set(s.taskIds).size!==s.taskIds.length||s.taskIds.some(id=>!b.taskIds.includes(id))))errors.push(prefix+"Aufgabenauswahl ungültig.");
+    seen.add(s.blockId);
+  }
+  return errors;
+}
+export function resolvePath(config,topic,blocks){
+  if(validatePath(config,topic,blocks).length)return null;
+  const byId=new Map(blocks.map(b=>[b.id,b]));
+  return config.stations.map(s=>{
+    const b=byId.get(s.blockId),taskIds=s.taskIds??b.taskIds;
+    return {...b,title:s.title?.trim()||b.title,minutes:s.minutes,level:s.level,requires:[...s.requires],taskIds,
+      href:b.type==="practice"?route(topic,"ueben","path:"+JSON.stringify(taskIds)):b.href};
+  });
+}
+export function guidedStates(blocks,progress,marks){
+  const states=new Map();
+  return blocks.map(block=>{
+    const state=blockState(block,progress,marks);
+    const missing=arr(block.requires).filter(id=>!states.get(id)?.ready);
+    const row={block,state,missing,ready:!missing.length&&state.complete};
+    states.set(block.id,row);return row;
+  });
+}
+export function guidedRecommendation(rows){
+  return rows.find(r=>!r.missing.length&&!r.state.complete)??null;
+}
+
 const labels={orient:"Orientieren",read:"Verstehen",explore:"Entdecken",cards:"Erinnern",practice:"Üben",exam:"Überprüfen"};
 const markKey=id=>"lp:marks:"+id;
 export function renderLearningPath(root,topic,{esc,store,getProgress,deck}) {
-  const blocks=buildBlocks(topic,deck(topic)), marks=store.get(markKey(topic.id),{});
+  const standard=buildBlocks(topic,deck(topic)),marks=store.get(markKey(topic.id),{});
+  const local=store.get(customPathKey(topic.id),null),published=topic.lernPfad??null;
+  const alternatives={local:resolvePath(local,topic,standard),published:resolvePath(published,topic,standard)};
+  let mode=store.get(pathModeKey(topic.id),"auto");
+  if(!["auto","local","published"].includes(mode)||(mode!=="auto"&&!alternatives[mode]))mode="auto";
   const draw=()=>{
-    const progress=getProgress(topic.id), next=recommend(blocks,progress,marks);
-    const completed=blocks.filter(b=>blockState(b,progress,marks).complete).length;
-    root.innerHTML=(topic.id==="mathe-pythagoras"?'<section class="card lp-entry"><div><p class="eyebrow">Pilot · differenziertes Lernen</p><h2>Pythagoras-Training</h2><p>Einstiegscheck, Grundlagen, Anwendung, Transfer und neue Aufgaben.</p></div><a class="btn" href="#/training/pythagoras">Training öffnen</a></section>':'')+'<section class="card lp-intro"><p class="eyebrow">Dein Lernpfad</p><h2>Schritt für Schritt zum Lernziel</h2><p>Wähle eine Station oder folge der Empfehlung. Lesen und Entdecken markierst du selbst. Übungen, Karten und abgegebene Prüfungen werden aus deinen Lernaktivitäten übernommen. Bearbeitet bedeutet nicht automatisch beherrscht.</p><p><strong>'+completed+' von '+blocks.length+' Stationen bearbeitet</strong></p><progress max="'+Math.max(1,blocks.length)+'" value="'+completed+'" aria-label="Bearbeitete Lernstationen"></progress>'+(next?'<p><strong>Empfohlen:</strong> '+esc(next.block.title)+'</p><a class="btn" href="'+esc(next.block.href)+'">'+(next.state.review?'Gezielt wiederholen':'Weiterlernen')+'</a>':'<p>Alle Stationen bearbeitet. Du kannst jederzeit wiederholen.</p>')+'<p><a class="link" href="#/lernplan/'+encodeURIComponent(topic.id)+'">Prüfung zu diesem Thema planen</a></p></section><ol class="lp-stations">'+blocks.map((b,i)=>{
-      const s=blockState(b,progress,marks), manual=["orient","read","explore"].includes(b.type);
-      return '<li class="card lp-station"><span class="lp-number">'+(i+1)+'</span><div><p class="eyebrow">'+labels[b.type]+' · ca. '+b.minutes+' Min.</p><h3>'+esc(b.title)+'</h3><p class="small '+(s.complete?'lp-done':'muted')+'">'+esc(s.label)+(s.review?' · Wiederholen empfohlen':'')+'</p><div class="row"><a class="btn btn--ghost" href="'+esc(b.href)+'">Öffnen</a>'+(manual?'<button class="btn btn--ghost" type="button" data-mark="'+i+'" aria-pressed="'+s.complete+'">'+(s.complete?'Markierung zurücknehmen':'Als bearbeitet markieren')+'</button>':'')+'</div></div></li>';
+    const blocks=mode==="auto"?standard:alternatives[mode],progress=getProgress(topic.id);
+    const rows=guidedStates(blocks,progress,marks),next=mode==="auto"?recommend(blocks,progress,marks):guidedRecommendation(rows);
+    const completed=rows.filter(r=>r.ready).length;
+    const name=mode==="auto"?"Automatischer Lernpfad":mode==="local"?local.title:published.title;
+    const byId=new Map(blocks.map(b=>[b.id,b]));
+    root.innerHTML=(topic.id==="mathe-pythagoras"?'<section class="card lp-entry"><div><p class="eyebrow">Pilot · differenziertes Lernen</p><h2>Pythagoras-Training</h2><p>Einstiegscheck, Grundlagen, Anwendung, Transfer und neue Aufgaben.</p></div><a class="btn" href="#/training/pythagoras">Training öffnen</a></section>':'')+
+    '<section class="card lp-intro"><p class="eyebrow">Dein Lernpfad</p><h2>'+esc(name)+'</h2><div class="row"><label>Lernweg <select id="lp-mode">'+[["auto","Automatisch"],["published","Redaktioneller Lernpfad"],["local","Mein eigener Lernpfad"]].filter(([id])=>id==="auto"||alternatives[id]).map(([id,title])=>'<option value="'+id+'" '+(mode===id?"selected":"")+'>'+title+'</option>').join("")+'</select></label><a class="btn btn--ghost" href="#/designer/'+encodeURIComponent(topic.id)+'">Lernpfad gestalten</a></div>'+
+    ((local&&!alternatives.local)||(published&&!alternatives.published)?'<p class="muted small">Mindestens ein konfigurierter Lernpfad enthält veraltete Referenzen. Der automatische Lernpfad bleibt verfügbar.</p>':'')+
+    '<p>Lesen und Entdecken markierst du selbst. Übungen, Karten und abgegebene Prüfungen werden aus deinen Lernaktivitäten übernommen. Bearbeitet bedeutet nicht automatisch beherrscht. Voraussetzungen steuern nur diesen Lernweg; andere Themenzugänge bleiben offen.</p><p><strong>'+completed+' von '+blocks.length+' Stationen bearbeitet</strong> · ca. '+blocks.reduce((n,b)=>n+b.minutes,0)+' Min. insgesamt</p><progress max="'+Math.max(1,blocks.length)+'" value="'+completed+'" aria-label="Bearbeitete Lernstationen"></progress>'+(next?'<p><strong>Empfohlen:</strong> '+esc(next.block.title)+'</p><a class="btn" href="'+esc(next.block.href)+'">'+(next.state.review?'Gezielt wiederholen':'Weiterlernen')+'</a>':'<p>Alle Stationen bearbeitet. Du kannst jederzeit wiederholen.</p>')+'<p><a class="link" href="#/lernplan/'+encodeURIComponent(topic.id)+'">Prüfung zu diesem Thema planen</a></p></section><ol class="lp-stations">'+rows.map(({block:b,state:s,missing,ready},i)=>{
+      const manual=["orient","read","explore"].includes(b.type),locked=missing.length>0;
+      const level=PATH_LEVELS.find(([id])=>id===b.level)?.[1];
+      return '<li class="card lp-station"><span class="lp-number">'+(i+1)+'</span><div><p class="eyebrow">'+labels[b.type]+' · ca. '+b.minutes+' Min.'+(level&&b.level!=="all"?' · '+esc(level):'')+'</p><h3>'+esc(b.title)+'</h3><p class="small '+(ready?'lp-done':'muted')+'">'+esc(s.label)+(s.review?' · Wiederholen empfohlen':'')+'</p>'+
+      (locked?'<p class="small">Voraussetzung: '+esc(missing.map(id=>byId.get(id)?.title??id).join(", "))+'</p><button class="btn btn--ghost" disabled>Voraussetzungen zuerst bearbeiten</button>':'<div class="row"><a class="btn btn--ghost" href="'+esc(b.href)+'">Öffnen</a>'+(manual?'<button class="btn btn--ghost" type="button" data-mark="'+i+'" aria-pressed="'+s.complete+'">'+(s.complete?'Markierung zurücknehmen':'Als bearbeitet markieren')+'</button>':'')+'</div>')+'</div></li>';
     }).join("")+'</ol>';
+    root.querySelector("#lp-mode").addEventListener("change",e=>{mode=e.target.value;store.set(pathModeKey(topic.id),mode);draw();});
     root.querySelectorAll("[data-mark]").forEach(button=>button.addEventListener("click",()=>{const b=blocks[Number(button.dataset.mark)]; marks[b.id]=marks[b.id]!==true;store.set(markKey(topic.id),marks);draw();}));
   };
   draw();
@@ -71,7 +135,7 @@ export function renderLearningPath(root,topic,{esc,store,getProgress,deck}) {
 export async function renderDashboard(root,{esc,store,profile,profileLabel,chooseEducation,topics,loadTopic,getProgress,stillHere}) {
   document.title="Mein Lernen · Lernen";
   const learners=store.learners(), active=learners.find(p=>p.id===store.active());
-  root.innerHTML='<a class="back" href="#/">‹ Zur Themenübersicht</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Personal Learning System</p><h1>Mein Lernen</h1><p class="hero-banner__lead">'+esc(active.name)+' · '+esc(profileLabel)+'</p></div></header><section class="card lp-profiles"><h2>Lernprofile</h2><p class="muted small">Profile, Bildungsweg und Fortschritt bleiben nur in diesem Browser. Das ursprüngliche Profil behält alle bisherigen Daten. Neue Profile beginnen leer. Keine Anmeldung oder Synchronisation.</p><div class="row"><label>Aktives Profil <select id="lp-person">'+learners.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===active.id?'selected':'')+'>'+esc(p.name)+'</option>').join("")+'</select></label><button class="btn btn--ghost" id="lp-education">Bildungsweg wählen</button></div><form id="lp-profile-form" class="row"><label>Profilname <input maxlength="40" id="lp-name" required placeholder="z. B. Lernprofil 2"></label><button class="btn" type="submit">Neues Profil anlegen</button><button class="btn btn--ghost" type="button" id="lp-rename">Aktives Profil umbenennen</button></form><p id="lp-profile-status" role="status"></p></section><section class="card lp-entry"><div><h2>Prüfungskalender und Lernplan</h2><p>Prüfungen erfassen und Lernstationen auf deine verfügbare Zeit verteilen.</p></div><a class="btn" href="#/lernplan">Mein Lernplan</a></section><section class="card lp-entry"><div><h2>Wiederholungszentrum</h2><p>Fällige Aufgaben aus allen passenden Fächern und Lernziel-Nachweise.</p></div><a class="btn" href="#/wiederholen">Jetzt wiederholen</a></section><section class="card lp-entry"><div><h2>Curriculum Center</h2><p>Lehrplanreferenzen, Lernpakete und redaktionelle Lücken.</p></div><a class="btn" href="#/curriculum">Kompetenzmatrix ansehen</a></section><section class="card lp-entry"><div><h2>Content Studio</h2><p>Lerninhalte redaktionell bearbeiten und lokal als JSON-Entwurf exportieren.</p></div><a class="btn btn--ghost" href="#/studio">Studio öffnen</a></section><section id="lp-dashboard-data" aria-live="polite"><p>Lernstand wird geladen …</p></section>';
+  root.innerHTML='<a class="back" href="#/">‹ Zur Themenübersicht</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Personal Learning System</p><h1>Mein Lernen</h1><p class="hero-banner__lead">'+esc(active.name)+' · '+esc(profileLabel)+'</p></div></header><section class="card lp-profiles"><h2>Lernprofile</h2><p class="muted small">Profile, Bildungsweg und Fortschritt bleiben nur in diesem Browser. Das ursprüngliche Profil behält alle bisherigen Daten. Neue Profile beginnen leer. Keine Anmeldung oder Synchronisation.</p><div class="row"><label>Aktives Profil <select id="lp-person">'+learners.map(p=>'<option value="'+esc(p.id)+'" '+(p.id===active.id?'selected':'')+'>'+esc(p.name)+'</option>').join("")+'</select></label><button class="btn btn--ghost" id="lp-education">Bildungsweg wählen</button></div><form id="lp-profile-form" class="row"><label>Profilname <input maxlength="40" id="lp-name" required placeholder="z. B. Lernprofil 2"></label><button class="btn" type="submit">Neues Profil anlegen</button><button class="btn btn--ghost" type="button" id="lp-rename">Aktives Profil umbenennen</button></form><p id="lp-profile-status" role="status"></p></section><section class="card lp-entry"><div><h2>Prüfungskalender und Lernplan</h2><p>Prüfungen erfassen und Lernstationen auf deine verfügbare Zeit verteilen.</p></div><a class="btn" href="#/lernplan">Mein Lernplan</a></section><section class="card lp-entry"><div><h2>Wiederholungszentrum</h2><p>Fällige Aufgaben aus allen passenden Fächern und Lernziel-Nachweise.</p></div><a class="btn" href="#/wiederholen">Jetzt wiederholen</a></section><section class="card lp-entry"><div><h2>Curriculum Center</h2><p>Lehrplanreferenzen, Lernpakete und redaktionelle Lücken.</p></div><a class="btn" href="#/curriculum">Kompetenzmatrix ansehen</a></section><section class="card lp-entry"><div><h2>Content Studio</h2><p>Lerninhalte redaktionell bearbeiten und lokal als JSON-Entwurf exportieren.</p></div><a class="btn btn--ghost" href="#/studio">Studio öffnen</a></section><section class="card lp-entry"><div><h2>Learning Path Designer</h2><p>Eigene Lernwege mit Reihenfolge, Niveau und Voraussetzungen erstellen.</p></div><a class="btn btn--ghost" href="#/designer">Designer öffnen</a></section><section id="lp-dashboard-data" aria-live="polite"><p>Lernstand wird geladen …</p></section>';
   const $=s=>root.querySelector(s);
   const switchTo=id=>{if(store.switchLearner(id)) location.reload();};
   $("#lp-person").addEventListener("change",e=>switchTo(e.target.value));

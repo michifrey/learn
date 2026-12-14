@@ -402,8 +402,13 @@ async function route() {
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
+    else if (a === "designer") {
+      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=7"),import("./path-designer.js?v=1")]);
+      if(parseHash()[0]!=="designer"||parseHash()[1]!==b)return;
+      await renderDesigner(view,{esc,store,topics:INDEX.themen,preselect:b,loadTopic,deck,engine,stillHere:()=>parseHash()[0]==="designer"&&parseHash()[1]===b});
+    }
     else if (a === "studio") {
-      const { renderStudio } = await import("./content-studio.js?v=1");
+      const { renderStudio } = await import("./content-studio.js?v=2");
       if (parseHash()[0] !== "studio" || parseHash()[1] !== b) return;
       await renderStudio(view,{esc,store,topics:INDEX.themen,preselect:b,stillHere:()=>parseHash()[0]==="studio"&&parseHash()[1]===b});
     }
@@ -427,7 +432,7 @@ async function route() {
       await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
     }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=6");
+      const { renderDashboard } = await import("./learning-path.js?v=7");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -768,7 +773,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=6");
+    const { renderLearningPath } = await import("./learning-path.js?v=7");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
@@ -1259,8 +1264,8 @@ async function tabLernspiel(topic, body) {
 function tabUeben(topic, body, lzFilter) {
   const lzSel = lzFilter ? decodeURIComponent(lzFilter) : "";
   let plannedIds = null;
-  const reviewMode=lzSel.startsWith("review:");
-  if (lzSel.startsWith("plan:") || reviewMode) {
+  const reviewMode=lzSel.startsWith("review:"), pathMode=lzSel.startsWith("path:");
+  if (lzSel.startsWith("plan:") || reviewMode || pathMode) {
     try { const ids=JSON.parse(lzSel.slice(reviewMode ? 7 : 5)); if(Array.isArray(ids)&&ids.every(id=>typeof id==="string")) plannedIds=ids; else plannedIds=[]; } catch { plannedIds=[]; }
   }
   const pool = plannedIds ? plannedIds.map(id=>topic.uebungen.find(a=>a.id===id)).filter(Boolean) : topic.uebungen.filter((a) => !lzSel || lzList(a).includes(lzSel));
@@ -1279,7 +1284,7 @@ function tabUeben(topic, body, lzFilter) {
   const header = () => `
     <div class="toolbar">
       <label class="select">Lernziel
-        <select id="lz-filter">${plannedIds ? `<option value="${esc(lzSel)}" selected>${reviewMode ? "Wiederholungsaufgaben" : "Geplante Aufgaben"} (${pool.length})</option>` : ""}<option value="">Alle Lernziele (${topic.uebungen.length})</option>
+        <select id="lz-filter">${plannedIds ? `<option value="${esc(lzSel)}" selected>${reviewMode ? "Wiederholungsaufgaben" : pathMode ? "Lernpfadaufgaben" : "Geplante Aufgaben"} (${pool.length})</option>` : ""}<option value="">Alle Lernziele (${topic.uebungen.length})</option>
           ${lzOptions.map((lz) => `<option value="${esc(lz.id)}" ${lz.id === lzSel ? "selected" : ""}>${esc(lz.nr ?? lz.id)}. ${esc(lz.kurz ?? lz.text).slice(0, 60)}</option>`).join("")}
         </select></label>
       <div class="segmented" role="group" aria-label="Reihenfolge">
@@ -1290,7 +1295,7 @@ function tabUeben(topic, body, lzFilter) {
   const draw = () => {
     const a = list[i];
     const done = pool.filter((x) => prog.aufgaben[x.id]?.ok).length;
-    body.innerHTML = `${reviewMode ? '<p><a class="link" href="#/wiederholen">‹ Zum Wiederholungszentrum</a></p>' : plannedIds ? '<p><a class="link" href="#/lernplan">‹ Zum Lernplan</a></p>' : ""}${header()}
+    body.innerHTML = `${reviewMode ? '<p><a class="link" href="#/wiederholen">‹ Zum Wiederholungszentrum</a></p>' : pathMode ? '<p><a class="link" href="#/t/'+encodeURIComponent(topic.id)+'/lernpfad">‹ Zum Lernpfad</a></p>' : plannedIds ? '<p><a class="link" href="#/lernplan">‹ Zum Lernplan</a></p>' : ""}${header()}
       <div class="practice">
         <div class="practice__bar"><span class="progress"><span style="width:${list.length ? (100 * i) / list.length : 100}%"></span></span>
           <span class="muted small">${Math.min(i + 1, list.length)} / ${list.length} · insgesamt ${done}/${pool.length} gekonnt</span></div>

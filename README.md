@@ -144,3 +144,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Content Studio (Phase 3c)
 
 [Studio](https://michifrey.github.io/learn/#/studio): vorhandene Lernpakete redaktionell bearbeiten, lokale Entwürfe speichern, Struktur prüfen und JSON exportieren. Veröffentlichung erst nach fachlicher Prüfung, Git-Diff und CI; keine Repository-Schreibrechte im Browser. Test: `node tools/test_content_studio.cjs`.
+
+### Learning Path Designer (Phase 3d)
+
+[Designer](https://michifrey.github.io/learn/#/designer): bestehende Lernstationen auswählen, anordnen, mit Voraussetzungen, Niveau und Zeitbudget konfigurieren; gezielte Aufgabenauswahl, lokale Vorschau und JSON-Import/Export. Redaktionelle Pilotpfade sind in Pythagoras und Atombau wählbar, automatische Pfade bleiben Standard. Test: `node tools/test_path_designer.cjs`.

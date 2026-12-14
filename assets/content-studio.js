@@ -84,7 +84,7 @@ export async function renderStudio(root,{esc,store,topics,preselect,stillHere}){
  const meta=topics.filter(t=>t.status!=="geplant"&&t.datei);
  let selected=meta.find(t=>t.id===preselect)||meta[0],draft=null,baseline=null,section="lernziele",position=0,dirty=false,loadToken=0;
  const $=s=>root.querySelector(s);
- root.innerHTML='<a class="back" href="#/curriculum">‹ Curriculum</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn 2.0 · Redaktion</p><h1>Content Studio</h1><p class="hero-banner__lead">Lernpakete bearbeiten, prüfen und als Entwurf exportieren.</p></div></header><section class="card cs-intro"><p>Entwürfe bleiben lokal im aktiven Lernprofil. Keine automatische Veröffentlichung. Bestehende IDs, Medien, Spezialmodule und nicht bearbeitete Felder bleiben erhalten. Fachliche Prüfung und GitHub-CI sind vor der Übernahme erforderlich.</p><label>Lernpaket <select id="cs-topic">'+meta.map(t=>'<option value="'+esc(t.id)+'" '+(t.id===selected?.id?"selected":"")+'>'+esc(t.titel)+' · '+esc(t.klasse?t.klasse+". Klasse":t.bildungsweg||"")+'</option>').join("")+'</select></label><p id="cs-path" class="muted small"></p><p id="cs-status" role="status"></p></section><div id="cs-editor"></div><div id="cs-validation"></div>';
+ root.innerHTML='<a class="back" href="#/curriculum">‹ Curriculum</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn 2.0 · Redaktion</p><h1>Content Studio</h1><p class="hero-banner__lead">Lernpakete bearbeiten, prüfen und als Entwurf exportieren.</p></div></header><section class="card cs-intro"><p>Entwürfe bleiben lokal im aktiven Lernprofil. Keine automatische Veröffentlichung. Bestehende IDs, Medien, Spezialmodule und nicht bearbeitete Felder bleiben erhalten. Fachliche Prüfung und GitHub-CI sind vor der Übernahme erforderlich.</p><label>Lernpaket <select id="cs-topic">'+meta.map(t=>'<option value="'+esc(t.id)+'" '+(t.id===selected?.id?"selected":"")+'>'+esc(t.titel)+' · '+esc(t.klasse?t.klasse+". Klasse":t.bildungsweg||"")+'</option>').join("")+'</select></label><p id="cs-path" class="muted small"></p><p><a class="link" id="cs-designer" href="#/designer">Lernpfad gestalten</a></p><p id="cs-status" role="status"></p></section><div id="cs-editor"></div><div id="cs-validation"></div>';
  const status=t=>{$("#cs-status").textContent=t;};
  const persist=()=>store.set(STORE+selected.datei,{data:draft,base:baseline});
  const guard=()=>!dirty||confirm("Nicht gespeicherte Änderungen verwerfen?");
@@ -120,7 +120,7 @@ export async function renderStudio(root,{esc,store,topics,preselect,stillHere}){
  const load=async()=>{
   const token=++loadToken;$("#cs-editor").textContent="Lernpaket wird geladen …";$("#cs-validation").textContent="";draft=null;dirty=false;position=0;
   if(!selected){status("Keine fertigen Lernpakete vorhanden.");return;}
-  $("#cs-path").textContent="content/"+selected.datei;
+  $("#cs-path").textContent="content/"+selected.datei;$("#cs-designer").href="#/designer/"+encodeURIComponent(selected.id);
   try{const res=await fetch("content/"+selected.datei,{cache:"no-cache"});if(!res.ok)throw Error("Datei nicht verfügbar");const raw=await res.json();if(!stillHere()||token!==loadToken)return;
    baseline=clone(raw);for(const [k] of SECTIONS)baseline[k]??=[];
    const old=store.get(STORE+selected.datei,null);

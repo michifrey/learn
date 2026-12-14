@@ -4573,4 +4573,125 @@
     }
   ],
   "lernzielBasis": "selbst-formuliert"
+,
+  "lernPfad": {
+    "version": 1,
+    "topic": "mathe-pythagoras",
+    "title": "Pythagoras – vom Dreieck zum Raum (Auswahl)",
+    "stations": [
+      {
+        "blockId": "goals",
+        "level": "all",
+        "minutes": 3,
+        "requires": []
+      },
+      {
+        "blockId": "read:dreieck",
+        "level": "start",
+        "minutes": 4,
+        "requires": [
+          "goals"
+        ]
+      },
+      {
+        "blockId": "practice:1",
+        "level": "start",
+        "minutes": 6,
+        "requires": [
+          "read:dreieck"
+        ],
+        "taskIds": [
+          "u1",
+          "u2",
+          "u3"
+        ]
+      },
+      {
+        "blockId": "read:flaechensatz",
+        "level": "start",
+        "minutes": 5,
+        "requires": [
+          "practice:1"
+        ]
+      },
+      {
+        "blockId": "practice:3",
+        "level": "start",
+        "minutes": 6,
+        "requires": [
+          "read:flaechensatz"
+        ],
+        "taskIds": [
+          "u9",
+          "u10",
+          "u11"
+        ]
+      },
+      {
+        "blockId": "read:hypotenuse",
+        "level": "aufbau",
+        "minutes": 4,
+        "requires": [
+          "practice:3"
+        ]
+      },
+      {
+        "blockId": "read:kathete",
+        "level": "aufbau",
+        "minutes": 4,
+        "requires": [
+          "read:hypotenuse"
+        ]
+      },
+      {
+        "blockId": "practice:4",
+        "level": "aufbau",
+        "minutes": 8,
+        "requires": [
+          "read:kathete"
+        ],
+        "taskIds": [
+          "u12",
+          "u13",
+          "u14",
+          "u15"
+        ]
+      },
+      {
+        "blockId": "active",
+        "level": "all",
+        "minutes": 8,
+        "requires": []
+      },
+      {
+        "blockId": "read:pythagoras-im-raum",
+        "level": "transfer",
+        "minutes": 6,
+        "requires": [
+          "practice:4"
+        ]
+      },
+      {
+        "blockId": "practice:11",
+        "level": "transfer",
+        "minutes": 8,
+        "requires": [
+          "read:pythagoras-im-raum"
+        ],
+        "taskIds": [
+          "u47",
+          "u48",
+          "u49",
+          "u50"
+        ]
+      },
+      {
+        "blockId": "exam:schnelltest",
+        "level": "all",
+        "minutes": 30,
+        "requires": [],
+        "title": "Freiwilliger Schnelltest zum gesamten Thema"
+      }
+    ]
+  }
 }
