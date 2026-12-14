@@ -129,6 +129,26 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const q of space){await page.locator('[data-sp-choice="'+q.answer+'"]').click();await page.locator('#sp-check').click();await page.locator('#sp-next').click();}
    await page.locator('#sp-main h2').filter({hasText:'Alle fünf Weltraum-Missionen geschafft'}).waitFor({state:'visible'});
    const spaceRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(spaceRound.mode,'space');assert.equal(spaceRound.correct,5);
+   await page.goto(origin+'/#/pflanzenlabor/photo');await check('learn','trainieren','Pflanzenlabor');
+   await page.locator('[data-pl-input="light"]').selectOption('0');
+   assert((await page.locator('.pl-visual').textContent()).includes('Fotosynthese im Modell: keine'));
+   await page.locator('[data-pl-mode="osmosis"]').click();
+   assert((await page.locator('.pl-visual').textContent()).includes('nach rechts'));
+   await page.locator('[data-pl-input="right"]').selectOption('1');
+   assert((await page.locator('.pl-visual').textContent()).includes('Kein Netto-Wassertransport'));
+   await page.locator('[data-pl-mode="water"]').click();
+   await page.locator('[data-pl-input="soil"]').selectOption('0');
+   assert((await page.locator('.pl-visual').textContent()).includes('Wasserangebot kleiner'));
+   await page.locator('[data-pl-mode="growth"]').click();
+   assert((await page.locator('.pl-visual').textContent()).includes('Pflanze A: 21 · Pflanze B: 7'));
+   await page.locator('[data-pl-input="water"]').selectOption('3');
+   assert((await page.locator('.pl-visual').textContent()).includes('Pflanze A: 21 · Pflanze B: 21'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const plant=await page.evaluate(async()=>{const {makePlantMissions}=await import('./assets/plant-explorer.js?v=1');return makePlantMissions('growth',()=>0.1);});
+   await page.locator('#pl-start').click();
+   for(const q of plant){await page.locator('[data-pl-answer="'+q.answer+'"]').click();await page.locator('#pl-next').click();}
+   await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
+   const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
