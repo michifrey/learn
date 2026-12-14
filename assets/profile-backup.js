@@ -33,7 +33,7 @@ export function validateBackup(payload){
   else if(k==="examPlanner:v1")ok=validPlan(v);
   else if(k.startsWith("training:v1:"))ok=validTraining(v);
   else if(k==="uebenModus")ok=["alle","offen","mix"].includes(v);
-  else if(k==="homeFilter")ok=text(v);
+  else if(k==="homeFilter")ok=object(v)&&["fach","stand","ansicht"].every(k=>text(v[k]))&&typeof v.geplant==="boolean";
   if(!ok)throw Error("Ungültige Profildaten: "+k);
  }
  return payload;
@@ -69,12 +69,12 @@ export function renderBackup(root,{esc,store,stillHere}){
  root.innerHTML='<a class="back" href="#/eltern">‹ Elternübersicht</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn 2.0 · Datensicherung</p><h1>Profile sichern und wiederherstellen</h1><p class="hero-banner__lead">Passwortgeschützte Sicherung direkt in diesem Browser.</p></div></header><section class="card fb-section"><h2>Profil exportieren</h2><p>Enthält Bildungsprofil, Übungsergebnisse, Karten, Prüfungen, Lernpläne, Wiederholungen und eigene Lernpfade. Redaktionelle Entwürfe, gemeinsame Einstellungen und andere Profile sind ausgeschlossen. Passwort separat sicher aufbewahren; es kann nicht zurückgesetzt werden.</p><form id="fb-export"><label>Lernprofil<select name="person">'+store.learners().map(p=>'<option value="'+esc(p.id)+'" '+(p.id===store.active()?"selected":"")+'>'+esc(p.name)+'</option>').join("")+'</select></label><label>Passwort (mindestens 12 Zeichen)<input type="password" name="password" minlength="12" maxlength="256" autocomplete="new-password" required></label><label>Passwort wiederholen<input type="password" name="repeat" minlength="12" maxlength="256" autocomplete="new-password" required></label><button class="btn" type="submit">Verschlüsselte Datei exportieren</button></form></section><section class="card fb-section"><h2>Profil importieren</h2><p>Die Datei wird lokal entschlüsselt und geprüft. Ein neues Lernprofil wird erstellt; vorhandene Profile werden nicht überschrieben. Keine Synchronisation.</p><form id="fb-import"><label>Sicherungsdatei<input type="file" name="file" accept=".json,application/json" required></label><label>Passwort<input type="password" name="password" minlength="12" maxlength="256" autocomplete="off" required></label><button class="btn" type="submit">Sicherung prüfen und importieren</button></form></section><p id="fb-status" role="status"></p>';
  const status=s=>{const e=root.querySelector("#fb-status");if(stillHere()&&e)e.textContent=s;};
  const run=async(form,work)=>{const b=form.querySelector("button");b.disabled=true;status("Sicherung wird verarbeitet …");try{await work(new FormData(form));}catch(e){status(e.message);}finally{b.disabled=false;}};
- root.querySelector("#fb-export").addEventListener("submit",e=>{e.preventDefault();run(e.currentTarget,async f=>{
+ root.querySelector("#fb-export").addEventListener("submit",e=>{e.preventDefault();const form=e.currentTarget;run(form,async f=>{
   if(f.get("password")!==f.get("repeat"))throw Error("Passwörter stimmen nicht überein.");
   const person=store.learners().find(p=>p.id===f.get("person"));if(!person)throw Error("Profil fehlt.");
   const envelope=await encryptBackup(makeBackup(person.name,store.snapshot(person.id)),f.get("password"));
   if(!stillHere())return;
-  const url=URL.createObjectURL(new Blob([JSON.stringify(envelope)],{type:"application/json"})),a=document.createElement("a");a.href=url;a.download="learn-profil-"+new Date().toISOString().slice(0,10)+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status("Verschlüsselte Sicherungsdatei erstellt.");e.currentTarget?.reset();
+  const url=URL.createObjectURL(new Blob([JSON.stringify(envelope)],{type:"application/json"})),a=document.createElement("a");a.href=url;a.download="learn-profil-"+new Date().toISOString().slice(0,10)+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status("Verschlüsselte Sicherungsdatei erstellt.");form.reset();
  });});
  root.querySelector("#fb-import").addEventListener("submit",e=>{e.preventDefault();const form=e.currentTarget;run(form,async f=>{
   const file=f.get("file");if(!file||file.size>MAX)throw Error("Datei fehlt oder ist zu gross.");
