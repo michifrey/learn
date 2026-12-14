@@ -345,6 +345,18 @@ function topicRoute(id, tab = 'lernen', sub) {
   return { id: alias.ziel, tab, sub };
 }
 
+/* Evidence-aware review records; legacy ok and t fields stay compatible. */
+function recordLearningAttempt(previous, ok, method, now = Date.now()) {
+  const old = previous?.review;
+  const outcome = !ok ? "wrong" : method === "self" ? "self" : method === "hint" ? "assisted" : "correct";
+  const early = outcome === "correct" && old?.streak > 0 && old.due > now;
+  const streak = outcome === "correct" ? (early ? old.streak : Math.min(4, (old?.streak || 0) + 1)) : 0;
+  const due = early ? old.due : now + (streak ? [1,3,7,14][streak-1] * 86400000 : outcome === "self" ? 86400000 : 0);
+  const event = { t: now, outcome };
+  return { ok: Boolean(ok), t: now, review: { outcome, streak, due, attempts: (old?.attempts || 0) + 1,
+    history: [...(Array.isArray(old?.history) ? old.history : []), event].slice(-12) } };
+}
+
 function lernzielStatus(topic, lzId) {
   const prog = getProgress(topic.id);
   const tasks = topic.uebungen.filter((a) => lzList(a).includes(lzId));
@@ -390,6 +402,13 @@ async function route() {
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
+    else if (a === "wiederholen") {
+      const { renderReviewCenter } = await import("./learning-review.js?v=1");
+      if (parseHash()[0] !== "wiederholen") return;
+      const p=profile();
+      const topics=INDEX.themen.filter(t=>t.status!=="geplant" && (!p || topicMatchesProfile(t,p) || Object.keys(getProgress(t.id).aufgaben ?? {}).length));
+      await renderReviewCenter(view,{esc,store,topics,loadTopic,getProgress,subjectLabel:t=>subjectForTopic(t).label,stillHere:()=>parseHash()[0]==="wiederholen"});
+    }
     else if (a === "lernplan") {
       const { renderPlanner } = await import("./exam-planner.js?v=1");
       if (parseHash()[0] !== "lernplan" || parseHash()[1] !== b) return;
@@ -398,7 +417,7 @@ async function route() {
       await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
     }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=3");
+      const { renderDashboard } = await import("./learning-path.js?v=4");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -739,7 +758,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=3");
+    const { renderLearningPath } = await import("./learning-path.js?v=4");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
@@ -1230,8 +1249,9 @@ async function tabLernspiel(topic, body) {
 function tabUeben(topic, body, lzFilter) {
   const lzSel = lzFilter ? decodeURIComponent(lzFilter) : "";
   let plannedIds = null;
-  if (lzSel.startsWith("plan:")) {
-    try { const ids=JSON.parse(lzSel.slice(5)); if(Array.isArray(ids)&&ids.every(id=>typeof id==="string")) plannedIds=ids; else plannedIds=[]; } catch { plannedIds=[]; }
+  const reviewMode=lzSel.startsWith("review:");
+  if (lzSel.startsWith("plan:") || reviewMode) {
+    try { const ids=JSON.parse(lzSel.slice(reviewMode ? 7 : 5)); if(Array.isArray(ids)&&ids.every(id=>typeof id==="string")) plannedIds=ids; else plannedIds=[]; } catch { plannedIds=[]; }
   }
   const pool = plannedIds ? plannedIds.map(id=>topic.uebungen.find(a=>a.id===id)).filter(Boolean) : topic.uebungen.filter((a) => !lzSel || lzList(a).includes(lzSel));
   const prog = getProgress(topic.id);
@@ -1249,7 +1269,7 @@ function tabUeben(topic, body, lzFilter) {
   const header = () => `
     <div class="toolbar">
       <label class="select">Lernziel
-        <select id="lz-filter">${plannedIds ? `<option value="${esc(lzSel)}" selected>Geplante Aufgaben (${pool.length})</option>` : ""}<option value="">Alle Lernziele (${topic.uebungen.length})</option>
+        <select id="lz-filter">${plannedIds ? `<option value="${esc(lzSel)}" selected>${reviewMode ? "Wiederholungsaufgaben" : "Geplante Aufgaben"} (${pool.length})</option>` : ""}<option value="">Alle Lernziele (${topic.uebungen.length})</option>
           ${lzOptions.map((lz) => `<option value="${esc(lz.id)}" ${lz.id === lzSel ? "selected" : ""}>${esc(lz.nr ?? lz.id)}. ${esc(lz.kurz ?? lz.text).slice(0, 60)}</option>`).join("")}
         </select></label>
       <div class="segmented" role="group" aria-label="Reihenfolge">
@@ -1260,7 +1280,7 @@ function tabUeben(topic, body, lzFilter) {
   const draw = () => {
     const a = list[i];
     const done = pool.filter((x) => prog.aufgaben[x.id]?.ok).length;
-    body.innerHTML = `${plannedIds ? '<p><a class="link" href="#/lernplan">‹ Zum Lernplan</a></p>' : ""}${header()}
+    body.innerHTML = `${reviewMode ? '<p><a class="link" href="#/wiederholen">‹ Zum Wiederholungszentrum</a></p>' : plannedIds ? '<p><a class="link" href="#/lernplan">‹ Zum Lernplan</a></p>' : ""}${header()}
       <div class="practice">
         <div class="practice__bar"><span class="progress"><span style="width:${list.length ? (100 * i) / list.length : 100}%"></span></span>
           <span class="muted small">${Math.min(i + 1, list.length)} / ${list.length} · insgesamt ${done}/${pool.length} gekonnt</span></div>
@@ -1283,11 +1303,12 @@ function tabUeben(topic, body, lzFilter) {
     $("#restart")?.addEventListener("click", () => { list = pick(); i = 0; score = { p: 0, max: 0, n: 0 }; draw(); });
     if (!a) return;
     const el = $(".task", body);
-    $("#hint")?.addEventListener("click", () => ($("#hint-box").hidden = false));
+    let usedHint = false;
+    $("#hint")?.addEventListener("click", () => { usedHint = true; $("#hint-box").hidden = false; });
     $("#skip").addEventListener("click", () => { i++; draw(); });
     const fb = $(".task__fb", el);
-    const record = (ok) => {
-      prog.aufgaben[a.id] = { ok, t: Date.now() };
+    const record = (ok, method) => {
+      prog.aufgaben[a.id] = recordLearningAttempt(prog.aufgaben[a.id], ok, method);
       setProgress(topic.id, prog);
     };
     const toNext = (btn) => {
@@ -1308,7 +1329,7 @@ function tabUeben(topic, body, lzFilter) {
           const p = selfPoints(fb);
           const max = maxPunkte(a);
           score.p += p; score.max += max;
-          record(p >= max * 0.8);
+          record(p >= max * 0.8, "self");
           $$("[data-crit]", fb).forEach((x) => (x.disabled = true));
           fb.insertAdjacentHTML("beforeend", `<div class="fb fb--${p >= max * 0.8 ? "good" : p > 0 ? "ok" : "bad"}"><strong>${fmtNum(p)} von ${fmtNum(max)} Punkten</strong></div>`);
           toNext(btn);
@@ -1317,7 +1338,7 @@ function tabUeben(topic, body, lzFilter) {
       }
       const g = grade(a, el);
       score.p += g.punkte; score.max += g.max;
-      record(g.ok);
+      record(g.ok, usedHint ? "hint" : "independent");
       lockTask(el);
       fb.hidden = false;
       fb.innerHTML = feedbackHTML(a, g);

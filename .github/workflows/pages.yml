@@ -35,6 +35,8 @@ jobs:
         run: node tools/test_learning_training.cjs
       - name: Check exam planner and shared daily budgets
         run: node tools/test_exam_planner.cjs
+      - name: Check cross-subject learning evidence and review
+        run: node tools/test_learning_review.cjs
       - name: Check learning paths and profile isolation
         run: node tools/test_learning_path.cjs
       - name: Check math tricks and percentage calculations

@@ -132,3 +132,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Prüfungskalender und Lernplanung (Phase 2b)
 
 [Mein Lernplan](https://michifrey.github.io/learn/#/lernplan): Prüfungen pro lokalem Lernprofil mit Thema, Datum und optionalen Lernzielen erfassen. Gemeinsames Tagesbudget, offene Aufgaben, Lerntexte, Probeprüfung und Wiederholung werden vor dem Prüfungsdatum verteilt. Zeitkonflikte bleiben sichtbar. Test: `node tools/test_exam_planner.cjs`.
+
+### Wiederholungszentrum (Phase 2c)
+
+[Wiederholen](https://michifrey.github.io/learn/#/wiederholen): fällige Aufgaben aus bestehenden Lernpaketen, Lernzielübersicht und getrennte Nachweise für selbstständige, unterstützte und selbst bewertete Antworten. Alte Ergebnisse bleiben erhalten. Test: `node tools/test_learning_review.cjs`.
