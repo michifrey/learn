@@ -18,7 +18,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
     await page.waitForFunction(({area,nav})=>document.documentElement.dataset.workspace===area&&document.querySelector('[data-workspace-nav="'+area+'"] [data-nav="'+nav+'"]')?.getAttribute('aria-current')==='page',{area,nav});
     if(heading)await page.locator('#view h1').filter({hasText:heading}).first().waitFor({state:'visible'});
     assert.equal(await page.locator('[data-workspace-nav]:visible').count(),1);
-    assert.equal(await page.locator('[data-workspace="'+area+'"]').getAttribute('aria-current'),'true');
+    assert.equal(await page.locator('.ux-workspaces a[data-workspace="'+area+'"]').getAttribute('aria-current'),'true');
     const size=await page.evaluate(()=>({actual:document.documentElement.scrollWidth,visible:innerWidth}));
     assert(size.actual<=size.visible+2,'Horizontal page overflow at '+width+' '+area+'/'+nav+' '+JSON.stringify(size));
     assert(await page.locator('[data-workspace-nav="'+area+'"] [data-nav="'+nav+'"]').isVisible());
@@ -27,11 +27,11 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('[data-nav="mein-lernen"]').click();await check('learn','mein-lernen','Mein Lernen');
    await page.locator('#lp-dashboard-data .lp-stats').waitFor({state:'visible'});
    assert.equal(await page.locator('#view a[href="#/studio"],#view a[href="#/curriculum"],#view a[href="#/designer"],#view a[href="#/sicherung"]').count(),0);
-   await page.locator('[data-workspace="family"]').click();await check('family','family','Deine Familie beim Lernen begleiten');
+   await page.locator('.ux-workspaces a[data-workspace="family"]').click();await check('family','family','Deine Familie beim Lernen begleiten');
    await page.locator('[data-nav="profile"]').click();await check('family','profile','Lernprofile');
    assert.equal(await page.locator('#family-person option').count(),2);
    await page.locator('[data-nav="sicherung"]').click();await check('family','sicherung','Profile sichern und wiederherstellen');
-   await page.locator('[data-workspace="studio"]').click();await check('studio','redaktion','Lerninhalte gestalten');
+   await page.locator('.ux-workspaces a[data-workspace="studio"]').click();await check('studio','redaktion','Lerninhalte gestalten');
    await page.locator('[data-nav="curriculum"]').click();await check('studio','curriculum','Lehrplan und Lernpakete');
    await page.locator('#cc-data .cc-ref').first().waitFor({state:'visible'});
    await page.goBack();await check('studio','redaktion','Lerninhalte gestalten');
