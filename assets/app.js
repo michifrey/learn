@@ -440,7 +440,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
-    ["#/geoexplorer","Geo Explorer","Koordinaten, Kontinente, Ozeane und Zeitzonen.","nmg"],
+    ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
     ["#/physiklabor","Physiklabor","Reflexion, Lichtbrechung und Schall untersuchen.","nmg"],
     ["#/pflanzenlabor","Pflanzenlabor","Fotosynthese, Osmose, Wassertransport und Wachstum erkunden.","nmg"],
     ["#/weltraumlabor","Weltraumlabor","Planeten, Mondphasen und Jahreszeiten selbst erkunden.","nmg"],
@@ -498,8 +498,13 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "geoexplorer" && ["climate","swiss"].includes(b)) {
+      const {renderRegionalGeo}=await import("./geo-regions.js?v=1");
+      if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
+      renderRegionalGeo(view,{esc,store,initial:b});
+    }
     else if (a === "geoexplorer") {
-      const [{renderGeo},timeEngine]=await Promise.all([import("./geo-explorer.js?v=1"),import("./zeitzonen-modell.js?v=2")]);
+      const [{renderGeo},timeEngine]=await Promise.all([import("./geo-explorer.js?v=2"),import("./zeitzonen-modell.js?v=2")]);
       if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
       renderGeo(view,{esc,store,initial:b,timeEngine});
     }
