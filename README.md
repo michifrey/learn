@@ -136,3 +136,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Wiederholungszentrum (Phase 2c)
 
 [Wiederholen](https://michifrey.github.io/learn/#/wiederholen): fällige Aufgaben aus bestehenden Lernpaketen, Lernzielübersicht und getrennte Nachweise für selbstständige, unterstützte und selbst bewertete Antworten. Alte Ergebnisse bleiben erhalten. Test: `node tools/test_learning_review.cjs`.
+
+### Curriculum Center (Phase 3a)
+
+[Curriculum](https://michifrey.github.io/learn/#/curriculum): ausgewählte offizielle Aargauer Lehrplanreferenzen mit Teilzuordnungen zu Lernpaketen und Lernzielen, Fach-/Zyklusfilter und redaktionelle Lücken. Keine vollständige Abdeckung oder Kompetenzmessung. Test: `node tools/test_curriculum.cjs`.

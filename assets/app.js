@@ -402,6 +402,11 @@ async function route() {
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
+    else if (a === "curriculum") {
+      const { renderCurriculum } = await import("./curriculum.js?v=1");
+      if (parseHash()[0] !== "curriculum") return;
+      await renderCurriculum(view,{esc,topics:INDEX.themen.filter(t=>(t.bildungsweg??"volksschule")==="volksschule"),subjectLabel:id=>id==="bio"?"Natur und Technik":fachById(id).label,stillHere:()=>parseHash()[0]==="curriculum"});
+    }
     else if (a === "wiederholen") {
       const { renderReviewCenter } = await import("./learning-review.js?v=1");
       if (parseHash()[0] !== "wiederholen") return;
@@ -417,7 +422,7 @@ async function route() {
       await renderPlanner(view,{esc,store,topics:ready,loadTopic,getProgress,preselect:b,stillHere:()=>parseHash()[0]==="lernplan"&&parseHash()[1]===b});
     }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=4");
+      const { renderDashboard } = await import("./learning-path.js?v=5");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
@@ -758,7 +763,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=4");
+    const { renderLearningPath } = await import("./learning-path.js?v=5");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;
