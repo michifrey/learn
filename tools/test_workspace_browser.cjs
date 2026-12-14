@@ -19,7 +19,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
     if(heading)await page.locator('#view h1').filter({hasText:heading}).first().waitFor({state:'visible'});
     assert.equal(await page.locator('[data-workspace-nav]:visible').count(),1);
     assert.equal(await page.locator('.ux-workspaces a[data-workspace="'+area+'"]').getAttribute('aria-current'),'true');
-    const size=await page.evaluate(()=>({actual:document.documentElement.scrollWidth,visible:innerWidth}));
+    const size=await page.evaluate(()=>({actual:document.documentElement.scrollWidth,visible:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth+2?[...document.querySelectorAll('#view *')].filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,8).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right)})):[]}));
     assert(size.actual<=size.visible+2,'Horizontal page overflow at '+width+' '+area+'/'+nav+' '+JSON.stringify(size));
     assert(await page.locator('[data-workspace-nav="'+area+'"] [data-nav="'+nav+'"]').isVisible());
    };
