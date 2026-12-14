@@ -416,7 +416,7 @@ function workspaceRoute(a){
 function renderWorkspaceNav(a){
   const {area,nav}=workspaceRoute(a);
   document.documentElement.dataset.workspace=area;
-  $$("[data-workspace]").forEach(el=>{
+  $(".ux-workspaces a[data-workspace]").forEach(el=>{
     const on=el.dataset.workspace===area;el.classList.toggle("is-on",on);
     if(on)el.setAttribute("aria-current","true");else el.removeAttribute("aria-current");
   });
