@@ -1098,3 +1098,6 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 /* Family overview and encrypted backup */
 .fb-section{margin:16px 0}.fb-section label{display:grid;gap:5px;max-width:480px}.fb-section form{display:grid;gap:12px;max-width:480px}.fb-section input,.fb-section select{width:100%;box-sizing:border-box;padding:9px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px}.fb-section .row{margin-top:12px;flex-wrap:wrap}.fb-section details{border-top:1px solid var(--border);padding:10px 0}.fb-section summary{cursor:pointer}.fb-section li{margin:5px 0}
+
+/* Personal Learning Coach */
+.lc-card{margin:16px 0}.lc-list{padding:0;list-style:none}.lc-item{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--border);padding:12px 0}.lc-item>div{min-width:0;flex:1}.lc-item p{margin:0 0 4px}.lc-exam{border-top:1px solid var(--border);padding:12px 0}.lc-exam h3{margin:4px 0}.lc-exam .row{flex-wrap:wrap}.lc-card li{margin:6px 0}@media(max-width:480px){.lc-item{align-items:flex-start;flex-wrap:wrap}}
