@@ -8,7 +8,7 @@ export function curriculumStats(data,index,subject="",cycle=""){
 }
 export async function renderCurriculum(root,{esc,topics,subjectLabel,stillHere}){
  document.title="Curriculum · Lernen";
- root.innerHTML='<a class="back" href="#/mein-lernen">‹ Mein Lernen</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn 2.0 · Curriculum Center</p><h1>Lehrplan und Lernpakete</h1><p class="hero-banner__lead">Kompetenzreferenzen, vorhandene Lerninhalte und offene Zuordnungen.</p></div></header><section id="cc-data" aria-live="polite"><p>Curriculum wird geladen …</p></section>';
+ root.innerHTML='<a class="back" href="#/redaktion">‹ Studio</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn 2.0 · Curriculum Center</p><h1>Lehrplan und Lernpakete</h1><p class="hero-banner__lead">Kompetenzreferenzen, vorhandene Lerninhalte und offene Zuordnungen.</p></div></header><section id="cc-data" aria-live="polite"><p>Curriculum wird geladen …</p></section>';
  const res=await fetch("content/curriculum-ag.json",{cache:"no-cache"});
  if(!res.ok)throw Error("Curriculum konnte nicht geladen werden.");
  const data=await res.json(),body=root.querySelector("#cc-data");
