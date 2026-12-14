@@ -140,3 +140,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Curriculum Center (Phase 3a)
 
 [Curriculum](https://michifrey.github.io/learn/#/curriculum): ausgewählte offizielle Aargauer Lehrplanreferenzen mit Teilzuordnungen zu Lernpaketen und Lernzielen, Fach-/Zyklusfilter und redaktionelle Lücken. Keine vollständige Abdeckung oder Kompetenzmessung. Test: `node tools/test_curriculum.cjs`.
+
+### Content Studio (Phase 3c)
+
+[Studio](https://michifrey.github.io/learn/#/studio): vorhandene Lernpakete redaktionell bearbeiten, lokale Entwürfe speichern, Struktur prüfen und JSON exportieren. Veröffentlichung erst nach fachlicher Prüfung, Git-Diff und CI; keine Repository-Schreibrechte im Browser. Test: `node tools/test_content_studio.cjs`.
