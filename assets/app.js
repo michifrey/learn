@@ -409,7 +409,7 @@ function parseHash() {
 function workspaceRoute(a){
   if(["family","eltern","profile","sicherung"].includes(a))return {area:"family",nav:a};
   if(["redaktion","curriculum","studio","designer","material"].includes(a))return {area:"studio",nav:a};
-  if(["training","mathe-tricks","trainieren","lernspiele","science","chemielabor"].includes(a))return {area:"learn",nav:"trainieren"};
+  if(["training","mathe-tricks","trainieren","lernspiele","science","chemielabor","weltraumlabor"].includes(a))return {area:"learn",nav:"trainieren"};
   if(["mein-lernen","missionen","coach","lernplan","wiederholen"].includes(a))return {area:"learn",nav:a};
   return {area:"learn",nav:"home"};
 }
@@ -440,6 +440,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
+    ["#/weltraumlabor","Weltraumlabor","Planeten, Mondphasen und Jahreszeiten selbst erkunden.","nmg"],
     ["#/science","Science Explorer","Atome bauen und die ersten 18 Elemente erforschen.","nmg"],
     ["#/chemielabor","Chemielabor","Moleküle zusammensetzen und Reaktionsgleichungen ausgleichen.","nmg"],
     ["#/lernspiele","Lernspiele","Memory, Zuordnungen, Quiz, Schreibtraining und Zeitstrahl.","play"],
@@ -494,6 +495,11 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "weltraumlabor") {
+      const {renderSpace}=await import("./space-explorer.js?v=1");
+      if(parseHash()[0]!=="weltraumlabor"||parseHash()[1]!==b)return;
+      renderSpace(view,{esc,store,initial:b});
+    }
     else if (a === "chemielabor") {
       const {renderChemistry}=await import("./chemistry-lab.js?v=1");
       if(parseHash()[0]!=="chemielabor"||parseHash()[1]!==b)return;
@@ -505,7 +511,7 @@ async function route() {
       renderScience(view,{esc,store,initial:b});
     }
     else if (a === "lernspiele") {
-      const {renderGames}=await import("./learning-games.js?v=3");
+      const {renderGames}=await import("./learning-games.js?v=4");
       if(parseHash()[0]!=="lernspiele"||parseHash()[1]!==b)return;
       await renderGames(view,{esc,store,topics:INDEX.themen,loadTopic,deck,topicMatchesProfile,preselect:b,stillHere:()=>parseHash()[0]==="lernspiele"&&parseHash()[1]===b});
     }
@@ -525,7 +531,7 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=5");
+      const {renderBackup}=await import("./profile-backup.js?v=6");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }
