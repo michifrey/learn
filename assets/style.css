@@ -1139,3 +1139,19 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 @media(max-width:900px){.ux-shell{position:static}.toc{top:12px;max-height:calc(100vh - 28px)}.ux-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ux-masthead{gap:10px}.ux-workspaces a{padding-inline:12px}}
 @media(max-width:600px){.ux-shell{padding-inline:12px}.ux-masthead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;padding:8px 0}.ux-account{grid-column:2;grid-row:1;justify-self:end;max-width:100%;margin:0}.ux-account .ux-profile-text{max-width:min(34vw,170px)}.ux-account .profile-btn{padding-inline:8px}.ux-workspaces{grid-column:1/-1;grid-row:2;width:100%}.ux-workspaces a{flex:1;min-height:44px}.ux-subnav.topnav a{padding-inline:11px}.ux-card-grid{grid-template-columns:minmax(0,1fr);gap:10px}.ux-action{min-height:104px;padding:15px}.ux-quick{padding:12px}.ux-daily .btn{width:100%}.ux-learner{align-items:stretch}.ux-learner>div{min-width:0;flex:1}.view{padding:16px 12px 32px}.card{max-width:100%}}
 @media print{.skip-link,.ux-shell{display:none!important}}
+
+/* Learning missions: calm, readable progress and voluntary goals */
+.mission-goal,.mission-section{margin:16px 0}
+.mission-goal__top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mission-goal__top h2,.mission-goal__top p{margin:4px 0}
+.mission-medal{flex:none;display:grid;place-items:center;width:58px;height:58px;background:var(--accent-soft);color:var(--accent);border-radius:50%;font-size:1.8rem;font-weight:800}
+.mission-goal progress{display:block;width:100%;height:14px;accent-color:var(--accent);margin:16px 0}
+.mission-goal fieldset{border:1px solid var(--border);border-radius:12px;margin:16px 0;padding:10px;min-width:0}
+.mission-targets{display:flex;flex-wrap:wrap;gap:8px}
+.mission-targets label{display:flex;align-items:center;gap:5px;min-height:44px;padding:8px 12px;border:1px solid var(--border);border-radius:10px;cursor:pointer}
+.mission-targets input{accent-color:var(--accent)}
+.mission-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mission-tile{min-width:0;overflow-wrap:anywhere}.mission-tile p{margin:6px 0}.mission-count{font-size:2rem;line-height:1.2}
+.mission-list{display:grid;gap:8px}.mission-action{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;border:1px solid var(--border);border-radius:12px;padding:12px;min-height:56px}.mission-action:hover{border-color:var(--accent)}.mission-action small{display:block;color:var(--muted)}
+.mission-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:16px 0}.mission-day{display:grid;grid-template-rows:auto 80px auto;gap:4px;text-align:center;min-width:0}.mission-day__value{font-weight:700}.mission-day__track{display:flex;align-items:end;background:var(--surface-2);border-radius:6px;overflow:hidden}.mission-day__track span{display:block;background:var(--accent);width:100%;border-radius:6px}.mission-day small{font-size:.7rem;overflow-wrap:anywhere}
+@media(max-width:600px){.mission-grid{grid-template-columns:minmax(0,1fr)}.mission-tile{padding:14px}.mission-day small{font-size:.65rem}}

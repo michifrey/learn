@@ -160,3 +160,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ### Learn UX 2.0
 
 Drei Arbeitsbereiche: [Learn](https://michifrey.github.io/learn/#/), [Family](https://michifrey.github.io/learn/#/family) und [Studio](https://michifrey.github.io/learn/#/redaktion). Schülernavigation fokussiert Lerncoach, Themen, Prüfungen, Wiederholen und Training; Profilverwaltung und Datensicherung liegen in Family, Curriculum und Inhaltsredaktion in Studio. Bestehende Direktlinks und lokale Daten bleiben erhalten. Navigation ist keine Zugriffskontrolle.
+
+### Lernmissionen
+
+[Lernmissionen](https://michifrey.github.io/learn/#/missionen): freiwillige Tagesziele (3, 5 oder 8 unterschiedliche Aufgaben/Rechenarten), Wiederholungen, Lernvorschläge und eine lokale Sieben-Tage-Übersicht. Keine Rangliste, Streaks oder Belohnung für wiederholtes Klicken. Test: `node tools/test_learning_missions.cjs`.

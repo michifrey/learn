@@ -27,6 +27,12 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('[data-nav="mein-lernen"]').click();await check('learn','mein-lernen','Mein Lernen');
    await page.locator('#lp-dashboard-data .lp-stats').waitFor({state:'visible'});
    assert.equal(await page.locator('#view a[href="#/studio"],#view a[href="#/curriculum"],#view a[href="#/designer"],#view a[href="#/sicherung"]').count(),0);
+   await page.locator('[data-nav="missionen"]').click();await check('learn','missionen','Kleine Schritte, grosses Wissen');
+   await page.locator('.mission-goal').waitFor({state:'visible'});
+   await page.locator('input[name="mission-target"][value="5"]').check();
+   await page.locator('.mission-goal progress[max="5"]').waitFor({state:'visible'});
+   await page.reload();await page.locator('.mission-goal progress[max="5"]').waitFor({state:'visible'});
+   assert(await page.locator('input[name="mission-target"][value="5"]').isChecked());
    await page.locator('.ux-workspaces a[data-workspace="family"]').click();await check('family','family','Deine Familie beim Lernen begleiten');
    await page.locator('[data-nav="profile"]').click();await check('family','profile','Lernprofile');
    assert.equal(await page.locator('#family-person option').count(),2);
