@@ -497,7 +497,7 @@ async function route() {
       await renderCoach(view,{esc,store,topics:INDEX.themen,loadTopic,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="coach"});
     }
     else if (a === "eltern") {
-      const [{renderParent},review,planner]=await Promise.all([import("./parent-dashboard.js?v=1"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1")]);
+      const [{renderParent},review,planner]=await Promise.all([import("./parent-dashboard.js?v=2"),import("./learning-review.js?v=1"),import("./exam-planner.js?v=1")]);
       if(parseHash()[0]!=="eltern")return;
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
@@ -507,17 +507,17 @@ async function route() {
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }
     else if (a === "designer") {
-      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=10"),import("./path-designer.js?v=1")]);
+      const [engine,{renderDesigner}]=await Promise.all([import("./learning-path.js?v=10"),import("./path-designer.js?v=2")]);
       if(parseHash()[0]!=="designer"||parseHash()[1]!==b)return;
       await renderDesigner(view,{esc,store,topics:INDEX.themen,preselect:b,loadTopic,deck,engine,stillHere:()=>parseHash()[0]==="designer"&&parseHash()[1]===b});
     }
     else if (a === "studio") {
-      const { renderStudio } = await import("./content-studio.js?v=2");
+      const { renderStudio } = await import("./content-studio.js?v=3");
       if (parseHash()[0] !== "studio" || parseHash()[1] !== b) return;
       await renderStudio(view,{esc,store,topics:INDEX.themen,preselect:b,stillHere:()=>parseHash()[0]==="studio"&&parseHash()[1]===b});
     }
     else if (a === "curriculum") {
-      const { renderCurriculum } = await import("./curriculum.js?v=1");
+      const { renderCurriculum } = await import("./curriculum.js?v=2");
       if (parseHash()[0] !== "curriculum") return;
       await renderCurriculum(view,{esc,topics:INDEX.themen.filter(t=>(t.bildungsweg??"volksschule")==="volksschule"),subjectLabel:id=>id==="bio"?"Natur und Technik":fachById(id).label,stillHere:()=>parseHash()[0]==="curriculum"});
     }
