@@ -64,6 +64,21 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    assert.equal(await page.locator('.lg-memory .lg-tile span').first().textContent(),'?');
    await page.goto(origin+'/#/missionen');await page.locator('.mission-tile').filter({hasText:'Spielen'}).waitFor({state:'visible'});
    assert.equal(await page.locator('.mission-tile').filter({hasText:'Spielen'}).locator('.mission-count').textContent(),'1');
+   await page.goto(origin+'/#/lernspiele/franz-dis-donc-5-woerter');
+   await page.locator('[data-mode="word"]').click();
+   await page.locator('#lg-word-form').waitFor({state:'visible'});
+   for(const field of await page.locator('#lg-word-form input').all())await field.fill('zzzz');
+   await page.locator('#lg-word-form button[type="submit"]').click();
+   await page.locator('.lg-feedback').filter({hasText:'Noch nicht richtig'}).waitFor({state:'visible'});
+   await page.locator('#lg-next').click();
+   await page.goto(origin+'/#/lernspiele/rzg-napoleon');await page.locator('[data-mode="timeline"]').click();
+   const chronology=JSON.parse(fs.readFileSync(path.join(root,'content/themen/rzg-napoleon.json'),'utf8')).spielChronologie;
+   const events=await page.locator('[data-event]').evaluateAll(els=>els.map(e=>e.dataset.event));
+   const order=chronology.filter(e=>events.includes(e.id)).sort((a,b)=>a.date.localeCompare(b.date));
+   assert.equal(order.length,6);
+   for(const event of order){await page.locator('[data-event="'+event.id+'"]').click();await page.locator('#lg-next').click();}
+   await page.locator('#lg-game h2').filter({hasText:'Runde abgeschlossen'}).waitFor({state:'visible'});
+   const timelineRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(timelineRound.mode,'timeline');assert.equal(timelineRound.correct,6);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }
