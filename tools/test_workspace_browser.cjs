@@ -114,6 +114,21 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const r of chem){for(let i=0;i<r.solution.length;i++)for(let n=1;n<r.solution[i];n++)await page.locator('[data-cidx="'+i+'"][data-change="1"]').click();await page.locator('#ch-check').click();await page.locator('#ch-next').click();}
    await page.locator('#ch-main h2').filter({hasText:'Alle fünf Chemie-Missionen geschafft'}).waitFor({state:'visible'});
    const chemRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(chemRound.mode,'chemistry');assert.equal(chemRound.correct,5);
+   await page.goto(origin+'/#/weltraumlabor/moon');await check('learn','trainieren','Weltraumlabor');
+   await page.locator('[data-sp-choice="4"]').click();
+   assert((await page.locator('#sp-info').textContent()).includes('Vollmond'));
+   assert((await page.locator('#sp-info').textContent()).includes('100 %'));
+   await page.locator('[data-sp-mode="seasons"]').click();
+   await page.locator('[data-sp-choice="1"]').click();
+   await page.locator('#sp-lat').fill('80');
+   assert((await page.locator('#sp-info').textContent()).includes('24.0 Stunden'));
+   await page.locator('[data-sp-choice="3"]').click();
+   assert((await page.locator('#sp-info').textContent()).includes('0.0 Stunden'));
+   const space=await page.evaluate(async()=>{const {missions}=await import('./assets/space-explorer.js?v=1');return missions('seasons');});
+   await page.locator('#sp-start').click();
+   for(const q of space){await page.locator('[data-sp-choice="'+q.answer+'"]').click();await page.locator('#sp-check').click();await page.locator('#sp-next').click();}
+   await page.locator('#sp-main h2').filter({hasText:'Alle fünf Weltraum-Missionen geschafft'}).waitFor({state:'visible'});
+   const spaceRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(spaceRound.mode,'space');assert.equal(spaceRound.correct,5);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }

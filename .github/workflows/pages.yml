@@ -47,6 +47,8 @@ jobs:
         run: node tools/test_chemistry_lab.cjs
       - name: Check science explorer atom and periodic table models
         run: node tools/test_science_explorer.cjs
+      - name: Check Space Explorer geometry and missions
+        run: node tools/test_space_explorer.cjs
       - name: Check shared learning game engine
         run: node tools/test_learning_games.cjs
       - name: Check voluntary learning missions and daily goals

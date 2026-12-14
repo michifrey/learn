@@ -85,3 +85,7 @@ Standalone training route linked from the training hub and atom topic game menu.
 ## Science Explorer v2 – Chemistry lab
 
 Seven molecular composition examples and six curated symbolic reactions. Build atom counts (H/C/N/O), not molecular geometry or bonds. Reaction coefficients adjustable 1–8; compare element counts on both sides, distinguish balanced multiples from smallest integer ratios. Free exploration and five distinct sampled tasks per round; record completed rounds in games:v1 mode chemistry linked to prisma-chemische-reaktionen and integrate existing mission counts and backup. No physical experiments, synthesis instructions, or competence claims. Existing exercise banks and IDs unchanged.
+
+## Space Explorer
+
+Three modes with five tasks each, mapped to primary NMG Mission Weltraum goals 4, 5, 8, 11. Planet ordering is schematic; the existing solar system simulator remains linked. Moon phase fraction = (1−cos phase angle)/2 with eight discrete positions. Season geometry uses declination 0, ±23.5 degrees and theoretical sunrise/sunset without atmosphere; pole/equinox convention 12h and negative noon altitude means Sun below horizon. Four idealized seasonal positions; no current ephemeris, no eclipse simulator. Local game history mode space, bounded to 100, counted by missions and backed up. No grade or independent evidence.
