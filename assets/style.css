@@ -1070,3 +1070,13 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .lp-number {display:grid;place-items:center;width:34px;height:34px;background:var(--accent-soft);color:var(--accent);border-radius:10px;font-weight:800}
 .lp-done {color:var(--good)}
 @media(max-width:660px){.topbar{flex-wrap:wrap}.topnav{margin-left:0;flex-wrap:wrap}.lp-profiles .row{align-items:stretch}.lp-station{padding:14px}}
+
+/* Differentiated training */
+.lt-training{margin:20px 0;max-width:840px}
+.lt-training form{display:grid;gap:16px;margin:18px 0}
+.lt-training input,.lt-training select{display:block;width:min(100%,300px);padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
+.lt-training label{display:block;font-weight:600;margin:10px 0}
+.lt-training progress{width:100%;accent-color:var(--good)}
+.lt-skills{padding-left:20px;display:grid;gap:8px}
+.lt-skills li span{display:block}
+#lt-clock{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700}
