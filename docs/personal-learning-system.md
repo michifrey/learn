@@ -20,3 +20,11 @@ Keep the existing static GitHub Pages app and direct topic routes. Add orchestra
 
 ## Acceptance criteria
 All old deep links, materials and topic features remain; existing local data is preserved; new profile starts empty; switching cannot mix records; planned topics do not appear as ready paths; recommendations distinguish wrong from unattempted; no progress shown as a grade or verified mastery; existing CI plus new path/profile tests pass.
+
+## Phase 2a – differentiated training pilot
+
+- Two training routes: `#/training/mathe-tricks` and `#/training/pythagoras`, reachable from their existing modules and the dashboard (Math-Challenge). Each has nine generator skills, three levels, six-task diagnostic, ten-task normal/mixed/review rounds and an optional five-minute limit (up to ten tasks).
+- Numerical generators use independent formulas and explicit rounding. No new content replaces old tasks. Diagnostic recommendation uses two questions per level, starts at the first level with an error, and remains manually adjustable. It is not a formal placement test.
+- Profile-scoped records: last 300 attempts, last 60 completed/ended sessions, skill review dates. Independent success schedules 1, 3, 7, 14 days; early practice does not advance the schedule; wrong or assisted resets to due now. Dates are skill-level recommendations, not mastery evidence. History is separate from legacy exercise progress; no double counting.
+- Timed rounds are optional; ending or leaving does not mark unanswered tasks wrong. Answers are persisted immediately. Browser-only; no sync or external AI.
+- Remaining Phase 2: exam planner, generic differentiated LearnBlocks per school goal, spaced review across the existing topic exercise banks and richer progress reporting.

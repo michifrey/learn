@@ -31,6 +31,8 @@ jobs:
         run: node tools/test_mathematik2.cjs
       - name: Check merged mathematics topics and saved progress
         run: node tools/test_topic_consolidation.cjs
+      - name: Check generated training and review scheduling
+        run: node tools/test_learning_training.cjs
       - name: Check learning paths and profile isolation
         run: node tools/test_learning_path.cjs
       - name: Check math tricks and percentage calculations

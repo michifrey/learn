@@ -385,15 +385,20 @@ async function route() {
       }
       await renderTopic(target.id, target.tab, target.sub);
     }
+    else if (a === "training" && ["mathe-tricks","pythagoras"].includes(b)) {
+      const { renderTraining } = await import("./learning-training.js?v=1");
+      if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
+      renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
+    }
     else if (a === "mein-lernen") {
-      const { renderDashboard } = await import("./learning-path.js?v=1");
+      const { renderDashboard } = await import("./learning-path.js?v=2");
       if (parseHash()[0] !== "mein-lernen") return;
       await renderDashboard(view, { esc, store, profile: profile(), profileLabel: profileLabel(profile()),
         chooseEducation: () => openProfilePicker(), topics: INDEX.themen.filter(t => t.status !== "geplant" && topicMatchesProfile(t, profile())),
         loadTopic, getProgress, stillHere: () => parseHash()[0] === "mein-lernen" });
     }
     else if (a === "mathe-tricks") {
-      const { renderMathTricks } = await import("./mathe-tricks.js?v=1");
+      const { renderMathTricks } = await import("./mathe-tricks.js?v=2");
       await renderMathTricks(view, { esc, fmt, store });
     }
     else if (a === "material") await renderMaterial(b, c);
@@ -727,7 +732,7 @@ async function renderTopic(id, tab, sub) {
     </div>`;
   const body = $("#tab-body");
   if (tab === "lernpfad") {
-    const { renderLearningPath } = await import("./learning-path.js?v=1");
+    const { renderLearningPath } = await import("./learning-path.js?v=2");
     if (!body.isConnected) return;
     renderLearningPath(body, topic, { esc, store, getProgress, deck });
     return;

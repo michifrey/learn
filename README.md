@@ -124,3 +124,7 @@ Regelabgleich mit dem Amtlichen Regelwerk 2024 (grammis/IDS). Satzwertige Infini
 ## Personal Learning System (Learn 2.0)
 
 «Mein Lernen» bietet lokale Lernprofile, Übungsübersicht und Empfehlungen. Fertige Themen haben einen Lernpfad, der bestehende Kapitel, Karten, Übungen, Simulatoren und Prüfungen verknüpft. Alte Daten bleiben im ersten Profil erhalten. Neue Profile beginnen leer. Details und Roadmap: [docs/personal-learning-system.md](docs/personal-learning-system.md).
+
+### Differenziertes Training (Phase 2a)
+
+[Math-Challenge](https://michifrey.github.io/learn/#/training/mathe-tricks) und [Pythagoras-Training](https://michifrey.github.io/learn/#/training/pythagoras): je neun Rechenarten, drei Niveaus, Einstiegscheck, freiwillige 5-Minuten-Runde, neue Aufgaben und lokale Wiederholungsplanung. Test: `node tools/test_learning_training.cjs`.
