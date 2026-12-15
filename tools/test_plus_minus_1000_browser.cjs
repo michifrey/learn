@@ -40,7 +40,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Mobile horizontal overflow at '+width);
   if(process.env.LEARN_SCREENSHOTS)await page.screenshot({path:path.join(process.env.LEARN_SCREENSHOTS,'plus-minus-'+width+'.png'),fullPage:true});
   await page.goto(topic+'/pruefung');await page.locator('#view').filter({hasText:'Mini-Probe'}).waitFor();assert((await page.locator('#view').textContent()).includes('Probeprüfung wie in der Schule'));
-  await page.goto(topic+'/material');const link=page.locator('a[href$="Plus_Minus_1000_Lernpaket.pdf"]').first();await link.waitFor();const pdf=await page.request.get(await link.getAttribute('href'));assert.equal(pdf.status(),200);assert((await pdf.body()).subarray(0,4).equals(Buffer.from('%PDF')));
+  await page.goto(topic+'/material');const link=page.locator('a[href$="Plus_Minus_1000_Lernpaket.pdf"]').first();await link.waitFor();const pdf=await page.request.get(new URL(await link.getAttribute('href'),origin).href);assert.equal(pdf.status(),200);assert((await pdf.body()).subarray(0,4).equals(Buffer.from('%PDF')));
   assert.deepEqual(errors,[]);await page.close();
  }
  console.log('✓ Primary trainer in desktop/mobile/dark mode: retries, assistance, complete rounds, both strategies, wall levels, isolated profile storage, backup validity and PDF delivery.');
