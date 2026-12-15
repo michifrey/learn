@@ -238,6 +238,9 @@ def main():
                         err(w, "lernspiel: ungültige Alternativübersetzung")
                     if not isinstance(word.get("deAlternatives", []), list) or not all(isinstance(v, str) and v.strip() for v in word.get("deAlternatives", [])):
                         err(w, "lernspiel: ungültige deutsche Alternativübersetzung")
+        elif game and game.get("typ") == "recheninsel":
+            if not game.get("titel") or game.get("spiele") != ["schatz", "mauer", "sprung"]:
+                err(w, "lernspiel: Recheninsel braucht Titel und die drei Spiele schatz, mauer, sprung")
         elif game:
             if not game.get("titel") or not game.get("aufgaben"):
                 err(w, "lernspiel: Titel und Aufgaben erforderlich")
