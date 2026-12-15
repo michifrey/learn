@@ -279,6 +279,20 @@
   ],
   "themen": [
     {
+      "id": "mathe-plus-minus-1000",
+      "fach": "mathe",
+      "klasse": 3,
+      "stufen": [],
+      "titel": "Plus und Minus bis 1’000",
+      "untertitel": "Hunderter, Zehner, Einer · zwei Rechenwege · Zahlenmauern",
+      "datei": "themen/mathe-plus-minus-1000.json",
+      "angebot": [
+        "8 Kapitel",
+        "37 Übungen",
+        "2 Prüfungen"
+      ]
+    },
+    {
       "id": "deutsch-blitzlesen-1",
       "fach": "deutsch",
       "klasse": 1,

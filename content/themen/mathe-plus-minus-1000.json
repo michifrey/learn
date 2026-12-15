@@ -1,0 +1,1535 @@
+{
+  "hinweis": "Übe an vier bis fünf Tagen je 10 Minuten. Beginne mit runden Zahlen. Schreibe die Rechenwege auf Papier und prüfe jede Zeile. Die Aufgaben und Bilder sind neu erstellt.",
+  "herkunft": {
+    "titel": "Lernzielkontrolle | Mathe | Plus- und Minusrechnungen",
+    "seiten": 2,
+    "hinweis": "Die drei schulischen Lernziele wurden aus den privat bereitgestellten Fotos übernommen. Originale, Namen, Noten und Korrekturen werden nicht veröffentlicht."
+  },
+  "aktiv": {
+    "typ": "plus-minus-1000",
+    "titel": "Schritt für Schritt bis 1’000",
+    "zielRouten": {
+      "1": "plus",
+      "2": "minus",
+      "3": "mauer"
+    }
+  },
+  "quellen": [
+    {
+      "titel": "Lernspick und Übungsblätter mit Lösungen",
+      "art": "Eigenes Lerndossier",
+      "seiten": 7,
+      "datei": "material/klasse-3/mathe/plus-minus-1000/Plus_Minus_1000_Lernpaket.pdf"
+    }
+  ],
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "kurz": "Plus und Minus bis 1’000",
+      "text": "Ich kann Zahlen bis 1’000 halbschriftlich addieren und subtrahieren.",
+      "frage": "Wie rechne ich Plus und Minus bis 1’000 halbschriftlich?",
+      "antwort": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne Schritt für Schritt. Prüfe mit der Umkehraufgabe."
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "kurz": "Rechenwege mit H, Z und E",
+      "text": "Ich kann meine Rechenwege mit korrekter Darstellung (H|Z|E) aufschreiben.",
+      "frage": "Wie schreibe ich meinen Rechenweg richtig auf?",
+      "antwort": "H = Hunderter, Z = Zehner, E = Einer. 458 = 400 + 50 + 8. Schreibe jeden vollständigen Rechenschritt auf eine neue Zeile. Ein Gleichheitszeichen verbindet gleich grosse Werte."
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "kurz": "Zahlenmauern ergänzen",
+      "text": "Ich kann fehlende Zahlen in Zahlenmauern durch Addieren und Subtrahieren finden.",
+      "frage": "Wie finde ich fehlende Steine in Zahlenmauern?",
+      "antwort": "Nach oben: die beiden unteren Nachbarn addieren. Nach unten: vom oberen Stein den bekannten unteren Nachbarn abziehen. Prüfe am Schluss alle Nachbarpaare."
+    }
+  ],
+  "lernen": [
+    {
+      "id": "start",
+      "titel": "Dein Plan: jeden Tag ein kleines Stück",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "bloecke": [
+        {
+          "t": "p",
+          "text": "Du musst nicht alles auf einmal lösen. Nimm ein kariertes Blatt und einen Bleistift. Rechne langsam und sprich deine Schritte laut."
+        },
+        {
+          "t": "tabelle",
+          "kopf": [
+            "Tag",
+            "Etwa 10 Minuten"
+          ],
+          "zeilen": [
+            [
+              "1",
+              "Hunderter, Zehner, Einer + 5 runde Rechnungen"
+            ],
+            [
+              "2",
+              "5 Plusrechnungen: erst in Schritten, dann geschickt"
+            ],
+            [
+              "3",
+              "5 Minusrechnungen + Gegenprobe"
+            ],
+            [
+              "4",
+              "3 Zahlenmauern: nach oben und unten"
+            ],
+            [
+              "5",
+              "Mini-Probe, danach nur die schwierigen Aufgaben üben"
+            ]
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Wenn etwas noch nicht klappt: einen kleineren Schritt machen, Tipp nutzen, nochmals probieren."
+        }
+      ]
+    },
+    {
+      "id": "hze",
+      "titel": "Hunderter, Zehner und Einer sehen",
+      "lernziele": [
+        "1",
+        "2"
+      ],
+      "bloecke": [
+        {
+          "t": "bild",
+          "src": "content/img/mathe-plus-minus-1000/hze.svg",
+          "alt": "458 zerlegt in vier Hunderter, fünf Zehner und acht Einer"
+        },
+        {
+          "t": "merke",
+          "text": "**H** = Hunderter, **Z** = Zehner, **E** = Einer. 10 Einer sind 1 Zehner. 10 Zehner sind 1 Hunderter."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Nullen halten den Platz frei",
+          "zeilen": [
+            "608 = 600 + 0 + 8",
+            "608 hat 6 H, 0 Z und 8 E."
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "5 Zehner sind 50, nicht 5. Schreibe beim Rechnen den ganzen Wert auf."
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "titel": "Plus: erst Hunderter, dann Zehner, dann Einer",
+      "lernziele": [
+        "1",
+        "2"
+      ],
+      "bloecke": [
+        {
+          "t": "beispiel",
+          "titel": "Weg 1: Schrittweise rechnen",
+          "zeilen": [
+            "368 + 257 = ?",
+            "257 = 200 + 50 + 7",
+            "368 + 200 = 568",
+            "568 + 50 = 618",
+            "618 + 7 = 625",
+            "368 + 257 = 625"
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Bei 568 + 50 gehst du über 600: 568 + 32 = 600, danach noch +18 = 618. Der ganze Schritt bleibt +50."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Weg 2: Stellenwerte zusammenfassen",
+          "zeilen": [
+            "300 + 200 = 500",
+            "60 + 50 = 110",
+            "8 + 7 = 15",
+            "500 + 110 = 610",
+            "610 + 15 = 625"
+          ]
+        },
+        {
+          "t": "achtung",
+          "text": "Beide Wege ergeben dieselbe Zahl. Schreibe neue Rechnungen auf neue Zeilen. 368 + 200 = 568 + 50 ist keine richtige Gleichung."
+        }
+      ]
+    },
+    {
+      "id": "minus",
+      "titel": "Minus: kleine Schritte und Ergänzen",
+      "lernziele": [
+        "1",
+        "2"
+      ],
+      "bloecke": [
+        {
+          "t": "beispiel",
+          "titel": "Weg 1: Schrittweise abziehen",
+          "zeilen": [
+            "732 − 286 = ?",
+            "286 = 200 + 80 + 6",
+            "732 − 200 = 532",
+            "532 − 80 = 452",
+            "452 − 6 = 446"
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Weg 2: Ergänzen von 286 bis 732",
+          "zeilen": [
+            "286 + 14 = 300",
+            "300 + 400 = 700",
+            "700 + 32 = 732",
+            "14 + 400 = 414",
+            "414 + 32 = 446",
+            "732 − 286 = 446"
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Beim Ergänzen suchst du den Abstand zwischen zwei Zahlen. Die Sprünge zusammen sind das Ergebnis."
+        },
+        {
+          "t": "achtung",
+          "text": "Ziehe nicht einfach jeweils die kleinere Ziffer von der grösseren ab. Bei 503 − 68 hilft: 503 − 60 = 443, dann 443 − 8 = 435."
+        }
+      ]
+    },
+    {
+      "id": "kontrolle",
+      "titel": "Geschickt rechnen und Fehler entdecken",
+      "lernziele": [
+        "1",
+        "2"
+      ],
+      "bloecke": [
+        {
+          "t": "beispiel",
+          "titel": "Fast ein Hunderter: runden und ausgleichen",
+          "zeilen": [
+            "486 + 197 = ?",
+            "486 + 200 = 686",
+            "686 − 3 = 683",
+            "Ich habe 3 zu viel addiert. Darum nehme ich 3 weg."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Fast ein Hunderter bei Minus",
+          "zeilen": [
+            "704 − 298 = ?",
+            "704 − 300 = 404",
+            "404 + 2 = 406",
+            "Ich habe 2 zu viel weggenommen. Darum gebe ich 2 zurück."
+          ]
+        },
+        {
+          "t": "beispiel",
+          "titel": "Die Gegenprobe",
+          "zeilen": [
+            "Plus prüfen: 683 − 197 = 486",
+            "Minus prüfen: 406 + 298 = 704"
+          ]
+        },
+        {
+          "t": "schritte",
+          "titel": "Dein Kontrollblick",
+          "items": [
+            "Habe ich jede Ziffer richtig abgeschrieben?",
+            "Stimmen die Hunderter und Zehner?",
+            "Ist mein Ergebnis ungefähr passend?",
+            "Stimmt die Gegenprobe?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mauern",
+      "titel": "Zahlenmauern: nach oben und nach unten",
+      "lernziele": [
+        "3"
+      ],
+      "bloecke": [
+        {
+          "t": "bild",
+          "src": "content/img/mathe-plus-minus-1000/mauer-aufbau.svg",
+          "alt": "Unten 120, 180, 140; in der Mitte 300, 320; oben 620"
+        },
+        {
+          "t": "merke",
+          "text": "Jeder obere Stein ist die **Summe seiner beiden unteren Nachbarn**. Nicht alle drei unteren Steine einfach zusammenzählen."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Nach oben addieren",
+          "zeilen": [
+            "120 + 180 = 300",
+            "180 + 140 = 320",
+            "300 + 320 = 620"
+          ]
+        },
+        {
+          "t": "bild",
+          "src": "content/img/mathe-plus-minus-1000/mauer-rueckwaerts.svg",
+          "alt": "Unten links fehlt; unten Mitte 165, rechts 125; Mitte links 300; Mitte rechts und Spitze fehlen"
+        },
+        {
+          "t": "beispiel",
+          "titel": "Nach unten subtrahieren",
+          "zeilen": [
+            "Unten links: 300 − 165 = 135",
+            "Mitte rechts: 165 + 125 = 290",
+            "Spitze: 300 + 290 = 590"
+          ]
+        },
+        {
+          "t": "schritte",
+          "items": [
+            "Suche zwei bekannte Nachbarn oder einen oberen und einen unteren Stein.",
+            "Rechne den fehlenden Stein aus.",
+            "Nutze den neuen Stein für den nächsten Schritt.",
+            "Prüfe am Schluss jedes Nachbarpaar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mauer-mitte",
+      "titel": "Knobelhilfe: Die Mitte zählt zweimal",
+      "lernziele": [
+        "3"
+      ],
+      "bloecke": [
+        {
+          "t": "bild",
+          "src": "content/img/mathe-plus-minus-1000/mauer-mitte.svg",
+          "alt": "Zahlenmauer: oben 980, unten links 170 und rechts 230; Mitte fehlt"
+        },
+        {
+          "t": "p",
+          "text": "Wenn nur die Spitze und die beiden äusseren unteren Steine bekannt sind, fehlt ein direkter Start. Der mittlere untere Stein kommt in beiden mittleren Steinen vor."
+        },
+        {
+          "t": "beispiel",
+          "titel": "Erst die äusseren Zahlen wegnehmen, dann halbieren",
+          "zeilen": [
+            "980 − 170 = 810",
+            "810 − 230 = 580",
+            "580 ist zweimal die gesuchte Mitte.",
+            "Die Hälfte von 580 ist 290. Kontrolle: 290 + 290 = 580.",
+            "170 + 290 = 460",
+            "290 + 230 = 520",
+            "460 + 520 = 980"
+          ]
+        },
+        {
+          "t": "merke",
+          "text": "Oben = unten links + zweimal unten Mitte + unten rechts. Lass dir diesen Knobelweg zuerst mit kleinen Zahlen zeigen."
+        }
+      ]
+    },
+    {
+      "id": "lernspick",
+      "titel": "Lernspick: Das hilft dir beim Rechnen",
+      "lernziele": [
+        "1",
+        "2",
+        "3"
+      ],
+      "bloecke": [
+        {
+          "t": "liste",
+          "items": [
+            "H | Z | E: 458 = 400 + 50 + 8.",
+            "Plus und Minus: zerlegen, in Schritten rechnen, jede Zeile prüfen.",
+            "Zwei Wege: Schrittweise und stellenweise; bei Minus geht auch Ergänzen.",
+            "Beim Runden immer ausgleichen: zu viel dazu → weg; zu viel weg → zurück.",
+            "Mauer nach oben: plus. Fehlender unterer Stein: minus.",
+            "Die Mitte unten zählt in der Spitze zweimal.",
+            "Gegenprobe: Plus mit Minus prüfen, Minus mit Plus.",
+            "Pro Kästchen eine Ziffer oder ein Zeichen. Auf Papier ohne Lücken schreiben."
+          ]
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "vorne": "Was bedeutet H | Z | E?",
+      "hinten": "Hunderter | Zehner | Einer."
+    },
+    {
+      "vorne": "Wie zerlegst du 407?",
+      "hinten": "400 + 0 + 7."
+    },
+    {
+      "vorne": "Wie viel sind 8 Zehner?",
+      "hinten": "80."
+    },
+    {
+      "vorne": "Was werden aus 10 Einern?",
+      "hinten": "1 Zehner."
+    },
+    {
+      "vorne": "Was werden aus 10 Zehnern?",
+      "hinten": "1 Hunderter."
+    },
+    {
+      "vorne": "Wie beginnt 354 + 268 schrittweise?",
+      "hinten": "354 + 200 = 554."
+    },
+    {
+      "vorne": "Wie beginnt 732 − 286 schrittweise?",
+      "hinten": "732 − 200 = 532."
+    },
+    {
+      "vorne": "Wie prüfst du 354 + 268 = 622?",
+      "hinten": "622 − 268 = 354."
+    },
+    {
+      "vorne": "Wie prüfst du 732 − 286 = 446?",
+      "hinten": "446 + 286 = 732."
+    },
+    {
+      "vorne": "Wie rechnest du +99 geschickt?",
+      "hinten": "Erst +100, dann −1."
+    },
+    {
+      "vorne": "Wie rechnest du −99 geschickt?",
+      "hinten": "Erst −100, dann +1."
+    },
+    {
+      "vorne": "Wie findest du einen oberen Mauerstein?",
+      "hinten": "Addiere seine beiden unteren Nachbarn."
+    },
+    {
+      "vorne": "Wie findest du einen fehlenden unteren Stein?",
+      "hinten": "Oberer Stein minus bekannter unterer Nachbar."
+    },
+    {
+      "vorne": "Wie oft zählt der untere mittlere Stein in der Spitze?",
+      "hinten": "Zweimal: Er steckt in beiden mittleren Steinen."
+    }
+  ],
+  "uebungen": [
+    {
+      "id": "plus-0",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "240 + 130 = ?",
+      "antwort": 370,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "240 + 130 = 370. Gegenprobe: 370 − 130 = 240."
+    },
+    {
+      "id": "plus-1",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "510 + 270 = ?",
+      "antwort": 780,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "510 + 270 = 780. Gegenprobe: 780 − 270 = 510."
+    },
+    {
+      "id": "plus-2",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "326 + 142 = ?",
+      "antwort": 468,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "326 + 142 = 468. Gegenprobe: 468 − 142 = 326."
+    },
+    {
+      "id": "plus-3",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "368 + 257 = ?",
+      "antwort": 625,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "368 + 257 = 625. Gegenprobe: 625 − 257 = 368."
+    },
+    {
+      "id": "plus-4",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "476 + 248 = ?",
+      "antwort": 724,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "476 + 248 = 724. Gegenprobe: 724 − 248 = 476."
+    },
+    {
+      "id": "plus-5",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "297 + 486 = ?",
+      "antwort": 783,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "297 + 486 = 783. Gegenprobe: 783 − 486 = 297."
+    },
+    {
+      "id": "plus-6",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "608 + 287 = ?",
+      "antwort": 895,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "608 + 287 = 895. Gegenprobe: 895 − 287 = 608."
+    },
+    {
+      "id": "plus-7",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "569 + 328 = ?",
+      "antwort": 897,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "569 + 328 = 897. Gegenprobe: 897 − 328 = 569."
+    },
+    {
+      "id": "plus-8",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "647 + 89 = ?",
+      "antwort": 736,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "647 + 89 = 736. Gegenprobe: 736 − 89 = 647."
+    },
+    {
+      "id": "plus-9",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "769 + 58 = ?",
+      "antwort": 827,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "769 + 58 = 827. Gegenprobe: 827 − 58 = 769."
+    },
+    {
+      "id": "plus-10",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "438 + 394 = ?",
+      "antwort": 832,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "438 + 394 = 832. Gegenprobe: 832 − 394 = 438."
+    },
+    {
+      "id": "plus-11",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "783 + 196 = ?",
+      "antwort": 979,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "783 + 196 = 979. Gegenprobe: 979 − 196 = 783."
+    },
+    {
+      "id": "minus-0",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "680 − 230 = ?",
+      "antwort": 450,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "680 − 230 = 450. Gegenprobe: 450 + 230 = 680."
+    },
+    {
+      "id": "minus-1",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "790 − 150 = ?",
+      "antwort": 640,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "790 − 150 = 640. Gegenprobe: 640 + 150 = 790."
+    },
+    {
+      "id": "minus-2",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "675 − 243 = ?",
+      "antwort": 432,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "675 − 243 = 432. Gegenprobe: 432 + 243 = 675."
+    },
+    {
+      "id": "minus-3",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "732 − 286 = ?",
+      "antwort": 446,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "732 − 286 = 446. Gegenprobe: 446 + 286 = 732."
+    },
+    {
+      "id": "minus-4",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "741 − 386 = ?",
+      "antwort": 355,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "741 − 386 = 355. Gegenprobe: 355 + 386 = 741."
+    },
+    {
+      "id": "minus-5",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "830 − 472 = ?",
+      "antwort": 358,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "830 − 472 = 358. Gegenprobe: 358 + 472 = 830."
+    },
+    {
+      "id": "minus-6",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "960 − 587 = ?",
+      "antwort": 373,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "960 − 587 = 373. Gegenprobe: 373 + 587 = 960."
+    },
+    {
+      "id": "minus-7",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "710 − 94 = ?",
+      "antwort": 616,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "710 − 94 = 616. Gegenprobe: 616 + 94 = 710."
+    },
+    {
+      "id": "minus-8",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "902 − 467 = ?",
+      "antwort": 435,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "902 − 467 = 435. Gegenprobe: 435 + 467 = 902."
+    },
+    {
+      "id": "minus-9",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "716 − 289 = ?",
+      "antwort": 427,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "716 − 289 = 427. Gegenprobe: 427 + 289 = 716."
+    },
+    {
+      "id": "minus-10",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "801 − 396 = ?",
+      "antwort": 405,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "801 − 396 = 405. Gegenprobe: 405 + 396 = 801."
+    },
+    {
+      "id": "minus-11",
+      "typ": "zahl",
+      "lernziel": "1",
+      "frage": "652 − 478 = ?",
+      "antwort": 174,
+      "toleranz": 0,
+      "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+      "erklaerung": "652 − 478 = 174. Gegenprobe: 174 + 478 = 652."
+    },
+    {
+      "id": "hze-1",
+      "typ": "luecke",
+      "lernziel": "2",
+      "frage": "Zerlege 508.",
+      "text": "508 = {{0}} + {{1}} + {{2}}",
+      "luecken": [
+        [
+          "500"
+        ],
+        [
+          "0"
+        ],
+        [
+          "8"
+        ]
+      ],
+      "hilfe": "Hunderter, Zehner, Einer."
+    },
+    {
+      "id": "hze-2",
+      "typ": "luecke",
+      "lernziel": "2",
+      "frage": "Wie viele Hunderter, Zehner und Einer hat 674?",
+      "text": "H: {{0}}; Z: {{1}}; E: {{2}}",
+      "luecken": [
+        [
+          "6"
+        ],
+        [
+          "7"
+        ],
+        [
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "weg-plus",
+      "typ": "luecke",
+      "lernziel": "2",
+      "frage": "Vervollständige den Plus-Rechenweg.",
+      "text": "368 + 200 = {{0}}\n568 + 50 = {{1}}\n618 + 7 = {{2}}",
+      "luecken": [
+        [
+          "568"
+        ],
+        [
+          "618"
+        ],
+        [
+          "625"
+        ]
+      ]
+    },
+    {
+      "id": "weg-minus",
+      "typ": "luecke",
+      "lernziel": "2",
+      "frage": "Vervollständige den Minus-Rechenweg.",
+      "text": "732 − 200 = {{0}}\n532 − 80 = {{1}}\n452 − 6 = {{2}}",
+      "luecken": [
+        [
+          "532"
+        ],
+        [
+          "452"
+        ],
+        [
+          "446"
+        ]
+      ]
+    },
+    {
+      "id": "runden-plus",
+      "typ": "luecke",
+      "lernziel": "2",
+      "frage": "Rechne +197 geschickt.",
+      "text": "486 + 200 = {{0}}\n686 − {{1}} = {{2}}",
+      "luecken": [
+        [
+          "686"
+        ],
+        [
+          "3"
+        ],
+        [
+          "683"
+        ]
+      ]
+    },
+    {
+      "id": "runden-minus",
+      "typ": "luecke",
+      "lernziel": "2",
+      "frage": "Rechne −298 geschickt.",
+      "text": "704 − 300 = {{0}}\n404 + {{1}} = {{2}}",
+      "luecken": [
+        [
+          "404"
+        ],
+        [
+          "2"
+        ],
+        [
+          "406"
+        ]
+      ]
+    },
+    {
+      "id": "gleichheitszeichen",
+      "typ": "mc",
+      "lernziel": "2",
+      "frage": "Welcher Rechenweg ist richtig aufgeschrieben?",
+      "optionen": [
+        "368 + 200 = 568 + 50 = 618",
+        "368 + 200 = 568; neue Zeile: 568 + 50 = 618",
+        "368 + 257 = 568"
+      ],
+      "richtig": 1,
+      "erklaerung": "Nach dem Gleichheitszeichen muss derselbe Wert stehen wie davor. Schreibe neue Rechnungen auf neue Zeilen."
+    },
+    {
+      "id": "fehler-zehner",
+      "typ": "mc",
+      "lernziel": "1",
+      "frage": "Jemand rechnet 584 + 279 = 763. Was hilft beim Prüfen?",
+      "optionen": [
+        "Die Hunderter- und Zehnerschritte prüfen. Richtig ist 863.",
+        "Nur die Einer prüfen. 763 stimmt.",
+        "Eine 0 anhängen."
+      ],
+      "richtig": 0,
+      "erklaerung": "584 + 200 = 784; 784 + 70 = 854; 854 + 9 = 863."
+    },
+    {
+      "id": "mauer-auf",
+      "typ": "luecke",
+      "lernziel": "3",
+      "frage": "Ergänze die Mauer von unten nach oben.",
+      "text": "Unten: 120 | 180 | 140\nMitte links: {{0}}; Mitte rechts: {{1}}; oben: {{2}}",
+      "luecken": [
+        [
+          "300"
+        ],
+        [
+          "320"
+        ],
+        [
+          "620"
+        ]
+      ],
+      "bild": "content/img/mathe-plus-minus-1000/mauer-uebung.svg",
+      "hilfe": "Addiere jeweils zwei Nachbarn."
+    },
+    {
+      "id": "mauer-ab",
+      "typ": "luecke",
+      "lernziel": "3",
+      "frage": "Ergänze die fehlenden Steine.",
+      "text": "Unten: {{0}} | 165 | 125\nMitte: 300 | {{1}}\nOben: {{2}}",
+      "luecken": [
+        [
+          "135"
+        ],
+        [
+          "290"
+        ],
+        [
+          "590"
+        ]
+      ],
+      "bild": "content/img/mathe-plus-minus-1000/mauer-rueckwaerts.svg",
+      "hilfe": "Unten links: 300 − 165."
+    },
+    {
+      "id": "mauer-mitte",
+      "typ": "luecke",
+      "lernziel": "3",
+      "frage": "Knobelaufgabe: Finde zuerst die Mitte unten.",
+      "text": "Unten: 170 | {{0}} | 230\nMitte: {{1}} | {{2}}\nOben: 980",
+      "luecken": [
+        [
+          "290"
+        ],
+        [
+          "460"
+        ],
+        [
+          "520"
+        ]
+      ],
+      "bild": "content/img/mathe-plus-minus-1000/mauer-mitte.svg",
+      "hilfe": "980 − 170 − 230 = 580. Die Mitte zählt zweimal. Halbiere 580.",
+      "erklaerung": "290 + 290 = 580; 170 + 290 = 460; 290 + 230 = 520; 460 + 520 = 980."
+    },
+    {
+      "id": "mauer-rueck",
+      "typ": "luecke",
+      "lernziel": "3",
+      "frage": "Oben steht 850. Unten stehen links 150 und in der Mitte 240. Ergänze.",
+      "text": "Mitte links: {{0}}; Mitte rechts: {{1}}; unten rechts: {{2}}",
+      "luecken": [
+        [
+          "390"
+        ],
+        [
+          "460"
+        ],
+        [
+          "220"
+        ]
+      ],
+      "hilfe": "Erst links hochrechnen, dann von der Spitze abziehen."
+    },
+    {
+      "id": "mauer-regel",
+      "typ": "mc",
+      "lernziel": "3",
+      "frage": "Unten stehen 10 | 20 | 30. Welche Zahl steht ganz oben?",
+      "optionen": [
+        "60",
+        "80",
+        "50"
+      ],
+      "richtig": 1,
+      "erklaerung": "10 + 20 = 30; 20 + 30 = 50; 30 + 50 = 80. Die Mitte zählt zweimal."
+    }
+  ],
+  "pruefungen": [
+    {
+      "id": "mini",
+      "titel": "Mini-Probe: Plus, Minus und Mauern",
+      "richtzeit": 15,
+      "hinweis": "12 Punkte. Rechne ohne Taschenrechner. Die Rechenwege beurteilst du danach mit einer erwachsenen Person. Die Zeit ist eine Orientierung.",
+      "aufgaben": [
+        {
+          "id": "mini-plus-1",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "346 + 238 = ?",
+          "antwort": 584,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "346 + 238 = 584. Gegenprobe: 584 − 238 = 346.",
+          "punkte": 1
+        },
+        {
+          "id": "mini-plus-2",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "576 + 87 = ?",
+          "antwort": 663,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "576 + 87 = 663. Gegenprobe: 663 − 87 = 576.",
+          "punkte": 1
+        },
+        {
+          "id": "mini-minus-1",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "704 − 268 = ?",
+          "antwort": 436,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "704 − 268 = 436. Gegenprobe: 436 + 268 = 704.",
+          "punkte": 1
+        },
+        {
+          "id": "mini-minus-2",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "620 − 74 = ?",
+          "antwort": 546,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "620 − 74 = 546. Gegenprobe: 546 + 74 = 620.",
+          "punkte": 1
+        },
+        {
+          "id": "mini-weg",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Rechne 346 + 238. Zeige zwei verschiedene Rechenwege auf kariertem Papier. Pro Kästchen eine Ziffer oder ein Zeichen, ohne Lücken.",
+          "zeilen": 9,
+          "punkte": 5,
+          "musterloesung": [
+            "Weg 1:",
+            "346 + 200 = 546",
+            "546 + 30 = 576",
+            "576 + 8 = 584",
+            "Weg 2 (Beispiel):",
+            "300 + 200 = 500",
+            "40 + 30 = 70",
+            "6 + 8 = 14",
+            "500 + 70 + 14 = 584"
+          ],
+          "kriterien": [
+            {
+              "text": "Ergebnis richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Erster Rechenweg mit richtigen Zwischenergebnissen",
+              "punkte": 1
+            },
+            {
+              "text": "Zweiter, anderer Rechenweg nachvollziehbar und richtig",
+              "punkte": 2
+            },
+            {
+              "text": "H/Z/E-Werte und Gleichheitszeichen richtig; lesbar",
+              "punkte": 1
+            }
+          ]
+        },
+        {
+          "id": "mini-mauer",
+          "typ": "luecke",
+          "lernziel": "3",
+          "frage": "Ergänze die Zahlenmauer.",
+          "text": "Unten: 145 | 175 | 155\nMitte links: {{0}}; Mitte rechts: {{1}}; oben: {{2}}",
+          "luecken": [
+            [
+              "320"
+            ],
+            [
+              "330"
+            ],
+            [
+              "650"
+            ]
+          ],
+          "punkte": 3
+        }
+      ]
+    },
+    {
+      "id": "schulprobe",
+      "titel": "Probeprüfung wie in der Schule",
+      "richtzeit": 45,
+      "hinweis": "56 Punkte: 12 Plus + 10 Plus-Rechenwege + 12 Minus + 10 Minus-Rechenwege + 12 Zahlenmauern. Neue Aufgaben im Stil der Vorlage. Rechenwege auf kariertem Papier schreiben. Offene Rechenwege gemeinsam beurteilen.",
+      "aufgaben": [
+        {
+          "id": "probe-p-0",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "258 + 376 = ?",
+          "antwort": 634,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "258 + 376 = 634. Gegenprobe: 634 − 376 = 258.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-1",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "467 + 285 = ?",
+          "antwort": 752,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "467 + 285 = 752. Gegenprobe: 752 − 285 = 467.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-2",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "596 + 178 = ?",
+          "antwort": 774,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "596 + 178 = 774. Gegenprobe: 774 − 178 = 596.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-3",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "687 + 96 = ?",
+          "antwort": 783,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "687 + 96 = 783. Gegenprobe: 783 − 96 = 687.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-4",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "309 + 468 = ?",
+          "antwort": 777,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "309 + 468 = 777. Gegenprobe: 777 − 468 = 309.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-5",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "576 + 348 = ?",
+          "antwort": 924,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "576 + 348 = 924. Gegenprobe: 924 − 348 = 576.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-6",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "728 + 59 = ?",
+          "antwort": 787,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "728 + 59 = 787. Gegenprobe: 787 − 59 = 728.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-7",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "654 + 187 = ?",
+          "antwort": 841,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "654 + 187 = 841. Gegenprobe: 841 − 187 = 654.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-8",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "483 + 298 = ?",
+          "antwort": 781,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "483 + 298 = 781. Gegenprobe: 781 − 298 = 483.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-9",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "765 + 168 = ?",
+          "antwort": 933,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "765 + 168 = 933. Gegenprobe: 933 − 168 = 765.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-10",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "238 + 547 = ?",
+          "antwort": 785,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "238 + 547 = 785. Gegenprobe: 785 − 547 = 238.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-p-11",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "816 + 97 = ?",
+          "antwort": 913,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "816 + 97 = 913. Gegenprobe: 913 − 97 = 816.",
+          "punkte": 1,
+          "abschnitt": "1. Plusrechnungen"
+        },
+        {
+          "id": "probe-pluswege-1",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Rechne 467 + 285. Zeige zwei verschiedene Rechenwege auf kariertem Papier. Pro Kästchen eine Ziffer oder ein Zeichen, ohne Lücken.",
+          "zeilen": 9,
+          "punkte": 5,
+          "musterloesung": [
+            "Weg 1:",
+            "467 + 200 = 667",
+            "667 + 80 = 747",
+            "747 + 5 = 752",
+            "Weg 2 (Beispiel):",
+            "400 + 200 = 600",
+            "60 + 80 = 140",
+            "7 + 5 = 12",
+            "600 + 140 + 12 = 752"
+          ],
+          "kriterien": [
+            {
+              "text": "Ergebnis richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Erster Rechenweg mit richtigen Zwischenergebnissen",
+              "punkte": 1
+            },
+            {
+              "text": "Zweiter, anderer Rechenweg nachvollziehbar und richtig",
+              "punkte": 2
+            },
+            {
+              "text": "H/Z/E-Werte und Gleichheitszeichen richtig; lesbar",
+              "punkte": 1
+            }
+          ],
+          "abschnitt": "2. Zwei Plus-Rechenwege"
+        },
+        {
+          "id": "probe-pluswege-2",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Rechne 687 + 96. Zeige zwei verschiedene Rechenwege auf kariertem Papier. Pro Kästchen eine Ziffer oder ein Zeichen, ohne Lücken.",
+          "zeilen": 9,
+          "punkte": 5,
+          "musterloesung": [
+            "Weg 1:",
+            "687 + 90 = 777",
+            "777 + 6 = 783",
+            "Weg 2 (Beispiel):",
+            "600 + 0 = 600",
+            "80 + 90 = 170",
+            "7 + 6 = 13",
+            "600 + 170 + 13 = 783"
+          ],
+          "kriterien": [
+            {
+              "text": "Ergebnis richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Erster Rechenweg mit richtigen Zwischenergebnissen",
+              "punkte": 1
+            },
+            {
+              "text": "Zweiter, anderer Rechenweg nachvollziehbar und richtig",
+              "punkte": 2
+            },
+            {
+              "text": "H/Z/E-Werte und Gleichheitszeichen richtig; lesbar",
+              "punkte": 1
+            }
+          ],
+          "abschnitt": "2. Zwei Plus-Rechenwege"
+        },
+        {
+          "id": "probe-m-0",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "852 − 476 = ?",
+          "antwort": 376,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "852 − 476 = 376. Gegenprobe: 376 + 476 = 852.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-1",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "730 − 285 = ?",
+          "antwort": 445,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "730 − 285 = 445. Gegenprobe: 445 + 285 = 730.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-2",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "901 − 468 = ?",
+          "antwort": 433,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "901 − 468 = 433. Gegenprobe: 433 + 468 = 901.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-3",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "604 − 87 = ?",
+          "antwort": 517,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "604 − 87 = 517. Gegenprobe: 517 + 87 = 604.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-4",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "820 − 376 = ?",
+          "antwort": 444,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "820 − 376 = 444. Gegenprobe: 444 + 376 = 820.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-5",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "713 − 258 = ?",
+          "antwort": 455,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "713 − 258 = 455. Gegenprobe: 455 + 258 = 713.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-6",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "960 − 584 = ?",
+          "antwort": 376,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "960 − 584 = 376. Gegenprobe: 376 + 584 = 960.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-7",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "705 − 96 = ?",
+          "antwort": 609,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "705 − 96 = 609. Gegenprobe: 609 + 96 = 705.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-8",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "842 − 367 = ?",
+          "antwort": 475,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "842 − 367 = 475. Gegenprobe: 475 + 367 = 842.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-9",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "600 − 248 = ?",
+          "antwort": 352,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "600 − 248 = 352. Gegenprobe: 352 + 248 = 600.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-10",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "932 − 478 = ?",
+          "antwort": 454,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "932 − 478 = 454. Gegenprobe: 454 + 478 = 932.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-m-11",
+          "typ": "zahl",
+          "lernziel": "1",
+          "frage": "801 − 597 = ?",
+          "antwort": 204,
+          "toleranz": 0,
+          "hilfe": "Zerlege die zweite Zahl in Hunderter, Zehner und Einer. Rechne in einzelnen Schritten.",
+          "erklaerung": "801 − 597 = 204. Gegenprobe: 204 + 597 = 801.",
+          "punkte": 1,
+          "abschnitt": "3. Minusrechnungen"
+        },
+        {
+          "id": "probe-minuswege-1",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Rechne 730 − 285. Zeige zwei verschiedene Rechenwege auf kariertem Papier. Pro Kästchen eine Ziffer oder ein Zeichen, ohne Lücken.",
+          "zeilen": 9,
+          "punkte": 5,
+          "musterloesung": [
+            "Weg 1:",
+            "730 − 200 = 530",
+            "530 − 80 = 450",
+            "450 − 5 = 445",
+            "Weg 2 (Beispiel):",
+            "285 + 5 = 290",
+            "290 + 10 = 300",
+            "300 + 430 = 730",
+            "5 + 10 + 430 = 445"
+          ],
+          "kriterien": [
+            {
+              "text": "Ergebnis richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Erster Rechenweg mit richtigen Zwischenergebnissen",
+              "punkte": 1
+            },
+            {
+              "text": "Zweiter, anderer Rechenweg nachvollziehbar und richtig",
+              "punkte": 2
+            },
+            {
+              "text": "H/Z/E-Werte und Gleichheitszeichen richtig; lesbar",
+              "punkte": 1
+            }
+          ],
+          "abschnitt": "4. Zwei Minus-Rechenwege"
+        },
+        {
+          "id": "probe-minuswege-2",
+          "typ": "offen",
+          "lernziel": "2",
+          "frage": "Rechne 801 − 597. Zeige zwei verschiedene Rechenwege auf kariertem Papier. Pro Kästchen eine Ziffer oder ein Zeichen, ohne Lücken.",
+          "zeilen": 9,
+          "punkte": 5,
+          "musterloesung": [
+            "Weg 1:",
+            "801 − 500 = 301",
+            "301 − 90 = 211",
+            "211 − 7 = 204",
+            "Weg 2 (Beispiel):",
+            "597 + 3 = 600",
+            "600 + 201 = 801",
+            "3 + 201 = 204"
+          ],
+          "kriterien": [
+            {
+              "text": "Ergebnis richtig",
+              "punkte": 1
+            },
+            {
+              "text": "Erster Rechenweg mit richtigen Zwischenergebnissen",
+              "punkte": 1
+            },
+            {
+              "text": "Zweiter, anderer Rechenweg nachvollziehbar und richtig",
+              "punkte": 2
+            },
+            {
+              "text": "H/Z/E-Werte und Gleichheitszeichen richtig; lesbar",
+              "punkte": 1
+            }
+          ],
+          "abschnitt": "4. Zwei Minus-Rechenwege"
+        },
+        {
+          "id": "probe-mauer-0",
+          "typ": "luecke",
+          "lernziel": "3",
+          "frage": "Ergänze alle fehlenden Mauersteine.",
+          "text": "Unten: 135 | 185 | 145\nMitte: {{0}} | {{1}}\nOben: {{2}}",
+          "luecken": [
+            [
+              "320"
+            ],
+            [
+              "330"
+            ],
+            [
+              "650"
+            ]
+          ],
+          "punkte": 3,
+          "abschnitt": "5. Zahlenmauern"
+        },
+        {
+          "id": "probe-mauer-1",
+          "typ": "luecke",
+          "lernziel": "3",
+          "frage": "Ergänze alle fehlenden Mauersteine.",
+          "text": "Unten: 165 | 235 | 125\nMitte: {{0}} | {{1}}\nOben: {{2}}",
+          "luecken": [
+            [
+              "400"
+            ],
+            [
+              "360"
+            ],
+            [
+              "760"
+            ]
+          ],
+          "punkte": 3,
+          "abschnitt": "5. Zahlenmauern"
+        },
+        {
+          "id": "probe-mauer-2",
+          "typ": "luecke",
+          "lernziel": "3",
+          "frage": "Ergänze alle fehlenden Mauersteine.",
+          "text": "Unten: {{1}} | {{0}} | 165\nMitte: 390 | 380\nOben: {{2}}",
+          "luecken": [
+            [
+              "215"
+            ],
+            [
+              "175"
+            ],
+            [
+              "770"
+            ]
+          ],
+          "punkte": 3,
+          "abschnitt": "5. Zahlenmauern"
+        },
+        {
+          "id": "probe-mauer-3",
+          "typ": "luecke",
+          "lernziel": "3",
+          "frage": "Ergänze alle fehlenden Mauersteine.",
+          "text": "Unten: 160 | {{0}} | 220\nMitte: {{1}} | {{2}}\nOben: 940",
+          "luecken": [
+            [
+              "280"
+            ],
+            [
+              "440"
+            ],
+            [
+              "500"
+            ]
+          ],
+          "punkte": 3,
+          "abschnitt": "5. Zahlenmauern"
+        }
+      ]
+    }
+  ]
+}
