@@ -88,7 +88,8 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    assert((await page.locator('#sx-mass').textContent()).includes('A = 16'));
    assert((await page.locator('#sx-charge').textContent()).includes('Ladung: 0'));
    await page.locator('[data-lab="pse"]').click();
-   assert.equal(await page.locator('[data-element]').count(),18);
+   assert.equal(await page.locator('[data-element]').count(),118);
+   await page.locator('#pse-search').fill('Oganesson');assert.equal(await page.locator('#pse-detail h2').textContent(),'Oganesson');await page.locator('#pse-search').fill('');await page.locator('[data-element="9"]').click();assert((await page.locator('#pse-detail').textContent()).includes('CaF₂'));
    await page.locator('[data-element="11"]').click();
    assert((await page.locator('#sx-main').textContent()).includes('Natrium'));
    await page.evaluate(()=>{Math.random=()=>0.1;});
@@ -149,6 +150,14 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const q of plant){await page.locator('[data-pl-answer="'+q.answer+'"]').click();await page.locator('#pl-next').click();}
    await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
+   await page.goto(origin+'/#/physiklabor/circle');await check('learn','trainieren','Mechaniklabor');
+   await page.locator('[data-ml-param="mass"]').fill('2');await page.locator('[data-ml-param="radius"]').fill('2');await page.locator('[data-ml-param="speed"]').fill('4');
+   assert((await page.locator('#ml-stats').textContent()).includes('16.00 N'));
+   await page.locator('#ml-release').click();assert((await page.locator('#ml-stats').textContent()).includes('0.00 N'));
+   await page.locator('#ml-time').fill('1');await page.locator('#ml-reset').click();
+   await page.locator('#ml-play').click();await page.waitForFunction(()=>Number(document.querySelector('#ml-time').value)>0.05);await page.locator('#ml-play').click();
+   await page.goto(origin+'/#/physiklabor/coriolis');await check('learn','trainieren','Mechaniklabor');await page.locator('[data-ml-param="omega"]').fill('0');await page.locator('#ml-time').fill('2');assert((await page.locator('#ml-stats').textContent()).includes('Stillstand'));
+   await page.goto(origin+'/#/physiklabor/projectile');await check('learn','trainieren','Mechaniklabor');await page.locator('[data-ml-param="angle"]').fill('45');assert((await page.locator('#ml-stats').textContent()).includes('Wurfweite'));
    await page.goto(origin+'/#/physiklabor/reflection');await check('learn','trainieren','Physiklabor');
    await page.locator('[data-px-range="angle"]').fill('60');
    assert((await page.locator('#px-visual').textContent()).includes('Reflexionswinkel: 60°'));
