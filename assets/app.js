@@ -531,7 +531,7 @@ async function route() {
       renderChemistry(view,{esc,store,initial:b});
     }
     else if (a === "science") {
-      const [{renderScience},{renderFullTable}]=await Promise.all([import("./science-explorer.js?v=3"),import("./periodic-table.js?v=1")]);
+      const [{renderScience},{renderFullTable}]=await Promise.all([import("./science-explorer.js?v=3"),import("./periodic-table.js?v=2")]);
       if(parseHash()[0]!=="science"||parseHash()[1]!==b)return;
       renderScience(view,{esc,store,initial:b,fullTable:renderFullTable});
     }
