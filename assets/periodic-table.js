@@ -20,7 +20,7 @@ export const ALL_ELEMENTS=rows.flatMap((row,i)=>row.split("|").map((v,j)=>{
  const [symbol,...ns]=v.split(" "),name=ns.join(" "),period=i+1;z++;
  const f=period>=6&&j>=2&&j<=16,group=f?null:period===1?[1,18][j]:period<=3?[1,2,13,14,15,16,17,18][j]:period<=5?j+1:j<2?j+1:j-13;
  const category=f?(period===6?"lanthanide":"actinide"):group===18?"noble":group===17?"halogen":nonmetals.includes(z)?"nonmetal":metalloids.includes(z)?"metalloid":group===1?"alkali":group===2?"earth":group>=3&&group<=12?"transition":"post";
- const phase=z>=84&&z!==86&&z!==88||z===61||z===43?"Keine Angabe im Schulmodell":[1,2,7,8,9,10,17,18,36,54,86].includes(z)?"Gas":[35,80].includes(z)?"Flüssig":"Fest";
+ const phase=z>=84&&z!==86&&z!==88?"Keine Angabe im Schulmodell":[1,2,7,8,9,10,17,18,36,54,86].includes(z)?"Gas":[35,80].includes(z)?"Flüssig":"Fest";
  return {z,symbol,name,period,group,category,phase,row:f?period+2:period,col:f?j+1:group};
 }));
 const uses={
@@ -40,8 +40,13 @@ const uses={
  80:["Quecksilber ist bei 20 °C flüssig und giftig. Es wurde früher in vielen Thermometern verwendet.","Quecksilber (schematisch)","liquid"],
  92:["Uran ist ein natürlich vorkommendes radioaktives Element. Es wird unter anderem in der Kernenergietechnik verwendet.","Radioaktiver Atomkern","nucleus"]
 };
+const photos={
+ 9:{url:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fluorine_%28%3Dfluorite%29_violette_sur_quartz_1%28Br%C3%A9sil%29.jpg/330px-Fluorine_%28%3Dfluorite%29_violette_sur_quartz_1%28Br%C3%A9sil%29.jpg",source:"https://commons.wikimedia.org/wiki/File:Fluorine_(%3Dfluorite)_violette_sur_quartz_1(Br%C3%A9sil).jpg",label:"Fluorit auf Quarz (CaF₂, kein elementares Fluor)",credit:"Géry Parent · Public Domain"},
+ 29:{url:"https://upload.wikimedia.org/wikipedia/commons/e/e6/Native_copper.jpg",source:"https://commons.wikimedia.org/wiki/File:Native_copper.jpg",label:"Gediegenes Kupfer, polierte Probe",credit:"Aram Dulyan · Public Domain"},
+ 79:{url:"https://upload.wikimedia.org/wikipedia/commons/5/5b/GoldNuggetUSGOV.jpg",source:"https://commons.wikimedia.org/wiki/File:GoldNuggetUSGOV.jpg",label:"Goldnugget",credit:"USGS · Public Domain (USA)"}
+};
 const famText={alkali:"Reaktive Metalle der Gruppe 1 (ohne Wasserstoff).",earth:"Metalle der Gruppe 2.",transition:"Elemente des d-Blocks im vereinfachten Schulmodell.",post:"Metalle des p-Blocks im vereinfachten Schulmodell.",metalloid:"Elemente mit Eigenschaften zwischen Metallen und Nichtmetallen; die Abgrenzung ist nicht einheitlich.",nonmetal:"Nichtmetall; Eigenschaften unterscheiden sich je nach Element.",halogen:"Element der Gruppe 17. Typische Halogene sind reaktiv; schwere Elemente können abweichen.",noble:"Element der Gruppe 18. Leichtere Edelgase reagieren unter normalen Bedingungen nur selten.",lanthanide:"Element der Lanthanidenreihe. Die Reihe wird zur Übersicht unter der Haupttabelle dargestellt.",actinide:"Element der Actinidenreihe; alle Actinide sind radioaktiv."};
-export function elementDetail(z){const e=ALL_ELEMENTS[z-1];return e?{...e,description:uses[z]?.[0]??famText[e.category],example:uses[z]?.[1]??"Atomkern und Elektronenhülle (Schema)",visual:uses[z]?.[2]??"nucleus"}:null;}
+export function elementDetail(z){const e=ALL_ELEMENTS[z-1];return e?{...e,description:uses[z]?.[0]??famText[e.category],example:uses[z]?.[1]??"Atomkern und Elektronenhülle (Schema)",visual:uses[z]?.[2]??"nucleus",photo:photos[z]??null}:null;}
 export function elementImage(e){
  const defs='<defs><linearGradient id="pse-bg" x2="0" y2="1"><stop stop-color="#182b48"/><stop offset="1" stop-color="#344f68"/></linearGradient><linearGradient id="pse-metal" x2="1" y2="1"><stop stop-color="#e9f2f7"/><stop offset=".45" stop-color="#788c9d"/><stop offset="1" stop-color="#c5d5df"/></linearGradient><radialGradient id="pse-orb"><stop stop-color="#fff"/><stop offset="1" stop-color="#43a0e6"/></radialGradient></defs>';
  let art="";
@@ -58,8 +63,10 @@ export function elementImage(e){
   art='<ellipse cx="175" cy="68" rx="65" ry="52" fill="#71b8ec" stroke="#c8eaff" stroke-width="2"/><path d="M175 120l-7 9h14Z" fill="#71b8ec"/><path d="M175 129q20 13 0 33" stroke="white" fill="none"/>';
  }else if(e.visual==="liquid"){
   art='<ellipse cx="175" cy="124" rx="112" ry="26" fill="#758c9b"/><ellipse cx="175" cy="109" rx="75" ry="30" fill="url(#pse-metal)" stroke="#e4f3ff"/><ellipse cx="150" cy="96" rx="32" ry="7" fill="#fff" opacity=".65"/>';
- }else if(e.visual==="water"||e.visual==="molecule"){
-  art='<path d="M175 80L108 124M175 80L242 124" stroke="#c0d4e8" stroke-width="12"/><circle cx="175" cy="80" r="32" fill="#ec766c"/><circle cx="108" cy="124" r="24" fill="'+(e.visual==="water"?"#e9f2fa":"#ec766c")+'"/>'+(e.visual==="water"?'<circle cx="242" cy="124" r="24" fill="#e9f2fa"/>':'');
+ }else if(e.visual==="molecule"){
+  art='<path d="M135 86H215" stroke="#c0d4e8" stroke-width="14"/><circle cx="135" cy="86" r="34" fill="#ec766c"/><circle cx="215" cy="86" r="34" fill="#ec766c"/>';
+ }else if(e.visual==="water"){
+  art='<path d="M175 80L108 124" stroke="#c0d4e8" stroke-width="12"/><circle cx="175" cy="80" r="32" fill="#ec766c"/><circle cx="108" cy="124" r="24" fill="'+(e.visual==="water"?"#e9f2fa":"#ec766c")+'"/>'+(e.visual==="water"?'<circle cx="242" cy="124" r="24" fill="#e9f2fa"/>':'');
  }else{
   art='<g transform="translate(175 83)" fill="none" stroke="#aacce8" stroke-width="1.5" opacity=".7"><ellipse rx="113" ry="39" transform="rotate(-23)"/><ellipse rx="113" ry="39" transform="rotate(55)"/><ellipse rx="113" ry="39" transform="rotate(112)"/></g><circle cx="175" cy="83" r="34" fill="#e3aa64"/><text x="175" y="79" text-anchor="middle" font-size="20" font-weight="700" fill="#20334a">'+e.z+'</text><text x="175" y="97" text-anchor="middle" font-size="10" fill="#20334a">Protonen</text><circle cx="260" cy="43" r="9" fill="url(#pse-orb)"/>';
  }
@@ -73,7 +80,8 @@ export function renderFullTable(host,{esc,initial=9,onSelect}){
  $("#pse-grid").innerHTML=Array.from({length:18},(_,i)=>'<small class="pse-axis" style="grid-column:'+(i+2)+';grid-row:1">'+(i+1)+'</small>').join("")+Array.from({length:7},(_,i)=>'<small class="pse-axis" style="grid-column:1;grid-row:'+(i+2)+'">'+(i+1)+'</small>').join("")+'<span class="pse-placeholder" style="grid-column:4;grid-row:7">57–71</span><span class="pse-placeholder" style="grid-column:4;grid-row:8">89–103</span><small class="pse-series" style="grid-column:1/4;grid-row:9">Lanthanide</small><small class="pse-series" style="grid-column:1/4;grid-row:10">Actinide</small>'+ALL_ELEMENTS.map(button).join("");
  function detail(){
   const e=elementDetail(selected),[family,color]=FAMILIES[e.category];
-  $("#pse-detail").innerHTML='<div class="pse-detail-head"><div class="pse-symbol" style="background:'+color+'"><small>'+e.z+'</small><strong>'+e.symbol+'</strong></div><div><p class="eyebrow">'+family+'</p><h2>'+esc(e.name)+'</h2></div></div><div class="pse-art">'+elementImage(e)+'</div><p class="muted small">'+esc(e.example)+' · Illustration, kein Foto</p><h3>Steckbrief</h3><dl class="pse-facts">'+[["Ordnungszahl",e.z],["Symbol",e.symbol],["Gruppe",e.group??"f-Block"],["Periode",e.period],["Familie",family],["Bei 20 °C (ca. 1 bar)",e.phase],["Protonen",e.z],["Elektronen (neutral)",e.z]].map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join("")+'</dl><div class="lab-note"><strong>Kurz erklärt</strong><p>'+esc(e.description)+'</p></div><p class="muted small">Atombau: Die Ordnungszahl bestimmt das Element. Neutronenzahl hängt vom Isotop ab. Atomlabor und Missionen verwenden weiterhin die ersten 18 Elemente.</p><p><a href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer">RSC: weitere Eigenschaften und Bilder</a></p>';
+  $("#pse-detail").innerHTML='<div class="pse-detail-head"><div class="pse-symbol" style="background:'+color+'"><small>'+e.z+'</small><strong>'+e.symbol+'</strong></div><div><p class="eyebrow">'+family+'</p><h2>'+esc(e.name)+'</h2></div></div><div class="pse-art">'+elementImage(e)+'</div>'+(e.photo?'<figure class="pse-photo"><img src="'+esc(e.photo.url)+'" referrerpolicy="no-referrer" alt="'+esc(e.photo.label)+'"><figcaption>'+esc(e.photo.label)+' · <a href="'+esc(e.photo.source)+'" target="_blank" rel="noopener noreferrer">'+esc(e.photo.credit)+'</a></figcaption></figure>':"")+'<p class="muted small">'+esc(e.example)+' · Illustration, kein Foto</p><h3>Steckbrief</h3><dl class="pse-facts">'+[["Ordnungszahl",e.z],["Symbol",e.symbol],["Gruppe",e.group??"f-Block"],["Periode",e.period],["Familie",family],["Bei 20 °C (ca. 1 bar)",e.phase],["Protonen",e.z],["Elektronen (neutral)",e.z]].map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join("")+'</dl><div class="lab-note"><strong>Kurz erklärt</strong><p>'+esc(e.description)+'</p></div><p class="muted small">Atombau: Die Ordnungszahl bestimmt das Element. Neutronenzahl hängt vom Isotop ab. Atomlabor und Missionen verwenden weiterhin die ersten 18 Elemente.</p><p><a href="https://periodic-table.rsc.org/" target="_blank" rel="noopener noreferrer">RSC: weitere Eigenschaften und Bilder</a></p>';
+  const photo=$("#pse-detail img");if(photo)photo.addEventListener("error",()=>photo.closest("figure").remove(),{once:true});
   host.querySelectorAll("[data-element]").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.element)===selected)));
  }
  function update(){
