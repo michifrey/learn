@@ -1,0 +1,26 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const c=vm.createContext({});vm.runInContext(fs.readFileSync('assets/physics-models.js','utf8').replace(/export /g,'')+'\nthis.api={LABS,defaults,calculate};',c);
+const {LABS,defaults,calculate}=c.api;
+assert.equal(LABS.length,22);assert.equal(new Set(LABS.map(x=>x.id)).size,22);
+const val=(id,k,s={},t=0)=>calculate(id,{...defaults(id),...s},t).stats[k][1];
+const near=(a,b)=>assert(Math.abs(a-b)<1e-7*Math.max(1,Math.abs(b)),a+' != '+b);
+near(val('newton',0,{m:4,F:12}),3);near(val('newton',1,{F:0,v:2},5),2);
+near(val('centrifugal',0,{m:2,r:3,w:2}),24);
+near(val('friction',0,{m:5,mu:.5}),24.525);near(val('friction',3,{v:20,mu:.5}),400/(2*.4*9.81));
+near(val('drag',0,{k:0},2),19.62);near(val('drag',1,{k:0},2),19.62);assert(val('drag',0,{k:.5},2)<19.62);
+near(val('pendulum',0,{L:1}),Math.sqrt(9.81)/(2*Math.PI));
+near(val('collision',0),val('collision',1));near(val('collision',4,{e:1}),0);near(val('collision',2,{e:0}),val('collision',3,{e:0}));
+near(val('lever',2,{F1:40,r1:1.5,F2:60,r2:1}),0);
+near(val('energy',2,{m:3,h:10},1),294.3);near(val('energy',0,{},1)+val('energy',1,{},1),val('energy',2));
+near(val('circuit',0,{closed:0}),0);near(val('circuit',0,{U:6,R:12}),.5);
+near(val('ohm',0,{U:10,R:5}),2);near(val('series',0,{r1:10,r2:20,parallel:0}),30);near(val('series',0,{r1:10,r2:20,parallel:1}),20/3);near(val('series',1),val('series',2)+val('series',3));
+near(val('magnetic',0,{I:5,r:.05}),20);near(val('magnetic',0,{I:-5,r:.05}),20);
+near(val('induction',1,{},0),0);near(val('induction',1,{},.25),val('induction',2));
+near(val('doppler',0,{v:0,f:500}),500);assert(val('doppler',0)>val('doppler',1));
+near(val('interference',0,{phase:180}),0);near(val('interference',0,{phase:0,A:1}),2);
+near(val('lens',0,{f:10,g:20}),20);near(val('lens',1,{f:10,g:20}),-1);assert.equal(val('lens',2,{f:10,g:10}),'Parallel');
+near(val('spectrum',0,{w:500}),599.584916);near(val('soundwave',1,{medium:0,f:250}),343/250);assert.equal(val('soundwave',1,{medium:2}),'–');
+near(val('buoyancy',1),val('buoyancy',2));near(val('pressure',0,{rho:1000,h:5}),49.05);
+near(val('bernoulli',2,{A1:.04,A2:.02,v1:1}),-1.5);near(val('gas',0,{n:1,T:300,V:10}),249.43387854);
+let count=0;for(const m of LABS){for(const e of ['min','max','value']){const s=Object.fromEntries(m.params.map(p=>[p.key,p[e]]));for(const t of [0,m.duration/2,m.duration]){const r=calculate(m.id,s,t);assert(r&&r.svg.includes('<svg')&&!/NaN|Infinity|undefined/.test(r.svg),m.id);assert(r.stats.every(a=>typeof a[1]!=='number'||Number.isFinite(a[1])),m.id);count++;}}assert.equal(calculate(m.id,{},0),null);assert.equal(calculate(m.id,defaults(m.id),-1),null);}
+console.log('22 physics models; '+count+' boundary/time scenarios plus independent analytic references.');

@@ -204,3 +204,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Visual Labs – neue Gestaltung
 
 [Periodensystem](https://michifrey.github.io/learn/#/science/pse): 118 Elemente, Familienfarben, Suche, Steckbriefe und wissenschaftliche Illustrationen; einzelne externe Originalfotos mit Herkunftsnachweis. Atomlabor und bisherige Missionen bleiben auf 18 Elemente begrenzt. [Mechaniklabor](https://michifrey.github.io/learn/#/physiklabor/circle): animierte Zentripetalkraft mit Freigabe, Vergleich zweier Bezugssysteme beim Corioliseffekt und idealisierte Flugbahn ohne Luftwiderstand. Quellen: NIST PSE, RSC, OpenStax und NOAA. Visual Labs Standard: [docs/visual-labs.md](docs/visual-labs.md).
+
+### Physics Visual Labs 2.1
+
+[22 interaktive Physikmodelle](https://michifrey.github.io/learn/#/physiklabor/newton) in vier Fachbereichen, gemeinsame Visual-Labs-Oberfläche mit Live-Werten, Experimenten, Formeln und expliziten Modellgrenzen. Details: [Visual Labs](docs/visual-labs.md). Tests: `node tools/test_physics_visual_labs.cjs`.

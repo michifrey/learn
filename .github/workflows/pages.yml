@@ -47,6 +47,8 @@ jobs:
         run: node tools/test_chemistry_lab.cjs
       - name: Check full element table and analytic mechanics models
         run: node tools/test_visual_labs.cjs
+      - name: Check 22 physics visual lab models
+        run: node tools/test_physics_visual_labs.cjs
       - name: Check science explorer atom and periodic table models
         run: node tools/test_science_explorer.cjs
       - name: Check Space Explorer geometry and missions
