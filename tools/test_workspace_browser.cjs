@@ -150,6 +150,9 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    for(const q of plant){await page.locator('[data-pl-answer="'+q.answer+'"]').click();await page.locator('#pl-next').click();}
    await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
+   for(const id of ["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"]){
+    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren','Physik Visual Labs');await page.locator('#pl-scene svg').waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);const slider=page.locator('[data-pl-param]').first();await slider.fill(await slider.getAttribute('max'));assert(!(await page.locator('#pl-scene').innerHTML()).includes('NaN'));await page.locator('#pl-reset').click();if(await page.locator('#pl-time').count()){await page.locator('#pl-time').fill('1');await page.locator('#pl-play').click();await page.locator('#pl-play').click();}await page.locator('details summary').click();
+   }
    await page.goto(origin+'/#/physiklabor/circle');await check('learn','trainieren','Mechaniklabor');
    await page.locator('[data-ml-param="mass"]').fill('2');await page.locator('[data-ml-param="radius"]').fill('2');await page.locator('[data-ml-param="speed"]').fill('4');
    assert((await page.locator('#ml-stats').textContent()).includes('16.00 N'));

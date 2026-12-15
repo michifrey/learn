@@ -35,3 +35,44 @@ Referenz: der neue Periodensystem-Entwurf vom 15.12.2026. Wissenschaftliche Gena
 ## Roadmap Mechanik und physikalische Effekte
 
 Trägheit und Newtonsche Gesetze; Zentrifugalkraft im rotierenden Bezugssystem; Reibung, Bremsweg und Haftung; freier Fall und schiefer Wurf mit Luftwiderstand; Pendel und Resonanz; Impuls und Stösse; Hebel und Drehmoment; Energieerhaltung; Auftrieb und Druck; Elektromagnetismus und Stromkreise; Wellen, Interferenz und Doppler-Effekt. Neue Modelle jeweils mit expliziten Annahmen und Referenztests.
+
+
+## Physics Visual Labs 2.1 – 22 Modelle
+
+Vier Etappen, gemeinsame Oberfläche und getrennte, analytische Modelle. Die folgenden Simulatoren werden über den gemeinsamen Renderer bereitgestellt; Veröffentlichung über die CI von GitHub Pages. Stationäre Modelle besitzen absichtlich keinen Zeitregler. Animationen sind schematisch und stoppen beim Routenwechsel. Aufgaben sind freie Experimente mit aufdeckbarer Erklärung, kein Kompetenznachweis. Fachquelle: https://openstax.org/details/books/college-physics-2e.
+
+### Mechanik
+
+- [Newtonsche Gesetze und Trägheit](https://michifrey.github.io/learn/#/physiklabor/newton): ΣF = m · a; v = v₀ + at; F₁₂ = −F₂₁. Reibungsfreie horizontale Bewegung, konstante Kraft. Gegenkraft wirkt auf den Kraftgeber, nicht auf denselben Körper.
+- [Zentrifugalkraft](https://michifrey.github.io/learn/#/physiklabor/centrifugal): Fzf = mω²r; Fz = mω²r. Gleichförmige Rotation; Körper ruht relativ zur Scheibe. Pfeile schematisch.
+- [Reibung, Haftung und Bremsweg](https://michifrey.github.io/learn/#/physiklabor/friction): FHaft,max = μs mg; μk = 0,8 μs; sB = v₀²/(2 μk g). Ebene, konstante Reibung; Gleitreibungszahl als Modell 0,8 × Haftreibungszahl; ohne Reaktionsweg, kein reales Fahrzeugmodell.
+- [Freier Fall mit Luftwiderstand](https://michifrey.github.io/learn/#/physiklabor/drag): F = mg − kv²; v∞ = √(mg/k). Start aus Ruhe, konstantes g und k, Fall ohne Boden; k=0 entspricht Vakuum.
+- [Pendel und Resonanz](https://michifrey.github.io/learn/#/physiklabor/pendulum): f₀ = √(g/L)/(2π); A/Astat = 1/√((1−r²)²+(2ζr)²). Kleinwinkelnäherung, stationäre lineare erzwungene Schwingung, keine Einschwingphase; statische Winkelauslenkung 1°.
+- [Impuls und Kollisionen](https://michifrey.github.io/learn/#/physiklabor/collision): p = m₁v₁ + m₂v₂; v₂′−v₁′ = e(v₁−v₂). Eindimensionaler idealer momentaner Stoss bei t=2 s; Darstellung normiert, keine Verformungsberechnung.
+- [Hebel und Drehmoment](https://michifrey.github.io/learn/#/physiklabor/lever): M = F · r; Mnetto = F₂r₂ − F₁r₁ (Uhrzeigersinn positiv). Statischer masseloser Hebel, senkrechte Kräfte, reibungsfreies Lager; keine dynamische Rotation.
+- [Energieerhaltung](https://michifrey.github.io/learn/#/physiklabor/energy): Epot = mgh; Ekin = ½mv²; Egesamt = konstant. Fall aus Ruhe ohne Widerstand bis zum Boden; nach Erreichen nur Zustand unmittelbar vor Aufprall.
+
+### Elektrizität und Magnetismus
+
+- [Elektrische Stromkreise](https://michifrey.github.io/learn/#/physiklabor/circuit): I = U/R (geschlossen); I = 0 (offen). Ideale Gleichspannungsquelle und ohmscher Widerstand; keine realen Versuche mit Netzspannung.
+- [Ohmsches Gesetz](https://michifrey.github.io/learn/#/physiklabor/ohm): U = RI; P = UI. Konstanter temperaturunabhängiger Widerstand, ideale Gleichspannung.
+- [Reihen- und Parallelschaltung](https://michifrey.github.io/learn/#/physiklabor/series): Reihe: Rges = R₁+R₂; parallel: 1/Rges = 1/R₁+1/R₂. Ideale Gleichspannungsquelle, zwei ohmsche Widerstände.
+- [Magnetfelder](https://michifrey.github.io/learn/#/physiklabor/magnetic): B = μ₀I/(2πr); |B| = μ₀|I|/(2πr). Unendlich langer gerader Leiter, Luft als Vakuumnäherung; Feldlinien symbolisch.
+- [Elektromagnetische Induktion](https://michifrey.github.io/learn/#/physiklabor/induction): Φ = BA cos(ωt); Uind = NBAω sin(ωt). Ideal drehende Spule im homogenen Feld, Leerlaufspannung ohne Last.
+
+### Wellen, Optik und Akustik
+
+- [Dopplereffekt](https://michifrey.github.io/learn/#/physiklabor/doppler): fvor = fc/(c−v); fhinter = fc/(c+v). Ruhende Beobachter, Quelle unter Schallgeschwindigkeit, c=343 m/s, kein Wind.
+- [Interferenz](https://michifrey.github.io/learn/#/physiklabor/interference): y = y₁+y₂; Ares = 2A |cos(Δφ/2)|. Zwei kohärente gleich starke sinusförmige Wellen gleicher Frequenz und Richtung, v=1 m/s.
+- [Linsen und Brennpunkte](https://michifrey.github.io/learn/#/physiklabor/lens): 1/f = 1/g + 1/b; V = −b/g. Dünne Sammellinse, paraxiale Näherung; Strahlbild mit begrenztem Sichtfeld.
+- [Farben und Lichtspektrum](https://michifrey.github.io/learn/#/physiklabor/spectrum): f = c/λ; E = hf. Vakuum; RGB-Farbe nur grobe Bildschirmannäherung, keine farbmetrische Simulation.
+- [Schallausbreitung](https://michifrey.github.io/learn/#/physiklabor/soundwave): λ = c/f; cLuft ≈ 343 m/s; cWasser ≈ 1480 m/s. Idealisierte Schallgeschwindigkeiten, keine realistische Lautstärke; Animation zeitlich stark verlangsamt.
+
+### Flüssigkeiten und Gase
+
+- [Auftrieb und archimedisches Prinzip](https://michifrey.github.io/learn/#/physiklabor/buoyancy): FA = ρFl g Vverdrängt; FG = ρK g VK. Statisches Modell, homogener Körper, keine Oberflächenspannung; bei Sinken vollständig eingetaucht, ohne Bodenreaktion.
+- [Hydrostatischer Druck](https://michifrey.github.io/learn/#/physiklabor/pressure): püber = ρgh; pabs = patm + ρgh. Ruhende Flüssigkeit, konstante Dichte, atmosphärischer Druck 101325 Pa.
+- [Bernoulli-Effekt](https://michifrey.github.io/learn/#/physiklabor/bernoulli): A₁v₁ = A₂v₂; p₁ + ½ρv₁² = p₂ + ½ρv₂². Stationär, horizontal, reibungsfrei, inkompressibles Wasser ρ=1000 kg/m³; Druckdifferenz, kein absoluter Druck.
+- [Gasgesetze](https://michifrey.github.io/learn/#/physiklabor/gas): pV = nRT; R = 8,314462618 J/(mol·K). Ideales Gas im thermischen Gleichgewicht; Temperatur in Kelvin; Teilchenzahl symbolisch.
+
+Tests: `node tools/test_physics_visual_labs.cjs`; Browser-Smoke-Test in `tools/test_workspace_browser.cjs` für alle 22 Routen bei 1440, 834, 390 und 320 px. Kein Anspruch auf vollständige manuelle Didaktik-/Accessibility-Abnahme.

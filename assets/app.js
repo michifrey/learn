@@ -441,6 +441,7 @@ const workspaceCards={
   ],
   train:[
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
+    ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
     ["#/physiklabor/circle","Mechaniklabor","Zentripetalkraft, Corioliseffekt und Flugbahnen.","nmg"],
     ["#/physiklabor","Physiklabor","Kräfte, Bewegung, Lichtbrechung und Schall untersuchen.","nmg"],
     ["#/pflanzenlabor","Pflanzenlabor","Fotosynthese, Osmose, Wassertransport und Wachstum erkunden.","nmg"],
@@ -511,6 +512,7 @@ async function route() {
     }
     else if (a === "physiklabor") {
       if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=1");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
+      if(["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"].includes(b)){const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=1");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderPhysicsLabs(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
       const {renderPhysics}=await import("./physics-explorer.js?v=2");
       if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;
       renderPhysics(view,{esc,store,initial:b});
