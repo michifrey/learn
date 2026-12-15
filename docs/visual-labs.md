@@ -39,7 +39,7 @@ Trägheit und Newtonsche Gesetze; Zentrifugalkraft im rotierenden Bezugssystem; 
 
 ## Physics Visual Labs 2.1 – 22 Modelle
 
-Vier Etappen, gemeinsame Oberfläche und getrennte, analytische Modelle. Die folgenden Simulatoren sind im Erweiterungsbranch implementiert; Veröffentlichung erst nach erfolgreicher CI und Merge. Stationäre Modelle besitzen absichtlich keinen Zeitregler. Animationen sind schematisch und stoppen beim Routenwechsel. Aufgaben sind freie Experimente mit aufdeckbarer Erklärung, kein Kompetenznachweis. Fachquelle: https://openstax.org/details/books/college-physics-2e.
+Vier Etappen, gemeinsame Oberfläche und getrennte, analytische Modelle. Die folgenden Simulatoren werden über den gemeinsamen Renderer bereitgestellt; Veröffentlichung über die CI von GitHub Pages. Stationäre Modelle besitzen absichtlich keinen Zeitregler. Animationen sind schematisch und stoppen beim Routenwechsel. Aufgaben sind freie Experimente mit aufdeckbarer Erklärung, kein Kompetenznachweis. Fachquelle: https://openstax.org/details/books/college-physics-2e.
 
 ### Mechanik
 
