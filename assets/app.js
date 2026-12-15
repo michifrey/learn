@@ -441,10 +441,11 @@ const workspaceCards={
   ],
   train:[
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
-    ["#/physiklabor","Physiklabor","Reflexion, Lichtbrechung und Schall untersuchen.","nmg"],
+    ["#/physiklabor/circle","Mechaniklabor","Zentripetalkraft, Corioliseffekt und Flugbahnen.","nmg"],
+    ["#/physiklabor","Physiklabor","Kräfte, Bewegung, Lichtbrechung und Schall untersuchen.","nmg"],
     ["#/pflanzenlabor","Pflanzenlabor","Fotosynthese, Osmose, Wassertransport und Wachstum erkunden.","nmg"],
     ["#/weltraumlabor","Weltraumlabor","Planeten, Mondphasen und Jahreszeiten selbst erkunden.","nmg"],
-    ["#/science","Science Explorer","Atome bauen und die ersten 18 Elemente erforschen.","nmg"],
+    ["#/science","Science Explorer","Alle 118 Elemente entdecken und Atome bauen.","nmg"],
     ["#/chemielabor","Chemielabor","Moleküle zusammensetzen und Reaktionsgleichungen ausgleichen.","nmg"],
     ["#/lernspiele","Lernspiele","Memory, Zuordnungen, Quiz, Schreibtraining und Zeitstrahl.","play"],
     ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
@@ -509,7 +510,8 @@ async function route() {
       renderGeo(view,{esc,store,initial:b,timeEngine});
     }
     else if (a === "physiklabor") {
-      const {renderPhysics}=await import("./physics-explorer.js?v=1");
+      if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=1");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
+      const {renderPhysics}=await import("./physics-explorer.js?v=2");
       if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;
       renderPhysics(view,{esc,store,initial:b});
     }
@@ -529,9 +531,9 @@ async function route() {
       renderChemistry(view,{esc,store,initial:b});
     }
     else if (a === "science") {
-      const {renderScience}=await import("./science-explorer.js?v=2");
+      const [{renderScience},{renderFullTable}]=await Promise.all([import("./science-explorer.js?v=3"),import("./periodic-table.js?v=1")]);
       if(parseHash()[0]!=="science"||parseHash()[1]!==b)return;
-      renderScience(view,{esc,store,initial:b});
+      renderScience(view,{esc,store,initial:b,fullTable:renderFullTable});
     }
     else if (a === "lernspiele") {
       const {renderGames}=await import("./learning-games.js?v=7");
