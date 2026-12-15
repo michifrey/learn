@@ -66,7 +66,7 @@ export function elementImage(e){
  }else if(e.visual==="molecule"){
   art='<path d="M135 86H215" stroke="#c0d4e8" stroke-width="14"/><circle cx="135" cy="86" r="34" fill="#ec766c"/><circle cx="215" cy="86" r="34" fill="#ec766c"/>';
  }else if(e.visual==="water"){
-  art='<path d="M175 80L108 124" stroke="#c0d4e8" stroke-width="12"/><circle cx="175" cy="80" r="32" fill="#ec766c"/><circle cx="108" cy="124" r="24" fill="'+(e.visual==="water"?"#e9f2fa":"#ec766c")+'"/>'+(e.visual==="water"?'<circle cx="242" cy="124" r="24" fill="#e9f2fa"/>':'');
+  art='<path d="M175 80L108 124M175 80L242 124" stroke="#c0d4e8" stroke-width="12"/><circle cx="175" cy="80" r="32" fill="#ec766c"/><circle cx="108" cy="124" r="24" fill="'+(e.visual==="water"?"#e9f2fa":"#ec766c")+'"/>'+(e.visual==="water"?'<circle cx="242" cy="124" r="24" fill="#e9f2fa"/>':'');
  }else{
   art='<g transform="translate(175 83)" fill="none" stroke="#aacce8" stroke-width="1.5" opacity=".7"><ellipse rx="113" ry="39" transform="rotate(-23)"/><ellipse rx="113" ry="39" transform="rotate(55)"/><ellipse rx="113" ry="39" transform="rotate(112)"/></g><circle cx="175" cy="83" r="34" fill="#e3aa64"/><text x="175" y="79" text-anchor="middle" font-size="20" font-weight="700" fill="#20334a">'+e.z+'</text><text x="175" y="97" text-anchor="middle" font-size="10" fill="#20334a">Protonen</text><circle cx="260" cy="43" r="9" fill="url(#pse-orb)"/>';
  }
