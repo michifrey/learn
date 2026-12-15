@@ -45,6 +45,8 @@ jobs:
         run: node tools/test_learning_review.cjs
       - name: Check chemistry lab compositions and atom conservation
         run: node tools/test_chemistry_lab.cjs
+      - name: Check full element table and analytic mechanics models
+        run: node tools/test_visual_labs.cjs
       - name: Check science explorer atom and periodic table models
         run: node tools/test_science_explorer.cjs
       - name: Check Space Explorer geometry and missions

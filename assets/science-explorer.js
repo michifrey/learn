@@ -51,7 +51,7 @@ function shellSVG(a){
  const dots=(count,r,cls)=>Array.from({length:count},(_,i)=>{const angle=2*Math.PI*i/count-Math.PI/2;return '<circle cx="'+(120+r*Math.cos(angle)).toFixed(2)+'" cy="'+(120+r*Math.sin(angle)).toFixed(2)+'" r="4" class="'+cls+'"/>';}).join("");
  return '<svg viewBox="0 0 240 240" role="img" aria-label="Schematisches Atom mit '+a.p+' Protonen, '+a.n+' Neutronen und '+a.e+' Elektronen"><g fill="none" stroke="currentColor" stroke-opacity=".25">'+[44,73,102].map(r=>'<circle cx="120" cy="120" r="'+r+'"/>').join("")+'</g><circle cx="120" cy="120" r="29" class="sx-nucleus"/><g fill="currentColor" text-anchor="middle"><text x="120" y="116" font-size="13" font-weight="bold">'+a.p+' p+</text><text x="120" y="132" font-size="13">'+a.n+' n</text></g>'+a.shells.map((n,i)=>dots(n,[44,73,102][i],"sx-electron")).join("")+'</svg>';
 }
-export function renderScience(root,{esc,store,initial}){
+export function renderScience(root,{esc,store,initial,fullTable}){
  document.title="Science Explorer · Learn";
  let mode=["atom","pse"].includes(initial)?initial:"atom",missions=[],index=0,attempts=0,feedback=null,finished=false,chosen=null,explore=true,atom={p:6,n:6,e:6};
  root.innerHTML='<a class="back" href="#/lernspiele/'+TOPIC+'">‹ Lernspiele</a><header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn · Science Explorer</p><h1>Atom- und Periodensystem-Labor</h1><p class="hero-banner__lead">Ausprobieren, beobachten, erklären.</p></div></header><p><a class="btn btn--ghost" href="#/chemielabor">Weiter zum Chemielabor</a></p><div id="sx-main"></div>';
@@ -64,13 +64,14 @@ export function renderScience(root,{esc,store,initial}){
   const m=missions[index],isModel=explore?mode==="atom":m?.type==="build",isTable=explore?mode==="pse":m?.type==="element";
   body.innerHTML='<section class="card sx-card"><div class="row sx-tabs"><button class="btn btn--ghost" data-lab="atom" aria-pressed="'+(mode==="atom")+'">Atomlabor</button><button class="btn btn--ghost" data-lab="pse" aria-pressed="'+(mode==="pse")+'">Periodensystem</button><button class="btn btn--ghost" id="sx-free">Frei erkunden</button><button class="btn" id="sx-start">'+(explore?"5 Missionen starten":"Neue Runde")+'</button></div><p class="muted small">Lernziele 2, 5, 10 und 11 · <a href="#/t/'+TOPIC+'/lernpfad">Zum Lernpaket</a></p></section>'+
   (finished?'<section class="card sx-card"><h2>Alle fünf Missionen geschafft</h2><p>'+attempts+' Prüfversuche. Auch mehrere Versuche sind Teil des Lernens.</p><p>Eine abgeschlossene Lernspielrunde wurde lokal gespeichert. Kein Kompetenznachweis und keine Note.</p><a class="btn" href="#/missionen">Zu deinen Lernmissionen</a></section>':
-  '<section class="card sx-card">'+(explore?'<h2>'+ (mode==="atom"?"Experimentiere mit Teilchen":"Entdecke die ersten 18 Elemente")+'</h2><p>'+(mode==="atom"?"Verändere Protonen, Neutronen und Elektronen. Beobachte, was sich ändert.":"Wähle ein Element und sieh seine Eigenschaften.")+'</p>':'<p class="eyebrow">Mission '+(index+1)+' von 5 · Lernziel '+esc(m.goal.replace("schule-",""))+'</p><h2>'+esc(m.title)+'</h2><p>'+esc(m.q)+'</p>')+
-  (isModel?model(m):isTable?table():m.options.map((x,i)=>'<button class="btn btn--ghost sx-option" data-option="'+i+'" '+(feedback==="correct"?"disabled":"")+'>'+esc(x)+'</button>').join(""))+
-  (explore&&mode==="pse"&&chosen?(()=>{const e=ELEMENTS[chosen-1];return '<p><strong>'+esc(e.name)+'</strong> · Gruppe '+e.group+' · Periode '+e.period+' · '+family(e)+'</p><p>Beispielisotop: '+e.symbol+'-'+e.mass+'; neutrales Atom: '+e.z+' Protonen, '+(e.mass-e.z)+' Neutronen, '+e.z+' Elektronen.</p>';})():"")+
+  '<section class="card sx-card">'+(explore?'<h2>'+ (mode==="atom"?"Experimentiere mit Teilchen":"Entdecke alle 118 Elemente")+'</h2><p>'+(mode==="atom"?"Verändere Protonen, Neutronen und Elektronen. Beobachte, was sich ändert.":"Wähle ein Element und sieh seine Eigenschaften.")+'</p>':'<p class="eyebrow">Mission '+(index+1)+' von 5 · Lernziel '+esc(m.goal.replace("schule-",""))+'</p><h2>'+esc(m.title)+'</h2><p>'+esc(m.q)+'</p>')+
+  (isModel?model(m):isTable?(explore&&fullTable?'<div id="pse-full"></div>':table()):m.options.map((x,i)=>'<button class="btn btn--ghost sx-option" data-option="'+i+'" '+(feedback==="correct"?"disabled":"")+'>'+esc(x)+'</button>').join(""))+
+  (explore&&mode==="pse"&&chosen&& !fullTable?(()=>{const e=ELEMENTS[chosen-1];return '<p><strong>'+esc(e.name)+'</strong> · Gruppe '+e.group+' · Periode '+e.period+' · '+family(e)+'</p><p>Beispielisotop: '+e.symbol+'-'+e.mass+'; neutrales Atom: '+e.z+' Protonen, '+(e.mass-e.z)+' Neutronen, '+e.z+' Elektronen.</p>';})():"")+
   (!explore&&isModel&&feedback!=="correct"?'<button class="btn" id="sx-check">Atom prüfen</button>':"")+
   (!explore?'<details><summary>Hinweis</summary><p>'+esc(m.hint)+'</p></details>':"")+
   (feedback?'<p role="status" class="sx-feedback">'+(feedback==="correct"?"Richtig!":"Noch nicht richtig. Verändere deine Auswahl und prüfe erneut.")+'</p>':"")+
   (feedback==="correct"?'<button class="btn" id="sx-next">'+(index===4?"Runde abschliessen":"Nächste Mission")+'</button>':"")+'</section>');
+  if(explore&&isTable&&fullTable){fullTable(body.querySelector("#pse-full"),{esc,initial:chosen??9,onSelect:z=>{chosen=z;}});}
   body.querySelectorAll("[data-lab]").forEach(b=>b.onclick=()=>{if(!explore&&!finished&&!confirm("Laufende Runde verlassen?"))return;mode=b.dataset.lab;explore=true;finished=false;feedback=null;chosen=null;draw();});
   body.querySelector("#sx-free").onclick=()=>{if(!explore&&!finished&&!confirm("Laufende Runde verlassen?"))return;explore=true;finished=false;feedback=null;draw();};
   body.querySelector("#sx-start").onclick=()=>{if(explore||finished||confirm("Neue Runde beginnen?"))start(mode);};
@@ -90,7 +91,7 @@ export function renderScience(root,{esc,store,initial}){
    body.querySelectorAll("[data-delta]").forEach(btn=>{const k=btn.dataset.particle,v=atom[k]+Number(btn.dataset.delta);btn.disabled=v<(k==="p"?1:0)||v>(k==="n"?24:18);});
    feedback=null;body.querySelector(".sx-feedback")?.remove();
   });
-  body.querySelectorAll("[data-element]").forEach(b=>b.onclick=()=>{chosen=Number(b.dataset.element);if(explore)draw();else check(chosen);});
+  if(!(explore&&fullTable))body.querySelectorAll("[data-element]").forEach(b=>b.onclick=()=>{chosen=Number(b.dataset.element);if(explore)draw();else check(chosen);});
   body.querySelectorAll("[data-option]").forEach(b=>b.onclick=()=>check(m.options[Number(b.dataset.option)]));
   body.querySelector("#sx-check")?.addEventListener("click",()=>check(atom));
   body.querySelector("#sx-next")?.addEventListener("click",()=>{if(feedback!=="correct")return;if(index===4){finished=true;store.set("games:v1",recordScience(store.get("games:v1",[]),attempts));}else{index++;feedback=null;chosen=null;}draw();});

@@ -200,3 +200,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Geo Explorer – Klima und Schweiz
 
 [Klima und Vegetation](https://michifrey.github.io/learn/#/geoexplorer/climate): fünf vereinfachte Klimazonen, sieben synthetische Klimadiagramme. [Schweiz](https://michifrey.github.io/learn/#/geoexplorer/swiss): 26 Kantone, Hauptorte und Kürzel, freie Erkundung und je fünf Missionen. Quellen: SRF school (Klimazonen), BFS (Kantone und Hauptorte, Stand 1.1.2026). Keine echten Klimastationsdaten. Europa sowie Flüsse und Gebirge bleiben offen.
+
+### Visual Labs – neue Gestaltung
+
+[Periodensystem](https://michifrey.github.io/learn/#/science/pse): 118 Elemente, Familienfarben, Suche, Steckbriefe und wissenschaftliche Illustrationen; einzelne externe Originalfotos mit Herkunftsnachweis. Atomlabor und bisherige Missionen bleiben auf 18 Elemente begrenzt. [Mechaniklabor](https://michifrey.github.io/learn/#/physiklabor/circle): animierte Zentripetalkraft mit Freigabe, Vergleich zweier Bezugssysteme beim Corioliseffekt und idealisierte Flugbahn ohne Luftwiderstand. Quellen: NIST PSE, RSC, OpenStax und NOAA. Visual Labs Standard: [docs/visual-labs.md](docs/visual-labs.md).
