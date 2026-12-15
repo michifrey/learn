@@ -1531,5 +1531,14 @@
         }
       ]
     }
-  ]
+  ],
+  "lernspiel": {
+    "typ": "recheninsel",
+    "titel": "Recheninsel: drei Mathe-Abenteuer",
+    "spiele": [
+      "schatz",
+      "mauer",
+      "sprung"
+    ]
+  }
 }

@@ -440,6 +440,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
+    ["#/t/mathe-plus-minus-1000/spiel","Recheninsel","3 Lernspiele: Schatzinsel, Roboter-Baustelle und Frosch-Sprung.","play"],
     ["#/t/mathe-plus-minus-1000/aktiv/plus","Plus und Minus bis 1’000","3. Klasse: Rechenschritte, Hunderter/Zehner/Einer und Zahlenmauern.","mathe"],
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
     ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
@@ -906,7 +907,7 @@ async function renderTopic(id, tab, sub) {
     ueben: topic.uebungen.length,
     pruefung: topic.pruefungen.length,
     material: topic.quellen.length,
-    spiel: topic.lernspiel?.typ === "wortschatz" ? 1 : topic.lernspiel?.aufgaben?.length ?? 0,
+    spiel: ["wortschatz", "recheninsel"].includes(topic.lernspiel?.typ) ? 1 : topic.lernspiel?.aufgaben?.length ?? 0,
     aktiv: topic.aktiv ? 1 : 0,
   };
   view.innerHTML = `
@@ -947,7 +948,7 @@ async function tabAktiv(topic, body, sub) {
   body.innerHTML = '<p role="status">Übungen werden geladen …</p>';
   try {
     if (topic.aktiv?.typ === "plus-minus-1000") {
-      const { renderPlusMinus } = await import("./plus-minus-1000.js?v=1");
+      const { renderPlusMinus } = await import("./plus-minus-1000.js?v=2");
       if (body.isConnected) renderPlusMinus(topic, body, sub, { esc, store });
       return;
     }
@@ -1366,8 +1367,18 @@ const selfPoints = (el) => $$("[data-crit]:checked", el).reduce((s, x) => s + +x
 
 /* ----- Kurzes Lernspiel mit vorhandener Aufgabenbewertung ----- */
 
-async function tabLernspiel(topic, body) {
+async function tabLernspiel(topic, body, sub) {
   const game = topic.lernspiel;
+  if (game?.typ === "recheninsel") {
+    body.innerHTML = '<p role="status">Die Recheninsel wird geladen …</p>';
+    try {
+      const { renderRecheninsel } = await import("./recheninsel.js?v=1");
+      if (body.isConnected) renderRecheninsel(topic, body, sub, { esc, store });
+    } catch {
+      if (body.isConnected) body.innerHTML = '<p>Die Recheninsel konnte nicht geladen werden. Lade die Seite neu.</p>';
+    }
+    return;
+  }
   if (game?.typ === "wortschatz") {
     body.innerHTML = '<p role="status">Wörtchenspiel wird geladen …</p>';
     try {
