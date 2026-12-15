@@ -36,7 +36,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
   await page.reload();await page.locator('.ri-cards').waitFor();assert((await page.locator('.ri-note').allTextContents()).join(' ').includes('Zuletzt: Frosch-Sprung'));
   // Published deep links work; old trainer and goals remain available.
   for(const kind of ['schatz','mauer','sprung']){await page.goto(base+'/spiel/'+kind);await page.locator('.ri-play').waitFor();assert.equal(await page.locator('.ri-play h3').textContent(),{schatz:'Schatzinsel',mauer:'Roboter-Baustelle',sprung:'Frosch-Sprung'}[kind]);}
-  await page.goto(base+'/aktiv/plus');await page.locator('#pm-form').waitFor();await page.locator('a[href="#/t/mathe-plus-minus-1000/spiel"]').click();await page.locator('.ri-cards').waitFor();
+  await page.goto(base+'/aktiv/plus');await page.locator('#pm-form').waitFor();await page.locator('a[href="#/t/mathe-plus-minus-1000/spiel"]').filter({hasText:'Auf zur Recheninsel'}).click();await page.locator('.ri-cards').waitFor();
   assert.deepEqual(errors,[]);await checkSize();await page.close();
  }
  console.log('✓ Three island games: complete rounds at 1280/390/320px, dark mode, retries, hints/reveal, both arithmetic signs, brick placement, jump selection, profile isolation, persistence, backup and deep links.');
