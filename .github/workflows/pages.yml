@@ -81,6 +81,10 @@ jobs:
         run: node tools/test_mathe_tricks.cjs
       - name: Check primary German and exact spelling
         run: node tools/test_deutsch_primar.cjs
+      - name: Check primary addition, subtraction and number walls
+        run: node tools/test_plus_minus_1000.cjs
+      - name: Check guided primary arithmetic in Chromium
+        run: node tools/test_plus_minus_1000_browser.cjs
       - name: Check German grades five and six
         run: node tools/test_deutsch_56.cjs
       - name: Check grade-five NMG space learning material

@@ -208,3 +208,11 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 ### Physics Visual Labs 2.1
 
 [22 interaktive Physikmodelle](https://michifrey.github.io/learn/#/physiklabor/newton) in vier Fachbereichen, gemeinsame Visual-Labs-Oberfläche mit Live-Werten, Experimenten, Formeln und expliziten Modellgrenzen. Details: [Visual Labs](docs/visual-labs.md). Tests: `node tools/test_physics_visual_labs.cjs`.
+
+## Mathematik 3. Klasse: Plus und Minus bis 1’000
+
+[Lernpaket öffnen](https://michifrey.github.io/learn/#/t/mathe-plus-minus-1000/lernen): drei originale schulische Lernziele, 37 Übungen, 14 zusätzliche Lernkarten sowie Mini-Probe (15 Minuten / 12 Punkte) und Schulprobe (45 Minuten / 56 Punkte). Geführter Trainer mit fünf Aufgaben pro Runde, drei Niveaus, zwei Rechenwegen, H/Z/E-Zerlegung, Tipp, Gegenprobe und Zahlenmauern. Neue Aufgaben bleiben im Zahlenraum bis 1’000. Die schwierige Zahlenmauer mit unbekannter unterer Mitte wird im Lernkapitel und in den Übungen erklärt.
+
+Das siebenseitige PDF im Materialbereich enthält Lernspick, vier kurze Übungsblätter und Lösungen. Die benoteten Originalfotos bleiben privat. Fortschritt der geführten Übungen wird pro aktivem Profil lokal gespeichert und kann mit dem bestehenden verschlüsselten Profil-Backup gesichert werden.
+
+Erzeugen: `python3 tools/build_plus_minus_1000.py`, danach `python3 tools/validate.py --fix`. Prüfen: `node tools/test_plus_minus_1000.cjs` und `node tools/test_plus_minus_1000_browser.cjs`.

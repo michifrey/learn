@@ -257,6 +257,14 @@ def main():
                 err(w, "aktiv: Simulator-Zuordnung für jedes Lernziel erforderlich")
             elif any(route not in supported for route in routes.values()):
                 err(w, "aktiv: unbekannter Pythagoras-Simulator")
+        elif active and active.get("typ") == "plus-minus-1000":
+            if not active.get("titel"):
+                err(w, "aktiv: Titel erforderlich")
+            routes = active.get("zielRouten", {})
+            if not isinstance(routes, dict) or set(routes) != lz_ids:
+                err(w, "aktiv: Trainer-Zuordnung für jedes Lernziel erforderlich")
+            elif any(route not in {"plus", "minus", "mauer"} for route in routes.values()):
+                err(w, "aktiv: unbekannter Plus-Minus-Trainer")
         elif active:
             if not active.get("titel"):
                 err(w, "aktiv: Titel erforderlich")

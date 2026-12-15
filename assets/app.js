@@ -440,6 +440,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
+    ["#/t/mathe-plus-minus-1000/aktiv/plus","Plus und Minus bis 1’000","3. Klasse: Rechenschritte, Hunderter/Zehner/Einer und Zahlenmauern.","mathe"],
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
     ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
     ["#/physiklabor/circle","Mechaniklabor","Zentripetalkraft, Corioliseffekt und Flugbahnen.","nmg"],
@@ -945,6 +946,11 @@ async function renderTopic(id, tab, sub) {
 async function tabAktiv(topic, body, sub) {
   body.innerHTML = '<p role="status">Übungen werden geladen …</p>';
   try {
+    if (topic.aktiv?.typ === "plus-minus-1000") {
+      const { renderPlusMinus } = await import("./plus-minus-1000.js?v=1");
+      if (body.isConnected) renderPlusMinus(topic, body, sub, { esc, store });
+      return;
+    }
     if (topic.aktiv?.typ === "pythagoras") {
       const { renderPythagorasLab } = await import("./pythagoras-labor.js?v=1");
       if (body.isConnected) renderPythagorasLab(topic, body, sub, { esc });
@@ -1088,7 +1094,7 @@ function tabZiele(topic, body) {
             </summary>
             <div class="lz__answer">${fmt(lz.antwort)}${videoLinksHTML(lz.videos)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
               <div class="lz__links">
-                ${topic.aktiv?.typ === "pythagoras" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "dreieck")}">Simulator öffnen</a>` : topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>${lz.id === "4" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/zeitmodell">Zeitzonen-Modell mit Reglern</a>` : lz.id === "1" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/sonnensystem">Sonnensystem-Simulator</a>` : ""}` : ""}
+                ${topic.aktiv?.typ === "plus-minus-1000" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "plus")}">Schritt für Schritt üben</a>` : topic.aktiv?.typ === "pythagoras" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "dreieck")}">Simulator öffnen</a>` : topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>${lz.id === "4" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/zeitmodell">Zeitzonen-Modell mit Reglern</a>` : lz.id === "1" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/sonnensystem">Sonnensystem-Simulator</a>` : ""}` : ""}
                 ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}
               </div>
