@@ -23,9 +23,34 @@ const impact=(m1,m2,u1,u2,e)=>({v1:(m1*u1+m2*u2-m2*e*(u1-u2))/(m1+m2),v2:(m1*u1+
 const circuit=(U,r1,r2,parallel,closed=true)=>{const req=parallel?1/(1/r1+1/r2):r1+r2,I=closed?U/req:0;return {req,I,i1:parallel?(closed?U/r1:0):I,i2:parallel?(closed?U/r2:0):I,P:U*I}};
 const wave=(x,t,f,v)=>Math.sin(2*PI*f*(t-x/v));
 const colour=w=>{let r=0,g=0,b=0;if(w<440){r=(440-w)/60;b=1}else if(w<490){g=(w-440)/50;b=1}else if(w<510){g=1;b=(510-w)/20}else if(w<580){r=(w-510)/70;g=1}else if(w<645){r=1;g=(645-w)/65}else r=1;return `rgb(${[r,g,b].map(x=>Math.round(255*clamp(x,0,1))).join(",")})`};
-const wire=(U,i,parallel=false,closed=true,t=0)=>{let s=line(100,75,240,75)+line(400,75,540,75)+line(540,75,540,265)+line(540,265,100,265)+line(100,265,100,185)+line(100,150,100,75)+line(83,150,117,150,"#bd3944",4)+line(90,185,110,185,"#bd3944",4)+txt(20,170,fmt(U)+" V")+rect(240,60,160,30,"#e9b65a")+txt(272,50,"R₁");if(parallel)s+=line(200,75,200,170)+line(200,170,240,170)+rect(240,155,160,30,"#e9b65a")+line(400,170,440,170)+line(440,170,440,75)+txt(290,145,"R₂");if(!closed)s+=rect(465,63,66,24,"#e5eef5")+line(470,75,520,55,R,3);if(i>0){s+=arrow(200,285,150,285,C,"I");s+='<g data-current="conventional">';for(let j=0;j<7;j++){const x=520-((j*60+t*70)%400);s+=dot(x,265,5,C)}s+="</g>";}return s+txt(210,315,"Konventionelle Stromrichtung: "+fmt(i)+" A")};
+const wire=(U,i,parallel=false,closed=true,t=0,q=null)=>{
+ let s=line(100,265,100,185)+line(100,150,100,75)+line(83,150,117,150,R,4)+line(90,185,110,185,R,4)+txt(123,151,"+",R)+txt(123,190,"−")+txt(20,170,fmt(U)+" V")+line(540,75,540,265)+line(540,265,100,265);
+ const resistor=(x,y,label)=>rect(x,y-15,100,30,"#e9b65a")+txt(x+36,y-23,label);
+ if(q&&parallel){
+  s+=line(100,75,250,75)+resistor(250,75,"R₁")+line(350,75,540,75)+line(190,75,190,170)+line(190,170,250,170)+resistor(250,170,"R₂")+line(350,170,440,170)+line(440,170,440,75)+dot(190,75,4)+dot(440,75,4);
+  if(i>0){
+   const L=v=>20+40*v/i;
+   s+='<g data-branch="r1">'+arrow(365,75,365+L(q.i1),75,C)+'</g><g data-branch="r2">'+arrow(365,170,365+L(q.i2),170,B)+'</g>';
+  }
+  s+=txt(230,111,"I₁ = "+fmt(q.i1)+" A",C)+txt(230,206,"I₂ = "+fmt(q.i2)+" A",B);
+ }else if(q){
+  s+=line(100,75,190,75)+resistor(190,75,"R₁")+line(290,75,340,75)+resistor(340,75,"R₂")+line(440,75,540,75);
+  if(i>0)s+='<g data-branch="r1">'+arrow(145,75,180,75,C)+'</g><g data-branch="r2">'+arrow(300,75,335,75,C)+'</g>';
+  s+=txt(185,112,"I₁ = "+fmt(q.i1)+" A")+txt(335,112,"I₂ = "+fmt(q.i2)+" A");
+ }else{
+  s+=line(100,75,240,75)+resistor(240,75,"R")+line(340,75,465,75)+line(520,75,540,75)+dot(465,75,3)+dot(520,75,3)+line(465,75,520,closed?75:48,R,3)+txt(445,112,closed?"Geschlossen":"Offen");
+ }
+ if(i>0){s+=arrow(200,285,150,285,C,"I");s+='<g data-current="conventional">';for(let j=0;j<7;j++){const x=520-((j*60+t*70)%400);s+=dot(x,265,5,C)}s+="</g>";}
+ return s+txt(185,315,"Konventionelle Stromrichtung: "+fmt(i)+" A");
+};
 export const LABS=[
-{"id":"newton","group":"Mechanik","name":"Newtonsche Gesetze und Trägheit","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":4,"unit":"kg"},{"key":"F","label":"Äussere Kraft","min":0,"max":30,"step":1,"value":12,"unit":"N"},{"key":"v","label":"Startgeschwindigkeit","min":0,"max":5,"step":0.5,"value":1,"unit":"m/s"}],"duration":6,"formula":"ΣF = m · a; v = v₀ + at; F₁₂ = −F₂₁","explain":"Ohne resultierende Kraft bleibt die Geschwindigkeit konstant. Eine Kraft ändert die Bewegung; Gegenkräfte wirken auf verschiedene Körper.","limit":"Reibungsfreie horizontale Bewegung, konstante Kraft. Gegenkraft wirkt auf den Kraftgeber, nicht auf denselben Körper.","experiment":"Setze F auf null und ändere die Masse. Ändert sich die Geschwindigkeit?","answer":"Nein. Ohne resultierende Kraft bleibt v konstant; bei gleicher Kraft halbiert doppelte Masse die Beschleunigung.","solve":function solve(s,t){let a=s.F/s.m,v=s.v+a*t,x=s.v*t+a*t*t/2,px=65+470*x/Math.max(1,s.v*6+a*18);return {stats:[stat("Beschleunigung",a,"m/s²"),stat("Geschwindigkeit",v,"m/s"),stat("Weg",x,"m"),stat("Gegenkraft",-s.F,"N")],scene:line(30,245,610,245)+rect(65+470*x/Math.max(1,s.v*6+a*18),175,75,60)+dot(90+470*x/Math.max(1,s.v*6+a*18),240,10)+dot(125+470*x/Math.max(1,s.v*6+a*18),240,10)+arrow(px+37,150,Math.min(615,px+37+Math.min(80,s.F*3)),150,R,"F")+txt(25,40,"Kraft und Bewegung · Seitenansicht")+txt(25,300,"Weg: "+fmt(x)+" m · v: "+fmt(v)+" m/s")}}},
+{"id":"newton","group":"Mechanik","name":"Newtonsche Gesetze und Trägheit","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":4,"unit":"kg"},{"key":"F","label":"Äussere Kraft","min":0,"max":30,"step":1,"value":12,"unit":"N"},{"key":"v","label":"Startgeschwindigkeit","min":0,"max":5,"step":0.5,"value":1,"unit":"m/s"}],"duration":6,"formula":"ΣF = m · a; v = v₀ + at; F₁₂ = −F₂₁","explain":"Ohne resultierende Kraft bleibt die Geschwindigkeit konstant. Eine Kraft ändert die Bewegung; Gegenkräfte wirken auf verschiedene Körper.","limit":"Reibungsfreie horizontale Bewegung von B, konstante Kraft. Oben separate schematische Wechselwirkung mit dem Kraftgeber A; dessen Bewegung wird nicht berechnet.","experiment":"Setze F auf null und ändere die Masse. Ändert sich die Geschwindigkeit?","answer":"Nein. Ohne resultierende Kraft bleibt v konstant; bei gleicher Kraft halbiert doppelte Masse die Beschleunigung.","solve":function solve(s,t){
+ const a=s.F/s.m,v=s.v+a*t,x=s.v*t+a*t*t/2,px=75+410*x/Math.max(1,s.v*6+a*18),L=2.4*s.F;
+ let scene=txt(25,28,"Newton III · Wechselwirkung zweier Körper")+rect(235,52,85,55,O)+rect(320,52,85,55,C)+txt(250,84,"A: Geber")+txt(336,84,"B: Wagen");
+ if(s.F>0)scene+='<g data-force="on-a">'+arrow(235,80,235-L,80,O,"F auf A")+'</g><g data-force="on-b">'+arrow(405,80,405+L,80,R,"F auf B")+'</g>';
+ scene+=txt(25,135,"Gleich gross, entgegengesetzt, auf verschiedene Körper.")+line(25,152,615,152,"#afc4d5",1,"4 5")+txt(25,178,"Newton I + II · Bewegung von B")+line(30,267,610,267)+rect(px,207,75,50)+dot(px+20,262,9)+dot(px+55,262,9)+arrow(px+37,198,px+37+L,198,R,"F")+txt(25,309,"Weg: "+fmt(x)+" m · v: "+fmt(v)+" m/s");
+ return {stats:[stat("Beschleunigung",a,"m/s²"),stat("Geschwindigkeit",v,"m/s"),stat("Weg",x,"m"),stat("Gegenkraft auf A",-s.F,"N")],scene};
+}},
 {"id":"centrifugal","group":"Mechanik","name":"Zentrifugalkraft","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":3,"unit":"kg"},{"key":"r","label":"Radius","min":0.5,"max":5,"step":0.5,"value":2,"unit":"m"},{"key":"w","label":"Winkelgeschwindigkeit","min":0,"max":3,"step":0.1,"value":1.5,"unit":"rad/s"}],"duration":8,"formula":"Fzf = mω²r; Fz = mω²r","explain":"Im mitrotierenden System wirkt die Zentrifugalkraft als Scheinkraft nach aussen. Im Inertialsystem ist nur die reale resultierende Zentripetalkraft nach innen nötig.","limit":"Gleichförmige Rotation; Körper ruht relativ zur Scheibe. Im Inertialsystem wirkt die reale radiale Kraft, im mitrotierenden System zusätzlich die Scheinkraft. Pfeile schematisch.","experiment":"Verdopple ω. Was passiert mit der Kraft?","answer":"Sie vervierfacht sich.","solve":function solve(s,t){
  const f=s.m*s.w*s.w*s.r,rad=34+9*s.r,ang=s.w*t;
  const panel=(cx,angle,rotating)=>{
@@ -40,28 +65,53 @@ export const LABS=[
  };
  return {stats:[stat("Zentrifugalkraft (rotierend)",f,"N"),stat("Zentripetalkraft",f,"N"),stat("Bahngeschwindigkeit (inertial)",s.w*s.r,"m/s"),stat("Relativgeschwindigkeit (rotierend)",0,"m/s")],scene:txt(20,28,"Inertialsystem (von aussen)")+txt(340,28,"Mitrotierendes System")+line(320,42,320,280,"#afc4d5",1,"4 5")+panel(160,ang,false)+panel(480,0,true)+txt(24,263,"Körper bewegt sich auf der Kreisbahn")+txt(344,263,"Körper bleibt relativ zur Scheibe in Ruhe")+txt(24,290,"Rot: reale Kraft nach innen",R)+txt(344,290,"Orange: Scheinkraft nach aussen",O)+txt(24,318,"Kraftpfeile schematisch; gleiche Modellzeit in beiden Ansichten.")};
 }},
-{"id":"friction","group":"Mechanik","name":"Reibung, Haftung und Bremsweg","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":5,"unit":"kg"},{"key":"mu","label":"Haftreibungszahl","min":0.1,"max":0.9,"step":0.05,"value":0.5,"unit":""},{"key":"F","label":"Zugkraft","min":0,"max":100,"step":1,"value":20,"unit":"N"},{"key":"v","label":"Brems-Starttempo","min":1,"max":30,"step":1,"value":15,"unit":"m/s"}],"duration":6,"formula":"FHaft,max = μs mg; μk = 0,8 μs; sB = v₀²/(2 μk g)","explain":"Haftreibung passt sich bis zur Grenze an. Beim Gleiten wirkt Gleitreibung entgegen der Bewegung. Bremsweg wächst quadratisch mit dem Tempo.","limit":"Ebene, konstante Reibung; Gleitreibungszahl als Modell 0,8 × Haftreibungszahl; ohne Reaktionsweg, kein reales Fahrzeugmodell.","experiment":"Verdopple die Brems-Startgeschwindigkeit.","answer":"Der ideale Bremsweg vervierfacht sich.","solve":function solve(s,t){const h=s.mu*s.m*G,k=.8*h,slip=s.F>h,a=slip?(s.F-k)/s.m:0,b=.8*s.mu*G,u=Math.min(t,s.v/b),x=s.v*u-b*u*u/2,d=s.v*s.v/(2*b);return {stats:[stat("Haftgrenze",h,"N"),stat("Reibung beim Ziehen",slip?k:s.F,"N"),stat("Beschleunigung beim Ziehen",a,"m/s²"),stat("Bremsweg",d,"m"),stat("Bremstempo",Math.max(0,s.v-b*t),"m/s")],scene:txt(20,35,slip?"Zugversuch: gleitet":"Zugversuch: haftet")+rect(265,65,100,65)+line(20,135,620,135)+arrow(365,95,365+Math.min(130,s.F*1.3),95,C,"Zug")+arrow(265,95,265-Math.min(130,(slip?k:s.F)*1.3),95,R,"Reibung")+txt(20,185,"Separater Bremsversuch")+line(40,260,600,260)+rect(45+480*x/d,205,65,45)+txt(20,305,"Bremsstrecke: "+fmt(x)+" / "+fmt(d)+" m")}}},
+{"id":"friction","group":"Mechanik","name":"Reibung, Haftung und Bremsweg","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":5,"unit":"kg"},{"key":"mu","label":"Haftreibungszahl","min":0.1,"max":0.9,"step":0.05,"value":0.5,"unit":""},{"key":"F","label":"Zugkraft","min":0,"max":100,"step":1,"value":20,"unit":"N"},{"key":"v","label":"Brems-Starttempo","min":1,"max":30,"step":1,"value":15,"unit":"m/s"}],"duration":6,"formula":"FHaft,max = μs mg; μk = 0,8 μs; sB = v₀²/(2 μk g)","explain":"Haftreibung passt sich bis zur Grenze an. Beim Gleiten wirkt Gleitreibung entgegen der Bewegung. Bremsweg wächst quadratisch mit dem Tempo.","limit":"Ebene, konstante Reibung; Gleitreibungszahl als Modell 0,8 × Haftreibungszahl; ohne Reaktionsweg, kein reales Fahrzeugmodell. Gezeigt werden die ersten 6 s der Bremsung; sie kann länger dauern.","experiment":"Verdopple die Brems-Startgeschwindigkeit.","answer":"Der ideale Bremsweg vervierfacht sich.","solve":function solve(s,t){const h=s.mu*s.m*G,k=.8*h,slip=s.F>h,a=slip?(s.F-k)/s.m:0,b=.8*s.mu*G,u=Math.min(t,s.v/b),x=s.v*u-b*u*u/2,d=s.v*s.v/(2*b);return {stats:[stat("Haftgrenze",h,"N"),stat("Reibung beim Ziehen",slip?k:s.F,"N"),stat("Beschleunigung beim Ziehen",a,"m/s²"),stat("Bremsweg",d,"m"),stat("Bremstempo",Math.max(0,s.v-b*t),"m/s"),stat("Zeit bis Stillstand",s.v/b,"s")],scene:txt(20,35,slip?"Kraftbilanz: gleitet":"Kraftbilanz: haftet")+rect(265,65,100,65)+line(20,135,620,135)+arrow(365,95,365+Math.min(130,s.F*1.3),95,C,"Zug")+arrow(265,95,265-Math.min(130,(slip?k:s.F)*1.3),95,R,"Reibung")+txt(20,185,"Separater Bremsversuch")+line(40,260,600,260)+rect(45+480*x/d,205,65,45)+txt(20,305,"Bremsstrecke: "+fmt(x)+" / "+fmt(d)+" m")}}},
 {"id":"drag","group":"Mechanik","name":"Freier Fall mit Luftwiderstand","params":[{"key":"m","label":"Masse","min":0.5,"max":10,"step":0.5,"value":2,"unit":"kg"},{"key":"k","label":"Quadratischer Widerstandskoeffizient","min":0,"max":0.5,"step":0.025,"value":0.15,"unit":"kg/m"}],"duration":8,"formula":"F = mg − kv²; v∞ = √(mg/k)","explain":"Mit steigender Fallgeschwindigkeit wächst der Widerstand. Bei Kräftegleichgewicht bleibt die Fallgeschwindigkeit konstant.","limit":"Start aus Ruhe, konstantes g und k, Fall ohne Boden; k=0 entspricht Vakuum.","experiment":"Erhöhe den Widerstand und vergleiche mit der Vakuumkurve.","answer":"Die Endgeschwindigkeit sinkt; der Körper fällt langsamer als im Vakuum.","solve":function solve(s,t){const a=drag(s.m,s.k,t);return {stats:[stat("Falltempo",a.v,"m/s"),stat("Fallstrecke",a.x,"m"),stat("Endgeschwindigkeit",a.terminal??"Keine endliche","m/s"),stat("Luftwiderstand",s.k*a.v*a.v,"N")],scene:plot([[x=>G*x,C,"Vakuum"],[x=>drag(s.m,s.k,x).v,R,"Mit Luft"]],8,0,80,"Zeit (s)","Geschwindigkeit (m/s)",t)}}},
 {"id":"pendulum","group":"Mechanik","name":"Pendel und Resonanz","params":[{"key":"L","label":"Pendellänge","min":0.5,"max":3,"step":0.1,"value":1,"unit":"m"},{"key":"f","label":"Anregungsfrequenz","min":0.1,"max":1.5,"step":0.05,"value":0.5,"unit":"Hz"},{"key":"z","label":"Dämpfungsgrad","min":0.05,"max":0.5,"step":0.05,"value":0.15,"unit":""}],"duration":12,"formula":"f₀ = √(g/L)/(2π); A/Astat = 1/√((1−r²)²+(2ζr)²)","explain":"Die Eigenfrequenz hängt von der Länge ab. Eine periodische Anregung nahe der Eigenfrequenz kann die Amplitude stark erhöhen.","limit":"Kleinwinkelnäherung, stationäre lineare erzwungene Schwingung, keine Einschwingphase; statische Winkelauslenkung 1°.","experiment":"Stelle die Anregung nahe der Eigenfrequenz ein.","answer":"Die Amplitude steigt; Dämpfung begrenzt die Resonanz.","solve":function solve(s,t){const f0=Math.sqrt(G/s.L)/(2*PI),r=s.f/f0,A=1/Math.hypot(1-r*r,2*s.z*r),phase=Math.atan2(2*s.z*r,1-r*r),ang=A*PI/180*Math.sin(2*PI*s.f*t-phase),len=130+s.L*25,x=320+len*Math.sin(ang),y=50+len*Math.cos(ang);return {stats:[stat("Eigenfrequenz",f0,"Hz"),stat("Eigenperiode",1/f0,"s"),stat("Winkelamplitude",A,"°"),stat("Momentaner Winkel",ang*180/PI,"°")],scene:line(220,50,420,50)+line(320,50,320,290,"#7896ad",1,"4 4")+line(320,50,x,y)+dot(x,y,20)+dot(320,50,5)+txt(20,30,"Stationäre angeregte Pendelschwingung")+txt(20,315,"Amplitude: "+fmt(A)+"°")}}},
 {"id":"collision","group":"Mechanik","name":"Impuls und Kollisionen","params":[{"key":"m1","label":"Masse A","min":1,"max":8,"step":1,"value":3,"unit":"kg"},{"key":"m2","label":"Masse B","min":1,"max":8,"step":1,"value":2,"unit":"kg"},{"key":"u1","label":"Tempo A vor Stoss","min":1,"max":8,"step":0.5,"value":4,"unit":"m/s"},{"key":"u2","label":"Tempo B vor Stoss","min":-4,"max":0,"step":0.5,"value":-1,"unit":"m/s"},{"key":"e","label":"Stosszahl","min":0,"max":1,"step":0.1,"value":1,"unit":""}],"duration":4,"formula":"p = m₁v₁ + m₂v₂; v₂′−v₁′ = e(v₁−v₂)","explain":"Der Gesamtimpuls bleibt beim isolierten Stoss erhalten. Bei e=1 bleibt auch kinetische Energie erhalten; bei e&lt;1 wird ein Teil umgewandelt.","limit":"Eindimensionaler idealer momentaner Stoss bei t=2 s; Darstellung normiert, keine Verformungsberechnung.","experiment":"Setze e auf 0 und danach auf 1.","answer":"Bei e=0 haben beide nach dem Stoss dieselbe Geschwindigkeit; bei e=1 bleibt kinetische Energie erhalten.","solve":function solve(s,t){const {v1,v2}=impact(s.m1,s.m2,s.u1,s.u2,s.e),p0=s.m1*s.u1+s.m2*s.u2,E0=(s.m1*s.u1*s.u1+s.m2*s.u2*s.u2)/2,E1=(s.m1*v1*v1+s.m2*v2*v2)/2,k=12,x1=300+k*(t<2?s.u1*(t-2):v1*(t-2)),x2=340+k*(t<2?s.u2*(t-2):v2*(t-2));return {stats:[stat("Impuls vorher",p0,"kg·m/s"),stat("Impuls nachher",s.m1*v1+s.m2*v2,"kg·m/s"),stat("vA nachher",v1,"m/s"),stat("vB nachher",v2,"m/s"),stat("Energie umgewandelt",Math.max(0,E0-E1),"J")],scene:line(20,240,620,240)+rect(x1-20,160,40,65,C)+rect(x2-20,160,40,65,O)+txt(x1-8,150,"A")+txt(x2-8,150,"B")+txt(20,35,t<2?"Vor dem Stoss":"Nach dem Stoss")+txt(20,300,"Impuls vorher = Impuls nachher")}}},
-{"id":"lever","group":"Mechanik","name":"Hebel und Drehmoment","params":[{"key":"F1","label":"Kraft links","min":0,"max":100,"step":5,"value":40,"unit":"N"},{"key":"r1","label":"Hebelarm links","min":0.5,"max":3,"step":0.1,"value":1.5,"unit":"m"},{"key":"F2","label":"Kraft rechts","min":0,"max":100,"step":5,"value":60,"unit":"N"},{"key":"r2","label":"Hebelarm rechts","min":0.5,"max":3,"step":0.1,"value":1,"unit":"m"}],"duration":0,"formula":"M = F · r; Mnetto = F₂r₂ − F₁r₁ (Uhrzeigersinn positiv)","explain":"Ein längerer Hebelarm vergrössert das Drehmoment. Gleichgewicht besteht bei gleich grossen entgegengesetzten Momenten.","limit":"Statischer masseloser Hebel, senkrechte Kräfte, reibungsfreies Lager; keine dynamische Rotation.","experiment":"Halbiere links die Kraft und verdopple den Hebelarm.","answer":"Das linke Drehmoment bleibt gleich.","solve":function solve(s){const l=s.F1*s.r1,r=s.F2*s.r2,x=320-80*s.r1,X=320+80*s.r2;return {stats:[stat("Moment links",l,"N·m"),stat("Moment rechts",r,"N·m"),stat("Nettomoment",r-l,"N·m"),stat("Zustand",Math.abs(r-l)<1e-8?"Gleichgewicht":r>l?"Rechts überwiegt":"Links überwiegt")],scene:line(60,165,580,165,"#3e5a72",12)+`<path d="M320 168L275 245H365Z" fill="#8099ae"/>`+arrow(x,55,x,55+s.F1,R,"F₁")+arrow(X,55,X,55+s.F2,R,"F₂")+txt(x,205,fmt(s.r1)+" m")+txt(X-30,205,fmt(s.r2)+" m")+txt(20,300,"Statische Momentenbilanz")}}},
+{"id":"lever","group":"Mechanik","name":"Hebel und Drehmoment","params":[{"key":"F1","label":"Kraft links","min":0,"max":100,"step":5,"value":40,"unit":"N"},{"key":"r1","label":"Hebelarm links","min":0.5,"max":3,"step":0.1,"value":1.5,"unit":"m"},{"key":"F2","label":"Kraft rechts","min":0,"max":100,"step":5,"value":60,"unit":"N"},{"key":"r2","label":"Hebelarm rechts","min":0.5,"max":3,"step":0.1,"value":1,"unit":"m"}],"duration":0,"formula":"M = F · r; Mnetto = F₂r₂ − F₁r₁ (Uhrzeigersinn positiv)","explain":"Ein längerer Hebelarm vergrössert das Drehmoment. Gleichgewicht besteht bei gleich grossen entgegengesetzten Momenten.","limit":"Statischer masseloser Hebel, senkrechte Kräfte, reibungsfreies Lager; keine dynamische Rotation.","experiment":"Halbiere links die Kraft und verdopple den Hebelarm.","answer":"Das linke Drehmoment bleibt gleich.","solve":function solve(s){const l=s.F1*s.r1,r=s.F2*s.r2,x=320-80*s.r1,X=320+80*s.r2;return {stats:[stat("Moment links",l,"N·m"),stat("Moment rechts",r,"N·m"),stat("Nettomoment",r-l,"N·m"),stat("Zustand",Math.abs(r-l)<1e-8?"Gleichgewicht":r>l?"Rechts überwiegt":"Links überwiegt")],scene:line(60,165,580,165,"#3e5a72",12)+`<path d="M320 168L275 245H365Z" fill="#8099ae"/>`+arrow(x,165-s.F1,x,165,R,"F₁")+arrow(X,165-s.F2,X,165,R,"F₂")+txt(x,205,fmt(s.r1)+" m")+txt(X-30,205,fmt(s.r2)+" m")+txt(20,300,"Statische Momentenbilanz")}}},
 {"id":"energy","group":"Mechanik","name":"Energieerhaltung","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":3,"unit":"kg"},{"key":"h","label":"Starthöhe","min":1,"max":20,"step":1,"value":10,"unit":"m"}],"duration":4,"formula":"Epot = mgh; Ekin = ½mv²; Egesamt = konstant","explain":"Beim Fall wird Lageenergie in Bewegungsenergie umgewandelt. Im idealen System bleibt die Summe konstant.","limit":"Fall aus Ruhe ohne Widerstand bis zum Boden; nach Erreichen nur Zustand unmittelbar vor Aufprall.","experiment":"Ändere die Masse. Wie ändert sich die Aufprallgeschwindigkeit?","answer":"Sie bleibt bei gleicher Höhe gleich; die Energien wachsen proportional zur Masse.","solve":function solve(s,t){const u=Math.min(t,Math.sqrt(2*s.h/G)),h=Math.max(0,s.h-G*u*u/2),ep=s.m*G*h,ek=s.m*(G*u)**2/2,E=s.m*G*s.h;return {stats:[stat("Lageenergie",ep,"J"),stat("Bewegungsenergie",ek,"J"),stat("Gesamtenergie",E,"J"),stat("Tempo",G*u,"m/s")],scene:bars([["Lageenergie",ep,C],["Bewegungsenergie",ek,R],["Gesamtenergie",E,B]],E,"J")+txt(20,310,"Höhe: "+fmt(h)+" m")}}},
 {"id":"circuit","group":"Elektrizität und Magnetismus","name":"Elektrische Stromkreise","params":[{"key":"U","label":"Quellspannung","min":0,"max":12,"step":0.5,"value":6,"unit":"V"},{"key":"R","label":"Widerstand","min":1,"max":100,"step":1,"value":12,"unit":"Ω"},{"key":"closed","label":"Schalter: 0 offen / 1 geschlossen","min":0,"max":1,"step":1,"value":1,"unit":""}],"duration":6,"formula":"I = U/R (geschlossen); I = 0 (offen)","explain":"Ein geschlossener Stromkreis ermöglicht einen Strom durch den Widerstand. Ein geöffneter Schalter unterbricht ihn.","limit":"Ideale Gleichspannungsquelle und ohmscher Widerstand; keine realen Versuche mit Netzspannung.","experiment":"Öffne den Schalter bei unveränderter Spannung.","answer":"Der Strom und die Leistung am Widerstand werden null.","solve":function solve(s,t){const I=s.closed?s.U/s.R:0;return {stats:[stat("Strom",I,"A"),stat("Leistung",s.U*I,"W")],scene:wire(s.U,I,false,!!s.closed,t)}}},
 {"id":"ohm","group":"Elektrizität und Magnetismus","name":"Ohmsches Gesetz","params":[{"key":"U","label":"Spannung","min":0,"max":12,"step":0.5,"value":6,"unit":"V"},{"key":"R","label":"Widerstand","min":1,"max":50,"step":1,"value":10,"unit":"Ω"}],"duration":0,"formula":"U = RI; P = UI","explain":"Bei konstantem ohmschem Widerstand wächst der Strom proportional zur Spannung.","limit":"Konstanter temperaturunabhängiger Widerstand, ideale Gleichspannung.","experiment":"Verdopple R bei gleicher Spannung.","answer":"Der Strom halbiert sich.","solve":function solve(s){return {stats:[stat("Strom",s.U/s.R,"A"),stat("Leistung",s.U*s.U/s.R,"W")],scene:plot([[x=>x/s.R,C,"Kennlinie"]],12,0,12/s.R,"Spannung (V)","Strom (A)",s.U)}}},
-{"id":"series","group":"Elektrizität und Magnetismus","name":"Reihen- und Parallelschaltung","params":[{"key":"U","label":"Spannung","min":0,"max":12,"step":0.5,"value":6,"unit":"V"},{"key":"r1","label":"Widerstand R₁","min":1,"max":50,"step":1,"value":10,"unit":"Ω"},{"key":"r2","label":"Widerstand R₂","min":1,"max":50,"step":1,"value":20,"unit":"Ω"},{"key":"parallel","label":"Schaltung: 0 Reihe / 1 parallel","min":0,"max":1,"step":1,"value":1,"unit":""}],"duration":0,"formula":"Reihe: Rges = R₁+R₂; parallel: 1/Rges = 1/R₁+1/R₂","explain":"In Reihe fliesst derselbe Strom durch beide Widerstände. Parallel liegt an beiden dieselbe Spannung; Teilströme addieren sich.","limit":"Ideale Gleichspannungsquelle, zwei ohmsche Widerstände.","experiment":"Wechsle bei gleichen Widerständen von Reihe zu parallel.","answer":"Der Gesamtwiderstand sinkt; der Gesamtstrom steigt.","solve":function solve(s){const q=circuit(s.U,s.r1,s.r2,!!s.parallel);let scene=wire(s.U,q.I,!!s.parallel,true,0);if(!s.parallel)scene+=rect(240,250,160,30,"#e9b65a")+txt(280,242,"R₂");return {stats:[stat("Gesamtwiderstand",q.req,"Ω"),stat("Gesamtstrom",q.I,"A"),stat("Strom R₁",q.i1,"A"),stat("Strom R₂",q.i2,"A"),stat("Spannung R₁",q.i1*s.r1,"V"),stat("Spannung R₂",q.i2*s.r2,"V")],scene}}},
+{"id":"series","group":"Elektrizität und Magnetismus","name":"Reihen- und Parallelschaltung","params":[{"key":"U","label":"Spannung","min":0,"max":12,"step":0.5,"value":6,"unit":"V"},{"key":"r1","label":"Widerstand R₁","min":1,"max":50,"step":1,"value":10,"unit":"Ω"},{"key":"r2","label":"Widerstand R₂","min":1,"max":50,"step":1,"value":20,"unit":"Ω"},{"key":"parallel","label":"Schaltung: 0 Reihe / 1 parallel","min":0,"max":1,"step":1,"value":1,"unit":""}],"duration":0,"formula":"Reihe: Rges = R₁+R₂; parallel: 1/Rges = 1/R₁+1/R₂","explain":"In Reihe fliesst derselbe Strom durch beide Widerstände. Parallel liegt an beiden dieselbe Spannung; Teilströme addieren sich.","limit":"Ideale Gleichspannungsquelle, zwei ohmsche Widerstände.","experiment":"Wechsle bei gleichen Widerständen von Reihe zu parallel.","answer":"Der Gesamtwiderstand sinkt; der Gesamtstrom steigt.","solve":function solve(s){const q=circuit(s.U,s.r1,s.r2,!!s.parallel);let scene=wire(s.U,q.I,!!s.parallel,true,0,q);return {stats:[stat("Gesamtwiderstand",q.req,"Ω"),stat("Gesamtstrom",q.I,"A"),stat("Strom R₁",q.i1,"A"),stat("Strom R₂",q.i2,"A"),stat("Spannung R₁",q.i1*s.r1,"V"),stat("Spannung R₂",q.i2*s.r2,"V")],scene}}},
 {"id":"magnetic","group":"Elektrizität und Magnetismus","name":"Magnetfelder","params":[{"key":"I","label":"Strom (Vorzeichen = Richtung)","min":-10,"max":10,"step":0.5,"value":5,"unit":"A"},{"key":"r","label":"Abstand vom Leiter","min":0.01,"max":0.2,"step":0.01,"value":0.05,"unit":"m"}],"duration":0,"formula":"B = μ₀I/(2πr); |B| = μ₀|I|/(2πr)","explain":"Um einen geraden stromdurchflossenen Leiter verlaufen Magnetfeldlinien kreisförmig. Die Stromrichtung bestimmt die Umlaufrichtung.","limit":"Unendlich langer gerader Leiter, Luft als Vakuumnäherung; Feldlinien symbolisch.","experiment":"Kehre das Vorzeichen des Stroms um.","answer":"Die Feldrichtung kehrt um; der Betrag bleibt gleich.","solve":function solve(s){const field=2e-7*Math.abs(s.I)/s.r;let scene=dot(320,170,22,"#d28b23")+txt(312,176,s.I>0?"•":s.I<0?"×":"0")+txt(20,30,"Querschnitt des Leiters · • heraus / × hinein");if(s.I!==0)for(let r=45;r<=135;r+=30){scene+=`<circle cx="320" cy="170" r="${r}" fill="none" stroke="${C}" stroke-width="2"/>`+arrow(320+r,170,320+r,170-(s.I>0?25:-25),C,"")}return {stats:[stat("Feldbetrag",field*1e6,"µT"),stat("Richtung",s.I>0?"Gegen Uhrzeiger":s.I<0?"Im Uhrzeiger":"Kein Feld")],scene:scene+line(320,170,320+25+s.r*600,170,"#36546d",1,"3 4")+dot(320+25+s.r*600,170,5,O)+txt(20,320,"Messabstand: "+fmt(s.r)+" m")}}},
 {"id":"induction","group":"Elektrizität und Magnetismus","name":"Elektromagnetische Induktion","params":[{"key":"N","label":"Windungen","min":10,"max":200,"step":10,"value":100,"unit":""},{"key":"B","label":"Magnetfeld","min":0.05,"max":1,"step":0.05,"value":0.3,"unit":"T"},{"key":"A","label":"Spulenfläche","min":0.01,"max":0.1,"step":0.01,"value":0.04,"unit":"m²"},{"key":"f","label":"Drehfrequenz","min":0.1,"max":3,"step":0.1,"value":1,"unit":"Hz"}],"duration":4,"formula":"Φ = BA cos(ωt); Uind = NBAω sin(ωt)","explain":"Eine Änderung des magnetischen Flusses induziert Spannung. Das Minuszeichen im Induktionsgesetz beschreibt die Lenzsche Regel.","limit":"Ideal drehende Spule im homogenen Feld, Leerlaufspannung ohne Last.","experiment":"Verdopple die Drehfrequenz.","answer":"Die maximale Induktionsspannung verdoppelt sich.","solve":function solve(s,t){const w=2*PI*s.f,peak=s.N*s.B*s.A*w;return {stats:[stat("Fluss pro Windung",s.B*s.A*Math.cos(w*t),"Wb"),stat("Induzierte Spannung",peak*Math.sin(w*t),"V"),stat("Spitzenspannung",peak,"V")],scene:plot([[x=>peak*Math.sin(w*x),C,"Induktionsspannung"]],4,-peak,peak,"Zeit (s)","Spannung (V)",t)}}},
 {"id":"doppler","group":"Wellen, Optik und Akustik","name":"Dopplereffekt","params":[{"key":"f","label":"Quellfrequenz","min":200,"max":1000,"step":25,"value":500,"unit":"Hz"},{"key":"v","label":"Quelltempo","min":0,"max":100,"step":5,"value":40,"unit":"m/s"}],"duration":6,"formula":"fvor = fc/(c−v); fhinter = fc/(c+v)","explain":"Vor einer sich bewegenden Quelle liegen Wellenfronten dichter beieinander. Hinter ihr liegen sie weiter auseinander.","limit":"Ruhende Beobachter, Quelle unter Schallgeschwindigkeit, c=343 m/s, kein Wind.","experiment":"Setze das Quelltempo auf null.","answer":"Beide Beobachter hören die Quellfrequenz.","solve":function(s,t){const c=343,scale=.45,x=320+(s.v*(t-3))*scale;let scene=txt(20,30,"Wellenfronten · Quelle bewegt sich nach rechts");for(let n=1;n<=6;n++){const dt=n*.13;scene+=`<circle cx="${x-s.v*dt*scale}" cy="170" r="${c*dt*scale}" fill="none" stroke="${C}" opacity=".7" stroke-width="2"/>`}return {stats:[stat("Frequenz voraus",s.f*c/(c-s.v),"Hz"),stat("Frequenz dahinter",s.f*c/(c+s.v),"Hz"),stat("Quellfrequenz",s.f,"Hz")],scene:scene+dot(x,170,12,O)+arrow(x,170,x+Math.min(70,s.v),170,R,"v")+txt(20,320,"Wellenfronten symbolisch, Frequenzen analytisch")}}},
 {"id":"interference","group":"Wellen, Optik und Akustik","name":"Interferenz","params":[{"key":"A","label":"Amplitude je Welle","min":0.5,"max":2,"step":0.1,"value":1,"unit":"rel."},{"key":"phase","label":"Phasenverschiebung","min":0,"max":360,"step":15,"value":180,"unit":"°"},{"key":"lambda","label":"Wellenlänge","min":0.5,"max":3,"step":0.1,"value":1,"unit":"m"}],"duration":6,"formula":"y = y₁+y₂; Ares = 2A |cos(Δφ/2)|","explain":"Wellen überlagern sich. Gleiche Phase verstärkt, Gegenphase kann vollständig auslöschen.","limit":"Zwei kohärente gleich starke sinusförmige Wellen gleicher Frequenz und Richtung, v=1 m/s.","experiment":"Vergleiche Phasenverschiebungen 0° und 180°.","answer":"0° ergibt doppelte Amplitude, 180° ergibt null.","solve":function solve(s,t){const phase=s.phase*PI/180,f=x=>s.A*Math.sin(2*PI*(x-t)/s.lambda),g=x=>s.A*Math.sin(2*PI*(x-t)/s.lambda+phase);return {stats:[stat("Resultierende Amplitude",2*s.A*Math.abs(Math.cos(phase/2)),"rel.")],scene:plot([[f,C,"Welle 1"],[g,O,"Welle 2"],[x=>f(x)+g(x),R,"Summe"]],6,-2*s.A,2*s.A,"Ort (m)","Auslenkung (rel.)")}}},
-{"id":"lens","group":"Wellen, Optik und Akustik","name":"Linsen und Brennpunkte","params":[{"key":"f","label":"Brennweite","min":5,"max":30,"step":1,"value":15,"unit":"cm"},{"key":"g","label":"Gegenstandsweite","min":5,"max":60,"step":1,"value":35,"unit":"cm"},{"key":"h","label":"Gegenstandshöhe","min":1,"max":10,"step":1,"value":4,"unit":"cm"}],"duration":0,"formula":"1/f = 1/g + 1/b; V = −b/g","explain":"Eine Sammellinse erzeugt bei g>f ein reelles umgekehrtes Bild, bei g<f ein virtuelles aufrechtes Bild. Bei g=f verlaufen ausgehende Strahlen parallel.","limit":"Dünne Sammellinse, paraxiale Näherung; Strahlbild mit begrenztem Sichtfeld.","experiment":"Verschiebe den Gegenstand innerhalb der Brennweite.","answer":"Das Bild wird virtuell, aufrecht und vergrössert.","solve":function solve(s){const b=s.g===s.f?null:s.f*s.g/(s.g-s.f),V=b===null?null:-b/s.g,sc= Math.min(4,240/Math.max(s.g,Math.min(Math.abs(b??0),100),s.f)),cx=320,cy=170,x=cx-s.g*sc,y=cy-s.h*sc,Y=cy+(s.h*sc)*230/(s.g*sc),rayY=y+(cy-y)*230/(s.f*sc);let scene=line(15,cy,625,cy)+line(cx,25,cx,310,C,5)+dot(cx+s.f*sc,cy,5,O)+dot(cx-s.f*sc,cy,5,O)+arrow(x,cy,x,y,R,"G")+line(x,y,cx,y,O)+line(cx,y,550,rayY,O)+line(x,y,cx,cy,B)+line(cx,cy,550,Y,B);if(b!==null&&Math.abs(b*sc)<280&&Math.abs(V*s.h*sc)<130){const bx=cx+b*sc,by=cy-V*s.h*sc;scene+=arrow(bx,cy,bx,by,C,"Bild");if(b<0)scene+=line(cx,y,bx,by,O,2,"4 4")+line(cx,cy,bx,by,B,2,"4 4")}return {stats:[stat("Bildweite",b??"∞","cm"),stat("Abbildungsmassstab",V??"–"),stat("Bildtyp",b===null?"Parallel":b>0?"Reell, umgekehrt":"Virtuell, aufrecht")],scene:scene+txt(20,32,"Sammellinse · Hauptstrahlen")}}},
+{"id":"lens","group":"Wellen, Optik und Akustik","name":"Linsen und Brennpunkte","params":[{"key":"f","label":"Brennweite","min":5,"max":30,"step":1,"value":15,"unit":"cm"},{"key":"g","label":"Gegenstandsweite","min":5,"max":60,"step":1,"value":35,"unit":"cm"},{"key":"h","label":"Gegenstandshöhe","min":1,"max":10,"step":1,"value":4,"unit":"cm"}],"duration":0,"formula":"1/f = 1/g + 1/b; V = −b/g","explain":"Eine Sammellinse erzeugt bei g>f ein reelles umgekehrtes Bild, bei g<f ein virtuelles aufrechtes Bild. Bei g=f verlaufen ausgehende Strahlen parallel.","limit":"Dünne Sammellinse, paraxiale Näherung; Strahlbild mit begrenztem Sichtfeld.","experiment":"Verschiebe den Gegenstand innerhalb der Brennweite.","answer":"Das Bild wird virtuell, aufrecht und vergrössert.","solve":function solve(s){
+ const b=s.g===s.f?null:s.f*s.g/(s.g-s.f),V=b===null?null:-b/s.g;
+ const sc=Math.min(4,240/Math.max(s.g,Math.min(Math.abs(b??0),100),s.f)),cx=320,cy=170,x=cx-s.g*sc,y=cy-s.h*sc;
+ const clipRay=(x0,y0,slope,direction)=>{
+  const max=direction>0?605-x0:x0-25;
+  const dy=slope*direction;
+  const limit=dy>0?(300-y0)/dy:dy<0?(50-y0)/dy:max;
+  const dist=Math.min(max,Math.max(0,limit));
+  return [x0+direction*dist,y0+dy*dist];
+ };
+ const slopeP=s.h/s.f,slopeC=s.h/s.g;
+ let scene=line(15,cy,625,cy)+line(cx,48,cx,305,C,5)+dot(cx+s.f*sc,cy,5,O)+dot(cx-s.f*sc,cy,5,O)+arrow(x,cy,x,y,R,"G")+line(x,y,cx,y,O)+line(x,y,cx,cy,B);
+ const p=clipRay(cx,y,slopeP,1),q=clipRay(cx,cy,slopeC,1);
+ scene+='<g data-ray="parallel">'+line(cx,y,p[0],p[1],O)+'</g><g data-ray="central">'+line(cx,cy,q[0],q[1],B)+'</g>';
+ if(b!==null&&b<0){
+  const p2=clipRay(cx,y,slopeP,-1),q2=clipRay(cx,cy,slopeC,-1);
+  scene+='<g data-ray="virtual">'+line(cx,y,p2[0],p2[1],O,2,"4 4")+line(cx,cy,q2[0],q2[1],B,2,"4 4")+'</g>';
+ }
+ let note="Bild im Unendlichen: austretende Strahlen parallel.";
+ if(b!==null){
+  const bx=cx+b*sc,by=cy-V*s.h*sc;
+  if(bx>=25&&bx<=605&&by>=50&&by<=300){scene+='<g data-image="visible">'+arrow(bx,cy,bx,by,C,"Bild")+'</g>';note=b<0?"Virtuelles Bild: gestrichelte Rückverlängerungen.":"Reelles Bild: Schnittpunkt der Hauptstrahlen.";}
+  else note="Bild ausserhalb des sichtbaren Ausschnitts.";
+ }
+ return {stats:[stat("Bildweite",b??"∞","cm"),stat("Abbildungsmassstab",V??"–"),stat("Bildtyp",b===null?"Parallel":b>0?"Reell, umgekehrt":"Virtuell, aufrecht")],scene:scene+txt(20,30,"Sammellinse · Hauptstrahlen")+txt(20,325,note)};
+}},
 {"id":"spectrum","group":"Wellen, Optik und Akustik","name":"Farben und Lichtspektrum","params":[{"key":"w","label":"Wellenlänge","min":380,"max":780,"step":5,"value":550,"unit":"nm"}],"duration":0,"formula":"f = c/λ; E = hf","explain":"Sichtbares Licht umfasst einen kleinen Wellenlängenbereich. Kürzere Wellenlängen haben höhere Frequenz und Photonenenergie.","limit":"Vakuum; RGB-Farbe nur grobe Bildschirmannäherung, keine farbmetrische Simulation.","experiment":"Vergleiche rotes und violettes Licht.","answer":"Violettes Licht hat kürzere Wellenlänge und höhere Frequenz.","solve":function solve(s){const f=299792458/(s.w*1e-9);let scene="";for(let i=0;i<80;i++)scene+=`<rect x="${40+i*7}" y="90" width="7.1" height="85" fill="${colour(380+i*5)}"/>`;const x=40+(s.w-380)*1.4;return {stats:[stat("Frequenz",f/1e12,"THz"),stat("Photonenenergie",6.62607015e-34*f/1.602176634e-19,"eV")],scene:scene+arrow(x,230,x,180,"#20344d",fmt(s.w)+" nm")+rect(270,250,100,50,colour(s.w))+txt(40,75,"380 nm")+txt(540,75,"780 nm")+txt(20,320,"Bildschirmfarbe nur angenähert")}}},
-{"id":"soundwave","group":"Wellen, Optik und Akustik","name":"Schallausbreitung","params":[{"key":"f","label":"Frequenz","min":100,"max":1000,"step":25,"value":250,"unit":"Hz"},{"key":"medium","label":"Medium: 0 Luft / 1 Wasser / 2 Vakuum","min":0,"max":2,"step":1,"value":0,"unit":""},{"key":"A","label":"Relative Druckamplitude","min":0,"max":1,"step":0.1,"value":0.7,"unit":"rel."}],"duration":4,"formula":"λ = c/f; cLuft ≈ 343 m/s; cWasser ≈ 1480 m/s","explain":"Schall ist eine mechanische Druckwelle. Teilchen schwingen längs zur Ausbreitungsrichtung; im Vakuum fehlt das Medium.","limit":"Idealisierte Schallgeschwindigkeiten, keine realistische Lautstärke; Animation zeitlich stark verlangsamt.","experiment":"Wähle Wasser und danach Vakuum.","answer":"In Wasser ist die Wellenlänge grösser; im Vakuum breitet sich kein Schall aus.","solve":function(s,t){const v=[343,1480,0][s.medium],l=v/s.f;let scene=txt(20,30,"Longitudinalwelle · Teilchen schwingen längs");if(v>0){for(let i=0;i<34;i++){const x=28+i*17+6*s.A*wave(i*17/50,t*.002,s.f,v);for(let j=0;j<4;j++)scene+=dot(x,100+j*36,3,C)}scene+=arrow(100,285,520,285,C,"Ausbreitung");}else scene+=txt(40,170,"Vakuum: keine Teilchen, keine Schallausbreitung");return {stats:[stat("Schallgeschwindigkeit",v||"Keine Ausbreitung","m/s"),stat("Wellenlänge",v?l:"–","m")],scene}}},
+{"id":"soundwave","group":"Wellen, Optik und Akustik","name":"Schallausbreitung","params":[{"key":"f","label":"Frequenz","min":100,"max":1000,"step":25,"value":250,"unit":"Hz"},{"key":"medium","label":"Medium: 0 Luft / 1 Wasser / 2 Vakuum","min":0,"max":2,"step":1,"value":0,"unit":""},{"key":"A","label":"Relative Teilchenauslenkung","min":0,"max":1,"step":0.1,"value":0.7,"unit":"rel."}],"duration":4,"formula":"λ = c/f; cLuft ≈ 343 m/s; cWasser ≈ 1480 m/s","explain":"Schall ist eine mechanische Druckwelle. Teilchen schwingen längs zur Ausbreitungsrichtung; im Vakuum fehlt das Medium.","limit":"Idealisierte Schallgeschwindigkeiten, keine realistische Lautstärke; Animation zeitlich stark verlangsamt.","experiment":"Wähle Wasser und danach Vakuum.","answer":"In Wasser ist die Wellenlänge grösser; im Vakuum breitet sich kein Schall aus.","solve":function(s,t){const v=[343,1480,0][s.medium],l=v/s.f;let scene=txt(20,30,"Longitudinalwelle · Teilchen schwingen längs");if(v>0){for(let i=0;i<34;i++){const x=28+i*17+6*s.A*wave(i*17/50,t*.002,s.f,v);for(let j=0;j<4;j++)scene+=dot(x,100+j*36,3,C)}scene+=arrow(100,285,520,285,C,"Ausbreitung");}else scene+=txt(40,170,"Vakuum: keine Teilchen, keine Schallausbreitung");return {stats:[stat("Schallgeschwindigkeit",v||"Keine Ausbreitung","m/s"),stat("Wellenlänge",v?l:"–","m")],scene}}},
 {"id":"buoyancy","group":"Flüssigkeiten und Gase","name":"Auftrieb und archimedisches Prinzip","params":[{"key":"rho","label":"Flüssigkeitsdichte","min":700,"max":1300,"step":50,"value":1000,"unit":"kg/m³"},{"key":"body","label":"Körperdichte","min":200,"max":1600,"step":50,"value":800,"unit":"kg/m³"},{"key":"V","label":"Körpervolumen","min":0.001,"max":0.02,"step":0.001,"value":0.01,"unit":"m³"}],"duration":0,"formula":"FA = ρFl g Vverdrängt; FG = ρK g VK","explain":"Auftrieb entspricht der Gewichtskraft der verdrängten Flüssigkeit. Ein schwimmender Körper verdrängt sein eigenes Gewicht.","limit":"Homogener Körper, keine Oberflächenspannung; bei Sinken Momentaufnahme vollständig eingetaucht, ohne Bodenreaktion. Kraftpfeile mit gemeinsamer, adaptiver Skala.","experiment":"Erhöhe die Körperdichte über die Flüssigkeitsdichte.","answer":"Der maximale Auftrieb reicht nicht mehr aus; der Körper sinkt.","solve":function solve(s){
  const fraction=Math.min(1,s.body/s.rho),F=s.rho*G*s.V*fraction,W=s.body*G*s.V;
  const y=s.body>=s.rho?150:125-90*(1-fraction),cy=y+45,scale=68/Math.max(F,W);
  return {stats:[stat("Verdrängtes Volumen",s.V*fraction,"m³"),stat("Auftrieb",F,"N"),stat("Gewicht",W,"N"),stat("Eingetaucht",fraction*100,"%"),stat("Zustand",s.body<s.rho?"Schwimmt":s.body===s.rho?"Schwebt":"Sinkt")],scene:rect(65,125,510,190,"#77c5e1")+line(65,125,575,125,C)+rect(270,y,100,90,O)+'<g data-force="buoyancy">'+arrow(315,cy,315,cy-F*scale,B,"FA")+'</g><g data-force="weight">'+arrow(350,cy,350,cy+W*scale,R,"FG")+'</g>'+txt(20,30,"Flüssigkeitsoberfläche und Körper")+txt(20,52,"Pfeile: gemeinsame Kraftskala · 68 px = "+fmt(Math.max(F,W))+" N")+txt(20,330,s.body>s.rho?"Gewicht überwiegt: Körper sinkt (Momentaufnahme).":"Auftrieb und Gewicht sind gleich gross.")};
 }},
-{"id":"pressure","group":"Flüssigkeiten und Gase","name":"Hydrostatischer Druck","params":[{"key":"rho","label":"Flüssigkeitsdichte","min":700,"max":1300,"step":50,"value":1000,"unit":"kg/m³"},{"key":"h","label":"Tiefe","min":0,"max":10,"step":0.5,"value":5,"unit":"m"}],"duration":0,"formula":"püber = ρgh; pabs = patm + ρgh","explain":"Der hydrostatische Überdruck steigt proportional zur Tiefe und zur Flüssigkeitsdichte.","limit":"Ruhende Flüssigkeit, konstante Dichte, atmosphärischer Druck 101325 Pa.","experiment":"Verdopple die Tiefe.","answer":"Der Überdruck verdoppelt sich, der absolute Druck nicht.","solve":function solve(s){const q=s.rho*G*s.h,y=60+22*s.h;let scene=rect(100,60,440,230,"#79c5e5")+line(100,60,540,60,C)+dot(320,y,10,O);for(let i=1;i<=5;i++)scene+=arrow(120,60+40*i,120+25*i,60+40*i,R,"");return {stats:[stat("Überdruck",q/1000,"kPa"),stat("Absolutdruck",(101325+q)/1000,"kPa")],scene:scene+txt(350,y+5,fmt(s.h)+" m")+txt(20,30,"Druck nimmt mit der Tiefe zu")}}},
+{"id":"pressure","group":"Flüssigkeiten und Gase","name":"Hydrostatischer Druck","params":[{"key":"rho","label":"Flüssigkeitsdichte","min":700,"max":1300,"step":50,"value":1000,"unit":"kg/m³"},{"key":"h","label":"Tiefe","min":0,"max":10,"step":0.5,"value":5,"unit":"m"}],"duration":0,"formula":"püber = ρgh; pabs = patm + ρgh","explain":"Der hydrostatische Überdruck steigt proportional zur Tiefe und zur Flüssigkeitsdichte.","limit":"Ruhende Flüssigkeit, konstante Dichte, atmosphärischer Druck 101325 Pa.","experiment":"Verdopple die Tiefe.","answer":"Der Überdruck verdoppelt sich, der absolute Druck nicht.","solve":function solve(s){const q=s.rho*G*s.h,y=60+22*s.h;let scene=rect(100,60,440,230,"#79c5e5")+line(100,60,540,60,C)+dot(320,y,10,O);for(let i=1;i<=5;i++)scene+=arrow(120,60+40*i,120+25*i,60+40*i,R,"");return {stats:[stat("Überdruck",q/1000,"kPa"),stat("Absolutdruck",(101325+q)/1000,"kPa")],scene:scene+txt(350,y+5,fmt(s.h)+" m")+txt(20,30,"Hydrostatischer Überdruck nimmt mit der Tiefe zu")}}},
 {"id":"bernoulli","group":"Flüssigkeiten und Gase","name":"Bernoulli-Effekt","params":[{"key":"A1","label":"Querschnitt A₁","min":0.01,"max":0.1,"step":0.005,"value":0.06,"unit":"m²"},{"key":"A2","label":"Querschnitt A₂","min":0.005,"max":0.06,"step":0.005,"value":0.025,"unit":"m²"},{"key":"v1","label":"Eintrittstempo","min":0.2,"max":3,"step":0.2,"value":1,"unit":"m/s"}],"duration":6,"formula":"A₁v₁ = A₂v₂; p₁ + ½ρv₁² = p₂ + ½ρv₂²","explain":"In einer engeren horizontalen Röhre fliesst eine inkompressible Flüssigkeit schneller. Im idealen Modell nimmt der statische Druck dabei ab.","limit":"Stationär, horizontal, reibungsfrei, inkompressibles Wasser ρ=1000 kg/m³; Druckdifferenz, kein absoluter Druck.","experiment":"Verkleinere A₂ bei konstantem Volumenstrom.","answer":"v₂ steigt und p₂ sinkt relativ zu p₁.","solve":function solve(s,t){
  const v2=s.A1*s.v1/s.A2,dp=500*(s.v1*s.v1-v2*v2),h1=35+900*s.A1,h2=35+900*s.A2;
  const scale=20/Math.max(1,Math.max(s.v1,v2)/6);
@@ -74,7 +124,243 @@ export const LABS=[
  scene+=markers(40,s.v1,"inlet")+markers(395,v2,"outlet")+arrow(50,145,100,145,C)+arrow(405,145,455,145,C);
  return {stats:[stat("Volumenstrom",s.A1*s.v1,"m³/s"),stat("Tempo A₂",v2,"m/s"),stat("Druck p₂ − p₁",dp/1000,"kPa")],scene:scene+txt(25,30,"A₁: "+fmt(s.A1)+" m²")+txt(415,30,"A₂: "+fmt(s.A2)+" m²")+txt(25,265,"v₁ = "+fmt(s.v1)+" m/s")+txt(415,265,"v₂ = "+fmt(v2)+" m/s")+txt(20,320,"Markierungen: gleiche Geschwindigkeitsskala in beiden Abschnitten.")};
 }},
-{"id":"gas","group":"Flüssigkeiten und Gase","name":"Gasgesetze","params":[{"key":"n","label":"Stoffmenge","min":0.1,"max":2,"step":0.1,"value":0.5,"unit":"mol"},{"key":"T","label":"Temperatur","min":200,"max":500,"step":10,"value":300,"unit":"K"},{"key":"V","label":"Volumen","min":5,"max":30,"step":1,"value":15,"unit":"L"}],"duration":0,"formula":"pV = nRT; R = 8,314462618 J/(mol·K)","explain":"Bei konstantem Volumen wächst der Druck mit absoluter Temperatur. Bei konstanter Temperatur sinkt der Druck mit steigendem Volumen.","limit":"Ideales Gas im thermischen Gleichgewicht; Temperatur in Kelvin; Teilchenzahl symbolisch.","experiment":"Halbiere das Volumen bei gleichem T und n.","answer":"Der Druck verdoppelt sich.","solve":function solve(s){const q=s.n*8.314462618*s.T/(s.V*.001),x=70+15*s.V;let scene=rect(70,80,x-70,185,"#b8daed")+rect(x,72,16,200,"#73899d")+line(x+16,172,600,172,"#49657d",10);for(let i=0;i<24;i++)scene+=dot(80+((i*73)%97)/100*(x-90),95+(i*47)%150,4,O);return {stats:[stat("Absolutdruck",q/1000,"kPa"),stat("Volumen",s.V,"L"),stat("Temperatur",s.T-273.15,"°C")],scene:scene+txt(20,30,"Kolbenmodell · ideales Gas")+txt(20,310,"Teilchenzahl nur symbolisch")}}}
+{"id":"gas","group":"Flüssigkeiten und Gase","name":"Gasgesetze","params":[{"key":"n","label":"Stoffmenge","min":0.1,"max":2,"step":0.1,"value":0.5,"unit":"mol"},{"key":"T","label":"Temperatur","min":200,"max":500,"step":10,"value":300,"unit":"K"},{"key":"V","label":"Volumen","min":5,"max":30,"step":1,"value":15,"unit":"L"}],"duration":6,"formula":"pV = nRT; R = 8,314462618 J/(mol·K)","explain":"Bei konstantem Volumen wächst der Druck mit absoluter Temperatur. Bei konstanter Temperatur sinkt der Druck mit steigendem Volumen. Bei gleicher Teilchenmasse wächst die typische Teilchengeschwindigkeit mit der Quadratwurzel der absoluten Temperatur.","limit":"Ideales Gas im thermischen Gleichgewicht; Temperatur in Kelvin; symbolische Teilchen mit reflektierten Bahnen und Tempo proportional zu √T bei gleicher Teilchenmasse. Keine Molekulardynamik.","experiment":"Halbiere das Volumen bei gleichem T und n.","answer":"Der Druck verdoppelt sich.","solve":function solve(s,t){
+ const q=s.n*8.314462618*s.T/(s.V*.001),x=70+15*s.V,speed=32*Math.sqrt(s.T/300);
+ const reflect=(p,w)=>{const u=((p%(2*w))+2*w)%(2*w);return u<=w?u:2*w-u;};
+ let scene=rect(70,80,x-70,185,"#b8daed")+rect(x,72,16,200,"#73899d")+line(x+16,172,600,172,"#49657d",10);
+ const width=x-84,height=169,count=4+Math.round(12*s.n);
+ scene+='<g data-gas="particles">';
+ for(let i=0;i<count;i++){
+  const angle=i*2.399963+0.37,px=width*(.23+(i*73%71)/100),py=height*(.32+(i*47%60)/100);
+  scene+=dot(77+reflect(px+speed*Math.cos(angle)*t,width),88+reflect(py+speed*Math.sin(angle)*t,height),4,O);
+ }
+ scene+='</g>';
+ return {stats:[stat("Absolutdruck",q/1000,"kPa"),stat("Volumen",s.V,"L"),stat("Temperatur",s.T-273.15,"°C"),stat("Relatives Teilchentempo",Math.sqrt(s.T/300),"× bei 300 K")],scene:scene+txt(20,30,"Kolbenmodell · ideales Gas")+txt(20,310,"Teilchen symbolisch; Tempo proportional zu √T.")};
+}}
 ];
 export const defaults=id=>Object.fromEntries(LABS.find(m=>m.id===id).params.map(p=>[p.key,p.value]));
 export function calculate(id,s,t=0){const m=LABS.find(x=>x.id===id);if(!m||!s||!Number.isFinite(t)||t<0||t>m.duration||m.params.some(p=>!Number.isFinite(s[p.key])||s[p.key]<p.min||s[p.key]>p.max||(p.step===1&&['closed','parallel','medium'].includes(p.key)&&!Number.isInteger(s[p.key]))))return null;const a=m.solve(s,t);return {stats:a.stats,svg:svg(m.name,a.scene)};}
+
+// Single-question prediction checks; not a graded competency record.
+export const PHYSICS_CHECKS = {
+  "newton": {
+    "question": "Bei unveränderter Kraft: Was passiert, wenn die Masse verdoppelt wird?",
+    "options": [
+      "Beschleunigung halbiert sich",
+      "Beschleunigung verdoppelt sich",
+      "Beschleunigung bleibt gleich"
+    ],
+    "correct": 0,
+    "explanation": "a = F/m. Die Kraft bleibt gleich, die Trägheit steigt."
+  },
+  "centrifugal": {
+    "question": "Wie verändert sich die Zentrifugalkraft bei doppelter Winkelgeschwindigkeit?",
+    "options": [
+      "Sie verdoppelt sich",
+      "Sie vervierfacht sich",
+      "Sie bleibt gleich"
+    ],
+    "correct": 1,
+    "explanation": "F = mω²r."
+  },
+  "friction": {
+    "question": "Wie ändert sich der ideale Bremsweg bei doppeltem Starttempo?",
+    "options": [
+      "Er halbiert sich",
+      "Er verdoppelt sich",
+      "Er vervierfacht sich"
+    ],
+    "correct": 2,
+    "explanation": "Der Bremsweg ist proportional zu v₀²."
+  },
+  "drag": {
+    "question": "Was bewirkt ein grösserer Widerstandskoeffizient?",
+    "options": [
+      "Die Endgeschwindigkeit sinkt",
+      "Die Endgeschwindigkeit steigt",
+      "Die Schwerkraft verschwindet"
+    ],
+    "correct": 0,
+    "explanation": "v∞ = √(mg/k)."
+  },
+  "pendulum": {
+    "question": "Wie verändert sich die Eigenfrequenz bei einem längeren Pendel?",
+    "options": [
+      "Sie steigt",
+      "Sie sinkt",
+      "Sie bleibt immer gleich"
+    ],
+    "correct": 1,
+    "explanation": "f₀ ist proportional zu 1/√L."
+  },
+  "collision": {
+    "question": "Welche Grösse bleibt beim isolierten unelastischen Stoss erhalten?",
+    "options": [
+      "Die kinetische Energie",
+      "Die Geschwindigkeit jedes Körpers",
+      "Der Gesamtimpuls"
+    ],
+    "correct": 2,
+    "explanation": "Auch bei e < 1 bleibt der Gesamtimpuls erhalten."
+  },
+  "lever": {
+    "question": "Die Kraft wird halbiert, der Hebelarm verdoppelt. Was passiert mit dem Drehmoment?",
+    "options": [
+      "Es bleibt gleich",
+      "Es verdoppelt sich",
+      "Es wird null"
+    ],
+    "correct": 0,
+    "explanation": "M = F · r."
+  },
+  "energy": {
+    "question": "Zwei Körper fallen aus gleicher Höhe ohne Luftwiderstand. Welcher ist beim Aufprall schneller?",
+    "options": [
+      "Der schwerere",
+      "Beide gleich schnell",
+      "Der leichtere"
+    ],
+    "correct": 1,
+    "explanation": "v = √(2gh), unabhängig von der Masse."
+  },
+  "circuit": {
+    "question": "Was geschieht beim Öffnen des Schalters?",
+    "options": [
+      "Strom verdoppelt sich",
+      "Spannungsquelle verschwindet",
+      "Strom im Kreis wird null"
+    ],
+    "correct": 2,
+    "explanation": "Der geschlossene Strompfad ist unterbrochen."
+  },
+  "ohm": {
+    "question": "Was passiert bei doppeltem Widerstand und gleicher Spannung?",
+    "options": [
+      "Strom halbiert sich",
+      "Strom verdoppelt sich",
+      "Strom bleibt gleich"
+    ],
+    "correct": 0,
+    "explanation": "I = U/R."
+  },
+  "series": {
+    "question": "Was gilt in einer Parallelschaltung?",
+    "options": [
+      "Alle Teilströme müssen gleich sein",
+      "Die Spannungen an beiden Widerständen sind gleich",
+      "Der Gesamtwiderstand ist R₁ + R₂"
+    ],
+    "correct": 1,
+    "explanation": "An beiden Zweigen liegt die Quellspannung."
+  },
+  "magnetic": {
+    "question": "Was ändert sich bei Umkehr der Stromrichtung bei gleichem Betrag?",
+    "options": [
+      "Das Feld verschwindet",
+      "Der Feldbetrag verdoppelt sich",
+      "Die Feldrichtung kehrt um"
+    ],
+    "correct": 2,
+    "explanation": "Die Rechte-Hand-Regel liefert die umgekehrte Umlaufrichtung."
+  },
+  "induction": {
+    "question": "Wie ändert sich die Spitzenspannung bei doppelter Drehfrequenz?",
+    "options": [
+      "Sie verdoppelt sich",
+      "Sie halbiert sich",
+      "Sie bleibt gleich"
+    ],
+    "correct": 0,
+    "explanation": "Umax = NBAω."
+  },
+  "doppler": {
+    "question": "Welche Frequenz hört ein ruhender Beobachter vor einer näherkommenden Quelle?",
+    "options": [
+      "Eine tiefere",
+      "Eine höhere",
+      "Immer die Quellfrequenz"
+    ],
+    "correct": 1,
+    "explanation": "Wellenfronten erreichen ihn in kürzeren Abständen."
+  },
+  "interference": {
+    "question": "Was entsteht bei zwei gleich starken Wellen mit 180° Phasendifferenz?",
+    "options": [
+      "Doppelte Amplitude",
+      "Vierfache Amplitude",
+      "Vollständige Auslöschung"
+    ],
+    "correct": 2,
+    "explanation": "Die momentanen Auslenkungen sind entgegengesetzt."
+  },
+  "lens": {
+    "question": "Der Gegenstand liegt innerhalb der Brennweite einer Sammellinse. Welches Bild entsteht?",
+    "options": [
+      "Virtuell, aufrecht, vergrössert",
+      "Reell und umgekehrt",
+      "Immer gar kein Bild"
+    ],
+    "correct": 0,
+    "explanation": "Die Rückverlängerungen der Strahlen schneiden sich vor der Linse."
+  },
+  "spectrum": {
+    "question": "Welches Licht hat die höhere Photonenenergie?",
+    "options": [
+      "Rotes",
+      "Violettes",
+      "Beide gleich"
+    ],
+    "correct": 1,
+    "explanation": "E = hc/λ; die kürzere Wellenlänge hat mehr Energie."
+  },
+  "soundwave": {
+    "question": "Wie breitet sich Schall im idealen Vakuum aus?",
+    "options": [
+      "Schneller als in Luft",
+      "Langsamer als in Luft",
+      "Gar nicht"
+    ],
+    "correct": 2,
+    "explanation": "Schall benötigt ein materielles Medium."
+  },
+  "buoyancy": {
+    "question": "Welche Kräfte wirken bei einem frei schwimmenden Körper?",
+    "options": [
+      "Auftrieb und Gewicht sind gleich gross",
+      "Gewicht ist immer grösser",
+      "Auftrieb ist immer grösser"
+    ],
+    "correct": 0,
+    "explanation": "Im statischen Schwimmgleichgewicht ist die resultierende Vertikalkraft null."
+  },
+  "pressure": {
+    "question": "Was verdoppelt sich bei doppelter Tiefe in derselben Flüssigkeit?",
+    "options": [
+      "Atmosphärendruck",
+      "Hydrostatischer Überdruck",
+      "Absolutdruck zwingend"
+    ],
+    "correct": 1,
+    "explanation": "püber = ρgh."
+  },
+  "bernoulli": {
+    "question": "Was passiert im idealen horizontalen Rohr bei kleinerem Querschnitt und konstantem Volumenstrom?",
+    "options": [
+      "Geschwindigkeit sinkt",
+      "Statischer Druck steigt",
+      "Geschwindigkeit steigt, statischer Druck sinkt"
+    ],
+    "correct": 2,
+    "explanation": "Kontinuitätsgleichung und Bernoulli-Gleichung."
+  },
+  "gas": {
+    "question": "Wie ändert sich der Druck bei halbiertem Volumen und unverändertem T und n?",
+    "options": [
+      "Er verdoppelt sich",
+      "Er halbiert sich",
+      "Er bleibt gleich"
+    ],
+    "correct": 0,
+    "explanation": "p = nRT/V."
+  }
+};
