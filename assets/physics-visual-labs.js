@@ -1,4 +1,4 @@
-import {LABS,defaults,calculate} from "./physics-models.js?v=1";
+import {LABS,defaults,calculate} from "./physics-models.js?v=2";
 export const PHYSICS_MODES=LABS.map(x=>x.id);
 const fmt=v=>typeof v==="number"?v.toLocaleString("de-CH",{maximumSignificantDigits:5}):v;
 export function renderPhysicsLabs(root,{esc,initial,stillHere}){

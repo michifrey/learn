@@ -24,3 +24,53 @@ near(val('buoyancy',1),val('buoyancy',2));near(val('pressure',0,{rho:1000,h:5}),
 near(val('bernoulli',2,{A1:.04,A2:.02,v1:1}),-1.5);near(val('gas',0,{n:1,T:300,V:10}),249.43387854);
 let count=0;for(const m of LABS){for(const e of ['min','max','value']){const s=Object.fromEntries(m.params.map(p=>[p.key,p[e]]));for(const t of [0,m.duration/2,m.duration]){const r=calculate(m.id,s,t);assert(r&&r.svg.includes('<svg')&&!/NaN|Infinity|undefined/.test(r.svg),m.id);assert(r.stats.every(a=>typeof a[1]!=='number'||Number.isFinite(a[1])),m.id);count++;}}assert.equal(calculate(m.id,{},0),null);assert.equal(calculate(m.id,defaults(m.id),-1),null);}
 console.log('22 physics models; '+count+' boundary/time scenarios plus independent analytic references.');
+
+// Visual semantics: assert actual SVG geometry, not just numerical statistics.
+const scene=(id,s={},t=0)=>calculate(id,{...defaults(id),...s},t).svg;
+const group=(svg,attr,value)=>{
+ const re=new RegExp('<g '+attr+'="'+value+'">([\\s\\S]*?)</g>');
+ const m=svg.match(re);assert(m,'Missing '+attr+'='+value);return m[1];
+};
+const circles=svg=>Array.from(svg.matchAll(/<circle cx="([^"]+)" cy="([^"]+)"/g),m=>[Number(m[1]),Number(m[2])]);
+const body=(svg,frame)=>{
+ const start=svg.indexOf('<g data-frame="'+frame+'">');assert(start>=0);
+ return circles(group(svg.slice(start),'data-body','true'))[0];
+};
+const vector=(svg,force)=>{
+ const g=group(svg,'data-force',force),m=g.match(/<path d="M([^ ]+) ([^L]+)L([^ ]+) ([^"]+)"/);
+ assert(m,'Missing force path');return [Number(m[1]),Number(m[2]),Number(m[3]),Number(m[4])];
+};
+const length=v=>Math.hypot(v[2]-v[0],v[3]-v[1]);
+const rot0=scene('centrifugal',{},0),rot1=scene('centrifugal',{},1);
+assert.deepEqual(body(rot0,'rotating'),body(rot1,'rotating'));
+assert.notDeepEqual(body(rot0,'inertial'),body(rot1,'inertial'));
+for(const t of [0,0.75,2,5,8]){
+ const z=scene('centrifugal',{},t);
+ const [x,y]=body(z,'inertial');
+ const v=vector(z,'centripetal');
+ near(v[0],x);near(v[1],y);
+ assert((v[2]-x)*(160-x)+(v[3]-y)*(155-y)>0);
+ const rr=z.slice(z.indexOf('<g data-frame="rotating">'));
+ const a=vector(rr,'centripetal'),b=vector(rr,'centrifugal');
+ near(a[2]-a[0],-(b[2]-b[0]));near(a[3]-a[1],-(b[3]-b[1]));
+ assert(b[2]>b[0]);
+ assert(!z.slice(0,z.indexOf('<g data-frame="rotating">')).includes('data-force="centrifugal"'));
+}
+assert(!scene('centrifugal',{w:0},2).includes('data-force='));
+near(val('centrifugal',0,{w:2}),4*val('centrifugal',0,{w:1}));
+const current=t=>circles(group(scene('circuit',{},t),'data-current','conventional'));
+assert(current(.1)[0][0]<current(0)[0][0]);
+near(current(0)[0][1],265);
+assert(!scene('circuit',{closed:0},1).includes('data-current='));
+assert(!scene('circuit',{U:0},1).includes('data-current='));
+for(const [A1,A2] of [[.04,.02],[.04,.04],[.02,.04],[.1,.005]]){
+ const p={A1,A2,v1:1},z0=scene('bernoulli',p,0),z1=scene('bernoulli',p,.01);
+ const dx=section=>circles(group(z1,'data-flow',section))[0][0]-circles(group(z0,'data-flow',section))[0][0];
+ assert(dx('inlet')>0);near(dx('outlet')/dx('inlet'),A1/A2);
+}
+for(const bodyDensity of [200,800,1000,1600]){
+ const p={rho:1000,body:bodyDensity,V:.01},z=scene('buoyancy',p),a=vector(z,'buoyancy'),b=vector(z,'weight');
+ assert(a[3]<a[1]);assert(b[3]>b[1]);
+ near(length(a)/length(b),val('buoyancy',1,p)/val('buoyancy',2,p));
+}
+console.log('Visual regression: frames, current direction, flow ratios, buoyancy vectors passed.');

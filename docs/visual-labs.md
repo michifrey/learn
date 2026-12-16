@@ -76,3 +76,11 @@ Vier Etappen, gemeinsame Oberfläche und getrennte, analytische Modelle. Die fol
 - [Gasgesetze](https://michifrey.github.io/learn/#/physiklabor/gas): pV = nRT; R = 8,314462618 J/(mol·K). Ideales Gas im thermischen Gleichgewicht; Temperatur in Kelvin; Teilchenzahl symbolisch.
 
 Tests: `node tools/test_physics_visual_labs.cjs`; Browser-Smoke-Test in `tools/test_workspace_browser.cjs` für alle 22 Routen bei 1440, 834, 390 und 320 px. Kein Anspruch auf vollständige manuelle Didaktik-/Accessibility-Abnahme.
+
+## Physics Visual Labs 2.1.1 – fachliche Visualisierung
+
+- Zentrifugalkraft: synchronisierte Inertial- und mitrotierende Ansicht; Scheinkraft nur in letzterer, Relativgeschwindigkeit null.
+- Konventionelle Stromrichtung: bereits korrigierte Bewegungsrichtung durch SVG-Regression abgesichert.
+- Bernoulli: Markierungen nutzen in beiden Rohrabschnitten eine gemeinsame (bei hohen Geschwindigkeiten adaptive) Geschwindigkeitsskala. Die Abschnitte werden separat dargestellt.
+- Auftrieb: Pfeillängen proportional zur Kraft innerhalb einer gemeinsamen adaptiven Skala; Sinken als Momentaufnahme, keine Bodenreaktion.
+- SVG-Geometrie-Regressionen laufen im bestehenden `tools/test_physics_visual_labs.cjs` und damit in der CI. Manuelle Fach- und Accessibility-Abnahme bleibt separat.
