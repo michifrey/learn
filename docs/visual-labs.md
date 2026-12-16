@@ -84,3 +84,35 @@ Tests: `node tools/test_physics_visual_labs.cjs`; Browser-Smoke-Test in `tools/t
 - Bernoulli: Markierungen nutzen in beiden Rohrabschnitten eine gemeinsame (bei hohen Geschwindigkeiten adaptive) Geschwindigkeitsskala. Die Abschnitte werden separat dargestellt.
 - Auftrieb: Pfeillängen proportional zur Kraft innerhalb einer gemeinsamen adaptiven Skala; Sinken als Momentaufnahme, keine Bodenreaktion.
 - SVG-Geometrie-Regressionen laufen im bestehenden `tools/test_physics_visual_labs.cjs` und damit in der CI. Manuelle Fach- und Accessibility-Abnahme bleibt separat.
+
+
+## Physics Visual Labs 2.2 – Quality & Didactic Experience
+
+Fachlicher statischer Review aller 22 Modelle (keine formale pädagogische Abnahme). Zusätzliche unabhängige Invarianten und SVG-Tests laufen mit der bestehenden CI. Die Browser-Suite prüft alle 22 Routen in vier Viewports und die neuen Interaktionen.
+
+| Modell | Prüfkriterium / explizite Grenze |
+|---|---|
+| Newton | F/m, Trägheit; separates Wechselwirkungspaar A/B, Geberbewegung nicht modelliert |
+| Zentrifugal | ω², stationärer Körper im mitrotierenden System |
+| Reibung | Haftgrenze, v²-Bremsweg; Bremsdauer kann die sichtbaren 6 s überschreiten |
+| Luftwiderstand | Vakuumgrenze, sinkende Geschwindigkeit bei grösserem k |
+| Pendel | Eigenfrequenz ∝ 1/√L; stationäre Kleinwinkelnäherung |
+| Kollision | Impulserhaltung und nichtnegative Energieumwandlung |
+| Hebel | Momentengleichheit, Pfeile enden am Hebel |
+| Energie | Konstante Gesamtenergie, massenunabhängiges Falltempo |
+| Stromkreis | Offener Schalter als tatsächliche Unterbrechung, Polung, Richtung |
+| Ohm | I ∝ U/R |
+| Schaltungen | Kirchhoff, zwei explizite Widerstände; Teilströme beschriftet |
+| Magnetfeld | Betrag ∝ 1/r, Richtungsumkehr; Feldlinien symbolisch |
+| Induktion | Spitzenspannung ∝ Drehfrequenz |
+| Doppler | Frequenzdifferenz wächst mit Quelltempo; Wellenfronten symbolisch |
+| Interferenz | Phasengleiche Verstärkung, Gegenphase Auslöschung |
+| Linse | Hauptstrahlen, virtuelle Rückverlängerung, Brennpunkt und Ausschnittgrenze |
+| Spektrum | Energie ∝ 1/λ, RGB nur Annäherung |
+| Schall | Mediumabhängige Wellenlänge, kein Schall im Vakuum; Teilchenauslenkung symbolisch |
+| Auftrieb | Kräfteverhältnis, Schwimmgleichgewicht |
+| Druck | Überdruck ∝ Tiefe |
+| Bernoulli | Kontinuität und Druckdifferenz auch bei Erweiterung |
+| Gas | p ∝ nT/V; symbolische Teilchen mit Tempo ∝ √T, keine Molekulardynamik |
+
+Bedienung: verständliche Auswahllisten für Schalter, Schaltung und Medium; native Tastaturbedienung, zugängliche Wertebeschriftung, explizite Animation und Einzelschritt (+0,25 s). Für jedes Modell eine fachliche Vorhersage mit drei Antworten, Beobachtungsvergleich und erklärendes Feedback. Keine Bewertung oder Speicherung persönlicher Lerndaten. Eine manuelle Prüfung mit echten Mobilgeräten, Screenreadern und Lernenden bleibt erforderlich.

@@ -152,6 +152,16 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
    for(const id of ["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"]){
     await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren','Physik Visual Labs');await page.locator('#pl-scene svg').waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);const slider=page.locator('[data-pl-param]').first();await slider.fill(await slider.getAttribute('max'));assert(!(await page.locator('#pl-scene').innerHTML()).includes('NaN'));await page.locator('#pl-reset').click();if(await page.locator('#pl-time').count()){await page.locator('#pl-time').fill('1');await page.locator('#pl-play').click();await page.locator('#pl-play').click();}await page.locator('details summary').click();
+    await page.locator('#pl-check').click();assert((await page.locator('#pl-feedback').textContent()).includes('Wähle zuerst'));
+    await page.locator('[name="pl-prediction"]').first().check();await page.locator('#pl-observe').click();assert((await page.locator('#pl-observation').textContent()).includes('Ausgangswert'));
+    await slider.fill(await slider.getAttribute('max'));await page.locator('#pl-observe').click();assert((await page.locator('#pl-observation').textContent()).includes('Jetzt'));
+    await page.locator('#pl-check').click();assert((await page.locator('#pl-feedback').textContent()).length>10);
+    if(await page.locator('#pl-step').count()){await page.locator('#pl-reset').click();await page.locator('#pl-step').click();assert.equal(Number(await page.locator('#pl-time').inputValue()),.25);}
+    await page.locator('#pl-reset').click();assert.equal(await page.locator('[name="pl-prediction"]:checked').count(),0);
+    if(id==='circuit'){await page.locator('[data-pl-param="closed"]').selectOption('0');assert((await page.locator('#pl-stats').textContent()).includes('0 A'));}
+    if(id==='series'){await page.locator('[data-pl-param="parallel"]').selectOption('0');assert((await page.locator('#pl-value-parallel').textContent()).includes('Reihenschaltung'));}
+    if(id==='soundwave'){await page.locator('[data-pl-param="medium"]').selectOption('2');assert((await page.locator('#pl-stats').textContent()).includes('Keine Ausbreitung'));}
+    assert.equal(await page.locator('#pl-scene svg[role="img"]').count(),1);
    }
    await page.goto(origin+'/#/physiklabor/circle');await check('learn','trainieren','Mechaniklabor');
    await page.locator('[data-ml-param="mass"]').fill('2');await page.locator('[data-ml-param="radius"]').fill('2');await page.locator('[data-ml-param="speed"]').fill('4');

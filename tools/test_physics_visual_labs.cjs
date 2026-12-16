@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const c=vm.createContext({});vm.runInContext(fs.readFileSync('assets/physics-models.js','utf8').replace(/export /g,'')+'\nthis.api={LABS,defaults,calculate};',c);
-const {LABS,defaults,calculate}=c.api;
+const c=vm.createContext({});vm.runInContext(fs.readFileSync('assets/physics-models.js','utf8').replace(/export /g,'')+'\nthis.api={LABS,defaults,calculate,PHYSICS_CHECKS};',c);
+const {LABS,defaults,calculate,PHYSICS_CHECKS}=c.api;
 assert.equal(LABS.length,22);assert.equal(new Set(LABS.map(x=>x.id)).size,22);
 const val=(id,k,s={},t=0)=>calculate(id,{...defaults(id),...s},t).stats[k][1];
 const near=(a,b)=>assert(Math.abs(a-b)<1e-7*Math.max(1,Math.abs(b)),a+' != '+b);
@@ -74,3 +74,52 @@ for(const bodyDensity of [200,800,1000,1600]){
  near(length(a)/length(b),val('buoyancy',1,p)/val('buoyancy',2,p));
 }
 console.log('Visual regression: frames, current direction, flow ratios, buoyancy vectors passed.');
+
+
+// Quality pass: all 22 conceptual checks plus additional independent physical invariants.
+assert.equal(Object.keys(PHYSICS_CHECKS).length,22);
+for(const lab of LABS){
+ const q=PHYSICS_CHECKS[lab.id];assert(q&&q.question&&q.explanation&&q.options.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3,lab.id);
+ assert.equal(new Set(q.options).size,3);
+}
+near(val('newton',0,{m:2,F:8}),2*val('newton',0,{m:4,F:8}));
+const n=scene('newton',{F:20},1),na=vector(n,'on-a'),nb=vector(n,'on-b');
+near(na[2]-na[0],-(nb[2]-nb[0]));assert(na[0]<nb[0]);assert(na[2]<na[0]&&nb[2]>nb[0]);
+near(val('friction',2,{F:0}),0);near(val('friction',3,{v:20}),4*val('friction',3,{v:10}));
+assert(val('drag',0,{k:.5},3)<val('drag',0,{k:.1},3));
+assert(val('pendulum',0,{L:2})<val('pendulum',0,{L:1}));
+for(const e of [0,.5,1]){near(val('collision',0,{e}),val('collision',1,{e}));assert(val('collision',4,{e})>=0);}
+near(val('lever',0,{F1:20,r1:2}),val('lever',0,{F1:40,r1:1}));
+near(val('energy',3,{h:10,m:1},4),val('energy',3,{h:10,m:10},4));
+near(val('circuit',1,{closed:0}),0);
+near(val('ohm',0,{U:6,R:20}),val('ohm',0,{U:6,R:10})/2);
+const ser={parallel:0,r1:10,r2:20,U:6},par={...ser,parallel:1};
+near(val('series',2,ser),val('series',3,ser));near(val('series',4,ser)+val('series',5,ser),6);
+near(val('series',4,par),6);near(val('series',5,par),6);
+assert(scene('series',par).includes('data-branch="r1"')&&scene('series',par).includes('data-branch="r2"'));
+assert(!scene('series',{...par,U:0}).includes('data-branch='));
+near(val('magnetic',0,{r:.1}),val('magnetic',0,{r:.05})/2);
+near(val('induction',2,{f:2}),2*val('induction',2,{f:1}));
+assert(val('doppler',0,{v:80})>val('doppler',0,{v:20}));
+near(val('interference',0,{phase:360}),2);
+for(const p of [{f:10,g:20,h:4},{f:15,g:10,h:2},{f:10,g:10,h:2},{f:30,g:29,h:10}]){
+ const z=scene('lens',p);assert(z.includes('data-ray="parallel"')&&z.includes('data-ray="central"'));
+ if(p.g<p.f)assert(z.includes('data-ray="virtual"'));
+ if(p.g===p.f)assert(z.includes('Bild im Unendlichen'));
+ if(p.f===30)assert(z.includes('ausserhalb des sichtbaren Ausschnitts'));
+ const slope=key=>{const v=group(z,'data-ray',key).match(/<path d="M([^ ]+) ([^L]+)L([^ ]+) ([^"]+)"/);return (Number(v[4])-Number(v[2]))/(Number(v[3])-Number(v[1]));};
+ near(slope('parallel'),p.h/p.f);near(slope('central'),p.h/p.g);
+}
+assert(val('spectrum',1,{w:400})>val('spectrum',1,{w:700}));
+assert(val('soundwave',1,{medium:1})>val('soundwave',1,{medium:0}));
+assert.equal(val('soundwave',1,{medium:2}),'–');
+assert(val('buoyancy',2,{body:1600})>val('buoyancy',1,{body:1600}));
+near(val('pressure',0,{h:6}),2*val('pressure',0,{h:3}));
+near(val('bernoulli',2,{A1:.04,A2:.04}),0);
+assert(val('bernoulli',2,{A1:.02,A2:.04})>0);
+near(val('gas',0,{V:10}),2*val('gas',0,{V:20}));
+near(val('gas',0,{T:400}),2*val('gas',0,{T:200}));
+const particle=(T,t)=>circles(group(scene('gas',{T},t),'data-gas','particles'))[0];
+const displacement=T=>{const a=particle(T,0),b=particle(T,.01);return Math.hypot(b[0]-a[0],b[1]-a[1]);};
+near(displacement(400)/displacement(200),Math.sqrt(2));
+console.log('22 prediction checks, additional model invariants and geometry regressions passed.');
