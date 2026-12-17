@@ -100,6 +100,28 @@ assert(scene('series',par).includes('data-branch="r1"')&&scene('series',par).inc
 assert(!scene('series',{...par,U:0}).includes('data-branch='));
 near(val('magnetic',0,{r:.1}),val('magnetic',0,{r:.05})/2);
 near(val('induction',2,{f:2}),2*val('induction',2,{f:1}));
+const coilParams={...defaults('induction'),f:2.5};
+const period=1/coilParams.f;
+const quarterTurn=period/4;
+const firstCycle=[
+ [0,1,0],
+ [quarterTurn,0,1],
+ [period/2,-1,0],
+ [3*quarterTurn,0,-1],
+ [period,1,0]
+];
+for(const [time,fluxRatio,voltageRatio] of firstCycle){
+ const {induction,stats,svg}=calculate('induction',coilParams,time,{withSvg:false});
+ assert.equal(svg,undefined);
+ near(induction.flux/induction.maxFlux,fluxRatio);
+ near(induction.voltage/induction.peakVoltage,voltageRatio);
+ near(stats[0][1],induction.flux);
+ near(stats[1][1],induction.voltage);
+ near(stats[3][1],induction.angle*180/Math.PI);
+}
+const delta=1e-5,phaseTime=period/7;
+const slope=(val('induction',0,coilParams,phaseTime+delta)-val('induction',0,coilParams,phaseTime-delta))/(2*delta);
+near(val('induction',1,coilParams,phaseTime),-coilParams.N*slope);
 assert(val('doppler',0,{v:80})>val('doppler',0,{v:20}));
 near(val('interference',0,{phase:360}),2);
 for(const p of [{f:10,g:20,h:4},{f:15,g:10,h:2},{f:10,g:10,h:2},{f:30,g:29,h:10}]){

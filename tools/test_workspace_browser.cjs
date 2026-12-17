@@ -161,7 +161,40 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
     if(id==='circuit'){await page.locator('[data-pl-param="closed"]').selectOption('0');assert((await page.locator('#pl-stats').textContent()).includes('0 A'));}
     if(id==='series'){await page.locator('[data-pl-param="parallel"]').selectOption('0');assert((await page.locator('#pl-value-parallel').textContent()).includes('Reihenschaltung'));}
     if(id==='soundwave'){await page.locator('[data-pl-param="medium"]').selectOption('2');assert((await page.locator('#pl-stats').textContent()).includes('Keine Ausbreitung'));}
-    assert.equal(await page.locator('#pl-scene svg[role="img"]').count(),1);
+    if(id==='induction'){
+     const rig=await page.getByRole('img',{name:'Drehspule zwischen zwei Magnetpolen'}).elementHandle();
+     const loop=page.locator('[data-induction-coil] polygon').first();
+     const flux=page.locator('[data-induction-marker="flux"]');
+     const voltage=page.locator('[data-induction-marker="voltage"]');
+     const initialLoop=await loop.getAttribute('points');
+     assert.equal(await flux.getAttribute('cy'),'52');
+     assert.equal(await voltage.getAttribute('cy'),'143');
+     await page.locator('#pl-step').click();
+     assert.notEqual(await loop.getAttribute('points'),initialLoop);
+     assert.equal(await flux.getAttribute('cy'),'73');
+     assert.equal(await voltage.getAttribute('cy'),'122');
+     assert.equal(await flux.getAttribute('cx'),await voltage.getAttribute('cx'));
+     assert((await page.locator('#pl-stats').textContent()).includes('90 °'));
+     const timeInput=page.locator('#pl-time');
+     await timeInput.focus();
+     await timeInput.press('End');
+     assert.equal(Number(await timeInput.inputValue()),4);
+     assert.equal(await flux.getAttribute('cx'),'454');
+     const curve=page.locator('[data-induction-curve="voltage"]');
+     const points=await curve.getAttribute('points');
+     await page.locator('[data-pl-param="f"]').fill('2');
+     assert.notEqual(await curve.getAttribute('points'),points);
+     const normalSize=await loop.getAttribute('points');
+     await page.locator('[data-pl-param="A"]').fill('0.1');
+     assert.notEqual(await loop.getAttribute('points'),normalSize);
+     await page.locator('#pl-play').click();
+     await page.waitForFunction(()=>Number(document.querySelector('#pl-time').value)>0.05);
+     await page.locator('#pl-play').click();
+     assert(await rig.evaluate(el=>el.isConnected),'Moving the coil must preserve the SVG element.');
+     assert(await page.locator('.induction-view').evaluate(el=>el.getBoundingClientRect().right<=innerWidth));
+     await rig.dispose();
+    }
+    assert.equal(await page.locator('#pl-scene svg[role="img"]').count(),id==='induction'?2:1);
    }
    await page.goto(origin+'/#/physiklabor/circle');await check('learn','trainieren','Mechaniklabor');
    await page.locator('[data-ml-param="mass"]').fill('2');await page.locator('[data-ml-param="radius"]').fill('2');await page.locator('[data-ml-param="speed"]').fill('4');
