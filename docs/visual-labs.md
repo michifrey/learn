@@ -124,3 +124,11 @@ Der SVG-Versuchsaufbau zeigt zwei Magnetpole, das Feld und eine Drehspule mit Fl
 Bei 1 Hz liegt am Start die Spulennormale in Feldrichtung. Der Fluss ist maximal und die Spannung ist null. Nach einem Einzelschritt von 0,25 s steht die Normale senkrecht zum Feld und die positive Spannung ist maximal. Gemessen wird die Leerlaufspannung.
 
 Die Zeichnung wird einmal aufgebaut. Während der Wiedergabe ändern sich nur die bewegten SVG-Elemente und die Messwerte. Gestaltungsideen aus [Anatomy](https://github.com/wheresryan22/anatomy) und [Teardown](https://github.com/elvarofficial/teardown) sind in einer eigenen SVG-Szene ohne zusätzliche Bibliothek umgesetzt.
+
+## Interferenz in der Wellenwanne
+
+Das Interferenzlabor bietet neben den Wellenkurven eine [räumliche Wellenwanne](https://michifrey.github.io/learn/#/physiklabor/interference/wellenwanne). Zwei punktförmige Erreger erzeugen Kreiswellen im idealisierten Modell. Quellenabstand, Wellenlänge, Phasenverschiebung von B und Messposition sind einstellbar. Quelle B lässt sich abschalten.
+
+Bei zwei aktiven Quellen gilt `y = cos(ωt − krₐ) + cos(ωt − krᵦ + φ)`. Die Canvas-Wasserfläche und der Messwert verwenden dieselbe Superposition. Die Farbe zeigt die momentane Auslenkung. Der Messwert für die Amplitude zeigt die grösstmögliche Auslenkung am ausgewählten Ort. Am symmetrischen Messpunkt ergeben 0° und 180° die Amplituden 2 und 0. Mit einer aktiven Quelle ergibt sich 1.
+
+Das Modell setzt ein konstantes Ausbreitungstempo von 8 cm/s und gleiche, ortsunabhängige Amplituden voraus. Die Kreiswellen sind bereits ausgebildet. Reflexion, Dämpfung und Dispersion werden nicht modelliert. SVG und Canvas 2D laufen lokal im Browser.
