@@ -515,7 +515,7 @@ async function route() {
     else if (a === "physiklabor") {
       if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=1");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
       if(["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"].includes(b)){
-        const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=5");
+        const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=6");
         const stillHere=()=>{
           const [section,lab,sub]=parseHash();
           return section===a&&lab===b&&sub===c;
