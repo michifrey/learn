@@ -151,7 +151,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
    for(const id of ["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"]){
-    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren','Physik Visual Labs');await page.locator('#pl-scene svg').waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);const slider=page.locator('[data-pl-param]').first();await slider.fill(await slider.getAttribute('max'));assert(!(await page.locator('#pl-scene').innerHTML()).includes('NaN'));await page.locator('#pl-reset').click();if(await page.locator('#pl-time').count()){await page.locator('#pl-time').fill('1');await page.locator('#pl-play').click();await page.locator('#pl-play').click();}await page.locator('details summary').click();
+    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren','Physik Visual Labs');await page.locator('#pl-scene svg').first().waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);const slider=page.locator('[data-pl-param]').first();await slider.fill(await slider.getAttribute('max'));assert(!(await page.locator('#pl-scene').innerHTML()).includes('NaN'));await page.locator('#pl-reset').click();if(await page.locator('#pl-time').count()){await page.locator('#pl-time').fill('1');await page.locator('#pl-play').click();await page.locator('#pl-play').click();}await page.locator('details summary').click();
     await page.locator('#pl-check').click();assert((await page.locator('#pl-feedback').textContent()).includes('Wähle zuerst'));
     await page.locator('[name="pl-prediction"]').first().check();await page.locator('#pl-observe').click();assert((await page.locator('#pl-observation').textContent()).includes('Ausgangswert'));
     await slider.fill(await slider.getAttribute('max'));await page.locator('#pl-observe').click();assert((await page.locator('#pl-observation').textContent()).includes('Jetzt'));
@@ -161,7 +161,41 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
     if(id==='circuit'){await page.locator('[data-pl-param="closed"]').selectOption('0');assert((await page.locator('#pl-stats').textContent()).includes('0 A'));}
     if(id==='series'){await page.locator('[data-pl-param="parallel"]').selectOption('0');assert((await page.locator('#pl-value-parallel').textContent()).includes('Reihenschaltung'));}
     if(id==='soundwave'){await page.locator('[data-pl-param="medium"]').selectOption('2');assert((await page.locator('#pl-stats').textContent()).includes('Keine Ausbreitung'));}
-    assert.equal(await page.locator('#pl-scene svg[role="img"]').count(),1);
+    if(id==='induction'){
+     const rig=await page.getByRole('img',{name:'Drehspule zwischen zwei Magnetpolen'}).elementHandle();
+     await page.getByRole('img',{name:'Magnetischer Fluss und Spannung über der Zeit'}).waitFor({state:'visible'});
+     const loop=page.locator('[data-induction-coil] polygon').first();
+     const flux=page.locator('[data-induction-marker="flux"]');
+     const voltage=page.locator('[data-induction-marker="voltage"]');
+     const initialLoop=await loop.getAttribute('points');
+     assert.equal(await flux.getAttribute('cy'),'52');
+     assert.equal(await voltage.getAttribute('cy'),'143');
+     await page.locator('#pl-step').click();
+     assert.notEqual(await loop.getAttribute('points'),initialLoop);
+     assert.equal(await flux.getAttribute('cy'),'73');
+     assert.equal(await voltage.getAttribute('cy'),'122');
+     assert.equal(await flux.getAttribute('cx'),await voltage.getAttribute('cx'));
+     assert((await page.locator('#pl-stats').textContent()).includes('90 °'));
+     const timeInput=page.locator('#pl-time');
+     await timeInput.focus();
+     await timeInput.press('End');
+     assert.equal(Number(await timeInput.inputValue()),4);
+     assert.equal(await flux.getAttribute('cx'),'454');
+     const curve=page.locator('[data-induction-curve="voltage"]');
+     const points=await curve.getAttribute('points');
+     await page.locator('[data-pl-param="f"]').fill('2');
+     assert.notEqual(await curve.getAttribute('points'),points);
+     const normalSize=await loop.getAttribute('points');
+     await page.locator('[data-pl-param="A"]').fill('0.1');
+     assert.notEqual(await loop.getAttribute('points'),normalSize);
+     await page.locator('#pl-play').click();
+     await page.waitForFunction(()=>Number(document.querySelector('#pl-time').value)>0.05);
+     await page.locator('#pl-play').click();
+     assert(await rig.evaluate(el=>el.isConnected),'Moving the coil must preserve the SVG element.');
+     assert(await page.locator('.induction-view').evaluate(el=>el.getBoundingClientRect().right<=innerWidth));
+     await rig.dispose();
+    }
+    assert.equal(await page.locator('#pl-scene svg[role="img"]').count(),id==='induction'?2:1);
    }
    await page.goto(origin+'/#/physiklabor/circle');await check('learn','trainieren','Mechaniklabor');
    await page.locator('[data-ml-param="mass"]').fill('2');await page.locator('[data-ml-param="radius"]').fill('2');await page.locator('[data-ml-param="speed"]').fill('4');

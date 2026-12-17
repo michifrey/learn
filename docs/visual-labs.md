@@ -116,3 +116,11 @@ Fachlicher statischer Review aller 22 Modelle (keine formale pädagogische Abnah
 | Gas | p ∝ nT/V; symbolische Teilchen mit Tempo ∝ √T, keine Molekulardynamik |
 
 Bedienung: verständliche Auswahllisten für Schalter, Schaltung und Medium; native Tastaturbedienung, zugängliche Wertebeschriftung, explizite Animation und Einzelschritt (+0,25 s). Für jedes Modell eine fachliche Vorhersage mit drei Antworten, Beobachtungsvergleich und erklärendes Feedback. Keine Bewertung oder Speicherung persönlicher Lerndaten. Eine manuelle Prüfung mit echten Mobilgeräten, Screenreadern und Lernenden bleibt erforderlich.
+
+## Elektromagnetische Induktion mit Drehspule
+
+Der SVG-Versuchsaufbau zeigt zwei Magnetpole, das Feld und eine Drehspule mit Flächennormale. Spulenlage, Fluss, Spannung und die Marker beider Kurven folgen derselben Modellzeit. Die Windungen sind symbolisch und die Spulenfläche skaliert mit dem eingestellten Wert. Beide Diagramme haben eine gemeinsame Zeitachse und eine eigene beschriftete Amplitudenskala.
+
+Bei 1 Hz liegt am Start die Spulennormale in Feldrichtung. Der Fluss ist maximal und die Spannung ist null. Nach einem Einzelschritt von 0,25 s steht die Normale senkrecht zum Feld und die positive Spannung ist maximal. Gemessen wird die Leerlaufspannung.
+
+Die Zeichnung wird einmal aufgebaut. Während der Wiedergabe ändern sich nur die bewegten SVG-Elemente und die Messwerte. Gestaltungsideen aus [Anatomy](https://github.com/wheresryan22/anatomy) und [Teardown](https://github.com/elvarofficial/teardown) sind in einer eigenen SVG-Szene ohne zusätzliche Bibliothek umgesetzt.
