@@ -145,3 +145,41 @@ const particle=(T,t)=>circles(group(scene('gas',{T},t),'data-gas','particles'))[
 const displacement=T=>{const a=particle(T,0),b=particle(T,.01);return Math.hypot(b[0]-a[0],b[1]-a[1]);};
 near(displacement(400)/displacement(200),Math.sqrt(2));
 console.log('22 prediction checks, additional model invariants and geometry regressions passed.');
+
+const waveContext=vm.createContext({});
+vm.runInContext(fs.readFileSync('assets/ripple-tank-model.js','utf8').replace(/export /g,'')
+ +'\nthis.api={BASIN,RIPPLE_TANK,calculateRippleTank,rippleAt};',waveContext);
+const {BASIN,RIPPLE_TANK,calculateRippleTank,rippleAt}=waveContext.api;
+const tankDefaults=Object.fromEntries(RIPPLE_TANK.params.map(({key,value})=>[key,value]));
+const tank=(overrides,time=0)=>calculateRippleTank({...tankDefaults,...overrides},time);
+const tankValue=(index,overrides,time)=>tank(overrides,time).stats[index][1];
+for(const time of [0,.125,.25,1,6]){
+ near(tankValue(0,{phase:0},time),2);
+ near(tankValue(0,{phase:180},time),0);
+ near(tankValue(1,{phase:180},time),0);
+ near(tankValue(0,{phase:180,sourceB:0},time),1);
+ near(tankValue(1,{phase:180,sourceB:0},time),tankValue(1,{phase:0,sourceB:0},time));
+ near(tankValue(2,{probeX:5},time),-tankValue(2,{probeX:-5},time));
+}
+const offCenter={spacing:10,wavelength:4,phase:30,probeX:6};
+const t=.18;
+const dy=BASIN.probeY-BASIN.sourceY;
+const ra=Math.hypot(offCenter.probeX+offCenter.spacing/2,dy);
+const rb=Math.hypot(offCenter.probeX-offCenter.spacing/2,dy);
+const angle=2*Math.PI*(8*t/offCenter.wavelength);
+const k=2*Math.PI/offCenter.wavelength;
+near(tankValue(1,offCenter,t),Math.cos(angle-k*ra)+Math.cos(angle-k*rb+Math.PI/6));
+near(tankValue(0,offCenter),2*Math.abs(Math.cos((Math.PI/6+k*(ra-rb))/2)));
+near(tankValue(2,offCenter),rb-ra);
+near(tankValue(3,{wavelength:2}),4);
+near(tankValue(3,{wavelength:8}),1);
+const single=tank({sourceB:0}).surface.wave;
+const depth=BASIN.sourceY;
+const atRadius=rippleAt(single,-single.spacing/2+2,depth);
+const perpendicular=rippleAt(single,-single.spacing/2,depth+2);
+near(atRadius.cosine,perpendicular.cosine);
+near(atRadius.sine,perpendicular.sine);
+assert.equal(tank({wavelength:0}),null);
+assert.equal(tank({sourceB:.5}),null);
+assert.equal(tank({},-1),null);
+console.log('Ripple tank: 2D path lengths, local phase, complete cancellation, radial symmetry and parameter boundaries passed.');
