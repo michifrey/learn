@@ -669,7 +669,7 @@ function homeHighlights() {
   if (!topics.length) return "";
   return `<section class="home-section" aria-labelledby="home-highlights-title">
     <div class="home-section__head"><h2 id="home-highlights-title">Neu in Learn</h2><span class="muted small">Unabhängig von deiner Klasse</span></div>
-    <div class="topic-grid topic-grid--scroll">${topics.map(topicCard).join("")}</div>
+    <div class="topic-grid topic-grid--scroll">${topics.map((t) => topicCard(t)).join("")}</div>
   </section>`;
 }
 
@@ -680,8 +680,7 @@ function renderHome() {
     view.innerHTML = `
       <section class="home-intro home-intro--welcome">
         <div class="home-intro__text">
-          <p class="eyebrow">Willkommen</p>
-          <h1>Lernen, üben, Prüfung bestehen.</h1>
+          <h1>Lernen, üben, <mark>Prüfung bestehen.</mark></h1>
           <p class="lead">Erklärungen, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule.</p>
           <button class="btn btn--big" id="start">${icon("nmg")} Bildungsweg wählen</button>
           <p class="muted small">Klasse und Stufe kannst du später jederzeit oben rechts ändern.</p>
@@ -712,9 +711,8 @@ function renderHome() {
   view.innerHTML = `
     <section class="home-intro">
       <div class="home-intro__text">
-        <p class="eyebrow">${esc(profileLabel(p))}</p>
-        <h1>Was lernst du heute?</h1>
-        <p class="lead">${topics.length ? `${ready} ${ready === 1 ? "Thema" : "Themen"} zum Lernen${planned ? ` · ${planned} weitere geplant` : ""}.` : "Für deine Klasse gibt es noch keine Themen."}</p>
+        <h1>Was lernst du <mark>heute</mark>?</h1>
+        <p class="lead">${esc(profileLabel(p))} · ${topics.length ? `${ready} ${ready === 1 ? "Thema" : "Themen"} zum Lernen${planned ? ` · ${planned} weitere geplant` : ""}.` : "Für deine Klasse gibt es noch keine Themen."}</p>
       </div>
       ${topics.length ? `
       <label class="search search--hero">
@@ -785,7 +783,7 @@ function renderHome() {
           <h2 class="fach__title"><span class="fach__icon">${icon(f.icon ?? f.id)}</span>${esc(f.label)} <span class="fach__n">${l.length}</span></h2>
           ${flt.ansicht === "liste"
             ? `<div class="topic-list">${l.map(topicRow).join("")}</div>`
-            : `<div class="topic-grid">${l.map(topicCard).join("")}</div>`}
+            : `<div class="topic-grid">${l.map((t) => topicCard(t, { grouped: true })).join("")}</div>`}
         </section>`).join("")
       : topics.length ? `<div class="empty card"><h2>Nichts gefunden</h2><p class="muted">Kein Thema passt zu diesen Filtern.</p><button class="btn btn--ghost" id="f-reset">Filter zurücksetzen</button></div>` : "";
     $("#f-reset")?.addEventListener("click", () => {
@@ -842,20 +840,21 @@ function topicRow(t) {
     </a>`;
 }
 
-function topicCard(t) {
+function topicCard(t, { grouped = false } = {}) {
   const f = subjectForTopic(t);
   const cached = topicCache.get(t.id);
   const s = cached ? topicSummary(cached) : null;
   const stufen = t.stufen?.length && hasStufen(t.klasse) ? t.stufen.map((id) => stufeById(id)?.short ?? id).join(" · ") : "";
   const pct = s && s.ok ? Math.round((100 * s.ok) / s.ueb) : null;
-  const level = `${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}`;
+  const own = grouped && !isSek2(t) && t.klasse === profile()?.klasse;
+  const level = own ? "" : `${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}`;
   const meta = (t.angebot ?? []).slice(0, 3).map(esc).join(" · ");
   return `
-    <a class="topic-card${t.status === "geplant" ? " is-planned" : ""}" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
-      <span class="topic-card__top">
-        <span class="topic-card__subject">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
-        <span class="topic-card__kl">${level}</span>
-      </span>
+    <a class="topic-card${grouped ? " topic-card--grouped" : ""}${t.status === "geplant" ? " is-planned" : ""}" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
+      ${grouped && !level ? "" : `<span class="topic-card__top">
+        ${grouped ? "<span></span>" : `<span class="topic-card__subject"><span class="topic-card__glyph">${icon(f.icon ?? f.id)}</span>${esc(f.label)}</span>`}
+        ${level ? `<span class="topic-card__kl">${level}</span>` : ""}
+      </span>`}
       <strong class="topic-card__title">${esc(t.titel)}</strong>
       <span class="topic-card__sub">${esc(t.untertitel ?? "")}</span>
       <span class="topic-card__meta">
@@ -899,7 +898,7 @@ async function renderAll() {
   const order = { volksschule:0, kanti:1, bm:2 };
   const keys = [...groups.keys()].sort((a,b) => { const [wa,ja] = a.split(':'), [wb,jb] = b.split(':'); return order[wa]-order[wb] || +ja-+jb; });
   document.title = 'Alle Bildungswege · Lernen';
-  view.innerHTML = `<a class="back" href="#/">${icon('back')} Zurück</a><header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen und Bildungswege</h1><p class="hero-banner__lead">${INDEX.themen.filter(t => t.status !== 'geplant').length} ausgearbeitete Themen. Weiterführende Bildungswege stehen für neues Schulmaterial bereit.</p></div></header>${educationEntrypoints()}${keys.map(k => { const list = groups.get(k); return `<section class="fach"><h2 class="fach__title">${esc(topicLevelLabel(list[0]))}</h2><div class="topic-grid">${list.map(topicCard).join('')}</div></section>`; }).join('')}`;
+  view.innerHTML = `<a class="back" href="#/">${icon('back')} Zurück</a><header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen und Bildungswege</h1><p class="hero-banner__lead">${INDEX.themen.filter(t => t.status !== 'geplant').length} ausgearbeitete Themen. Weiterführende Bildungswege stehen für neues Schulmaterial bereit.</p></div></header>${educationEntrypoints()}${keys.map(k => { const list = groups.get(k); return `<section class="fach"><h2 class="fach__title">${esc(topicLevelLabel(list[0]))}</h2><div class="topic-grid">${list.map((t) => topicCard(t)).join('')}</div></section>`; }).join('')}`;
 }
 
 /* ---------- Thema ---------- */
