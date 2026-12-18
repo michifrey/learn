@@ -397,6 +397,29 @@ function topicSummary(topic) {
   return { ueb, ok, best };
 }
 
+/* ---------- Toast: kurze, nicht blockierende Rückmeldung ---------- */
+
+function toast(msg, kind = "info") {
+  let box = document.getElementById("toasts");
+  if (!box) {
+    box = document.createElement("div");
+    box.id = "toasts"; box.className = "toasts"; box.setAttribute("role", "status"); box.setAttribute("aria-live", "polite");
+    document.body.append(box);
+  }
+  const t = document.createElement("div");
+  t.className = `toast toast--${kind}`;
+  t.textContent = msg;
+  box.append(t);
+  setTimeout(() => { t.classList.add("is-leaving"); setTimeout(() => t.remove(), 300); }, 2400);
+}
+
+// Taste "/" springt in die Themensuche (wenn vorhanden)
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "/" || e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  const q = document.getElementById("f-q");
+  if (q) { e.preventDefault(); q.focus(); }
+});
+
 /* ---------- Router ---------- */
 
 function parseHash() {
@@ -645,9 +668,8 @@ function homeHighlights() {
   const topics = INDEX.themen.filter((t) => t.startseite && t.status !== "geplant");
   if (!topics.length) return "";
   return `<section class="home-section" aria-labelledby="home-highlights-title">
-    <div class="home-section__head"><h2 id="home-highlights-title">Neu in Learn</h2></div>
-    <p class="muted">Diese Lernpakete kannst du unabhängig von deiner Klassenwahl direkt öffnen.</p>
-    <div class="topic-grid">${topics.map(topicCard).join("")}</div>
+    <div class="home-section__head"><h2 id="home-highlights-title">Neu in Learn</h2><span class="muted small">Unabhängig von deiner Klasse</span></div>
+    <div class="topic-grid topic-grid--scroll">${topics.map(topicCard).join("")}</div>
   </section>`;
 }
 
@@ -656,18 +678,18 @@ function renderHome() {
   if (isSek2(p)) { renderSek2Home(p); return; }
   if (!p) {
     view.innerHTML = `
-      <section class="hero-banner hero-banner--welcome">
-        ${HERO_DECOR}
-        <div class="hero-banner__body">
-          <p class="hero-banner__eyebrow">Willkommen</p>
+      <section class="home-intro home-intro--welcome">
+        <div class="home-intro__text">
+          <p class="eyebrow">Willkommen</p>
           <h1>Lernen, üben, Prüfung bestehen.</h1>
-          <p class="hero-banner__lead">Lerninhalte, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule. Wähle deinen Bildungsweg und das passende Ausbildungsjahr.</p>
-          <button class="btn btn--big btn--light" id="start">${icon("nmg")} Bildungsweg wählen</button>
+          <p class="lead">Erklärungen, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule.</p>
+          <button class="btn btn--big" id="start">${icon("nmg")} Bildungsweg wählen</button>
+          <p class="muted small">Klasse und Stufe kannst du später jederzeit oben rechts ändern.</p>
         </div>
       </section>
-      ${educationEntrypoints()}
-      ${learningDashboardEntry()}${mathTricksEntry()}${homeHighlights()}
-      ${howItWorks()}`;
+      ${howItWorks()}
+      ${homeHighlights()}
+      ${homeMore()}`;
     $("#start").addEventListener("click", openProfilePicker);
     return;
   }
@@ -680,13 +702,6 @@ function renderHome() {
   const withTopics = faecher.filter((f) => fachIds.has(f.id));
   const without = faecher.filter((f) => !fachIds.has(f.id));
   const countIn = (fid) => topics.filter((t) => t.fach === fid && t.status !== "geplant").length;
-  const themen = (n) => `${n} ${n === 1 ? "Thema" : "Themen"}`;
-  const stats = [
-    { n: ready, l: ready === 1 ? "Thema" : "Themen", c: "a" },
-    { n: angebotSum(readyTopics, "Übung"), l: "Übungen", c: "b" },
-    { n: angebotSum(readyTopics, "Kapitel"), l: "Kapitel", c: "c" },
-    { n: angebotSum(readyTopics, "Prüfung"), l: "Prüfungen", c: "d" },
-  ].filter((x) => x.n);
 
   // Filterzustand bleibt im Browser gespeichert (Suche nicht)
   const flt = { fach: "", stand: "alle", ansicht: "karten", geplant: false, ...store.get("homeFilter", {}), q: "" };
@@ -695,52 +710,43 @@ function renderHome() {
   const save = () => store.set("homeFilter", { fach: flt.fach, stand: flt.stand, ansicht: flt.ansicht, geplant: flt.geplant });
 
   view.innerHTML = `
-    <section class="hero-banner">
-      ${HERO_DECOR}
-      <div class="hero-banner__body">
-        <p class="hero-banner__eyebrow">${esc(profileLabel(p))}</p>
+    <section class="home-intro">
+      <div class="home-intro__text">
+        <p class="eyebrow">${esc(profileLabel(p))}</p>
         <h1>Was lernst du heute?</h1>
-        <p class="hero-banner__lead">${topics.length ? `${ready} ${ready === 1 ? "Thema" : "Themen"} zum Lernen${planned ? ` · ${planned} weitere geplant` : ""}.` : "Für deine Klasse gibt es noch keine Themen."} Mit Erklärungen, Karteikarten, Übungen und Testprüfungen.</p>
-        ${topics.length ? `
-        <label class="search search--hero">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="f-q" type="search" placeholder="Thema suchen, z. B. Kreis, Zelle, Rabatt …" autocomplete="off" aria-label="Thema suchen">
-        </label>` : `<a class="btn btn--big btn--light" href="#/material">${icon("upload")} Material ergänzen</a>`}
+        <p class="lead">${topics.length ? `${ready} ${ready === 1 ? "Thema" : "Themen"} zum Lernen${planned ? ` · ${planned} weitere geplant` : ""}.` : "Für deine Klasse gibt es noch keine Themen."}</p>
       </div>
-      ${stats.length ? `<div class="hero-stats">${stats.map((x) => `<div class="stat stat--${x.c}"><strong>${x.n}</strong><span>${x.l}</span></div>`).join("")}</div>` : ""}
+      ${topics.length ? `
+      <label class="search search--hero">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="f-q" type="search" placeholder="Thema suchen, z. B. Kreis, Zelle, Rabatt …" autocomplete="off" aria-label="Thema suchen">
+        <kbd class="search__key" aria-hidden="true">/</kbd>
+      </label>` : `<a class="btn btn--big" href="#/material">${icon("upload")} Material ergänzen</a>`}
     </section>
-    ${learningDashboardEntry()}${mathTricksEntry()}${homeHighlights()}
     <section id="home-continue" class="home-section" hidden></section>
     ${topics.length ? `
-    <section class="home-section">
-      <div class="home-section__head"><h2>Deine Fächer</h2>
-    <div class="filters filters--bar">
-      <div class="segmented" role="group" aria-label="Lernstand">
-        ${[["alle", "Alle"], ["neu", "Noch nicht begonnen"], ["angefangen", "Angefangen"]].map(([v, l]) => `<button type="button" data-stand="${v}">${l}</button>`).join("")}
+    <section class="home-section home-browse">
+      <div class="home-section__head">
+        <h2>Themen</h2>
+        <div class="filters filters--bar">
+          <div class="segmented" role="group" aria-label="Lernstand">
+            ${[["alle", "Alle"], ["neu", "Neu"], ["angefangen", "Angefangen"]].map(([v, l]) => `<button type="button" data-stand="${v}">${l}</button>`).join("")}
+          </div>
+          ${planned ? `<label class="toggle"><input type="checkbox" id="f-geplant"> Geplante (${planned})</label>` : ""}
+          <div class="segmented filters__view" role="group" aria-label="Ansicht">
+            <button type="button" data-ansicht="karten" aria-label="Als Karten">Karten</button>
+            <button type="button" data-ansicht="liste" aria-label="Als Liste">Liste</button>
+          </div>
+        </div>
       </div>
-      ${planned ? `<label class="toggle"><input type="checkbox" id="f-geplant"> Geplante zeigen (${planned})</label>` : ""}
-      <div class="segmented filters__view" role="group" aria-label="Ansicht">
-        <button type="button" data-ansicht="karten">Karten</button>
-        <button type="button" data-ansicht="liste">Liste</button>
+      <div class="subject-chips" role="group" aria-label="Fach">
+        <button type="button" class="subject-chip" style="--h:225" data-fach="">Alle <span class="subject-chip__n">${ready}</span></button>
+        ${withTopics.map((f) => `<button type="button" class="subject-chip" style="--h:${f.hue}" data-fach="${f.id}"><span class="subject-chip__icon">${icon(f.icon ?? f.id)}</span>${esc(f.label)} <span class="subject-chip__n">${countIn(f.id)}</span></button>`).join("")}
       </div>
-    </div></div>
-      <div class="fach-tiles" role="group" aria-label="Fach">
-        <button type="button" class="fach-tile" style="--h:225" data-fach=""><span class="fach-tile__icon">${icon("book")}</span><strong>Alle Fächer</strong><small>${themen(ready)}</small></button>
-        ${withTopics.map((f) => `<button type="button" class="fach-tile" style="--h:${f.hue}" data-fach="${f.id}"><span class="fach-tile__icon">${icon(f.icon ?? f.id)}</span><strong>${esc(f.label)}</strong><small>${themen(countIn(f.id))}</small></button>`).join("")}
-      </div>
-    </section>
-` : ""}
-    <div id="home-results"></div>
-    <section class="cta-banner">
-      <span class="cta-banner__art" aria-hidden="true">${icon("upload")}</span>
-      <div class="cta-banner__text">
-        <h2>Neues Material aus der Schule?</h2>
-        <p>Arbeitsblätter, Lernziele oder Fotos – daraus entstehen Lerntexte, Übungen und eine Testprüfung.${without.length ? " Noch ohne Material:" : ""}</p>
-        ${without.length ? `<div class="chips">${without.map((f) => `<a class="chip chip--fach" style="--h:${f.hue}" href="#/material" title="Noch kein Material – hochladen">${icon(f.icon ?? f.id)} ${esc(f.label)}</a>`).join("")}</div>` : ""}
-      </div>
-      <a class="btn" href="#/material">So kommt es in die App ${icon("next")}</a>
-    </section>
-    ${educationEntrypoints()}<p class="center"><a class="link" href="#/alle">Alle Themen und Bildungswege ansehen</a></p>`;
+      <div id="home-results" aria-live="polite"></div>
+    </section>` : `<div id="home-results"></div>`}
+    ${homeHighlights()}
+    ${homeMore(without)}`;
 
   const started = (t) => {
     const prog = getProgress(t.id);
@@ -755,7 +761,7 @@ function renderHome() {
     try { await Promise.all(list.map((t) => loadTopic(t.id))); } catch { /* dann ohne Prozent */ }
     if (!box.isConnected) return;
     box.innerHTML = `
-      <div class="home-section__head"><h2>Weiterlernen</h2><span class="muted small">Hier hast du schon geübt</span></div>
+      <div class="home-section__head"><h2>Weiterlernen</h2></div>
       <div class="continue-row">${list.map(continueCard).join("")}</div>`;
     box.hidden = false;
   };
@@ -790,6 +796,7 @@ function renderHome() {
   };
 
   $("#f-q")?.addEventListener("input", (e) => { flt.q = e.target.value; draw(); });
+  $("#f-q")?.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.target.value = ""; flt.q = ""; draw(); } });
   $$("[data-fach]").forEach((b) => b.addEventListener("click", () => { flt.fach = flt.fach === b.dataset.fach ? "" : b.dataset.fach; save(); draw(); }));
   $$("[data-stand]").forEach((b) => b.addEventListener("click", () => { flt.stand = b.dataset.stand; save(); draw(); }));
   $$("[data-ansicht]").forEach((b) => b.addEventListener("click", () => { flt.ansicht = b.dataset.ansicht; save(); draw(); }));
@@ -806,13 +813,16 @@ function continueCard(t) {
   const pct = s && s.ueb ? Math.round((100 * s.ok) / s.ueb) : 0;
   return `
     <a class="continue-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
-      <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
-      <strong>${esc(t.titel)}</strong>
-      <span class="continue-card__foot">
-        <span class="muted small">${s ? `${s.ok} von ${s.ueb} Übungen` : "Angefangen"}</span>
-        <span class="progress"><span style="width:${pct}%"></span></span>
-        <strong class="small">${pct} %</strong>
+      <span class="continue-card__icon">${icon(f.icon ?? f.id)}</span>
+      <span class="continue-card__main">
+        <small>${esc(f.label)}</small>
+        <strong>${esc(t.titel)}</strong>
+        <span class="continue-card__foot">
+          <span class="progress" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Fortschritt"><span style="width:${pct}%"></span></span>
+          <span class="small muted">${s ? `${s.ok}/${s.ueb} Übungen` : "Angefangen"}</span>
+        </span>
       </span>
+      <span class="continue-card__go">Weiter ${icon("next")}</span>
     </a>`;
 }
 
@@ -838,21 +848,36 @@ function topicCard(t) {
   const s = cached ? topicSummary(cached) : null;
   const stufen = t.stufen?.length && hasStufen(t.klasse) ? t.stufen.map((id) => stufeById(id)?.short ?? id).join(" · ") : "";
   const pct = s && s.ok ? Math.round((100 * s.ok) / s.ueb) : null;
+  const level = `${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}`;
+  const meta = (t.angebot ?? []).slice(0, 3).map(esc).join(" · ");
   return `
-    <a class="topic-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
+    <a class="topic-card${t.status === "geplant" ? " is-planned" : ""}" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
       <span class="topic-card__top">
-        <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
-        <span class="topic-card__kl">${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}</span>
+        <span class="topic-card__subject">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
+        <span class="topic-card__kl">${level}</span>
       </span>
       <strong class="topic-card__title">${esc(t.titel)}</strong>
       <span class="topic-card__sub">${esc(t.untertitel ?? "")}</span>
       <span class="topic-card__meta">
         ${t.status === "geplant" ? `<span class="pill">Geplant</span>` : ""}
         ${t.prismaBand ? `<span class="pill">Prisma ${t.prismaBand} · Thema ${t.prismaThema}</span>` : ""}
-        ${(t.angebot ?? []).map((x) => `<span class="pill">${esc(x)}</span>`).join("")}
+        ${meta ? `<span class="topic-card__facts">${meta}</span>` : ""}
       </span>
       ${pct !== null ? `<span class="topic-card__prog" title="${s.ok} von ${s.ueb} Übungen richtig"><span class="progress"><span style="width:${pct}%"></span></span><small>${pct} %</small></span>` : ""}
     </a>`;
+}
+
+function homeMore(without = []) {
+  const links = [
+    ["#/trainieren", "play", "Training", "Labore, Lernspiele und Rechentricks"],
+    ["#/mathe-tricks", "mathe", "Mathe-Tricks", "Schneller im Kopf rechnen"],
+    ["#/material", "upload", "Material hochladen", without.length ? `Noch ohne Inhalte: ${without.slice(0, 3).map((f) => f.label).join(", ")}${without.length > 3 ? " …" : ""}` : "Aus Unterlagen entstehen neue Themen"],
+    ["#/alle", "book", "Alle Themen", "Alle Klassen und weiterführende Schulen"],
+  ];
+  return `<section class="home-section home-more" aria-labelledby="home-more-title">
+    <div class="home-section__head"><h2 id="home-more-title">Mehr entdecken</h2></div>
+    <div class="more-grid">${links.map(([href, ic, title, desc]) => `<a class="more-link" href="${href}"><span class="more-link__icon">${icon(ic)}</span><span><strong>${esc(title)}</strong><small>${esc(desc)}</small></span>${icon("next")}</a>`).join("")}</div>
+  </section>`;
 }
 
 function howItWorks() {
@@ -901,7 +926,7 @@ async function renderTopic(id, tab, sub) {
   if (topic.status === "geplant") {
     view.innerHTML = `<div class="topic" style="--h:${f.hue}">
       <a class="back" href="#/">${icon("back")} Übersicht</a>
-      <header class="topic__head topic-banner">${HERO_DECOR}<div class="topic-banner__body"><p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
+      <header class="topic__head topic-banner"><span class="topic-banner__icon" aria-hidden="true">${icon(f.icon ?? f.id)}</span><div class="topic-banner__body"><p class="topic-banner__eyebrow">${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
       <section class="card"><span class="pill">Geplant</span><h2>Dieses Thema ist vorgemerkt</h2>
       <p>Die Themenübersicht ist angelegt. Lerntexte, Übungen und Testprüfung werden später ergänzt.</p>
       <p>Unterlagen und Lernziele aus der Schule helfen, das Thema passend auszuarbeiten.</p>
@@ -921,11 +946,11 @@ async function renderTopic(id, tab, sub) {
   };
   view.innerHTML = `
     <div class="topic" style="--h:${f.hue}">
-      <a class="back" href="#/">${icon("back")} Übersicht</a>
+      <nav class="crumbs" aria-label="Brotkrumen"><a href="#/">Themen</a><span aria-hidden="true">/</span><span>${esc(f.label)}</span><span aria-hidden="true">/</span><span aria-current="page">${esc(topic.titel)}</span></nav>
       <header class="topic__head topic-banner">
-        ${HERO_DECOR}
+        <span class="topic-banner__icon" aria-hidden="true">${icon(f.icon ?? f.id)}</span>
         <div class="topic-banner__body">
-          <p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
+          <p class="topic-banner__eyebrow">${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
           <h1>${esc(topic.titel)}</h1>
           ${topic.untertitel ? `<p class="topic-banner__lead">${esc(topic.untertitel)}</p>` : ""}
           <ul class="topic-banner__facts">
@@ -1170,7 +1195,7 @@ function tabKarten(topic, body) {
               <span class="flashcard__hint">Frage · ${i + 1}/${queue.length}</span>
               <span class="flashcard__text">${fmt(c.vorne)}</span>
               ${c.bild ? `<img class="flashcard__diagram" src="${esc(c.bild)}" alt="${esc(c.bildAlt ?? "Bild zum Beschreiben")}">` : ""}
-              <span class="flashcard__tap">Tippen zum Umdrehen</span>
+              <span class="flashcard__tap">Tippen oder Leertaste zum Umdrehen</span>
             </span>
             <span class="flashcard__face flashcard__back" aria-hidden="${!flipped}">
               <span class="flashcard__hint">Antwort</span>
@@ -1179,9 +1204,9 @@ function tabKarten(topic, body) {
             </span>
           </button>
           <div class="flash__actions" ${flipped ? "" : "hidden"}>
-            <button class="btn btn--bad" data-r="0">${icon("x")} Nochmal</button>
-            <button class="btn btn--ok" data-r="1">Fast</button>
-            <button class="btn btn--good" data-r="2">${icon("check")} Gewusst</button>
+            <button class="btn btn--bad" data-r="0">${icon("x")} Nochmal <kbd>1</kbd></button>
+            <button class="btn btn--ok" data-r="1">Fast <kbd>2</kbd></button>
+            <button class="btn btn--good" data-r="2">${icon("check")} Gewusst <kbd>3</kbd></button>
           </div>` : `
           <div class="empty card"><h2>Runde geschafft! 🎉</h2><p>Alle Karten einmal durch.</p><button class="btn" id="again">${icon("refresh")} Neue Runde</button></div>`}
       </div>`;
@@ -1207,6 +1232,13 @@ function tabKarten(topic, body) {
       i = 0; draw();
     });
   };
+  const onKey = (e) => {
+    if (!body.isConnected) { document.removeEventListener("keydown", onKey); return; }
+    if (e.target.closest?.("input, textarea, select")) return;
+    if (e.key === " " && $("#card")) { e.preventDefault(); $("#card").click(); return; }
+    if (flipped && ["1", "2", "3"].includes(e.key)) $(`[data-r="${+e.key - 1}"]`, body)?.click();
+  };
+  document.addEventListener("keydown", onKey);
   draw();
 }
 
@@ -1541,6 +1573,7 @@ function tabUeben(topic, body, lzFilter) {
       score.p += g.punkte; score.max += g.max;
       record(g.ok, usedHint ? "hint" : "independent");
       lockTask(el);
+      el.classList.add(g.ok ? "is-correct" : g.punkte > 0 ? "is-partial" : "is-wrong");
       fb.hidden = false;
       fb.innerHTML = feedbackHTML(a, g);
       toNext(btn);
@@ -1802,7 +1835,7 @@ async function renderMaterial(path, fach) {
         <ul class="files files--compact">${topic.quellen.map((q) => `<li><a class="file" href="${esc(q.datei)}" target="_blank" rel="noopener">${icon("file")}<span>${esc(q.titel)}</span></a></li>`).join("")}</ul></div>`;
     }).join("")}`;
   $("#copy").addEventListener("click", async (e) => {
-    try { await navigator.clipboard.writeText(prompt); e.currentTarget.textContent = "Kopiert ✓"; } catch { /* ignore */ }
+    try { await navigator.clipboard.writeText(prompt); e.currentTarget.textContent = "Kopiert ✓"; toast("Text kopiert", "good"); } catch { /* ignore */ }
   });
 }
 
