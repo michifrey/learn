@@ -561,7 +561,7 @@ async function route() {
       renderPhysics(view,{esc,store,initial:b});
     }
     else if (a === "pflanzenlabor") {
-      const {renderPlant}=await import("./plant-explorer.js?v=1");
+      const {renderPlant}=await import("./plant-explorer.js?v=2");
       if(parseHash()[0]!=="pflanzenlabor"||parseHash()[1]!==b)return;
       renderPlant(view,{esc,store,initial:b});
     }

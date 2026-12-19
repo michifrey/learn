@@ -1,7 +1,8 @@
+import {photoScene,osmosisScene,waterScene,growthScene,growthChart} from "./plant-scenes.js?v=1";
 /* Plant Explorer: deliberately qualitative classroom models, not biological predictions. */
 export const TOPIC="bio-wachstum-pflanzen";
 export const LABS=[["photo","Fotosynthese"],["osmosis","Osmose"],["water","Wassertransport"],["growth","Pflanzenwachstum"]];
-const levels=["kein","niedrig","mittel","hoch"];
+const levels=["Kein Angebot","Niedrig","Mittel","Hoch"];
 const valid=x=>Number.isInteger(x)&&x>=0&&x<=3;
 const inputs=(x,keys)=>!!x&&keys.every(k=>valid(x[k]));
 export function photoState(x){
@@ -65,56 +66,184 @@ export function recordPlant(history,attempts,t=Date.now()){
  if(!Number.isSafeInteger(attempts)||attempts<5)return history;
  return [...(Array.isArray(history)?history:[]),{t,topic:TOPIC,mode:"plant",total:5,attempts,correct:5}].slice(-100);
 }
-const labels={light:"Licht",water:"Wasser",co2:"CO₂",nutrients:"Mineralstoffe",soil:"Wasser im Boden",stomata:"Öffnung der Spaltöffnungen",dryness:"Trockenheit der Luft",left:"Gelöster Stoff links",right:"Gelöster Stoff rechts"};
-function photoSVG(s){
- return '<svg viewBox="0 0 340 190" role="img" aria-label="Licht, Wasser und CO₂ gelangen zur Pflanze; Glukose und Sauerstoff sind Produkte."><rect width="340" height="190" rx="12" class="pl-bg"/><circle cx="45" cy="42" r="22" fill="#e5aa35"/><path d="M64 59 L128 92" stroke="#e5aa35" stroke-width="3" stroke-dasharray="5 4"/><path d="M165 168V83 M165 111Q83 58 99 115Q127 143 165 111 M165 89Q242 28 238 90Q203 120 165 89" stroke="#347b46" stroke-width="6" fill="#82b876"/><g font-size="12" fill="currentColor"><text x="8" y="80">Licht</text><text x="9" y="145">H₂O →</text><text x="8" y="113">CO₂ →</text><text x="240" y="114">→ O₂</text><text x="223" y="147">Glukose</text></g><rect x="92" y="174" width="150" height="8" rx="4" fill="#789486" opacity=".25"/><rect x="92" y="174" width="'+s.rate*50+'" height="8" rx="4" fill="#16834d"/></svg>';
+const labels={
+ light:"Licht",water:"Wasser",co2:"CO₂",nutrients:"Mineralstoffe",
+ soil:"Wasser im Boden",stomata:"Spaltöffnungen",dryness:"Trockenheit der Luft",
+ left:"Konzentration links",right:"Konzentration rechts",days:"Modelltage"
+};
+const fieldLevels={
+ left:["Kein gelöster Stoff","Niedrig","Mittel","Hoch"],
+ right:["Kein gelöster Stoff","Niedrig","Mittel","Hoch"],
+ stomata:["Geschlossen","Wenig geöffnet","Halb geöffnet","Weit geöffnet"],
+ dryness:["Gesättigte Luft","Feuchte Luft","Eher trocken","Trocken"]
+};
+const setup={
+ photo:{
+  question:"Was verändert sich am Blatt, wenn die Lampe ausgeht?",
+  tryIt:"Stell das Licht auf «Kein Angebot» und schau auf die Glukose und den Sauerstoff.",
+  limits:"Die knappste der drei Ressourcen bestimmt die Rate auf einer Skala von null bis drei.",
+  source:["Fotosynthese","https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"]
+ },
+ osmosis:{
+  question:"Auf welche Seite bewegt sich Wasser, wenn du die Konzentration änderst?",
+  tryIt:"Stell beide Seiten gleich ein. Erhöhe dann die Konzentration links und vergleiche die Pfeile.",
+  limits:"Gezeigt ist der erste Moment bei gleichem Druck und gleichem Wasserstand. Spätere Pegeländerungen werden hier nicht berechnet.",
+  source:["Osmose","https://openstax.org/books/biology-2e/pages/5-2-passive-transport"]
+ },
+ water:{
+  question:"Wie verändert sich der Wasserweg, wenn sich die Spaltöffnungen schliessen?",
+  tryIt:"Schliesse die Spaltöffnungen. Öffne sie wieder und stell anschliessend den Boden trocken.",
+  limits:"Die Pfeile zeigen den modellierten Transpirationsstrom. Das Modell behandelt Wasserangebot, Öffnung und Lufttrockenheit als getrennte Regler.",
+  source:["Wassertransport","https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"]
+ },
+ growth:{
+  question:"Was passiert, wenn eine von zwei Pflanzen weniger Wasser bekommt?",
+  tryIt:"Gib Pflanze B mehr Wasser. Vergleiche danach beide Pflanzen am selben Modelltag.",
+  limits:"Die Grösse entspricht Zuwachspunkten aus einer einfachen Regel. Beide beginnen gleich gross. Jeder Regler gilt für den gesamten Zeitraum.",
+  source:["Pflanzennährstoffe","https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants"]
+ }
+};
+const countDays=Array.from({length:15},(_,n)=>n);
+const factorNames=keys=>keys.map(key=>labels[key]).join(", ");
+
+function plantView(mode,state){
+ if(mode==="photo"){
+  const {rate,limiting}=photoState(state);
+  const condition=rate===3?"Licht, Wasser und CO₂ sind reichlich vorhanden.":"Knappster Faktor "+factorNames(limiting)+".";
+  return {drawing:photoScene(state,rate),observation:"Fotosynthese im Modell: "+["keine","gering","mittel","hoch"][rate],
+   explanation:condition+" Die Fotosynthese baut aus Wasser und CO₂ Zucker auf und setzt Sauerstoff frei. Zellatmung läuft auch im Dunkeln."};
+ }
+ if(mode==="osmosis"){
+  const {direction,difference}=osmosisState(state.left,state.right);
+  const side=direction==="right"?"rechts":"links";
+  return {drawing:osmosisScene(state.left,state.right,direction,difference),
+   observation:direction==="none"?"Kein Netto-Wassertransport":"Netto-Wassertransport nach "+side,
+   explanation:direction==="none"?"Bei gleicher Konzentration fliesst im Mittel gleich viel Wasser in beide Richtungen.":"Auf der "+(side==="rechts"?"rechten":"linken")+" Seite ist mehr gelöster Stoff. Bei gleichem Druck wandert netto Wasser dorthin. Die braunen Teilchen bleiben auf ihrer Seite der Membran."};
+ }
+ if(mode==="water"){
+  const {transport,shortage}=waterState(state);
+  const condition=shortage?"Wasserangebot kleiner als Verdunstungsnachfrage. ":state.stomata===0?"Geschlossene Spaltöffnungen drosseln den Wasserverlust. ":"";
+  return {drawing:waterScene(state,transport),observation:"Wassertransport im Modell: "+["kein","gering","mittel","hoch"][transport],
+   explanation:condition+" Wasser gelangt über die Wurzelhaare und das Xylem zum Blatt. Es verdunstet am Blatt und gelangt als Wasserdampf durch die Spaltöffnungen in die Luft."};
+ }
+ const a=growthState(A,state.days),b=growthState(state,state.days);
+ const limiting=Object.keys(A).filter(key=>state[key]===b.potential);
+ return {drawing:growthScene(a.points,b.points),chart:growthChart(a,b,state.days),
+  observation:"Pflanze A: "+a.points+" · Pflanze B: "+b.points+" Zuwachspunkte",
+  explanation:"Vergleich nach "+state.days+" Modelltagen. "+(b.potential===3?"A und B haben dasselbe Angebot.":"Bei B begrenzt das Angebot an "+factorNames(limiting)+" den Zuwachs.")};
 }
-function osmosisSVG(s,left,right){
- const dots=(n,x)=>Array.from({length:n*4},(_,i)=>'<circle cx="'+(x+15+(i%4)*21)+'" cy="'+(42+Math.floor(i/4)*24)+'" r="5" fill="#b27737"/>').join("");
- return '<svg viewBox="0 0 340 180" role="img" aria-label="Zwei wässrige Lösungen, getrennt durch eine wasserdurchlässige Membran."><rect width="340" height="180" rx="12" class="pl-bg"/><rect x="22" y="25" width="296" height="117" rx="8" fill="#80b8df" opacity=".35" stroke="#5595bc"/><line x1="170" y1="22" x2="170" y2="145" stroke="currentColor" stroke-width="4" stroke-dasharray="5 5"/>'+dots(left,40)+dots(right,192)+'<g stroke="#236cb0" fill="none" stroke-width="3">'+(s.direction==="right"?'<path d="M135 125H205l-10 -7m10 7l-10 7"/>':s.direction==="left"?'<path d="M205 125H135l10 -7m-10 7l10 7"/>':'<path d="M135 119H205m-8 -5l8 5 -8 5 M205 132H135m8 -5l-8 5 8 5"/>')+'</g><g fill="currentColor" text-anchor="middle" font-size="12"><text x="96" y="161">Links</text><text x="244" y="161">Rechts</text><text x="170" y="15">Membran</text></g></svg>';
-}
-function waterSVG(s){
- return '<svg viewBox="0 0 340 210" role="img" aria-label="Wasserweg vom Boden über Wurzelhaare und Xylem bis zum Blatt und in die Luft."><rect width="340" height="210" rx="12" class="pl-bg"/><rect x="0" y="165" width="340" height="45" fill="#97764f" opacity=".45"/><path d="M170 180L133 198M170 180L203 197M170 180V60" stroke="#477c47" stroke-width="12" fill="none"/><path d="M170 85Q90 25 75 85Q115 118 170 85 M170 61Q238 0 263 55Q225 93 170 61" fill="#79b575" stroke="#477c47"/><path d="M170 180V70l-7 12m7 -12l7 12" fill="none" stroke="#3c9bdd" stroke-width="'+(1+s.transport*1.4)+'" opacity="'+(s.transport?1:.3)+'"/><path d="M242 40V10l-6 10m6 -10l6 10" stroke="#3c9bdd" fill="none" stroke-width="2" opacity="'+(s.demand?1:.2)+'"/><g font-size="12" fill="currentColor"><text x="10" y="192">Boden → Wurzelhaare</text><text x="188" y="135">Xylem</text><text x="10" y="46">Blatt</text><text x="258" y="23">Luft</text></g></svg>';
-}
-function growthSVG(a,b,days){
- const line=(s)=>s.series.map((v,i)=>(35+i/14*280)+','+(135-v/42*108)).join(" ");
- return '<svg viewBox="0 0 340 170" role="img" aria-label="Vergleich der modellierten Zuwachspunkte von Pflanze A und B über die gewählten Tage."><rect width="340" height="170" rx="12" class="pl-bg"/><path d="M35 20V135H320" stroke="currentColor" opacity=".5" fill="none"/><polyline points="'+line(a)+'" stroke="#267e46" stroke-width="3" fill="none"/><polyline points="'+line(b)+'" stroke="#367bcc" stroke-width="3" stroke-dasharray="6 3" fill="none"/><g font-size="11" fill="currentColor"><text x="8" y="24">42</text><text x="15" y="140">0</text><text x="35" y="151">0</text><text x="170" y="151">7</text><text x="305" y="151">14</text><text x="256" y="165">Tage</text></g><circle cx="'+(35+days/14*280)+'" cy="'+(135-a.points/42*108)+'" r="4" fill="#267e46"/><circle cx="'+(35+days/14*280)+'" cy="'+(135-b.points/42*108)+'" r="4" fill="#367bcc"/></svg>';
-}
+
 export function renderPlant(root,{esc,store,initial}){
  document.title="Pflanzenlabor · Learn";
- let mode=LABS.some(x=>x[0]===initial)?initial:"photo",state={...DEFAULTS[mode]},free=true,round=[],index=0,attempts=0,feedback="",chosen=null,done=false;
- root.innerHTML='<a class="back" href="#/trainieren">‹ Training</a><header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn · Science Explorer</p><h1>Pflanzenlabor</h1><p class="hero-banner__lead">Licht, Wasser und Stofftransport selbst untersuchen.</p></div></header><div id="pl-main"></div>';
- const body=root.querySelector("#pl-main");
- const reset=()=>{state={...(free?DEFAULTS[mode]:round[index].state)};feedback="";chosen=null;done=false;};
+ let mode=LABS.some(([id])=>id===initial)?initial:"photo";
+ let state={...DEFAULTS[mode]},free=true,round=[],index=0,attempts=0,feedback="",done=false;
+ root.innerHTML='<a class="back" href="#/trainieren">‹ Training</a><header class="experiment-heading"><h1>Pflanzenlabor</h1></header><div id="pl-main"></div>';
+ const body=root.querySelector("#pl-main"),find=selector=>body.querySelector(selector);
  const leave=()=>free||done||confirm("Laufende Runde verlassen?");
- const controls=()=>Object.keys(state).filter(k=>k!=="days").map(k=>'<label class="pl-control"><span>'+esc(labels[k])+'</span><select data-pl-input="'+k+'">'+levels.map((label,i)=>'<option value="'+i+'" '+(state[k]===i?"selected":"")+'>'+label+'</option>').join("")+'</select></label>').join("");
- function model(){
-  if(mode==="photo"){const s=photoState(state);return photoSVG(s)+'<p><strong>Fotosynthese im Modell: '+["keine","gering","mittel","hoch"][s.rate]+'</strong></p><p>Knappster Faktor: '+s.limiting.map(k=>labels[k]).join(", ")+'. Zellatmung läuft bei lebenden Zellen auch ohne Licht.</p><p>6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (mit Lichtenergie)</p>';}
-  if(mode==="osmosis"){const s=osmosisState(state.left,state.right);return osmosisSVG(s,state.left,state.right)+'<p><strong>'+ (s.direction==="none"?"Kein Netto-Wassertransport":"Netto-Wassertransport nach "+(s.direction==="left"?"links":"rechts"))+'</strong></p><p>Ausgangslage bei gleichem Druck. Wasser kann die Membran passieren, der gezeigte gelöste Stoff nicht. Kein zeitlicher Verlauf oder Gleichgewicht berechnet.</p>';}
-  if(mode==="water"){const s=waterState(state);return waterSVG(s)+'<p><strong>Modellierter Transport: '+["kein","gering","mittel","hoch"][s.transport]+'</strong> · '+(s.shortage?"Wasserangebot kleiner als Verdunstungsnachfrage.":"Angebot deckt die modellierte Nachfrage.")+'</p><p>Boden → Wurzelhaare → Xylem → Blatt → Luft. Spaltöffnungen regulieren den Gasaustausch.</p>';}
-  const a=growthState(A,state.days),b=growthState(state,state.days);
-  return growthSVG(a,b,state.days)+'<p><strong>Pflanze A: '+a.points+' · Pflanze B: '+b.points+' Zuwachspunkte</strong> nach '+state.days+' Modelltagen.</p><p>A hat alle Faktoren auf hoch; B ist veränderbar. Zuwachspunkte sind frei gewählte Modelleinh­eiten, keine Zentimeter oder Biomasse. Änderungen berechnen den ganzen Zeitraum neu.</p>';
+ const reset=(settings)=>{state={...settings};feedback="";done=false;};
+ const isOriginal=()=>free||Object.entries(round[index].state).every(([key,value])=>state[key]===value);
+
+ const control=([key,current])=>{
+  const options=key==="days"?countDays:fieldLevels[key]??levels;
+  const id="plant-control-"+key;
+  return `<label class="pl-control" for="${id}"><span>${esc(labels[key]+(mode==="growth"&&key!=="days"?" bei B":""))}</span>
+   <select id="${id}" data-pl-input="${key}">${options.map((name,value)=>`<option value="${value}"${current===value?" selected":""}>${esc(String(name))}</option>`).join("")}</select>
+  </label>`;
+ };
+
+ function update(){
+  const view=plantView(mode,state);
+  find("#plant-scene").innerHTML=view.drawing;
+  find("#plant-observation").textContent=view.observation;
+  find("#plant-explanation").textContent=view.explanation;
+  if(view.chart)find("#plant-chart").innerHTML=view.chart;
+  const changed=!isOriginal();
+  const note=find("#plant-setup-note");
+  if(note)note.hidden=!changed||feedback==="correct";
+  body.querySelectorAll("[data-pl-answer]").forEach(button=>button.disabled=changed||feedback==="correct");
  }
+
  function draw(){
-  const m=round[index];
-  body.innerHTML='<section class="card sx-card"><div class="row sx-tabs">'+LABS.map(([id,title])=>'<button class="btn btn--ghost" data-pl-mode="'+id+'" aria-pressed="'+(id===mode)+'">'+title+'</button>').join("")+'<button class="btn btn--ghost" id="pl-free">Frei erkunden</button><button class="btn" id="pl-start">5 Missionen starten</button></div><p><a class="link" href="#/t/'+TOPIC+'/lernpfad">Zum Lernpaket Wachstum von Pflanzen</a></p></section>'+
-  (done?'<section class="card sx-card"><h2>Alle fünf Pflanzen-Missionen geschafft</h2><p>'+attempts+' Prüfversuche. Die Runde ist im lokalen Profil gespeichert.</p><a class="btn" href="#/missionen">Zu den Lernmissionen</a></section>':
-   '<section class="card sx-card"><p class="eyebrow">'+(free?"Freie Erkundung":"Mission "+(index+1)+" von 5 · Lernziel "+m.goal)+'</p><h2>'+esc(LABS.find(x=>x[0]===mode)[1])+'</h2>'+
-   (!free?'<p><strong>'+esc(m.prompt)+'</strong></p><p>Die Ausgangslage ist voreingestellt. Du kannst sie verändern und mit «Ausgangslage» zurücksetzen. Beantworte die Frage für die ursprüngliche Situation.</p><button class="btn btn--ghost" id="pl-reset">Ausgangslage</button>':'')+
-   '<div class="pl-controls">'+controls()+'</div>'+
-   (mode==="growth"?'<label class="pl-control">Modelltage<select data-pl-input="days">'+Array.from({length:15},(_,i)=>'<option value="'+i+'" '+(state.days===i?"selected":"")+'>'+i+'</option>').join("")+'</select></label>':'')+
-   '<div class="pl-visual">'+model()+'</div>'+
-   (!free?'<div class="lg-quiz">'+m.options.map((x,i)=>'<button class="btn btn--ghost" data-pl-answer="'+i+'" '+(feedback==="correct"?"disabled":"")+'>'+esc(x)+'</button>').join("")+'</div>':'')+
-   (feedback?'<p class="sx-feedback" role="status">'+(feedback==="correct"?"Richtig! "+esc(m.explain):"Noch nicht richtig. Vergleiche mit der Ausgangslage.")+'</p>':'')+
-   (feedback==="correct"?'<button class="btn" id="pl-next">'+(index===4?"Runde abschliessen":"Nächste Mission")+'</button>':'')+
-   '<p class="muted small">Vereinfachtes qualitatives Lehrmodell: konstante Temperatur, keine realen Messwerte, kein Wachstumsversuch. Kein Kompetenznachweis.</p></section>');
-  body.querySelectorAll("[data-pl-mode]").forEach(b=>b.onclick=()=>{if(leave()){mode=b.dataset.plMode;free=true;reset();draw();}});
-  body.querySelector("#pl-free").onclick=()=>{if(leave()){free=true;reset();draw();}};
-  body.querySelector("#pl-start").onclick=()=>{if(leave()){free=false;round=makePlantMissions(mode);index=0;attempts=0;reset();draw();}};
-  body.querySelectorAll("[data-pl-input]").forEach(b=>b.onchange=()=>{state[b.dataset.plInput]=Number(b.value);draw();});
-  body.querySelector("#pl-reset")?.addEventListener("click",()=>{state={...m.state};draw();});
-  body.querySelectorAll("[data-pl-answer]").forEach(b=>b.onclick=()=>{if(free||done||feedback==="correct")return;chosen=Number(b.dataset.plAnswer);attempts++;feedback=chosen===m.answer?"correct":"wrong";draw();});
-  body.querySelector("#pl-next")?.addEventListener("click",()=>{if(feedback!=="correct")return;if(index===4){done=true;store.set("games:v1",recordPlant(store.get("games:v1",[]),attempts));}else{index++;reset();}draw();});
+  const m=round[index],experiment=setup[mode],name=LABS.find(([id])=>id===mode)[1];
+  body.innerHTML=`
+   <nav class="plant-modes" aria-label="Versuche im Pflanzenlabor">
+    ${LABS.map(([id,title])=>`<button type="button" class="btn btn--ghost" data-pl-mode="${id}" aria-pressed="${mode===id}">${esc(title)}</button>`).join("")}
+   </nav>
+   ${done?`<section class="card"><h2>Alle fünf Pflanzen-Missionen geschafft</h2>
+    <p>${attempts} Prüfversuche. Die Runde ist im lokalen Profil gespeichert.</p>
+    <div class="row plant-actions"><a class="btn" href="#/missionen">Zu den Lernmissionen</a><button class="btn btn--ghost" id="pl-free">Frei erkunden</button><button class="btn btn--ghost" id="pl-start">Nochmal spielen</button></div>
+   </section>`:`
+    <h2 class="plant-heading">${esc(name)}</h2>
+    ${free?`<p class="plant-question">${esc(experiment.question)}</p>`:
+      `<p class="eyebrow plant-mission-count">Mission ${index+1} von 5</p><h3 class="plant-question" tabindex="-1" id="plant-mission-title">${esc(m.prompt)}</h3>`}
+    <div class="lab-layout">
+     <section class="card lab-stage plant-stage" aria-label="Versuchsaufbau">
+      <div class="pl-visual plant-visual">
+       <div id="plant-scene" class="lab-scene"></div>
+       <p id="plant-observation" class="plant-observation" role="status"></p>
+       <p id="plant-explanation" class="plant-explanation"></p>
+      </div>
+      ${mode==="growth"?'<details class="plant-chart"><summary>Wachstum als Kurve ansehen</summary><div id="plant-chart" class="lab-scene"></div></details>':""}
+     </section>
+     <section class="card lab-panel plant-panel">
+      <h3>Versuch einstellen</h3>
+      <div class="pl-controls plant-controls">${Object.entries(state).map(control).join("")}</div>
+      ${free?`<p class="plant-hint">${esc(experiment.tryIt)}</p>`:""}
+      <div class="row plant-actions">
+       ${free?'<button type="button" class="btn" id="pl-start">5 Missionen starten</button>':'<button type="button" class="btn btn--ghost" id="pl-free">Frei erkunden</button>'}
+       <button type="button" class="btn btn--ghost" id="pl-reset">Ausgangslage</button>
+      </div>
+     </section>
+    </div>
+    ${free?"":`<section class="card plant-mission" aria-label="Deine Antwort">
+     <p class="muted" id="plant-setup-note" role="status" hidden>Setze den Versuch auf die Ausgangslage zurück, um zu antworten.</p>
+     <div class="lg-quiz">${m.options.map((label,i)=>`<button class="btn btn--ghost" data-pl-answer="${i}">${esc(label)}</button>`).join("")}</div>
+     ${feedback?`<p class="sx-feedback" role="status">${feedback==="correct"?"Richtig! "+esc(m.explain):"Noch nicht richtig. Schau dir den Versuch nochmals an."}</p>`:""}
+     ${feedback==="correct"?`<button class="btn" id="pl-next">${index===4?"Runde abschliessen":"Nächste Mission"}</button>`:""}
+    </section>`}
+    <div class="plant-related">
+     <details><summary>So funktioniert das Modell</summary><p>${esc(experiment.limits)}</p><p><a class="link" href="${experiment.source[1]}" target="_blank" rel="noopener noreferrer">Fachgrundlage ${esc(experiment.source[0])}</a></p></details>
+     <a class="link" href="#/t/${TOPIC}/lernpfad">Zum Lernpaket Wachstum von Pflanzen</a>
+    </div>
+   `}`;
+
+  body.querySelectorAll("[data-pl-mode]").forEach(button=>button.onclick=()=>{
+   if(!leave())return;
+   mode=button.dataset.plMode;free=true;reset(DEFAULTS[mode]);draw();
+   find('[data-pl-mode="'+mode+'"]').focus();
+  });
+  find("#pl-free")?.addEventListener("click",()=>{
+   if(!leave())return;
+   free=true;reset(DEFAULTS[mode]);draw();find("#pl-start").focus();
+  });
+  find("#pl-start")?.addEventListener("click",()=>{
+   if(!leave())return;
+   free=false;round=makePlantMissions(mode);index=0;attempts=0;
+   reset(round[index].state);draw();find("#plant-mission-title").focus();
+  });
+  if(done)return;
+
+  body.querySelectorAll("[data-pl-input]").forEach(input=>input.onchange=()=>{
+   state[input.dataset.plInput]=Number(input.value);update();
+  });
+  find("#pl-reset").onclick=()=>{
+   state={...(free?DEFAULTS[mode]:m.state)};
+   body.querySelectorAll("[data-pl-input]").forEach(input=>input.value=state[input.dataset.plInput]);
+   update();
+  };
+  body.querySelectorAll("[data-pl-answer]").forEach(button=>button.onclick=()=>{
+   if(free||done||feedback==="correct"||!isOriginal())return;
+   const chosen=Number(button.dataset.plAnswer);
+   attempts++;feedback=chosen===m.answer?"correct":"wrong";draw();
+   find(feedback==="correct"?"#pl-next":'[data-pl-answer="'+chosen+'"]').focus();
+  });
+  find("#pl-next")?.addEventListener("click",()=>{
+   if(feedback!=="correct")return;
+   if(index===4){done=true;store.set("games:v1",recordPlant(store.get("games:v1",[]),attempts));}
+   else{index++;reset(round[index].state);}
+   draw();find(done?"#pl-free":"#plant-mission-title").focus();
+  });
+  update();
  }
  draw();
 }
