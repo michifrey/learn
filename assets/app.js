@@ -468,7 +468,7 @@ const workspaceCards={
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
     ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
     ["#/physiklabor/circle","Mechaniklabor","Zentripetalkraft, Corioliseffekt und Flugbahnen.","nmg"],
-    ["#/physiklabor","Physiklabor","Kräfte, Bewegung, Lichtbrechung und Schall untersuchen.","nmg"],
+    ["#/physiklabor","Optik und Akustik","Licht am Spiegel und im Glas verfolgen. Schall am Mikrofon untersuchen.","nmg"],
     ["#/pflanzenlabor","Pflanzenlabor","Fotosynthese, Osmose, Wassertransport und Wachstum erkunden.","nmg"],
     ["#/weltraumlabor","Weltraumlabor","Planeten, Mondphasen und Jahreszeiten selbst erkunden.","nmg"],
     ["#/science","Science Explorer","Alle 118 Elemente entdecken und Atome bauen.","nmg"],
@@ -480,13 +480,22 @@ const workspaceCards={
     ["#/wiederholen","Wiederholungszentrum","Fällige Aufgaben aus deinen Lernpaketen üben.","book"]
   ]
 };
-function workspaceCardHTML(cards){
-  return '<div class="ux-card-grid">'+cards.map(([href,title,desc,symbol])=>'<a class="card ux-action" href="'+esc(href)+'"><span class="ux-action__icon">'+icon(symbol)+'</span><div><h2>'+esc(title)+'</h2><p>'+esc(desc)+'</p></div><span aria-hidden="true" class="ux-action__arrow">›</span></a>').join("")+'</div>';
+function workspaceCardHTML(cards,heading="h2"){
+  return '<div class="ux-card-grid">'+cards.map(([href,title,desc,symbol])=>'<a class="card ux-action" href="'+esc(href)+'"><span class="ux-action__icon">'+icon(symbol)+'</span><div><'+heading+'>'+esc(title)+'</'+heading+'><p>'+esc(desc)+'</p></div><span aria-hidden="true" class="ux-action__arrow">›</span></a>').join("")+'</div>';
+}
+function trainingGroups(){
+  const groups=new Map([["Üben und wiederholen",[]],["Physik",[]],["Natur und Geografie",[]]]);
+  for(const card of workspaceCards.train){
+    const [href,,,symbol]=card;
+    const group=href.startsWith("#/physiklabor")?"Physik":symbol==="nmg"?"Natur und Geografie":"Üben und wiederholen";
+    groups.get(group).push(card);
+  }
+  return Array.from(groups,([title,cards])=>'<section class="train-group"><h2>'+esc(title)+'</h2>'+workspaceCardHTML(cards,"h3")+'</section>').join("");
 }
 function renderWorkspaceHome(area){
   const data=area==="family"?["Family","Deine Familie beim Lernen begleiten","Lernprofile, Fortschritt und Datensicherung."]:area==="studio"?["Studio","Lerninhalte gestalten","Lehrplanreferenzen, Lernpakete und geführte Lernwege."]:["Learn","Training","Kurze Übungen, Rechentricks und Wiederholungen."];
   document.title=data[0]+" · Learn";
-  view.innerHTML='<header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">'+data[0]+'</p><h1>'+data[1]+'</h1><p class="hero-banner__lead">'+data[2]+'</p></div></header>'+workspaceCardHTML(workspaceCards[area])+
+  view.innerHTML='<header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">'+data[0]+'</p><h1>'+data[1]+'</h1><p class="hero-banner__lead">'+data[2]+'</p></div></header>'+(area==="train"?trainingGroups():workspaceCardHTML(workspaceCards[area]))+
     (area==="family"?'<p class="muted small">Profile bleiben in diesem Browser. Family ist ein Navigationsbereich, kein geschützter Elternzugang.</p>':area==="studio"?'<p class="muted small">Redaktionelle Entwürfe bleiben lokal. Veröffentlichung nur nach fachlicher Freigabe und GitHub-CI. Dieser Bereich ist keine Zugriffssperre.</p>':'');
 }
 function renderProfileManagement(){
@@ -517,7 +526,7 @@ async function route() {
       await renderTopic(target.id, target.tab, target.sub);
     }
     else if (a === "training" && ["mathe-tricks","pythagoras"].includes(b)) {
-      const { renderTraining } = await import("./learning-training.js?v=1");
+      const { renderTraining } = await import("./learning-training.js?v=2");
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
@@ -547,7 +556,7 @@ async function route() {
         renderPhysicsLabs(view,{esc,initial:b,variant:c,stillHere});
         return;
       }
-      const {renderPhysics}=await import("./physics-explorer.js?v=2");
+      const {renderPhysics}=await import("./physics-explorer.js?v=3");
       if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;
       renderPhysics(view,{esc,store,initial:b});
     }

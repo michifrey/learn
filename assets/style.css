@@ -793,14 +793,45 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 @media(max-width:660px){.topbar{flex-wrap:wrap}.topnav{margin-left:0;flex-wrap:wrap}.lp-profiles .row{align-items:stretch}.lp-station{padding:14px}}
 
 /* Differentiated training */
-.lt-training{margin:20px 0;max-width:840px}
-.lt-training form{display:grid;gap:16px;margin:18px 0}
-.lt-training input,.lt-training select{display:block;width:min(100%,300px);padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
-.lt-training label{display:block;font-weight:600;margin:10px 0}
+.lt-head{margin:8px 0 18px}.lt-head h1{margin:0}
+.lt-dashboard{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+.lt-start,.lt-options,.lt-training,.lt-history{min-width:0;padding:clamp(14px,3vw,25px)}
+.lt-dashboard h2,.lt-training h2{margin:0 0 10px}
+.lt-start label,.lt-response label{display:block;font-weight:700;margin:8px 0 4px}
+.lt-start select,.lt-response input{width:min(100%,300px);min-height:44px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
+.lt-start .link{display:inline-block;margin:6px 0 0 10px}
+.lt-options{display:grid;gap:8px;align-content:start}.lt-options .btn{min-height:44px;text-align:left}
+.lt-history{margin-top:14px}.lt-history summary{cursor:pointer;font-weight:700}
 .lt-training progress{width:100%;accent-color:var(--good)}
+.lt-training .lt-prompt{margin:14px 0}
+.lt-question{display:grid;gap:14px;align-items:start}
+.lt-question.with-figure{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.lt-response{min-width:0}.lt-response form{margin:0 0 12px}.lt-response .row,.lt-actions{flex-wrap:wrap}
+.lt-input-line{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-weight:700}
+.lt-input-line input[aria-invalid=true]{border-color:var(--bad)}
+.lt-figure{width:100%;height:auto;display:block;stroke:none}
+.lt-figure .lt-paper{fill:#f5f4e9}.lt-drawing{font-family:system-ui,sans-serif;font-size:17px;font-weight:650;fill:#284743;stroke-linejoin:round}
+.lt-drawing text{paint-order:stroke fill;stroke:#f5f4e9;stroke-width:3}
+.lt-figure .lt-face{fill:#dce8d7;stroke:#52766b;stroke-width:2}.lt-figure .lt-outline{fill:none;stroke:#52766b;stroke-width:1.5}
+.lt-figure .lt-side{fill:#bed2c7;stroke:#52766b;stroke-width:1.5}.lt-figure .lt-floor{fill:#e8ece2;stroke:#537569;stroke-width:1.5}
+.lt-figure .lt-focus{stroke:#aa4d26;stroke-width:3}.lt-figure .lt-angle{fill:none;stroke:#304f47;stroke-width:2}
+.lt-figure .lt-guide{stroke:#4a6962;stroke-width:1.6;stroke-dasharray:5 4}
+.lt-feedback{border-left:4px solid var(--accent);background:var(--surface-2);padding:9px 12px;overflow-wrap:anywhere}
+.lt-feedback[data-status=good]{border-color:var(--good);background:var(--good-soft)}
+.lt-feedback[data-status=retry]{border-color:var(--bad)}
+.lt-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lt-summary div{padding:9px 12px;background:var(--surface-2);border-radius:8px}
+.lt-summary dd{margin:2px 0 0;font-size:1.35rem;font-weight:750}
+.lt-training .btn,.lt-start .btn{min-height:44px;white-space:normal}
+@media(max-width:670px){.lt-dashboard,.lt-question.with-figure{grid-template-columns:minmax(0,1fr)}.lt-start .link{display:block;margin-left:0}}
 .lt-skills{padding-left:20px;display:grid;gap:8px}
 .lt-skills li span{display:block}
 #lt-clock{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700}
+.px-control{display:grid;gap:5px;margin:8px 0 12px;font-weight:650}
+.px-control select{width:100%;min-height:44px;padding:7px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
+#px-visual svg{stroke:none}
+.px-rays{margin-top:8px}.px-readout{margin:8px 0}.px-mission{margin-top:13px}
+.px-mission h2{margin-top:4px}.px-mission .lg-quiz{margin:10px 0}.px-links{display:flex;flex-wrap:wrap;gap:10px 18px}
 
 /* Exam planner */
 .ep-budget,.ep-form,.ep-section{margin:20px 0}.ep-budget .row{align-items:end}.ep-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}.ep-form label,.ep-budget label{display:grid;gap:4px}.ep-form input:not([type=checkbox]),.ep-form select,.ep-budget input{width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}.ep-form .row{margin-top:16px}.ep-form details{margin-top:14px}.ep-goals{display:grid;gap:6px}.ep-goals label{display:flex;align-items:baseline;gap:8px}.ep-exam,.ep-unit{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.ep-exam,.ep-day{margin:10px 0}.ep-exam h3,.ep-exam p{margin:4px 0}.ep-unit strong,.ep-unit .small{display:block}.ep-unit>div:first-child{flex:1;min-width:min(100%,200px)}.ep-units{list-style:none;margin:0;padding:0}.ep-unit{padding:12px 0;border-top:1px solid var(--border)}.ep-warning{margin:12px 0;border-left:4px solid var(--ok)}.ep-day summary{cursor:pointer}.ep-section h2{margin-top:24px}
@@ -849,7 +880,8 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .ux-action__icon{display:grid;place-items:center;width:40px;height:40px;background:var(--accent-soft);color:var(--accent);border-radius:11px;flex:none}
 .ux-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
 .ux-action{display:grid;grid-template-columns:44px minmax(0,1fr) 16px;gap:14px;align-items:start;text-decoration:none;min-height:132px}
-.ux-action h2{font-size:1.08rem;margin:3px 0 7px;overflow-wrap:anywhere}.ux-action p{font-size:.88rem;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.ux-action :is(h2,h3){font-size:1.08rem;margin:3px 0 7px;overflow-wrap:anywhere}.ux-action p{font-size:.88rem;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.train-group{margin-top:22px}.train-group>h2{margin:0 0 8px}
 .ux-action__arrow{font-size:1.5rem;color:var(--muted);line-height:1.4}
 .ux-learner,.ux-daily{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin:16px 0}
 .ux-learner label{display:grid;gap:4px}.ux-learner select{max-width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}

@@ -75,51 +75,191 @@ export function diagnosticLevel(results,domain){
   return 2;
 }
 const key=domain=>"training:v1:"+domain;
+
+const label=(x,y,text,anchor="middle")=>`<text x="${x}" y="${y}" text-anchor="${anchor}">${text}</text>`;
+const segment=(a,b,kind="edge")=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" class="lt-${kind}"/>`;
+const polygon=(vertices,kind="face")=>`<polygon points="${vertices.map(point=>point.join(",")).join(" ")}" class="lt-${kind}"/>`;
+const art=(title,contents)=>`<svg viewBox="0 0 420 244" role="img" aria-label="${title}" class="lt-figure"><rect width="420" height="244" rx="14" class="lt-paper"/><g class="lt-drawing">${contents}</g></svg>`;
+
+function rightTriangle(width,height,{base="",side="",diagonal="?",angle="",rectangle=false,coords=false,ladder=false}={}){
+ const ratio=Math.min(245/width,148/height), w=width*ratio,h=height*ratio;
+ const x=(420-w)/2+14,y=199;
+ const foot=[x,y],top=[x,y-h],far=[x+w,y],corner=[x+w,y-h];
+ const middle=[x+w/2,y-h/2];
+ const mark=Math.min(13,w/3,h/3);
+ return art(rectangle?"Rechteck mit eingezeichneter Diagonale":coords?"Rechtwinkliges Hilfsdreieck zwischen A und B":ladder?"Leiter an einer senkrechten Wand":"Rechtwinkliges Dreieck mit beschrifteten Seiten",
+  (rectangle?polygon([foot,top,corner,far],"outline"):"")+
+  (ladder?segment([x-15,y],[x+w+22,y],"guide")+segment([x,y+8],[x,y-h-16],"guide"):"")+
+  polygon([foot,top,far])+segment(top,far,"focus")+
+  `<path d="M${x} ${y-mark}h${mark}v${mark}" class="lt-angle"/>`+
+  label(x+w/2,y+25,base)+label(x-13,y-h/2+5,side,"end")+
+  label(middle[0]+15,middle[1]-9,diagonal,"start")+
+  (angle?label(far[0]-5,y-12,angle,"end"):"")+
+  (coords?label(top[0]-10,top[1]-10,"A")+label(far[0]+15,far[1]+2,"B"):""));
+}
+
+function roofFigure(width,height){
+ const ratio=Math.min(280/width,138/height),w=width*ratio,h=height*ratio;
+ const y=197,middle=[210,y],left=[210-w/2,y],right=[210+w/2,y],top=[210,y-h];
+ return art("Symmetrisches Dach mit Breite und senkrechter Firsthöhe",
+  polygon([left,top,right])+segment(left,top,"focus")+segment(top,right,"focus")+
+  segment(top,middle,"guide")+label(221,y-h/2+5,height+" m","start")+
+  label(210,y+25,width+" m")+label(210,y-h-12,"First"));
+}
+
+function solidFigure(width,depth,height,pyramid){
+ const sx=width+.54*depth,sy=height+.38*depth,scale=Math.min(245/sx,140/sy);
+ const x=(420-sx*scale)/2,y=192,project=(a,b,c)=>[x+(a+.54*b)*scale,y-(c+.38*b)*scale];
+ const frontLeft=project(0,0,0),frontRight=project(width,0,0),backRight=project(width,depth,0),backLeft=project(0,depth,0);
+ let content=polygon([frontLeft,frontRight,backRight,backLeft],"floor");
+ if(pyramid){
+  const tip=project(width/2,depth/2,height),center=project(width/2,depth/2,0);
+  const edgeMiddle=project(width/2,0,0);
+  content+=polygon([frontRight,backRight,tip],"side")+polygon([frontLeft,frontRight,tip]);
+  content+=segment(tip,center,"guide")+segment(center,edgeMiddle,"guide")+segment(tip,edgeMiddle,"focus");
+  content+=label(tip[0]+12,(tip[1]+center[1])/2+5,height+" m","start");
+ }else{
+  const t0=project(0,0,height),t1=project(width,0,height),t2=project(width,depth,height),t3=project(0,depth,height);
+  content+=polygon([t0,t1,t2,t3],"outline")+polygon([frontRight,backRight,t2,t1],"side")+polygon([frontLeft,frontRight,t1,t0]);
+  content+=segment(frontLeft,backRight,"guide")+segment(frontLeft,t2,"focus");
+  content+=label(x-12,(y+t0[1])/2,height+" cm","end");
+  content+=label((frontRight[0]+backRight[0])/2+19,(frontRight[1]+backRight[1])/2-2,depth+" cm","start");
+ }
+ content+=label((frontLeft[0]+frontRight[0])/2,y+25,width+(pyramid?" m":" cm"));
+ return art(pyramid?"Pyramide mit Körperhöhe, Grundkante und markierter Seitenflächenhöhe":"Quader mit eingezeichneter Raumdiagonale",content);
+}
+
+export function trainingFigure(task){
+ const [a,b,c]=task.args;
+ switch(task.skill){
+  case "hypotenuse":return rightTriangle(a,b,{base:a+" cm",side:b+" cm"});
+  case "cathetus":return rightTriangle(b,task.answer,{base:b+" cm",side:"?",diagonal:a+" cm"});
+  case "angle":return rightTriangle(1,Math.tan(a*Math.PI/180),{diagonal:"",angle:a+"°"});
+  case "ladder":return rightTriangle(b,task.answer,{base:b+" m",side:"?",diagonal:a+" m",ladder:true});
+  case "rectangle":return rightTriangle(a,b,{base:a+" cm",side:b+" cm",rectangle:true});
+  case "coords":return rightTriangle(a,b,{base:"Δx",side:"Δy",coords:true});
+  case "space":return solidFigure(a,b,c,false);
+  case "roof":return roofFigure(a,b);
+  case "pyramid":return solidFigure(a,a,b,true);
+  default:return "";
+ }
+}
 export function renderTraining(root,domain,{esc,store,stillHere}){
   if(!SKILLS[domain])domain="mathe-tricks";
   const isP=domain==="pythagoras",title=isP?"Pythagoras-Training":"Math-Challenge";
   document.title=title+" · Lernen";
   const saved=store.get(key(domain),{}),state={review:saved.review||{},history:saved.history||[],sessions:saved.sessions||[]};
+  const labels=isP?["Dreiecke, Winkel und die Formel","Leiter, Rechteck und Koordinaten","Quader, Dach und Pyramide"]:
+    ["Zehner ergänzen, mal 9 und durch 5","Mal 25, Prozente und Brüche","Mal 99, Quadrate und Zahlen nahe 100"];
+  const units={hypotenuse:"cm",cathetus:"cm",angle:"°",ladder:"m",rectangle:"cm",coords:"LE",space:"cm",roof:"m",pyramid:"m²"};
   let level=Number.isInteger(saved.level)&&saved.level>=0&&saved.level<=2?saved.level:0;
   let timer=null,run=null;
   const persist=()=>store.set(key(domain),{...state,level});
-  const $=s=>root.querySelector(s);
+  const $=selector=>root.querySelector(selector);
   const back=isP?"#/t/mathe-pythagoras/lernpfad":"#/mathe-tricks";
-  const shell=content=>{root.innerHTML='<a class="back" href="'+back+'">‹ Zurück zum Lernbereich</a><header class="hero-banner"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn 2.0 · Lerntraining</p><h1>'+title+'</h1><p class="hero-banner__lead">Verstehen, rechnen, gezielt wiederholen.</p></div></header><section class="card lt-training">'+content+'</section>';};
-  const clear=()=>{if(timer!==null)clearInterval(timer);timer=null;window.removeEventListener("hashchange",clear);};
+  const shell=content=>{
+    root.innerHTML=`<a class="back" href="#/trainieren">‹ Training</a><header class="lt-head"><h1>${title}</h1></header>${content}`;
+  };
+  const clear=()=>{
+    if(timer!==null)clearInterval(timer);
+    timer=null;
+    window.removeEventListener("hashchange",clear);
+  };
   const home=()=>{
     clear();run=null;
     const due=dueSkills(domain,state.review),last=state.sessions.at(-1);
-    shell('<h2>Wähle dein Training</h2><p>Alle Aufgaben werden neu berechnet. Du kannst ohne Zeitdruck üben oder die freiwillige 5-Minuten-Runde wählen. Tipps sind erlaubt, zählen aber als Hilfe.</p><label>Anspruchsniveau <select id="lt-level">'+LEVELS.map((l,i)=>'<option value="'+i+'" '+(i===level?'selected':'')+'>'+l+'</option>').join("")+'</select></label><p class="muted small">'+esc(isP?["Grundlagen: Dreieck, Winkel, Formel","Anwenden: Alltag und Koordinaten","Transfer: Raum, Dach und Pyramide"][level]:["Grundlagen: Plus, Mal 9, durch 5","Aufbau: Mal 25, Prozente, Brüche","Knobel: Mal 99, Quadrate, nahe 100"][level])+'</p><div class="row"><button class="btn" data-mode="level">10 Aufgaben</button><button class="btn btn--ghost" data-mode="timed">5 Minuten</button><button class="btn btn--ghost" data-mode="mixed">Gemischt</button><button class="btn btn--ghost" data-mode="diagnostic">Einstiegscheck</button><button class="btn btn--ghost" data-mode="review" '+(due.length?'':'disabled')+'>Wiederholen ('+due.length+')</button></div><h3>Dein Lernstand</h3><p>'+state.history.length+' gespeicherte letzte Versuche · '+due.length+' Rechenarten jetzt zur Wiederholung fällig.</p>'+ (last?'<p>Letzte Runde: '+last.correct+' selbst richtig von '+last.answered+' beantworteten Aufgaben.</p>':'<p>Noch keine Trainingsrunde abgeschlossen.</p>')+'<ul class="lt-skills">'+SKILLS[domain].map(([id,name])=>{const r=state.review[id];return '<li><strong>'+esc(name)+'</strong> <span class="muted small">'+(!r?'Noch nicht geübt':r.due<=Date.now()?'Jetzt wiederholen':'Nächste Wiederholung: '+esc(new Date(r.due).toLocaleDateString("de-CH")))+'</span></li>';}).join("")+'</ul><p class="muted small">Die Wiederholungsplanung ist eine Übungsempfehlung, keine Schulnote oder Kompetenzmessung.</p>');
-    $("#lt-level").addEventListener("change",e=>{level=Number(e.target.value);persist();home();});
-    root.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>start(b.dataset.mode)));
+    shell(`<div class="lt-dashboard">
+      <section class="card lt-start" aria-labelledby="lt-start-title"><h2 id="lt-start-title">Deine nächste Runde</h2>
+        <label for="lt-level">Schwierigkeit</label><select id="lt-level">${LEVELS.map((label,index)=>`<option value="${index}"${index===level?" selected":""}>${label}</option>`).join("")}</select>
+        <p id="lt-level-detail" class="muted">${esc(labels[level])}</p>
+        <button class="btn" data-mode="level">10 Aufgaben starten</button>
+        <a class="link" href="${back}">${isP?"Zum Pythagoras-Lernpfad":"Zu den Rechentricks"}</a>
+      </section>
+      <section class="card lt-options" aria-labelledby="lt-more"><h2 id="lt-more">Andere Runden</h2>
+        <button class="btn btn--ghost" data-mode="timed">5 Minuten</button>
+        <button class="btn btn--ghost" data-mode="mixed">Gemischt</button>
+        <button class="btn btn--ghost" data-mode="diagnostic">Einstiegscheck</button>
+        <button class="btn btn--ghost" data-mode="review"${due.length?"":" disabled"}>Wiederholen (${due.length})</button>
+      </section>
+    </div><details class="card lt-history"><summary>Dein Lernstand${last?": letzte Runde, "+last.correct+" von "+last.answered+" selbst richtig":""}</summary>
+      <ul class="lt-skills">${SKILLS[domain].map(([id,name])=>{
+        const review=state.review[id];
+        const status=!review?"Noch nicht geübt":review.due<=Date.now()?"Jetzt wiederholen":"Nächste Wiederholung: "+new Date(review.due).toLocaleDateString("de-CH");
+        return `<li><strong>${esc(name)}</strong> <span class="muted small">${esc(status)}</span></li>`;
+      }).join("")}</ul></details>`);
+    $("#lt-level").addEventListener("change",event=>{
+      level=Number(event.target.value);persist();
+      $("#lt-level-detail").textContent=labels[level];
+    });
+    root.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>start(button.dataset.mode)));
   };
   const finish=()=>{
     clear();if(!run||run.finished)return;run.finished=true;
-    const r=run.results,correct=r.filter(x=>x.outcome==="correct").length,help=r.filter(x=>x.outcome==="assisted").length;
-    if(run.mode==="diagnostic"&&r.length===run.tasks.length)level=diagnosticLevel(r,domain);
-    state.sessions=[...state.sessions,{t:Date.now(),mode:run.mode,answered:r.length,correct,assisted:help}].slice(-60);persist();
-    shell('<h2>Deine Runde</h2><p><strong>'+correct+' / '+r.length+' selbst richtig</strong> · '+help+' mit Hilfe · '+(run.tasks.length-r.length)+' nicht beantwortet</p>'+(run.mode==="diagnostic"&&r.length===run.tasks.length?'<p>Empfohlenes Einstiegsniveau: <strong>'+LEVELS[level]+'</strong>. Du kannst es selbst ändern.</p>':'')+'<p>Falsche oder mit Hilfe gelöste Rechenarten werden zur Wiederholung vorgeschlagen.</p><div class="row"><button class="btn" id="lt-home">Weitere Runde</button><a class="btn btn--ghost" href="'+back+'">Lernbereich öffnen</a></div>');
+    const results=run.results;
+    const correct=results.filter(result=>result.outcome==="correct").length;
+    const help=results.filter(result=>result.outcome==="assisted").length;
+    if(run.mode==="diagnostic"&&results.length===run.tasks.length)level=diagnosticLevel(results,domain);
+    if(results.length)state.sessions=[...state.sessions,{t:Date.now(),mode:run.mode,answered:results.length,correct,assisted:help}].slice(-60);
+    persist();
+    shell(`<section class="card lt-training"><h2>Deine Runde</h2>
+      <dl class="lt-summary"><div><dt>Selbst richtig</dt><dd>${correct}</dd></div><div><dt>Mit Unterstützung</dt><dd>${help}</dd></div>
+      <div><dt>Noch unsicher</dt><dd>${results.length-correct-help}</dd></div><div><dt>Offen</dt><dd>${run.tasks.length-results.length}</dd></div></dl>
+      ${run.mode==="diagnostic"&&results.length===run.tasks.length?`<p>Empfohlenes Einstiegsniveau: <strong>${LEVELS[level]}</strong></p>`:""}
+      <div class="row"><button class="btn" id="lt-home">Weitere Runde</button><a class="btn btn--ghost" href="${back}">Lernbereich öffnen</a></div>
+    </section>`);
     $("#lt-home").addEventListener("click",home);
   };
   const draw=()=>{
     if(!run||run.finished)return;
     if(run.pos>=run.tasks.length){finish();return;}
-    const task=run.tasks[run.pos];let assisted=false,answered=false;
-    shell('<div class="row"><p class="eyebrow">Aufgabe '+(run.pos+1)+' / '+run.tasks.length+'</p>'+(run.end?'<span id="lt-clock" aria-label="Restzeit"></span>':'')+'</div><progress max="'+run.tasks.length+'" value="'+run.pos+'" aria-label="Trainingsfortschritt"></progress><h2>'+esc(task.q)+'</h2><form id="lt-answer" novalidate><label>Deine Antwort <input id="lt-input" inputmode="decimal" autocomplete="off" aria-label="Deine Antwort"></label><div class="row"><button class="btn" type="submit">Prüfen</button><button class="btn btn--ghost" type="button" id="lt-hint">Tipp</button><button class="btn btn--ghost" type="button" id="lt-solution">Lösung zeigen</button></div></form><p id="lt-feedback" role="status" aria-live="polite"></p><div class="row"><button class="btn" id="lt-next" hidden>Weiter</button><button class="btn btn--ghost" id="lt-end">Runde beenden</button></div>');
-    const record=outcome=>{
-      if(answered)return;answered=true;
-      const now=Date.now();state.review[task.skill]=reviewUpdate(state.review[task.skill],outcome,now);
-      const r={t:now,skill:task.skill,outcome};run.results.push(r);state.history=[...state.history,r].slice(-300);persist();
-      root.querySelectorAll("#lt-answer input,#lt-answer button").forEach(e=>e.disabled=true);
-      $("#lt-feedback").textContent=(outcome==="correct"?"Richtig! ":outcome==="assisted"?"Mit Hilfe gelöst bzw. aufgedeckt. ":"Noch nicht richtig. ")+task.explain;
+    const task=run.tasks[run.pos],figure=trainingFigure(task),unit=units[task.skill];
+    let usedHelp=false,answered=false,misses=0;
+    shell(`<section class="card lt-training" aria-labelledby="lt-prompt">
+      <div class="row lt-progress"><strong>Aufgabe ${run.pos+1} von ${run.tasks.length}</strong>${run.end?'<span id="lt-clock" aria-label="Restzeit"></span>':""}</div>
+      <progress max="${run.tasks.length}" value="${run.pos}" aria-label="Trainingsfortschritt"></progress>
+      <h2 class="lt-prompt" id="lt-prompt" tabindex="-1">${esc(task.q)}</h2>
+      <div class="lt-question${figure?" with-figure":""}">${figure}<div class="lt-response">
+        <form id="lt-answer" novalidate>
+          <label for="lt-input">Deine Antwort</label><div class="lt-input-line"><input id="lt-input" inputmode="decimal" autocomplete="off"${unit?' aria-describedby="lt-unit"':""}>${unit?`<span id="lt-unit">${unit}</span>`:""}</div>
+          <div class="row"><button class="btn" type="submit">Prüfen</button><button class="btn btn--ghost" type="button" id="lt-hint">Tipp</button><button class="btn btn--ghost" type="button" id="lt-solution">Lösung zeigen</button></div>
+        </form>
+        <p id="lt-feedback" class="lt-feedback" role="status" aria-live="polite" hidden></p>
+        <div class="row lt-actions"><button class="btn" id="lt-next" hidden>${run.pos+1===run.tasks.length?"Auswertung öffnen":"Nächste Aufgabe"}</button><button class="btn btn--ghost" id="lt-end">Runde beenden</button></div>
+      </div></div>
+    </section>`);
+    const input=$("#lt-input");
+    const feedback=$("#lt-feedback");
+    const say=(text,status)=>{
+      feedback.hidden=false;feedback.dataset.status=status;feedback.textContent=text;
+    };
+    const record=(outcome,revealed=false)=>{
+      if(answered)return;
+      answered=true;
+      const now=Date.now(),entry={t:now,skill:task.skill,outcome};
+      state.review[task.skill]=reviewUpdate(state.review[task.skill],outcome,now);
+      run.results.push(entry);state.history=[...state.history,entry].slice(-300);persist();
+      root.querySelectorAll("#lt-answer input,#lt-answer button").forEach(element=>element.disabled=true);
+      const result=revealed?"Lösungsweg. ":outcome==="wrong"?"So rechnest du es. ":outcome==="assisted"?"Richtig nach Unterstützung. ":"Richtig! ";
+      say(result+task.explain,outcome==="correct"?"good":"guide");
       $("#lt-next").hidden=false;$("#lt-next").focus();
     };
-    $("#lt-answer").addEventListener("submit",e=>{e.preventDefault();const ok=checkAnswer($("#lt-input").value,task.answer);if(ok===null){$("#lt-feedback").textContent="Gib eine Zahl ein. Komma und Punkt sind erlaubt.";return;}record(ok?(assisted?"assisted":"correct"):"wrong");});
-    $("#lt-hint").addEventListener("click",()=>{assisted=true;$("#lt-feedback").textContent=task.hint;});
-    $("#lt-solution").addEventListener("click",()=>record("assisted"));
+    $("#lt-answer").addEventListener("submit",event=>{
+      event.preventDefault();if(answered)return;
+      const ok=checkAnswer(input.value,task.answer);
+      if(ok===null){input.setAttribute("aria-invalid","true");say("Gib eine Zahl ein. Komma und Punkt sind erlaubt.","retry");input.focus();return;}
+      if(ok){input.removeAttribute("aria-invalid");record(usedHelp?"assisted":"correct");return;}
+      usedHelp=true;
+      misses++;
+      input.setAttribute("aria-invalid","true");
+      if(misses===1){say("Noch nicht ganz. Prüfe deinen Rechenweg und versuche es nochmals.","retry");input.focus();input.select();return;}
+      record("wrong");
+    });
+    input.addEventListener("input",()=>input.removeAttribute("aria-invalid"));
+    $("#lt-hint").addEventListener("click",()=>{if(!answered){usedHelp=true;say(task.hint,"guide");input.focus();}});
+    $("#lt-solution").addEventListener("click",()=>record("assisted",true));
     $("#lt-next").addEventListener("click",()=>{run.pos++;draw();});
     $("#lt-end").addEventListener("click",finish);
+    $("#lt-prompt").focus();
     tick();
   };
   const tick=()=>{
@@ -130,7 +270,8 @@ export function renderTraining(root,domain,{esc,store,stillHere}){
     if(remain===0)finish();
   };
   const start=mode=>{
-    clear();const ids=selectSkills(domain,level,mode,state.review);
+    clear();
+    const ids=selectSkills(domain,level,mode,state.review);
     run={mode,tasks:ids.map(id=>generateTask(id)),pos:0,results:[],end:mode==="timed"?Date.now()+300000:null,finished:false};
     if(run.end){timer=setInterval(tick,250);window.addEventListener("hashchange",clear);}
     draw();
