@@ -19,6 +19,35 @@ const plot=(curves,xmax,ymin,ymax,xlabel,ylabel,at=null)=>{
 const bars=(data,max,unit)=>data.map(([label,value,c],i)=>{const y=55+i*65;return txt(20,y,label)+rect(200,y-22,Math.max(1,370*Math.abs(value)/Math.max(max,1e-12)),30,c)+txt(205,y+27,fmt(value)+" "+unit);}).join("");
 const stat=(label,value,unit="")=>[label,value,unit];
 
+const apparatusBackdrop=`<defs>
+ <linearGradient id="pl-glass" x2="0" y2="1"><stop stop-color="#ebf3f5"/><stop offset="1" stop-color="#a9c5cb"/></linearGradient>
+ <linearGradient id="pl-metal" x2="0" y2="1"><stop stop-color="#deebec"/><stop offset=".55" stop-color="#92a9ad"/><stop offset="1" stop-color="#526c74"/></linearGradient>
+ <linearGradient id="pl-water" x2="0" y2="1"><stop stop-color="#94dae3"/><stop offset="1" stop-color="#14637f"/></linearGradient>
+ </defs><rect width="640" height="340" rx="14" fill="#edf4f4"/>`;
+const instrumentText=(x,y,label,value)=>`<g fill="#24434c"><text x="${x}" y="${y}" font-size="20" font-weight="600">${label}</text><text x="${x}" y="${y+32}" font-size="27" font-weight="700">${value}</text></g>`;
+function pressureScene(depth,overpressure){
+ const top=68,bottom=284,y=top+(bottom-top)*depth/10;
+ const ticks=Array.from({length:6},(_,i)=>{
+  const at=top+(bottom-top)*i/5;
+  return line(80,at,108,at,"#648689",2)+`<text x="69" y="${at+6}" font-size="18" text-anchor="end" fill="#26474f">${2*i} m</text>`;
+ }).join("");
+ return apparatusBackdrop+`
+ <ellipse cx="239" cy="293" rx="149" ry="19" fill="#9bbdc2" opacity=".38"/>
+ <path d="M108 55H358V276Q358 296 233 296T108 276Z" fill="url(#pl-glass)" stroke="#5a838b" stroke-width="2"/>
+ <path d="M113 ${top}H353V275Q353 289 233 289T113 275Z" fill="url(#pl-water)"/>
+ <ellipse cx="233" cy="${top}" rx="120" ry="13" fill="#b5e4e8" stroke="#5c9da6" stroke-width="2"/>
+ <path d="M127 88V257M341 85V264" fill="none" stroke="#e3ffff" stroke-width="4" opacity=".58"/>
+ ${ticks}
+ <path d="M233 37V${y}" stroke="#385760" stroke-width="3"/>
+ <path d="M248 ${y}H366" stroke="#f6eed5" stroke-width="2" stroke-dasharray="6 5"/>
+ <circle data-pressure-probe cx="233" cy="${y}" r="12" fill="#f5c375" stroke="#234a55" stroke-width="3"/>
+ <circle cx="233" cy="${y}" r="3.5" fill="#234a55"/>
+ <rect x="376" y="84" width="240" height="171" rx="14" fill="#f9fcfb" stroke="#a3c0c4" stroke-width="2"/>
+ ${instrumentText(397,118,"Tiefe am Sensor",fmt(depth)+" m")}
+ ${instrumentText(397,198,"Überdruck",fmt(overpressure)+" kPa")}
+ `;
+}
+
 export function inductionAt({N,B,A,f},time){
  const angle=2*PI*((f*time)%1);
  const maxFlux=B*A;
@@ -132,7 +161,10 @@ export const LABS=[
  const y=s.body>=s.rho?150:125-90*(1-fraction),cy=y+45,scale=68/Math.max(F,W);
  return {stats:[stat("Verdrängtes Volumen",s.V*fraction,"m³"),stat("Auftrieb",F,"N"),stat("Gewicht",W,"N"),stat("Eingetaucht",fraction*100,"%"),stat("Zustand",s.body<s.rho?"Schwimmt":s.body===s.rho?"Schwebt":"Sinkt")],scene:rect(65,125,510,190,"#77c5e1")+line(65,125,575,125,C)+rect(270,y,100,90,O)+'<g data-force="buoyancy">'+arrow(315,cy,315,cy-F*scale,B,"FA")+'</g><g data-force="weight">'+arrow(350,cy,350,cy+W*scale,R,"FG")+'</g>'+txt(20,30,"Flüssigkeitsoberfläche und Körper")+txt(20,52,"Pfeile: gemeinsame Kraftskala · 68 px = "+fmt(Math.max(F,W))+" N")+txt(20,330,s.body>s.rho?"Gewicht überwiegt: Körper sinkt (Momentaufnahme).":"Auftrieb und Gewicht sind gleich gross.")};
 }},
-{"id":"pressure","group":"Flüssigkeiten und Gase","name":"Hydrostatischer Druck","params":[{"key":"rho","label":"Flüssigkeitsdichte","min":700,"max":1300,"step":50,"value":1000,"unit":"kg/m³"},{"key":"h","label":"Tiefe","min":0,"max":10,"step":0.5,"value":5,"unit":"m"}],"duration":0,"formula":"püber = ρgh; pabs = patm + ρgh","explain":"Der hydrostatische Überdruck steigt proportional zur Tiefe und zur Flüssigkeitsdichte.","limit":"Ruhende Flüssigkeit, konstante Dichte, atmosphärischer Druck 101325 Pa.","experiment":"Verdopple die Tiefe.","answer":"Der Überdruck verdoppelt sich, der absolute Druck nicht.","solve":function solve(s){const q=s.rho*G*s.h,y=60+22*s.h;let scene=rect(100,60,440,230,"#79c5e5")+line(100,60,540,60,C)+dot(320,y,10,O);for(let i=1;i<=5;i++)scene+=arrow(120,60+40*i,120+25*i,60+40*i,R,"");return {stats:[stat("Überdruck",q/1000,"kPa"),stat("Absolutdruck",(101325+q)/1000,"kPa")],scene:scene+txt(350,y+5,fmt(s.h)+" m")+txt(20,30,"Hydrostatischer Überdruck nimmt mit der Tiefe zu")}}},
+{"id":"pressure","group":"Flüssigkeiten und Gase","name":"Hydrostatischer Druck","params":[{"key":"rho","label":"Flüssigkeitsdichte","min":700,"max":1300,"step":50,"value":1000,"unit":"kg/m³"},{"key":"h","label":"Tiefe","min":0,"max":10,"step":0.5,"value":5,"unit":"m"}],"duration":0,"formula":"püber = ρgh; pabs = patm + ρgh","explain":"Der hydrostatische Überdruck steigt proportional zur Tiefe und zur Flüssigkeitsdichte.","limit":"Ruhende Flüssigkeit, konstante Dichte, atmosphärischer Druck 101325 Pa. Tankszene schematisch.","experiment":"Verdopple die Tiefe.","answer":"Der Überdruck verdoppelt sich, der absolute Druck nicht.","solve":function solve(s){
+ const q=s.rho*G*s.h/1000;
+ return {stats:[stat("Überdruck",q,"kPa"),stat("Absolutdruck",101.325+q,"kPa")],scene:()=>pressureScene(s.h,q)};
+}},
 {"id":"bernoulli","group":"Flüssigkeiten und Gase","name":"Bernoulli-Effekt","params":[{"key":"A1","label":"Querschnitt A₁","min":0.01,"max":0.1,"step":0.005,"value":0.06,"unit":"m²"},{"key":"A2","label":"Querschnitt A₂","min":0.005,"max":0.06,"step":0.005,"value":0.025,"unit":"m²"},{"key":"v1","label":"Eintrittstempo","min":0.2,"max":3,"step":0.2,"value":1,"unit":"m/s"}],"duration":6,"formula":"A₁v₁ = A₂v₂; p₁ + ½ρv₁² = p₂ + ½ρv₂²","explain":"In einer engeren horizontalen Röhre fliesst eine inkompressible Flüssigkeit schneller. Im idealen Modell nimmt der statische Druck dabei ab.","limit":"Stationär, horizontal, reibungsfrei, inkompressibles Wasser ρ=1000 kg/m³; Druckdifferenz, kein absoluter Druck.","experiment":"Verkleinere A₂ bei konstantem Volumenstrom.","answer":"v₂ steigt und p₂ sinkt relativ zu p₁.","solve":function solve(s,t){
  const v2=s.A1*s.v1/s.A2,dp=500*(s.v1*s.v1-v2*v2),h1=35+900*s.A1,h2=35+900*s.A2;
  const scale=20/Math.max(1,Math.max(s.v1,v2)/6);
@@ -148,15 +180,26 @@ export const LABS=[
 {"id":"gas","group":"Flüssigkeiten und Gase","name":"Gasgesetze","params":[{"key":"n","label":"Stoffmenge","min":0.1,"max":2,"step":0.1,"value":0.5,"unit":"mol"},{"key":"T","label":"Temperatur","min":200,"max":500,"step":10,"value":300,"unit":"K"},{"key":"V","label":"Volumen","min":5,"max":30,"step":1,"value":15,"unit":"L"}],"duration":6,"formula":"pV = nRT; R = 8,314462618 J/(mol·K)","explain":"Bei konstantem Volumen wächst der Druck mit absoluter Temperatur. Bei konstanter Temperatur sinkt der Druck mit steigendem Volumen. Bei gleicher Teilchenmasse wächst die typische Teilchengeschwindigkeit mit der Quadratwurzel der absoluten Temperatur.","limit":"Ideales Gas im thermischen Gleichgewicht; Temperatur in Kelvin; symbolische Teilchen mit reflektierten Bahnen und Tempo proportional zu √T bei gleicher Teilchenmasse. Keine Molekulardynamik.","experiment":"Halbiere das Volumen bei gleichem T und n.","answer":"Der Druck verdoppelt sich.","solve":function solve(s,t){
  const q=s.n*8.314462618*s.T/(s.V*.001),x=70+15*s.V,speed=32*Math.sqrt(s.T/300);
  const reflect=(p,w)=>{const u=((p%(2*w))+2*w)%(2*w);return u<=w?u:2*w-u;};
- let scene=rect(70,80,x-70,185,"#b8daed")+rect(x,72,16,200,"#73899d")+line(x+16,172,600,172,"#49657d",10);
- const width=x-84,height=169,count=4+Math.round(12*s.n);
+ let scene=apparatusBackdrop+`
+ <ellipse cx="322" cy="278" rx="285" ry="24" fill="#9bbdc2" opacity=".38"/>
+ <path d="M70 84H563Q586 84 586 171T563 258H70Z" fill="url(#pl-glass)" stroke="#668890" stroke-width="2"/>
+ <path d="M70 83H${x}V259H70Q48 259 48 171T70 83Z" fill="#b6dce6"/>
+ <path d="M${x} 152H599V190H${x}Z" fill="url(#pl-metal)" stroke="#506e77" stroke-width="2"/>
+ <path d="M${x-8} 83h15q20 0 20 88t-20 88h-15Z" fill="url(#pl-metal)" stroke="#466674" stroke-width="2" data-gas-piston="${x}"/>
+ <ellipse cx="${x-8}" cy="171" rx="18" ry="88" fill="#b4cbd0" stroke="#577b83" stroke-width="2"/>
+ <ellipse cx="70" cy="171" rx="22" ry="88" fill="#d5edf2" fill-opacity=".27" stroke="#6896a4" stroke-width="2"/>
+ <path d="M73 92H555M73 249H555" stroke="#f7ffff" opacity=".85" stroke-width="2"/>
+ <text x="67" y="45" fill="#24434c" font-size="23" font-weight="650">Gasraum</text>
+ <text x="454" y="45" fill="#24434c" font-size="23" font-weight="650">Kolben</text>
+ `;
+ const width=x-106,height=169,count=4+Math.round(12*s.n);
  scene+='<g data-gas="particles">';
  for(let i=0;i<count;i++){
   const angle=i*2.399963+0.37,px=width*(.23+(i*73%71)/100),py=height*(.32+(i*47%60)/100);
-  scene+=dot(77+reflect(px+speed*Math.cos(angle)*t,width),88+reflect(py+speed*Math.sin(angle)*t,height),4,O);
+  scene+=dot(77+reflect(px+speed*Math.cos(angle)*t,width),88+reflect(py+speed*Math.sin(angle)*t,height),4.5,O);
  }
  scene+='</g>';
- return {stats:[stat("Absolutdruck",q/1000,"kPa"),stat("Volumen",s.V,"L"),stat("Temperatur",s.T-273.15,"°C"),stat("Relatives Teilchentempo",Math.sqrt(s.T/300),"× bei 300 K")],scene:scene+txt(20,30,"Kolbenmodell · ideales Gas")+txt(20,310,"Teilchen symbolisch; Tempo proportional zu √T.")};
+ return {stats:[stat("Absolutdruck",q/1000,"kPa"),stat("Volumen",s.V,"L"),stat("Temperatur",s.T-273.15,"°C"),stat("Relatives Teilchentempo",Math.sqrt(s.T/300),"× bei 300 K")],scene:scene+`<g fill="#24434c" font-size="22" font-weight="700"><text x="68" y="318">Volumen ${fmt(s.V)} L</text><text x="570" y="318" text-anchor="end">Druck ${fmt(q/1000)} kPa</text></g>`};
 }}
 ];
 export const defaults=id=>Object.fromEntries(LABS.find(m=>m.id===id).params.map(p=>[p.key,p.value]));
