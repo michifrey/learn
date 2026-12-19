@@ -73,6 +73,17 @@ for(const bodyDensity of [200,800,1000,1600]){
  assert(a[3]<a[1]);assert(b[3]>b[1]);
  near(length(a)/length(b),val('buoyancy',1,p)/val('buoyancy',2,p));
 }
+const immersed=body=>Number(scene('buoyancy',{rho:1000,body,V:.01}).match(/data-submerged="([^"]+)"/)[1]);
+near(immersed(200)/immersed(1000),.2);
+near(immersed(800)/immersed(1000),.8);
+near(immersed(1600),immersed(1000));
+assert.match(scene('buoyancy',{rho:1000,body:1000}),/>Schwebt</);
+assert.match(scene('buoyancy',{rho:1000,body:1400}),/>Sinkt</);
+const outletRadius=A2=>Number(scene('bernoulli',{A1:.04,A2}).match(/data-pipe-outlet="([^"]+)"/)[1]);
+near(outletRadius(.04)/outletRadius(.01),2);
+assert.match(scene('bernoulli',{A1:.04,A2:.02}),/Druck bei Messstelle 2 tiefer/);
+assert.match(scene('bernoulli',{A1:.04,A2:.04,v1:1.6}),/Druck bei Messstelle 2 gleich/);
+assert.match(scene('bernoulli',{A1:.02,A2:.04}),/Druck bei Messstelle 2 höher/);
 console.log('Visual regression: frames, current direction, flow ratios, buoyancy vectors passed.');
 
 

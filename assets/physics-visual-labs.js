@@ -1,4 +1,4 @@
-import {LABS,calculate,PHYSICS_CHECKS} from "./physics-models.js?v=5";
+import {LABS,calculate,PHYSICS_CHECKS} from "./physics-models.js?v=6";
 import {mountInductionView} from "./induction-view.js?v=2";
 import {RIPPLE_TANK,calculateRippleTank} from "./ripple-tank-model.js?v=1";
 import {mountRippleTankView} from "./ripple-tank-view.js?v=2";
@@ -22,7 +22,9 @@ export function renderPhysicsLabs(root,{esc,initial,variant,stillHere}){
  const quizHtml='<section class="card lab-toolbar" aria-labelledby="pl-check-title"><h2 id="pl-check-title">Vorhersagen, experimentieren, prüfen</h2><p>1. Wähle deine Vermutung. 2. Verändere die Parameter und beobachte. 3. Prüfe deine Antwort.</p><fieldset style="min-width:0;border:0;padding:0;margin:0"><legend><strong>'+esc(quiz.question)+'</strong></legend>'+quiz.options.map((o,i)=>'<label style="display:flex;align-items:center;gap:10px;min-height:44px;overflow-wrap:anywhere"><input type="radio" name="pl-prediction" value="'+i+'"><span>'+esc(o)+'</span></label>').join("")+'</fieldset><div class="row" style="flex-wrap:wrap"><button class="btn btn--ghost" id="pl-observe" type="button">Beobachtung merken</button><button class="btn" id="pl-check" type="button">Antwort prüfen</button></div><p id="pl-observation" class="small" role="status" style="overflow-wrap:anywhere"></p><p id="pl-feedback" role="status" aria-live="polite"></p></section>';
  const apparatus={
   pressure:{mainParameter:"h",question:"Wie verändert sich der Druck, wenn der Sensor tiefer sinkt?",key:"Gelb markiert den Drucksensor. Die Skala zeigt seine Tiefe ab der Flüssigkeitsoberfläche."},
-  gas:{mainParameter:"V",question:"Was passiert mit dem Druck, wenn der Kolben das Gas zusammendrückt?",key:"Links ist der Gasraum. Der Kolben bestimmt sein Volumen."}
+  gas:{mainParameter:"V",question:"Was passiert mit dem Druck, wenn der Kolben das Gas zusammendrückt?",key:"Links ist der Gasraum. Der Kolben bestimmt sein Volumen."},
+  buoyancy:{mainParameter:"body",question:"Wann schwimmt ein Körper, wann schwebt er und wann sinkt er?",key:"Die Pfeile zeigen Auftrieb und Gewichtskraft auf derselben Skala. Der dunklere Teil des Körpers ist eingetaucht."},
+  bernoulli:{mainParameter:"A2",question:"Was passiert mit Tempo und Druck, wenn das Rohr enger wird?",key:"Die Punkte zeigen das Tempo in beiden Rohrabschnitten auf derselben Skala. Gelb markiert die Messstellen."}
  }[m.id];
  const mainParameter=m.params.find(p=>p.key===apparatus?.mainParameter);
  const heading=apparatus?
