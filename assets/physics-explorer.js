@@ -46,47 +46,172 @@ export function recordPhysics(history,attempts,t=Date.now()){
  if(!Number.isSafeInteger(attempts)||attempts<5)return history;
  return [...(Array.isArray(history)?history:[]),{t,topic:TOPIC,mode:"physics",total:5,attempts,correct:5}].slice(-100);
 }
-function opticalSVG(mode,s){
- const o=optics(mode,s.angle,s.from,s.to),rad=Math.PI/180,x=180,y=112,r=96;
- const pt=(a,dir,vertical)=>[x+dir*r*Math.sin(a*rad),y+vertical*r*Math.cos(a*rad)];
- const [ix,iy]=pt(o.incident,-1,-1),[rx,ry]=pt(o.reflected,1,-1),t=o.refracted==null?null:pt(o.refracted,1,1);
- const line=(a,b,c,d,color,opacity=1)=>'<path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="'+color+'" stroke-width="3" opacity="'+opacity+'" fill="none"/>';
- return '<svg viewBox="0 0 360 224" role="img" aria-label="Lichtstrahlen am Lot und an einer Grenzfläche"><rect width="360" height="224" rx="10" fill="#122039"/><rect x="0" y="112" width="360" height="112" fill="'+(mode==="reflection"?"#586579":"#225575")+'" opacity=".7"/><path d="M0 112H360 M180 8V216" stroke="#d9e4ef" stroke-dasharray="5 4"/>'+line(ix,iy,x,y,"#f5c653")+line(x,y,rx,ry,"#f5c653",mode==="reflection"||o.total?1:.42)+(t?line(x,y,t[0],t[1],"#72d8f1"):"")+'<g fill="#fff" font-size="12"><text x="190" y="15">Lot</text><text x="8" y="18">'+(mode==="reflection"?"Licht":s.from)+'</text><text x="8" y="135">'+(mode==="reflection"?"Spiegel":s.to)+'</text><text x="8" y="215">Winkel zum Lot</text></g></svg>';
+const angleText=value=>Number.isInteger(value)?String(value):value.toFixed(1).replace(".",",");
+const lightColors={incident:"#ad5b14",reflected:"#a23a27",refracted:"#00637e"};
+export function opticalSVG(mode,state){
+ const model=optics(mode,state.angle,state.from,state.to);
+ const x=280,y=151,rad=Math.PI/180;
+ const point=(angle,side,vertical,length)=>[x+side*length*Math.sin(angle*rad),y+vertical*length*Math.cos(angle*rad)];
+ const source=point(model.incident,-1,-1,114),reflection=point(model.reflected,1,-1,130);
+ const incoming=point(model.incident,-1,-1,64),returning=point(model.reflected,1,-1,80);
+ const transmission=model.refracted===null?null:point(model.refracted,1,1,114);
+ const tilt=Math.atan2(y-source[1],x-source[0])/rad;
+ const line=(a,b,kind)=>`<path d="M${a.join(" ")}L${b.join(" ")}" stroke="${lightColors[kind]}" stroke-width="3" fill="none" marker-end="url(#px-${kind}-tip)" data-px-ray="${kind}"/>`;
+ function sector(angle,side,vertical,r,kind){
+  if(angle===0)return "";
+  const end=point(angle,side,vertical,r),showLabel=point(angle,side,vertical,r+14);
+  const sweep=side*vertical===-1?1:0;
+  return `<path d="M${x} ${y+vertical*r}A${r} ${r} 0 0 ${sweep} ${end.join(" ")}" stroke="${lightColors[kind]}" stroke-width="1.8" fill="none" data-px-arc="${kind}"/>
+  <text x="${showLabel[0]+side*14}" y="${showLabel[1]+5}" fill="${lightColors[kind]}" text-anchor="${side<0?"end":"start"}">${angleText(angle)}°</text>`;
+ }
+ const plate=mode==="reflection"?"Spiegel":state.to;
+ return `<svg viewBox="0 0 560 300" role="img" aria-label="Optikversuch mit Lichtquelle, Grenzfläche, Lot und Strahlen">
+  <defs>
+   <linearGradient id="px-optics-ground" x2="0" y2="1"><stop stop-color="#fcfbf6"/><stop offset="1" stop-color="#eaf2ef"/></linearGradient>
+   <linearGradient id="px-optics-metal" x2="0" y2="1"><stop stop-color="#f2f8f8"/><stop offset=".47" stop-color="#adbec3"/><stop offset="1" stop-color="#637d85"/></linearGradient>
+   <linearGradient id="px-optics-glass" x2="0" y2="1"><stop stop-color="#a5d9e4" stop-opacity=".6"/><stop offset="1" stop-color="#d4eaf0" stop-opacity=".5"/></linearGradient>
+   ${Object.entries(lightColors).map(([id,color])=>`<marker id="px-${id}-tip" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9 2.3 4.5Z" fill="${color}"/></marker>`).join("")}
+  </defs>
+  <rect width="560" height="300" fill="url(#px-optics-ground)"/>
+  ${mode==="reflection"?'<path d="M30 151H530V166H30Z" fill="url(#px-optics-metal)" stroke="#6a8188"/>':
+   '<path d="M30 151H530V271H30Z" fill="url(#px-optics-glass)" stroke="#749da6"/><path d="M530 151l14 -9v120l-14 9z" fill="#a8c7d2" stroke="#749da6"/><path d="M39 159H521" stroke="#f6ffff" stroke-width="2" opacity=".85"/>'}
+  <path d="M30 151H530" stroke="#496b76" stroke-width="2"/>
+  <path d="M280 18V274" stroke="#446373" stroke-opacity=".66" stroke-dasharray="5 5" stroke-width="1.4"/>
+  <g font-family="system-ui,sans-serif" font-size="18" font-weight="650">
+   <text x="292" y="27" fill="#35545d">Lot</text>
+   <text x="44" y="130" fill="#35545d">${mode==="reflection"?"Luft":state.from}</text>
+   <text x="44" y="196" fill="#35545d">${plate}</text>
+   ${sector(model.incident,-1,-1,35,"incident")}
+   ${sector(model.reflected,1,-1,35,"reflected")}
+   ${transmission?sector(model.refracted,1,1,35,"refracted"):""}
+  </g>
+  <g transform="translate(${source.join(" ")}) rotate(${tilt})">
+   <rect x="-31" y="-11" width="34" height="22" rx="5" fill="url(#px-optics-metal)" stroke="#647f88"/>
+   <rect x="-5" y="-8" width="8" height="16" rx="2" fill="#ece0a7" stroke="#9a7549"/><path d="M-23 -7v14m5 -14v14" stroke="#6b838a" opacity=".68"/>
+  </g>
+  ${line(source,incoming,"incident")}<path d="M${incoming.join(" ")}L${x} ${y}" stroke="${lightColors.incident}" stroke-width="3" fill="none"/>
+  <path d="M${x} ${y}L${returning.join(" ")}" stroke="${lightColors.reflected}" stroke-width="2.5" fill="none"/>${line(returning,reflection,"reflected")}
+  ${transmission?line([x,y],transmission,"refracted"):""}
+  <circle cx="${x}" cy="${y}" r="3.5" fill="#35545d" stroke="#fff"/>
+ </svg>`;
 }
-function soundSVG(s){
- const a=soundState(s.frequency,s.amplitude,s.medium);
- const points=Array.from({length:321},(_,i)=>{const v=a.propagates?Math.sin(i/320*a.cycles*2*Math.PI)*a.amplitude*.7:0;return (20+i)+","+(94-v).toFixed(2);}).join(" ");
- return '<svg viewBox="0 0 360 190" role="img" aria-label="Schematische Druckschwankung über zehn Millisekunden"><rect width="360" height="190" rx="10" fill="#122039"/><path d="M20 18V166M20 94H340" stroke="#afc0d3" stroke-dasharray="3 3"/><polyline points="'+points+'" stroke="#6bdebb" stroke-width="2.4" fill="none"/><g fill="#fff" font-size="11"><text x="24" y="14">Relative Druckabweichung</text><text x="20" y="181">0 ms</text><text x="305" y="181">10 ms</text></g></svg>';
+export function soundSVG(state){
+ const model=soundState(state.frequency,state.amplitude,state.medium);
+ const points=Array.from({length:321},(_,index)=>{
+  const fraction=index/320,value=model.propagates?Math.sin(fraction*model.cycles*2*Math.PI)*model.amplitude*.56:0;
+  return (46+470*fraction).toFixed(2)+","+(227-value).toFixed(2);
+ }).join(" ");
+ return `<svg viewBox="0 0 560 320" role="img" aria-label="Lautsprecher und Mikrofon mit Druckkurve am Messort">
+  <defs><linearGradient id="px-sound-ground" x2="0" y2="1"><stop stop-color="#fcfbf6"/><stop offset="1" stop-color="#eaf2ef"/></linearGradient>
+   <linearGradient id="px-sound-metal" x2="0" y2="1"><stop stop-color="#dde7e7"/><stop offset="1" stop-color="#6b8991"/></linearGradient></defs>
+  <rect width="560" height="320" fill="url(#px-sound-ground)"/>
+  <path d="M53 106H508" stroke="#7fa39f" stroke-width="1.8"/>
+  <path d="M73 41l30 -13 31 7-30 13Z M104 48l30 -13v51l-30 13Z" fill="#81989b" stroke="#415961"/>
+  <rect x="65" y="41" width="39" height="57" rx="5" fill="url(#px-sound-metal)" stroke="#415961"/>
+  <circle cx="84.5" cy="69" r="12.4" fill="#264753" stroke="#a9c6c8" stroke-width="2"/><circle cx="84.5" cy="69" r="5" fill="#7297a0"/>
+  <path d="M443 101h36m-18-2V81" stroke="#5d797e" stroke-width="5" stroke-linecap="round"/>
+  <rect x="445" y="53" width="30" height="30" rx="9" fill="url(#px-sound-metal)" stroke="#3d626a"/>
+  <path d="M451 64h18m-18 5h18m-17 5h16" stroke="#536e76"/>
+  ${model.propagates?`<g stroke="#237b75" stroke-width="2.3" fill="none" opacity="${.45+state.amplitude*.0045}" data-px-propagation>${[178,219,275,332,391].map((x,i)=>`<path d="M${x-9} ${58-i*2} Q${x+11} 70 ${x-9} ${82+i*2}"/>`).join("")}</g>`:""}
+  <g font-family="system-ui,sans-serif" font-size="17" font-weight="650" fill="#294750">
+   <text x="148" y="29">${state.medium}</text><text x="50" y="131">Lautsprecher</text><text x="430" y="131">Mikrofon</text>
+   <text x="44" y="158">Druck am Mikrofon (rel.)</text>
+   <text x="46" y="307">0 ms</text><text x="281" y="307" text-anchor="middle">5 ms</text><text x="516" y="307" text-anchor="end">10 ms</text>
+  </g>
+  <path d="M46 169V285H516 M281 169V285 M46 227H516" fill="none" stroke="#79979d" stroke-dasharray="4 4"/>
+  <polyline points="${points}" stroke="#106c66" stroke-width="2.6" fill="none" data-px-waveform/>
+ </svg>`;
 }
 const defaults={reflection:{...R},refraction:{...R},sound:{...S}};
 export function renderPhysics(root,{esc,store,initial}){
  document.title="Physiklabor · Learn";
- let mode=LABS.some(l=>l[0]===initial)?initial:"reflection",state={...defaults[mode]},free=true,round=[],index=0,attempts=0,feedback="",done=false;
- root.innerHTML='<a class="back" href="#/trainieren">‹ Training</a><header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn · Science Explorer</p><h1>Physiklabor</h1><p class="hero-banner__lead">Lichtstrahlen und Schwingungen erforschen.</p></div></header><div id="px-main"></div>';
+ let mode=LABS.some(lab=>lab[0]===initial)?initial:"reflection";
+ let state={...defaults[mode]},free=true,round=[],index=0,attempts=0,feedback="",done=false;
+ root.innerHTML=`<a class="back" href="#/trainieren">‹ Training</a><header class="hero-banner ux-hero"><div class="hero-banner__body">
+  <h1>Physiklabor</h1><p class="hero-banner__lead">Reflexion, Brechung und Akustik erkunden</p></div></header><div id="px-main"></div>`;
  const body=root.querySelector("#px-main");
- const leave=()=>free||done||confirm("Laufende Runde verlassen?");
- const reset=()=>{state={...(free?defaults[mode]:round[index].state)};feedback="";done=false;};
- const range=(k,label,min,max,step)=>'<label class="sp-lat">'+label+' <strong id="px-'+k+'">'+state[k]+'</strong><input data-px-range="'+k+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+state[k]+'"></label>';
- const select=(k,label,opts)=>'<label class="pl-control">'+label+'<select data-px-select="'+k+'">'+opts.map(v=>'<option '+(state[k]===v?"selected":"")+'>'+esc(v)+'</option>').join("")+'</select></label>';
- function model(){
-  if(mode==="sound"){const a=soundState(state.frequency,state.amplitude,state.medium);return soundSVG(state)+'<p><strong>'+a.frequency+' Hz · '+a.amplitude+' relative Amplitudeneinheiten</strong></p><p>'+ (a.propagates?a.cycles.toFixed(1)+' Schwingungen in 10 ms.':a.medium==="Vakuum"?"Keine Schallausbreitung im Vakuum.":"Keine Druckschwankung bei Amplitude null.")+'</p><p>Die Darstellung ist ein zeitlicher Druckverlauf an einem Ort, keine räumliche Querwelle. Kein Ton wird abgespielt.</p>';}
-  const o=optics(mode,state.angle,state.from,state.to);return opticalSVG(mode,state)+'<p><strong>Einfallswinkel: '+o.incident+'° · Reflexionswinkel: '+o.reflected+'°</strong></p>'+(mode==="refraction"?'<p>'+ (o.total?"Totalreflexion – kein gebrochener Strahl.":"Brechungswinkel: "+o.refracted.toFixed(1)+"°")+'</p><p>Brechungsindizes: '+MEDIA[state.from]+' → '+MEDIA[state.to]+'</p>':"")+'<p>Alle Winkel zum Lot. Idealisiertes Strahlenmodell; Intensitäten sind nicht berechnet.</p>';
+ const select=(key,label,choices)=>`<label class="px-control">${label}<select data-px-select="${key}">${choices.map(value=>`<option${state[key]===value?" selected":""}>${esc(value)}</option>`).join("")}</select></label>`;
+ const range=(key,label,min,max,step,unit)=>`<label class="lab-slider">${label} <strong id="px-${key}">${state[key]} ${unit}</strong><input data-px-range="${key}" data-unit="${unit}" type="range" min="${min}" max="${max}" step="${step}" value="${state[key]}" aria-valuetext="${state[key]} ${unit}"></label>`;
+ const restore=()=>{state={...(free?defaults[mode]:round[index].state)};};
+ const canLeave=()=>free||done||confirm("Laufende Runde verlassen?");
+ const isOriginal=()=>free||Object.entries(round[index].state).every(([key,value])=>state[key]===value);
+ function renderModel(){
+  if(mode==="sound"){
+   const result=soundState(state.frequency,state.amplitude,state.medium);
+   const description=result.propagates?`${result.cycles.toFixed(1)} Schwingungen in 10 ms.`:result.medium==="Vakuum"?"Keine Schallausbreitung im Vakuum.":"Keine Druckschwankung bei Amplitude null.";
+   return soundSVG(state)+`<p class="px-readout"><strong>${result.frequency} Hz</strong> · ${description}</p><p class="muted small">Die Kurve zeigt, wie sich der Druck am Mikrofon über die Zeit verändert.</p>`;
+  }
+  const result=optics(mode,state.angle,state.from,state.to);
+  return opticalSVG(mode,state)+`<ul class="lab-scene-legend px-rays" aria-label="Strahlenlegende">
+   <li class="lab-legend-line" style="--lab-color:${lightColors.incident}">Einfallend</li>
+   <li class="lab-legend-line" style="--lab-color:${lightColors.reflected}">Reflektiert</li>
+   ${result.refracted===null?"":`<li class="lab-legend-line" style="--lab-color:${lightColors.refracted}">Gebrochen</li>`}
+   </ul><p class="px-readout">Einfallswinkel: <strong>${result.incident}°</strong> · Reflexionswinkel: <strong>${result.reflected}°</strong></p>
+   ${mode==="refraction"?`<p class="px-readout">${result.total?"Totalreflexion":`Brechungswinkel: <strong>${angleText(result.refracted)}°</strong>`} · Brechungsindizes: ${MEDIA[state.from]} → ${MEDIA[state.to]}</p>`:""}
+   <p class="muted small">Alle Winkel werden vom gestrichelten Lot aus gemessen. Strahlhelligkeit ist symbolisch.</p>`;
+ }
+ function refresh(){
+  body.querySelector("#px-visual").innerHTML=renderModel();
+  const changed=!isOriginal();
+  body.querySelectorAll("[data-px-answer]").forEach(button=>button.disabled=changed||feedback==="correct");
+  const reminder=body.querySelector("#px-setup-note");
+  if(reminder)reminder.hidden=!changed||feedback==="correct";
  }
  function draw(){
- const m=round[index];
- body.innerHTML='<section class="card sx-card"><div class="row sx-tabs">'+LABS.map(([id,title])=>'<button class="btn btn--ghost" data-px-mode="'+id+'" aria-pressed="'+(mode===id)+'">'+title+'</button>').join("")+'<button class="btn btn--ghost" id="px-free">Frei erkunden</button><button class="btn" id="px-start">5 Missionen starten</button></div><p><a class="btn btn--ghost" href="#/physiklabor/circle">Mechaniklabor: Zentripetalkraft, Coriolis und Flugbahn</a></p><p><a class="link" href="#/t/'+TOPIC+'/lernpfad">Zum Lernpaket Nervensystem, Akustik und Optik</a></p></section>'+
- (done?'<section class="card sx-card"><h2>Alle fünf Physik-Missionen geschafft</h2><p>'+attempts+' Prüfversuche. Runde lokal gespeichert.</p><a class="btn" href="#/missionen">Zu den Lernmissionen</a></section>':
- '<section class="card sx-card"><p class="eyebrow">'+(free?"Freie Erkundung":"Mission "+(index+1)+" von 5 · Lernziel "+m.goal)+'</p><h2>'+esc(LABS.find(l=>l[0]===mode)[1])+'</h2>'+(!free?'<p><strong>'+esc(m.prompt)+'</strong></p><p>Beantworte die Frage zur Ausgangslage. Du darfst das Modell verändern.</p><button class="btn btn--ghost" id="px-reset">Ausgangslage</button>':"")+
- (mode==="sound"?range("frequency","Frequenz (Hz)",100,1000,100)+range("amplitude","Relative Amplitude",0,100,10)+select("medium","Medium",["Luft","Vakuum"]):range("angle","Einfallswinkel (°)",0,80,5)+(mode==="refraction"?select("from","Ausgangsmedium",Object.keys(MEDIA))+select("to","Zielmedium",Object.keys(MEDIA)):""))+
- '<div class="sp-visual" id="px-visual">'+model()+'</div>'+(!free?'<div class="lg-quiz">'+m.options.map((v,i)=>'<button class="btn btn--ghost" data-px-answer="'+i+'" '+(feedback==="correct"?"disabled":"")+'>'+esc(v)+'</button>').join("")+'</div>':"")+(feedback?'<p role="status" class="sx-feedback">'+(feedback==="correct"?"Richtig! "+esc(m.explain):"Noch nicht richtig. Prüfe die Ausgangslage.")+'</p>':"")+(feedback==="correct"?'<button class="btn" id="px-next">'+(index===4?"Runde abschliessen":"Nächste Mission")+'</button>':"")+'<p class="muted small">Schulmodell ohne reale Messung oder Lautstärkeangabe. Kein selbstständiger Kompetenznachweis.</p></section>');
- body.querySelectorAll("[data-px-mode]").forEach(b=>b.onclick=()=>{if(leave()){mode=b.dataset.pxMode;free=true;reset();draw();}});
- body.querySelector("#px-free").onclick=()=>{if(leave()){free=true;reset();draw();}};
- body.querySelector("#px-start").onclick=()=>{if(leave()){free=false;round=makePhysicsMissions(mode);index=0;attempts=0;reset();draw();}};
- body.querySelectorAll("[data-px-range]").forEach(b=>b.oninput=()=>{const k=b.dataset.pxRange;state[k]=Number(b.value);body.querySelector("#px-"+k).textContent=state[k];body.querySelector("#px-visual").innerHTML=model();});
- body.querySelectorAll("[data-px-select]").forEach(b=>b.onchange=()=>{state[b.dataset.pxSelect]=b.value;draw();});
- body.querySelector("#px-reset")?.addEventListener("click",()=>{state={...m.state};draw();});
- body.querySelectorAll("[data-px-answer]").forEach(b=>b.onclick=()=>{if(free||done||feedback==="correct")return;attempts++;feedback=Number(b.dataset.pxAnswer)===m.answer?"correct":"wrong";draw();});
- body.querySelector("#px-next")?.addEventListener("click",()=>{if(feedback!=="correct")return;if(index===4){done=true;store.set("games:v1",recordPhysics(store.get("games:v1",[]),attempts));}else{index++;reset();}draw();});
+  const mission=round[index];
+  const name=LABS.find(lab=>lab[0]===mode)[1];
+  const controls=mode==="sound"?
+   range("frequency","Frequenz",100,1000,100,"Hz")+range("amplitude","Amplitude",0,100,10,"rel.")+select("medium","Medium",["Luft","Vakuum"]):
+   range("angle","Einfallswinkel",0,80,5,"°")+(mode==="refraction"?select("from","Ausgangsmedium",Object.keys(MEDIA))+select("to","Zielmedium",Object.keys(MEDIA)):"");
+  body.innerHTML=`<nav class="card lab-toolbar" aria-label="Physikversuche"><div class="row sx-tabs">
+   ${LABS.map(([id,label])=>`<button type="button" class="btn btn--ghost" data-px-mode="${id}" aria-pressed="${id===mode}">${label}</button>`).join("")}
+   ${!free?'<button type="button" class="btn btn--ghost" id="px-free">Frei erkunden</button>':""}
+   <button type="button" class="btn" id="px-start">5 Missionen starten</button>
+   </div></nav>`+(done?
+   `<section class="card"><h2>Alle fünf Physik-Missionen geschafft</h2><p>${attempts} Prüfversuche.</p><a class="btn" href="#/missionen">Zu den Lernmissionen</a></section>`:
+   `<div class="lab-layout">
+     <section class="card lab-stage"><h2>${name}</h2><div id="px-visual" class="lab-scene">${renderModel()}</div></section>
+     <section class="card lab-panel"><h2>Versuchsaufbau</h2>${controls}<button type="button" id="px-reset" class="btn btn--ghost">Ausgangslage</button></section>
+   </div>
+   ${free?"":`<section class="card px-mission"><p class="eyebrow">Mission ${index+1} von 5</p><h2>${esc(mission.prompt)}</h2>
+    <p role="status" id="px-setup-note" class="muted" hidden>Setze den Versuch auf die Ausgangslage zurück, um zu antworten.</p>
+    <div class="lg-quiz">${mission.options.map((option,i)=>`<button type="button" class="btn btn--ghost lg-choice" data-px-answer="${i}"${feedback==="correct"?" disabled":""}>${esc(option)}</button>`).join("")}</div>
+    ${feedback?`<p role="status" class="sx-feedback">${feedback==="correct"?"Richtig! "+esc(mission.explain):"Noch nicht richtig. Schau dir den Versuch nochmals an."}</p>`:""}
+    ${feedback==="correct"?`<button type="button" class="btn" id="px-next">${index===4?"Runde abschliessen":"Nächste Mission"}</button>`:""}
+   </section>`}`)+
+   `<p class="px-links"><a class="link" href="#/t/${TOPIC}/lernpfad">Lernpaket Akustik und Optik</a><a class="link" href="#/physiklabor/circle">Mechaniklabor</a></p>`;
+  body.querySelectorAll("[data-px-mode]").forEach(button=>button.onclick=()=>{
+   if(canLeave()){mode=button.dataset.pxMode;free=true;done=false;feedback="";restore();draw();}
+  });
+  body.querySelector("#px-free")?.addEventListener("click",()=>{
+   if(canLeave()){free=true;done=false;feedback="";restore();draw();}
+  });
+  body.querySelector("#px-start").onclick=()=>{
+   if(canLeave()){free=false;round=makePhysicsMissions(mode);index=0;attempts=0;feedback="";done=false;restore();draw();}
+  };
+  body.querySelectorAll("[data-px-range]").forEach(input=>input.oninput=()=>{
+   const key=input.dataset.pxRange;
+   state[key]=Number(input.value);
+   const displayed=input.value+" "+input.dataset.unit;
+   input.setAttribute("aria-valuetext",displayed);
+   body.querySelector("#px-"+key).textContent=displayed;
+   refresh();
+  });
+  body.querySelectorAll("[data-px-select]").forEach(input=>input.onchange=()=>{state[input.dataset.pxSelect]=input.value;refresh();});
+  body.querySelector("#px-reset")?.addEventListener("click",()=>{restore();draw();body.querySelector("#px-reset").focus();});
+  body.querySelectorAll("[data-px-answer]").forEach(button=>button.onclick=()=>{
+   if(free||done||feedback==="correct"||!isOriginal())return;
+   const picked=Number(button.dataset.pxAnswer);
+   attempts++;feedback=picked===mission.answer?"correct":"wrong";
+   draw();
+   body.querySelector(feedback==="correct"?"#px-next":'[data-px-answer="'+picked+'"]').focus();
+  });
+  body.querySelector("#px-next")?.addEventListener("click",()=>{
+   if(feedback!=="correct")return;
+   if(index===4){done=true;store.set("games:v1",recordPhysics(store.get("games:v1",[]),attempts));}
+   else{index++;feedback="";restore();}
+   draw();
+  });
  }
  draw();
 }
