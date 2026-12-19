@@ -177,7 +177,19 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
    for(const id of ["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"]){
-    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren','Physik Visual Labs');await page.locator('#pl-scene svg').first().waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);const slider=page.locator('[data-pl-param]').first();await slider.fill(await slider.getAttribute('max'));assert(!(await page.locator('#pl-scene').innerHTML()).includes('NaN'));await page.locator('#pl-reset').click();if(await page.locator('#pl-time').count()){await page.locator('#pl-time').fill('1');await page.locator('#pl-play').click();await page.locator('#pl-play').click();}await page.locator('details summary').click();
+    const apparatus={pressure:['Hydrostatischer Druck','h','[data-pressure-probe]','cy'],gas:['Gasgesetze','V','[data-gas-piston]','data-gas-piston']}[id];
+    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren',apparatus?.[0]??'Physik Visual Labs');
+    await page.locator('#pl-scene svg').first().waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);
+    if(apparatus){
+     const [,parameter,marker,attribute]=apparatus;
+     const control=page.locator('.lab-stage [data-pl-param="'+parameter+'"]');
+     const before=await page.locator(marker).getAttribute(attribute);
+     const beforeStats=await page.locator('#pl-stats').textContent();
+     await control.fill(await control.getAttribute('min'));
+     assert.notEqual(await page.locator(marker).getAttribute(attribute),before);
+     assert.notEqual(await page.locator('#pl-stats').textContent(),beforeStats);
+    }
+    const slider=page.locator('[data-pl-param]').first();await slider.fill(await slider.getAttribute('max'));assert(!(await page.locator('#pl-scene').innerHTML()).includes('NaN'));await page.locator('#pl-reset').click();if(await page.locator('#pl-time').count()){await page.locator('#pl-time').fill('1');await page.locator('#pl-play').click();await page.locator('#pl-play').click();}await page.locator('details summary').click();
     await page.locator('#pl-check').click();assert((await page.locator('#pl-feedback').textContent()).includes('Wähle zuerst'));
     await page.locator('[name="pl-prediction"]').first().check();await page.locator('#pl-observe').click();assert((await page.locator('#pl-observation').textContent()).includes('Ausgangswert'));
     await slider.fill(await slider.getAttribute('max'));await page.locator('#pl-observe').click();assert((await page.locator('#pl-observation').textContent()).includes('Jetzt'));
@@ -307,6 +319,16 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('[data-gx-range="lat"]').fill('30');
    await page.locator('[data-gx-range="lon"]').fill('-45');
    assert((await page.locator('#gx-visual').textContent()).includes('30° N / 45° W'));
+   await page.locator('[data-gx-example="1"]').click();
+   assert.equal(await page.locator('#gx-position').textContent(),'47° N / 8° O');
+   const map=page.locator('#geo-map');
+   const mapSize=await map.boundingBox();
+   await map.click({position:{x:mapSize.width/4,y:mapSize.height/2}});
+   const mapLongitude=Number(await page.locator('[data-gx-range="lon"]').inputValue());
+   const mapLatitude=Number(await page.locator('[data-gx-range="lat"]').inputValue());
+   assert(Math.abs(mapLongitude+90)<=1);
+   assert(Math.abs(mapLatitude)<=1);
+   assert((await page.locator('#gx-position').textContent()).endsWith(Math.abs(mapLongitude)+'° W'));
    await page.locator('[data-gx-mode="world"]').click();
    await page.locator('[data-gx-world="9"]').click();
    assert((await page.locator('#gx-visual').textContent()).includes('Indischer Ozean'));
@@ -317,7 +339,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#gx-season').selectOption('july');
    assert((await page.locator('#gx-visual').textContent()).includes('2026-07-15'));
    await page.evaluate(()=>{Math.random=()=>0.1;});
-   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=2');return makeGeoMissions('time',()=>0.1);});
+   const geo=await page.evaluate(async()=>{const {makeGeoMissions}=await import('./assets/geo-explorer.js?v=3');return makeGeoMissions('time',()=>0.1);});
    await page.locator('#gx-start').click();
    for(const q of geo){await page.locator('[data-gx-time="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gx-next').click();}
    await page.locator('#gx-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
