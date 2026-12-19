@@ -177,7 +177,12 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#pl-main h2').filter({hasText:'Alle fünf Pflanzen-Missionen geschafft'}).waitFor({state:'visible'});
    const plantRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(plantRound.mode,'plant');assert.equal(plantRound.correct,5);
    for(const id of ["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"]){
-    const apparatus={pressure:['Hydrostatischer Druck','h','[data-pressure-probe]','cy'],gas:['Gasgesetze','V','[data-gas-piston]','data-gas-piston']}[id];
+    const apparatus={
+     pressure:['Hydrostatischer Druck','h','[data-pressure-probe]','cy'],
+     gas:['Gasgesetze','V','[data-gas-piston]','data-gas-piston'],
+     buoyancy:['Auftrieb und archimedisches Prinzip','body','[data-buoyancy-body]','data-buoyancy-body'],
+     bernoulli:['Bernoulli-Effekt','A2','[data-pipe-outlet]','data-pipe-outlet']
+    }[id];
     await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren',apparatus?.[0]??'Physik Visual Labs');
     await page.locator('#pl-scene svg').first().waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);
     if(apparatus){
