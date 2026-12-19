@@ -467,7 +467,7 @@ const workspaceCards={
     ["#/t/mathe-plus-minus-1000/aktiv/plus","Plus und Minus bis 1’000","3. Klasse: Rechenschritte, Hunderter/Zehner/Einer und Zahlenmauern.","mathe"],
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
     ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
-    ["#/physiklabor/circle","Mechaniklabor","Zentripetalkraft, Corioliseffekt und Flugbahnen.","nmg"],
+    ["#/physiklabor/circle","Mechaniklabor","Einen Puck auf der Kreisbahn lösen, eine Drehscheibe beobachten und einen Ball werfen.","nmg"],
     ["#/physiklabor","Optik und Akustik","Licht am Spiegel und im Glas verfolgen. Schall am Mikrofon untersuchen.","nmg"],
     ["#/pflanzenlabor","Pflanzenlabor","Fotosynthese, Osmose, Wassertransport und Wachstum erkunden.","nmg"],
     ["#/weltraumlabor","Weltraumlabor","Planeten, Mondphasen und Jahreszeiten selbst erkunden.","nmg"],
@@ -545,7 +545,7 @@ async function route() {
       renderGeo(view,{esc,store,initial:b,timeEngine});
     }
     else if (a === "physiklabor") {
-      if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=1");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
+      if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=2");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
       if(["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"].includes(b)){
         const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=8");
         const stillHere=()=>{
