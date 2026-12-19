@@ -944,6 +944,29 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 /* Plant Explorer */
 .pl-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.pl-control{display:grid;gap:5px;min-width:0;margin:8px 0}.pl-control select{min-width:0;width:100%;min-height:44px;font:inherit;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}.pl-visual{max-width:660px;margin:16px auto}.pl-visual svg{display:block;width:100%;height:auto}.pl-bg{fill:var(--surface-2)}.pl-visual p{overflow-wrap:anywhere}.pl-visual strong{font-weight:700}@media(max-width:480px){.pl-controls{grid-template-columns:minmax(0,1fr);gap:4px}}
+.plant-modes,.plant-actions{display:flex;gap:6px;flex-wrap:wrap}
+.plant-modes{margin:0 0 16px}
+.plant-modes .btn,.plant-actions .btn{min-height:44px;white-space:normal}
+.plant-modes .btn{padding-inline:10px;font-size:.9rem}
+.plant-modes .btn[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft);color:var(--text)}
+.plant-heading{margin:0 0 4px}
+.plant-question{font-size:1.05rem;color:var(--muted);max-width:64ch;margin:0 0 12px}
+.plant-mission-count{margin:9px 0 5px}
+.plant-stage,.plant-panel{padding:clamp(10px,2vw,18px)}
+.plant-panel h3{margin:0 0 6px}
+.plant-visual{max-width:none;margin:0}
+.plant-stage svg{border:1px solid #bad0ce;stroke:none}
+.plant-observation{font-size:1.05rem;font-weight:750;margin:9px 0 3px}
+.plant-explanation{margin:0;color:var(--muted)}
+.plant-chart{margin-top:12px}.plant-chart svg{margin-top:8px}
+.plant-controls{grid-template-columns:minmax(0,1fr);gap:9px;margin:8px 0 12px}
+.plant-controls .pl-control{margin:0;font-weight:650}
+.plant-hint{margin:8px 0 12px}
+.plant-mission,.plant-related{margin-top:14px}
+.plant-related{display:grid;gap:9px}
+.plant-moving{stroke-dasharray:9 5;animation:plant-flow 1.15s linear infinite}
+@keyframes plant-flow{to{stroke-dashoffset:-28}}
+@media(prefers-reduced-motion:reduce){.plant-moving{animation:none}}
 
 /* Geo Explorer – map and local times */
 .experiment-heading{margin:8px 0 14px}.experiment-heading h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.05;margin:0}
