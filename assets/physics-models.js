@@ -40,7 +40,7 @@ function pressureScene(depth,overpressure){
  ${ticks}
  <path d="M233 37V${y}" stroke="#385760" stroke-width="3"/>
  <path d="M248 ${y}H366" stroke="#f6eed5" stroke-width="2" stroke-dasharray="6 5"/>
- <circle data-pressure-probe cx="233" cy="${y}" r="12" fill="#f5c375" stroke="#234a55" stroke-width="3"/>
+ <circle data-pressure-probe="true" cx="233" cy="${y}" r="12" fill="#f5c375" stroke="#234a55" stroke-width="3"/>
  <circle cx="233" cy="${y}" r="3.5" fill="#234a55"/>
  <rect x="376" y="84" width="240" height="171" rx="14" fill="#f9fcfb" stroke="#a3c0c4" stroke-width="2"/>
  ${instrumentText(397,118,"Tiefe am Sensor",fmt(depth)+" m")}
@@ -195,7 +195,7 @@ export const LABS=[
  const width=x-106,height=169,count=4+Math.round(12*s.n);
  scene+='<g data-gas="particles">';
  for(let i=0;i<count;i++){
-  const angle=i*2.399963+0.37,px=width*(.23+(i*73%71)/100),py=height*(.32+(i*47%60)/100);
+  const angle=i*2.399963+0.37,px=width*(.12+(i*31%73)/100),py=height*(.12+(i*47%79)/100);
   scene+=dot(77+reflect(px+speed*Math.cos(angle)*t,width),88+reflect(py+speed*Math.sin(angle)*t,height),4.5,O);
  }
  scene+='</g>';
