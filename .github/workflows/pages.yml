@@ -27,6 +27,10 @@ jobs:
         run: node tools/test_workspaces.cjs
       - name: Install pinned browser smoke-test driver
         run: npm install --no-save --no-package-lock playwright@1.56.1
+      - name: Check Recheninsel game models
+        run: node tools/test_recheninsel.cjs
+      - name: Check Recheninsel games in Chromium
+        run: node tools/test_recheninsel_browser.cjs
       - name: Check desktop, tablet and mobile in Chromium
         run: node tools/test_workspace_browser.cjs
       - name: Check educational pathways and profile compatibility
@@ -45,6 +49,10 @@ jobs:
         run: node tools/test_learning_review.cjs
       - name: Check chemistry lab compositions and atom conservation
         run: node tools/test_chemistry_lab.cjs
+      - name: Check full element table and analytic mechanics models
+        run: node tools/test_visual_labs.cjs
+      - name: Check 22 physics visual lab models
+        run: node tools/test_physics_visual_labs.cjs
       - name: Check science explorer atom and periodic table models
         run: node tools/test_science_explorer.cjs
       - name: Check Space Explorer geometry and missions
@@ -79,6 +87,10 @@ jobs:
         run: node tools/test_mathe_tricks.cjs
       - name: Check primary German and exact spelling
         run: node tools/test_deutsch_primar.cjs
+      - name: Check primary addition, subtraction and number walls
+        run: node tools/test_plus_minus_1000.cjs
+      - name: Check guided primary arithmetic in Chromium
+        run: node tools/test_plus_minus_1000_browser.cjs
       - name: Check German grades five and six
         run: node tools/test_deutsch_56.cjs
       - name: Check grade-five NMG space learning material

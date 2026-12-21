@@ -238,6 +238,9 @@ def main():
                         err(w, "lernspiel: ungültige Alternativübersetzung")
                     if not isinstance(word.get("deAlternatives", []), list) or not all(isinstance(v, str) and v.strip() for v in word.get("deAlternatives", [])):
                         err(w, "lernspiel: ungültige deutsche Alternativübersetzung")
+        elif game and game.get("typ") == "recheninsel":
+            if not game.get("titel") or game.get("spiele") != ["schatz", "mauer", "sprung"]:
+                err(w, "lernspiel: Recheninsel braucht Titel und die drei Spiele schatz, mauer, sprung")
         elif game:
             if not game.get("titel") or not game.get("aufgaben"):
                 err(w, "lernspiel: Titel und Aufgaben erforderlich")
@@ -257,6 +260,14 @@ def main():
                 err(w, "aktiv: Simulator-Zuordnung für jedes Lernziel erforderlich")
             elif any(route not in supported for route in routes.values()):
                 err(w, "aktiv: unbekannter Pythagoras-Simulator")
+        elif active and active.get("typ") == "plus-minus-1000":
+            if not active.get("titel"):
+                err(w, "aktiv: Titel erforderlich")
+            routes = active.get("zielRouten", {})
+            if not isinstance(routes, dict) or set(routes) != lz_ids:
+                err(w, "aktiv: Trainer-Zuordnung für jedes Lernziel erforderlich")
+            elif any(route not in {"plus", "minus", "mauer"} for route in routes.values()):
+                err(w, "aktiv: unbekannter Plus-Minus-Trainer")
         elif active:
             if not active.get("titel"):
                 err(w, "aktiv: Titel erforderlich")

@@ -397,6 +397,29 @@ function topicSummary(topic) {
   return { ueb, ok, best };
 }
 
+/* ---------- Toast: kurze, nicht blockierende Rückmeldung ---------- */
+
+function toast(msg, kind = "info") {
+  let box = document.getElementById("toasts");
+  if (!box) {
+    box = document.createElement("div");
+    box.id = "toasts"; box.className = "toasts"; box.setAttribute("role", "status"); box.setAttribute("aria-live", "polite");
+    document.body.append(box);
+  }
+  const t = document.createElement("div");
+  t.className = `toast toast--${kind}`;
+  t.textContent = msg;
+  box.append(t);
+  setTimeout(() => { t.classList.add("is-leaving"); setTimeout(() => t.remove(), 300); }, 2400);
+}
+
+// Taste "/" springt in die Themensuche (wenn vorhanden)
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "/" || e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  const q = document.getElementById("f-q");
+  if (q) { e.preventDefault(); q.focus(); }
+});
+
 /* ---------- Router ---------- */
 
 function parseHash() {
@@ -440,12 +463,16 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
+    ["#/t/mathe-plus-minus-1000/spiel","Recheninsel","3 Lernspiele: Schatzinsel, Roboter-Baustelle und Frosch-Sprung.","play"],
+    ["#/t/mathe-plus-minus-1000/aktiv/plus","Plus und Minus bis 1’000","3. Klasse: Rechenschritte, Hunderter/Zehner/Einer und Zahlenmauern.","mathe"],
     ["#/geoexplorer/cantons","Schweiz-Kartentrainer","Kantone, Hauptorte, Flüsse, Seen und Berge auf einer Karte erkennen.","nmg"],
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
-    ["#/physiklabor","Physiklabor","Reflexion, Lichtbrechung und Schall untersuchen.","nmg"],
+    ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
+    ["#/physiklabor/circle","Mechaniklabor","Einen Puck auf der Kreisbahn lösen, eine Drehscheibe beobachten und einen Ball werfen.","nmg"],
+    ["#/physiklabor","Optik und Akustik","Licht am Spiegel und im Glas verfolgen. Schall am Mikrofon untersuchen.","nmg"],
     ["#/pflanzenlabor","Pflanzenlabor","Fotosynthese, Osmose, Wassertransport und Wachstum erkunden.","nmg"],
     ["#/weltraumlabor","Weltraumlabor","Planeten, Mondphasen und Jahreszeiten selbst erkunden.","nmg"],
-    ["#/science","Science Explorer","Atome bauen und die ersten 18 Elemente erforschen.","nmg"],
+    ["#/science","Science Explorer","Alle 118 Elemente entdecken und Atome bauen.","nmg"],
     ["#/chemielabor","Chemielabor","Moleküle zusammensetzen und Reaktionsgleichungen ausgleichen.","nmg"],
     ["#/lernspiele","Lernspiele","Memory, Zuordnungen, Quiz, Schreibtraining und Zeitstrahl.","play"],
     ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
@@ -454,13 +481,22 @@ const workspaceCards={
     ["#/wiederholen","Wiederholungszentrum","Fällige Aufgaben aus deinen Lernpaketen üben.","book"]
   ]
 };
-function workspaceCardHTML(cards){
-  return '<div class="ux-card-grid">'+cards.map(([href,title,desc,symbol])=>'<a class="card ux-action" href="'+esc(href)+'"><span class="ux-action__icon">'+icon(symbol)+'</span><div><h2>'+esc(title)+'</h2><p>'+esc(desc)+'</p></div><span aria-hidden="true" class="ux-action__arrow">›</span></a>').join("")+'</div>';
+function workspaceCardHTML(cards,heading="h2"){
+  return '<div class="ux-card-grid">'+cards.map(([href,title,desc,symbol])=>'<a class="card ux-action" href="'+esc(href)+'"><span class="ux-action__icon">'+icon(symbol)+'</span><div><'+heading+'>'+esc(title)+'</'+heading+'><p>'+esc(desc)+'</p></div><span aria-hidden="true" class="ux-action__arrow">›</span></a>').join("")+'</div>';
+}
+function trainingGroups(){
+  const groups=new Map([["Üben und wiederholen",[]],["Physik",[]],["Natur und Geografie",[]]]);
+  for(const card of workspaceCards.train){
+    const [href,,,symbol]=card;
+    const group=href.startsWith("#/physiklabor")?"Physik":symbol==="nmg"?"Natur und Geografie":"Üben und wiederholen";
+    groups.get(group).push(card);
+  }
+  return Array.from(groups,([title,cards])=>'<section class="train-group"><h2>'+esc(title)+'</h2>'+workspaceCardHTML(cards,"h3")+'</section>').join("");
 }
 function renderWorkspaceHome(area){
   const data=area==="family"?["Family","Deine Familie beim Lernen begleiten","Lernprofile, Fortschritt und Datensicherung."]:area==="studio"?["Studio","Lerninhalte gestalten","Lehrplanreferenzen, Lernpakete und geführte Lernwege."]:["Learn","Training","Kurze Übungen, Rechentricks und Wiederholungen."];
   document.title=data[0]+" · Learn";
-  view.innerHTML='<header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">'+data[0]+'</p><h1>'+data[1]+'</h1><p class="hero-banner__lead">'+data[2]+'</p></div></header>'+workspaceCardHTML(workspaceCards[area])+
+  view.innerHTML='<header class="hero-banner ux-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">'+data[0]+'</p><h1>'+data[1]+'</h1><p class="hero-banner__lead">'+data[2]+'</p></div></header>'+(area==="train"?trainingGroups():workspaceCardHTML(workspaceCards[area]))+
     (area==="family"?'<p class="muted small">Profile bleiben in diesem Browser. Family ist ein Navigationsbereich, kein geschützter Elternzugang.</p>':area==="studio"?'<p class="muted small">Redaktionelle Entwürfe bleiben lokal. Veröffentlichung nur nach fachlicher Freigabe und GitHub-CI. Dieser Bereich ist keine Zugriffssperre.</p>':'');
 }
 function renderProfileManagement(){
@@ -491,7 +527,7 @@ async function route() {
       await renderTopic(target.id, target.tab, target.sub);
     }
     else if (a === "training" && ["mathe-tricks","pythagoras"].includes(b)) {
-      const { renderTraining } = await import("./learning-training.js?v=1");
+      const { renderTraining } = await import("./learning-training.js?v=2");
       if (parseHash()[0] !== "training" || parseHash()[1] !== b) return;
       renderTraining(view, b, { esc, store, stillHere: () => parseHash()[0] === "training" && parseHash()[1] === b });
     }
@@ -512,17 +548,28 @@ async function route() {
       renderRegionalGeo(view,{esc,store,initial:b});
     }
     else if (a === "geoexplorer") {
-      const [{renderGeo},timeEngine]=await Promise.all([import("./geo-explorer.js?v=2"),import("./zeitzonen-modell.js?v=2")]);
+      const [{renderGeo},timeEngine]=await Promise.all([import("./geo-explorer.js?v=3"),import("./zeitzonen-modell.js?v=2")]);
       if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
       renderGeo(view,{esc,store,initial:b,timeEngine});
     }
     else if (a === "physiklabor") {
-      const {renderPhysics}=await import("./physics-explorer.js?v=1");
+      if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=2");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
+      if(["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"].includes(b)){
+        const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=8");
+        const stillHere=()=>{
+          const [section,lab,sub]=parseHash();
+          return section===a&&lab===b&&sub===c;
+        };
+        if(!stillHere())return;
+        renderPhysicsLabs(view,{esc,initial:b,variant:c,stillHere});
+        return;
+      }
+      const {renderPhysics}=await import("./physics-explorer.js?v=3");
       if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;
       renderPhysics(view,{esc,store,initial:b});
     }
     else if (a === "pflanzenlabor") {
-      const {renderPlant}=await import("./plant-explorer.js?v=1");
+      const {renderPlant}=await import("./plant-explorer.js?v=2");
       if(parseHash()[0]!=="pflanzenlabor"||parseHash()[1]!==b)return;
       renderPlant(view,{esc,store,initial:b});
     }
@@ -537,9 +584,9 @@ async function route() {
       renderChemistry(view,{esc,store,initial:b});
     }
     else if (a === "science") {
-      const {renderScience}=await import("./science-explorer.js?v=2");
+      const [{renderScience},{renderFullTable}]=await Promise.all([import("./science-explorer.js?v=3"),import("./periodic-table.js?v=2")]);
       if(parseHash()[0]!=="science"||parseHash()[1]!==b)return;
-      renderScience(view,{esc,store,initial:b});
+      renderScience(view,{esc,store,initial:b,fullTable:renderFullTable});
     }
     else if (a === "lernspiele") {
       const {renderGames}=await import("./learning-games.js?v=8");
@@ -638,9 +685,8 @@ function homeHighlights() {
   const topics = INDEX.themen.filter((t) => t.startseite && t.status !== "geplant");
   if (!topics.length) return "";
   return `<section class="home-section" aria-labelledby="home-highlights-title">
-    <div class="home-section__head"><h2 id="home-highlights-title">Neu in Learn</h2></div>
-    <p class="muted">Diese Lernpakete kannst du unabhängig von deiner Klassenwahl direkt öffnen.</p>
-    <div class="topic-grid">${topics.map(topicCard).join("")}</div>
+    <div class="home-section__head"><h2 id="home-highlights-title">Neu in Learn</h2><span class="muted small">Unabhängig von deiner Klasse</span></div>
+    <div class="topic-grid topic-grid--scroll">${topics.map((t) => topicCard(t)).join("")}</div>
   </section>`;
 }
 
@@ -649,18 +695,17 @@ function renderHome() {
   if (isSek2(p)) { renderSek2Home(p); return; }
   if (!p) {
     view.innerHTML = `
-      <section class="hero-banner hero-banner--welcome">
-        ${HERO_DECOR}
-        <div class="hero-banner__body">
-          <p class="hero-banner__eyebrow">Willkommen</p>
-          <h1>Lernen, üben, Prüfung bestehen.</h1>
-          <p class="hero-banner__lead">Lerninhalte, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule. Wähle deinen Bildungsweg und das passende Ausbildungsjahr.</p>
-          <button class="btn btn--big btn--light" id="start">${icon("nmg")} Bildungsweg wählen</button>
+      <section class="home-intro home-intro--welcome">
+        <div class="home-intro__text">
+          <h1>Lernen, üben, <mark>Prüfung bestehen.</mark></h1>
+          <p class="lead">Erklärungen, Karteikarten, Übungen und Testprüfungen – erstellt aus deinen Unterlagen aus der Schule.</p>
+          <button class="btn btn--big" id="start">${icon("nmg")} Bildungsweg wählen</button>
+          <p class="muted small">Klasse und Stufe kannst du später jederzeit oben rechts ändern.</p>
         </div>
       </section>
-      ${educationEntrypoints()}
-      ${learningDashboardEntry()}${mathTricksEntry()}${homeHighlights()}
-      ${howItWorks()}`;
+      ${howItWorks()}
+      ${homeHighlights()}
+      ${homeMore()}`;
     $("#start").addEventListener("click", openProfilePicker);
     return;
   }
@@ -673,13 +718,6 @@ function renderHome() {
   const withTopics = faecher.filter((f) => fachIds.has(f.id));
   const without = faecher.filter((f) => !fachIds.has(f.id));
   const countIn = (fid) => topics.filter((t) => t.fach === fid && t.status !== "geplant").length;
-  const themen = (n) => `${n} ${n === 1 ? "Thema" : "Themen"}`;
-  const stats = [
-    { n: ready, l: ready === 1 ? "Thema" : "Themen", c: "a" },
-    { n: angebotSum(readyTopics, "Übung"), l: "Übungen", c: "b" },
-    { n: angebotSum(readyTopics, "Kapitel"), l: "Kapitel", c: "c" },
-    { n: angebotSum(readyTopics, "Prüfung"), l: "Prüfungen", c: "d" },
-  ].filter((x) => x.n);
 
   // Filterzustand bleibt im Browser gespeichert (Suche nicht)
   const flt = { fach: "", stand: "alle", ansicht: "karten", geplant: false, ...store.get("homeFilter", {}), q: "" };
@@ -688,52 +726,42 @@ function renderHome() {
   const save = () => store.set("homeFilter", { fach: flt.fach, stand: flt.stand, ansicht: flt.ansicht, geplant: flt.geplant });
 
   view.innerHTML = `
-    <section class="hero-banner">
-      ${HERO_DECOR}
-      <div class="hero-banner__body">
-        <p class="hero-banner__eyebrow">${esc(profileLabel(p))}</p>
-        <h1>Was lernst du heute?</h1>
-        <p class="hero-banner__lead">${topics.length ? `${ready} ${ready === 1 ? "Thema" : "Themen"} zum Lernen${planned ? ` · ${planned} weitere geplant` : ""}.` : "Für deine Klasse gibt es noch keine Themen."} Mit Erklärungen, Karteikarten, Übungen und Testprüfungen.</p>
-        ${topics.length ? `
-        <label class="search search--hero">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="f-q" type="search" placeholder="Thema suchen, z. B. Kreis, Zelle, Rabatt …" autocomplete="off" aria-label="Thema suchen">
-        </label>` : `<a class="btn btn--big btn--light" href="#/material">${icon("upload")} Material ergänzen</a>`}
+    <section class="home-intro">
+      <div class="home-intro__text">
+        <h1>Was lernst du <mark>heute</mark>?</h1>
+        <p class="lead">${esc(profileLabel(p))} · ${topics.length ? `${ready} ${ready === 1 ? "Thema" : "Themen"} zum Lernen${planned ? ` · ${planned} weitere geplant` : ""}.` : "Für deine Klasse gibt es noch keine Themen."}</p>
       </div>
-      ${stats.length ? `<div class="hero-stats">${stats.map((x) => `<div class="stat stat--${x.c}"><strong>${x.n}</strong><span>${x.l}</span></div>`).join("")}</div>` : ""}
+      ${topics.length ? `
+      <label class="search search--hero">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="f-q" type="search" placeholder="Thema suchen, z. B. Kreis, Zelle, Rabatt …" autocomplete="off" aria-label="Thema suchen">
+        <kbd class="search__key" aria-hidden="true">/</kbd>
+      </label>` : `<a class="btn btn--big" href="#/material">${icon("upload")} Material ergänzen</a>`}
     </section>
-    ${learningDashboardEntry()}${mathTricksEntry()}${homeHighlights()}
     <section id="home-continue" class="home-section" hidden></section>
     ${topics.length ? `
-    <section class="home-section">
-      <div class="home-section__head"><h2>Deine Fächer</h2>
-    <div class="filters filters--bar">
-      <div class="segmented" role="group" aria-label="Lernstand">
-        ${[["alle", "Alle"], ["neu", "Noch nicht begonnen"], ["angefangen", "Angefangen"]].map(([v, l]) => `<button type="button" data-stand="${v}">${l}</button>`).join("")}
+    <section class="home-section home-browse">
+      <div class="home-section__head">
+        <h2>Themen</h2>
+        <div class="filters filters--bar">
+          <div class="segmented" role="group" aria-label="Lernstand">
+            ${[["alle", "Alle"], ["neu", "Neu"], ["angefangen", "Angefangen"]].map(([v, l]) => `<button type="button" data-stand="${v}">${l}</button>`).join("")}
+          </div>
+          ${planned ? `<label class="toggle"><input type="checkbox" id="f-geplant"> Geplante (${planned})</label>` : ""}
+          <div class="segmented filters__view" role="group" aria-label="Ansicht">
+            <button type="button" data-ansicht="karten" aria-label="Als Karten">Karten</button>
+            <button type="button" data-ansicht="liste" aria-label="Als Liste">Liste</button>
+          </div>
+        </div>
       </div>
-      ${planned ? `<label class="toggle"><input type="checkbox" id="f-geplant"> Geplante zeigen (${planned})</label>` : ""}
-      <div class="segmented filters__view" role="group" aria-label="Ansicht">
-        <button type="button" data-ansicht="karten">Karten</button>
-        <button type="button" data-ansicht="liste">Liste</button>
+      <div class="subject-chips" role="group" aria-label="Fach">
+        <button type="button" class="subject-chip" style="--h:225" data-fach="">Alle <span class="subject-chip__n">${ready}</span></button>
+        ${withTopics.map((f) => `<button type="button" class="subject-chip" style="--h:${f.hue}" data-fach="${f.id}"><span class="subject-chip__icon">${icon(f.icon ?? f.id)}</span>${esc(f.label)} <span class="subject-chip__n">${countIn(f.id)}</span></button>`).join("")}
       </div>
-    </div></div>
-      <div class="fach-tiles" role="group" aria-label="Fach">
-        <button type="button" class="fach-tile" style="--h:225" data-fach=""><span class="fach-tile__icon">${icon("book")}</span><strong>Alle Fächer</strong><small>${themen(ready)}</small></button>
-        ${withTopics.map((f) => `<button type="button" class="fach-tile" style="--h:${f.hue}" data-fach="${f.id}"><span class="fach-tile__icon">${icon(f.icon ?? f.id)}</span><strong>${esc(f.label)}</strong><small>${themen(countIn(f.id))}</small></button>`).join("")}
-      </div>
-    </section>
-` : ""}
-    <div id="home-results"></div>
-    <section class="cta-banner">
-      <span class="cta-banner__art" aria-hidden="true">${icon("upload")}</span>
-      <div class="cta-banner__text">
-        <h2>Neues Material aus der Schule?</h2>
-        <p>Arbeitsblätter, Lernziele oder Fotos – daraus entstehen Lerntexte, Übungen und eine Testprüfung.${without.length ? " Noch ohne Material:" : ""}</p>
-        ${without.length ? `<div class="chips">${without.map((f) => `<a class="chip chip--fach" style="--h:${f.hue}" href="#/material" title="Noch kein Material – hochladen">${icon(f.icon ?? f.id)} ${esc(f.label)}</a>`).join("")}</div>` : ""}
-      </div>
-      <a class="btn" href="#/material">So kommt es in die App ${icon("next")}</a>
-    </section>
-    ${educationEntrypoints()}<p class="center"><a class="link" href="#/alle">Alle Themen und Bildungswege ansehen</a></p>`;
+      <div id="home-results" aria-live="polite"></div>
+    </section>` : `<div id="home-results"></div>`}
+    ${homeHighlights()}
+    ${homeMore(without)}`;
 
   const started = (t) => {
     const prog = getProgress(t.id);
@@ -748,7 +776,7 @@ function renderHome() {
     try { await Promise.all(list.map((t) => loadTopic(t.id))); } catch { /* dann ohne Prozent */ }
     if (!box.isConnected) return;
     box.innerHTML = `
-      <div class="home-section__head"><h2>Weiterlernen</h2><span class="muted small">Hier hast du schon geübt</span></div>
+      <div class="home-section__head"><h2>Weiterlernen</h2></div>
       <div class="continue-row">${list.map(continueCard).join("")}</div>`;
     box.hidden = false;
   };
@@ -772,7 +800,7 @@ function renderHome() {
           <h2 class="fach__title"><span class="fach__icon">${icon(f.icon ?? f.id)}</span>${esc(f.label)} <span class="fach__n">${l.length}</span></h2>
           ${flt.ansicht === "liste"
             ? `<div class="topic-list">${l.map(topicRow).join("")}</div>`
-            : `<div class="topic-grid">${l.map(topicCard).join("")}</div>`}
+            : `<div class="topic-grid">${l.map((t) => topicCard(t, { grouped: true })).join("")}</div>`}
         </section>`).join("")
       : topics.length ? `<div class="empty card"><h2>Nichts gefunden</h2><p class="muted">Kein Thema passt zu diesen Filtern.</p><button class="btn btn--ghost" id="f-reset">Filter zurücksetzen</button></div>` : "";
     $("#f-reset")?.addEventListener("click", () => {
@@ -783,6 +811,7 @@ function renderHome() {
   };
 
   $("#f-q")?.addEventListener("input", (e) => { flt.q = e.target.value; draw(); });
+  $("#f-q")?.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.target.value = ""; flt.q = ""; draw(); } });
   $$("[data-fach]").forEach((b) => b.addEventListener("click", () => { flt.fach = flt.fach === b.dataset.fach ? "" : b.dataset.fach; save(); draw(); }));
   $$("[data-stand]").forEach((b) => b.addEventListener("click", () => { flt.stand = b.dataset.stand; save(); draw(); }));
   $$("[data-ansicht]").forEach((b) => b.addEventListener("click", () => { flt.ansicht = b.dataset.ansicht; save(); draw(); }));
@@ -799,13 +828,16 @@ function continueCard(t) {
   const pct = s && s.ueb ? Math.round((100 * s.ok) / s.ueb) : 0;
   return `
     <a class="continue-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
-      <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
-      <strong>${esc(t.titel)}</strong>
-      <span class="continue-card__foot">
-        <span class="muted small">${s ? `${s.ok} von ${s.ueb} Übungen` : "Angefangen"}</span>
-        <span class="progress"><span style="width:${pct}%"></span></span>
-        <strong class="small">${pct} %</strong>
+      <span class="continue-card__icon">${icon(f.icon ?? f.id)}</span>
+      <span class="continue-card__main">
+        <small>${esc(f.label)}</small>
+        <strong>${esc(t.titel)}</strong>
+        <span class="continue-card__foot">
+          <span class="progress" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Fortschritt"><span style="width:${pct}%"></span></span>
+          <span class="small muted">${s ? `${s.ok}/${s.ueb} Übungen` : "Angefangen"}</span>
+        </span>
       </span>
+      <span class="continue-card__go">Weiter ${icon("next")}</span>
     </a>`;
 }
 
@@ -825,27 +857,43 @@ function topicRow(t) {
     </a>`;
 }
 
-function topicCard(t) {
+function topicCard(t, { grouped = false } = {}) {
   const f = subjectForTopic(t);
   const cached = topicCache.get(t.id);
   const s = cached ? topicSummary(cached) : null;
   const stufen = t.stufen?.length && hasStufen(t.klasse) ? t.stufen.map((id) => stufeById(id)?.short ?? id).join(" · ") : "";
   const pct = s && s.ok ? Math.round((100 * s.ok) / s.ueb) : null;
+  const own = grouped && !isSek2(t) && t.klasse === profile()?.klasse;
+  const level = own ? "" : `${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}`;
+  const meta = (t.angebot ?? []).slice(0, 3).map(esc).join(" · ");
   return `
-    <a class="topic-card" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
-      <span class="topic-card__top">
-        <span class="tag-label">${icon(f.icon ?? f.id)} ${esc(f.label)}</span>
-        <span class="topic-card__kl">${isSek2(t) ? esc(topicLevelLabel(t)) : t.klasse + ". Kl."}${stufen ? ` · ${esc(stufen)}` : ""}</span>
-      </span>
+    <a class="topic-card${grouped ? " topic-card--grouped" : ""}${t.status === "geplant" ? " is-planned" : ""}" href="#/t/${esc(t.id)}${t.startTab ? "/" + esc(t.startTab) : ""}" style="--h:${f.hue}">
+      ${grouped && !level ? "" : `<span class="topic-card__top">
+        ${grouped ? "<span></span>" : `<span class="topic-card__subject"><span class="topic-card__glyph">${icon(f.icon ?? f.id)}</span>${esc(f.label)}</span>`}
+        ${level ? `<span class="topic-card__kl">${level}</span>` : ""}
+      </span>`}
       <strong class="topic-card__title">${esc(t.titel)}</strong>
       <span class="topic-card__sub">${esc(t.untertitel ?? "")}</span>
       <span class="topic-card__meta">
         ${t.status === "geplant" ? `<span class="pill">Geplant</span>` : ""}
         ${t.prismaBand ? `<span class="pill">Prisma ${t.prismaBand} · Thema ${t.prismaThema}</span>` : ""}
-        ${(t.angebot ?? []).map((x) => `<span class="pill">${esc(x)}</span>`).join("")}
+        ${meta ? `<span class="topic-card__facts">${meta}</span>` : ""}
       </span>
       ${pct !== null ? `<span class="topic-card__prog" title="${s.ok} von ${s.ueb} Übungen richtig"><span class="progress"><span style="width:${pct}%"></span></span><small>${pct} %</small></span>` : ""}
     </a>`;
+}
+
+function homeMore(without = []) {
+  const links = [
+    ["#/trainieren", "play", "Training", "Labore, Lernspiele und Rechentricks"],
+    ["#/mathe-tricks", "mathe", "Mathe-Tricks", "Schneller im Kopf rechnen"],
+    ["#/material", "upload", "Material hochladen", without.length ? `Noch ohne Inhalte: ${without.slice(0, 3).map((f) => f.label).join(", ")}${without.length > 3 ? " …" : ""}` : "Aus Unterlagen entstehen neue Themen"],
+    ["#/alle", "book", "Alle Themen", "Alle Klassen und weiterführende Schulen"],
+  ];
+  return `<section class="home-section home-more" aria-labelledby="home-more-title">
+    <div class="home-section__head"><h2 id="home-more-title">Mehr entdecken</h2></div>
+    <div class="more-grid">${links.map(([href, ic, title, desc]) => `<a class="more-link" href="${href}"><span class="more-link__icon">${icon(ic)}</span><span><strong>${esc(title)}</strong><small>${esc(desc)}</small></span>${icon("next")}</a>`).join("")}</div>
+  </section>`;
 }
 
 function howItWorks() {
@@ -867,7 +915,7 @@ async function renderAll() {
   const order = { volksschule:0, kanti:1, bm:2 };
   const keys = [...groups.keys()].sort((a,b) => { const [wa,ja] = a.split(':'), [wb,jb] = b.split(':'); return order[wa]-order[wb] || +ja-+jb; });
   document.title = 'Alle Bildungswege · Lernen';
-  view.innerHTML = `<a class="back" href="#/">${icon('back')} Zurück</a><header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen und Bildungswege</h1><p class="hero-banner__lead">${INDEX.themen.filter(t => t.status !== 'geplant').length} ausgearbeitete Themen. Weiterführende Bildungswege stehen für neues Schulmaterial bereit.</p></div></header>${educationEntrypoints()}${keys.map(k => { const list = groups.get(k); return `<section class="fach"><h2 class="fach__title">${esc(topicLevelLabel(list[0]))}</h2><div class="topic-grid">${list.map(topicCard).join('')}</div></section>`; }).join('')}`;
+  view.innerHTML = `<a class="back" href="#/">${icon('back')} Zurück</a><header class="page-banner">${HERO_DECOR}<div class="page-banner__body"><p class="hero-banner__eyebrow">Übersicht</p><h1>Alle Themen und Bildungswege</h1><p class="hero-banner__lead">${INDEX.themen.filter(t => t.status !== 'geplant').length} ausgearbeitete Themen. Weiterführende Bildungswege stehen für neues Schulmaterial bereit.</p></div></header>${educationEntrypoints()}${keys.map(k => { const list = groups.get(k); return `<section class="fach"><h2 class="fach__title">${esc(topicLevelLabel(list[0]))}</h2><div class="topic-grid">${list.map((t) => topicCard(t)).join('')}</div></section>`; }).join('')}`;
 }
 
 /* ---------- Thema ---------- */
@@ -894,7 +942,7 @@ async function renderTopic(id, tab, sub) {
   if (topic.status === "geplant") {
     view.innerHTML = `<div class="topic" style="--h:${f.hue}">
       <a class="back" href="#/">${icon("back")} Übersicht</a>
-      <header class="topic__head topic-banner">${HERO_DECOR}<div class="topic-banner__body"><p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
+      <header class="topic__head topic-banner"><span class="topic-banner__icon" aria-hidden="true">${icon(f.icon ?? f.id)}</span><div class="topic-banner__body"><p class="topic-banner__eyebrow">${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p><h1>${esc(topic.titel)}</h1></div></header>
       <section class="card"><span class="pill">Geplant</span><h2>Dieses Thema ist vorgemerkt</h2>
       <p>Die Themenübersicht ist angelegt. Lerntexte, Übungen und Testprüfung werden später ergänzt.</p>
       <p>Unterlagen und Lernziele aus der Schule helfen, das Thema passend auszuarbeiten.</p>
@@ -909,16 +957,16 @@ async function renderTopic(id, tab, sub) {
     ueben: topic.uebungen.length,
     pruefung: topic.pruefungen.length,
     material: topic.quellen.length,
-    spiel: topic.lernspiel?.typ === "wortschatz" ? 1 : topic.lernspiel?.aufgaben?.length ?? 0,
+    spiel: ["wortschatz", "recheninsel"].includes(topic.lernspiel?.typ) ? 1 : topic.lernspiel?.aufgaben?.length ?? 0,
     aktiv: topic.aktiv ? 1 : 0,
   };
   view.innerHTML = `
     <div class="topic" style="--h:${f.hue}">
-      <a class="back" href="#/">${icon("back")} Übersicht</a>
+      <nav class="crumbs" aria-label="Brotkrumen"><a href="#/">Themen</a><span aria-hidden="true">/</span><span>${esc(f.label)}</span><span aria-hidden="true">/</span><span aria-current="page">${esc(topic.titel)}</span></nav>
       <header class="topic__head topic-banner">
-        ${HERO_DECOR}
+        <span class="topic-banner__icon" aria-hidden="true">${icon(f.icon ?? f.id)}</span>
         <div class="topic-banner__body">
-          <p class="topic-banner__eyebrow"><span class="topic-banner__icon">${icon(f.icon ?? f.id)}</span> ${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
+          <p class="topic-banner__eyebrow">${esc(f.label)} · ${esc(topicLevelLabel(topic))}${topic.kapitel ? ` · ${esc(topic.kapitel)}` : ""}</p>
           <h1>${esc(topic.titel)}</h1>
           ${topic.untertitel ? `<p class="topic-banner__lead">${esc(topic.untertitel)}</p>` : ""}
           <ul class="topic-banner__facts">
@@ -949,6 +997,11 @@ async function renderTopic(id, tab, sub) {
 async function tabAktiv(topic, body, sub) {
   body.innerHTML = '<p role="status">Übungen werden geladen …</p>';
   try {
+    if (topic.aktiv?.typ === "plus-minus-1000") {
+      const { renderPlusMinus } = await import("./plus-minus-1000.js?v=2");
+      if (body.isConnected) renderPlusMinus(topic, body, sub, { esc, store });
+      return;
+    }
     if (topic.aktiv?.typ === "pythagoras") {
       const { renderPythagorasLab } = await import("./pythagoras-labor.js?v=1");
       if (body.isConnected) renderPythagorasLab(topic, body, sub, { esc });
@@ -1092,7 +1145,7 @@ function tabZiele(topic, body) {
             </summary>
             <div class="lz__answer">${fmt(lz.antwort)}${videoLinksHTML(lz.videos)}${lz.bild ? `${lz.bildGross ? `<a href="${esc(lz.bild)}" target="_blank" rel="noopener" aria-label="Schaubild vergrössern">` : ""}<img class="${lz.bildGross ? "lz__diagram" : ""}" src="${esc(lz.bild)}" alt="${esc(lz.bildAlt ?? "Lernskizze zum Lernziel")}" loading="lazy">${lz.bildGross ? "</a>" : ""}` : ""}
               <div class="lz__links">
-                ${topic.aktiv?.typ === "pythagoras" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "dreieck")}">Simulator öffnen</a>` : topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>${lz.id === "4" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/zeitmodell">Zeitzonen-Modell mit Reglern</a>` : lz.id === "1" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/sonnensystem">Sonnensystem-Simulator</a>` : ""}` : ""}
+                ${topic.aktiv?.typ === "plus-minus-1000" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "plus")}">Schritt für Schritt üben</a>` : topic.aktiv?.typ === "pythagoras" ? `<a class="link" href="#/t/${topic.id}/aktiv/${esc(topic.aktiv.zielRouten[lz.id] ?? "dreieck")}">Simulator öffnen</a>` : topic.aktiv ? `<a class="link" href="#/t/${topic.id}/aktiv/${({"1":"planeten","2":"mond","3":"gezeiten","4":"zeit","5":"jahreszeiten"})[lz.id] ?? "startcheck"}">Bildtrainer öffnen</a>${lz.id === "4" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/zeitmodell">Zeitzonen-Modell mit Reglern</a>` : lz.id === "1" ? ` · <a class="link" href="#/t/${topic.id}/aktiv/sonnensystem">Sonnensystem-Simulator</a>` : ""}` : ""}
                 ${topic.lernen.filter((k) => k.lernziele?.includes(lz.id)).map((k) => `<a class="link" href="#/t/${topic.id}/lernen/${k.id}">${icon("book")} ${esc(k.titel)}</a>`).join("")}
                 ${st ? `<a class="link" href="#/t/${topic.id}/ueben/${encodeURIComponent(lz.id)}">${icon("pencil")} Dazu üben</a>` : ""}
               </div>
@@ -1158,7 +1211,7 @@ function tabKarten(topic, body) {
               <span class="flashcard__hint">Frage · ${i + 1}/${queue.length}</span>
               <span class="flashcard__text">${fmt(c.vorne)}</span>
               ${c.bild ? `<img class="flashcard__diagram" src="${esc(c.bild)}" alt="${esc(c.bildAlt ?? "Bild zum Beschreiben")}">` : ""}
-              <span class="flashcard__tap">Tippen zum Umdrehen</span>
+              <span class="flashcard__tap">Tippen oder Leertaste zum Umdrehen</span>
             </span>
             <span class="flashcard__face flashcard__back" aria-hidden="${!flipped}">
               <span class="flashcard__hint">Antwort</span>
@@ -1167,9 +1220,9 @@ function tabKarten(topic, body) {
             </span>
           </button>
           <div class="flash__actions" ${flipped ? "" : "hidden"}>
-            <button class="btn btn--bad" data-r="0">${icon("x")} Nochmal</button>
-            <button class="btn btn--ok" data-r="1">Fast</button>
-            <button class="btn btn--good" data-r="2">${icon("check")} Gewusst</button>
+            <button class="btn btn--bad" data-r="0">${icon("x")} Nochmal <kbd>1</kbd></button>
+            <button class="btn btn--ok" data-r="1">Fast <kbd>2</kbd></button>
+            <button class="btn btn--good" data-r="2">${icon("check")} Gewusst <kbd>3</kbd></button>
           </div>` : `
           <div class="empty card"><h2>Runde geschafft! 🎉</h2><p>Alle Karten einmal durch.</p><button class="btn" id="again">${icon("refresh")} Neue Runde</button></div>`}
       </div>`;
@@ -1195,6 +1248,13 @@ function tabKarten(topic, body) {
       i = 0; draw();
     });
   };
+  const onKey = (e) => {
+    if (!body.isConnected) { document.removeEventListener("keydown", onKey); return; }
+    if (e.target.closest?.("input, textarea, select")) return;
+    if (e.key === " " && $("#card")) { e.preventDefault(); $("#card").click(); return; }
+    if (flipped && ["1", "2", "3"].includes(e.key)) $(`[data-r="${+e.key - 1}"]`, body)?.click();
+  };
+  document.addEventListener("keydown", onKey);
   draw();
 }
 
@@ -1364,8 +1424,18 @@ const selfPoints = (el) => $$("[data-crit]:checked", el).reduce((s, x) => s + +x
 
 /* ----- Kurzes Lernspiel mit vorhandener Aufgabenbewertung ----- */
 
-async function tabLernspiel(topic, body) {
+async function tabLernspiel(topic, body, sub) {
   const game = topic.lernspiel;
+  if (game?.typ === "recheninsel") {
+    body.innerHTML = '<p role="status">Die Recheninsel wird geladen …</p>';
+    try {
+      const { renderRecheninsel } = await import("./recheninsel.js?v=1");
+      if (body.isConnected) renderRecheninsel(topic, body, sub, { esc, store });
+    } catch {
+      if (body.isConnected) body.innerHTML = '<p>Die Recheninsel konnte nicht geladen werden. Lade die Seite neu.</p>';
+    }
+    return;
+  }
   if (game?.typ === "wortschatz") {
     body.innerHTML = '<p role="status">Wörtchenspiel wird geladen …</p>';
     try {
@@ -1519,6 +1589,7 @@ function tabUeben(topic, body, lzFilter) {
       score.p += g.punkte; score.max += g.max;
       record(g.ok, usedHint ? "hint" : "independent");
       lockTask(el);
+      el.classList.add(g.ok ? "is-correct" : g.punkte > 0 ? "is-partial" : "is-wrong");
       fb.hidden = false;
       fb.innerHTML = feedbackHTML(a, g);
       toNext(btn);
@@ -1780,7 +1851,7 @@ async function renderMaterial(path, fach) {
         <ul class="files files--compact">${topic.quellen.map((q) => `<li><a class="file" href="${esc(q.datei)}" target="_blank" rel="noopener">${icon("file")}<span>${esc(q.titel)}</span></a></li>`).join("")}</ul></div>`;
     }).join("")}`;
   $("#copy").addEventListener("click", async (e) => {
-    try { await navigator.clipboard.writeText(prompt); e.currentTarget.textContent = "Kopiert ✓"; } catch { /* ignore */ }
+    try { await navigator.clipboard.writeText(prompt); e.currentTarget.textContent = "Kopiert ✓"; toast("Text kopiert", "good"); } catch { /* ignore */ }
   });
 }
 
