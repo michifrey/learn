@@ -199,8 +199,23 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
      buoyancy:['Auftrieb und archimedisches Prinzip','body','[data-buoyancy-body]','data-buoyancy-body'],
      bernoulli:['Bernoulli-Effekt','A2','[data-pipe-outlet]','data-pipe-outlet']
     }[id];
-    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren',apparatus?.[0]??'Physik Visual Labs');
+    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren');
     await page.locator('#pl-scene svg').first().waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);
+    const activeLab=await page.locator('#pl-select option:checked').textContent();
+    assert.equal(await page.locator('#view h1').textContent(),activeLab);
+    assert(await page.locator('#pl-menu').isHidden());
+    if(id==='newton'){
+     await page.locator('#pl-switch').click();
+     assert(await page.locator('#pl-select').isVisible());
+     await page.locator('#pl-switch').click();
+     assert(await page.locator('#pl-menu').isHidden());
+     await page.locator('#pl-step').click();
+     const distance=Number(await page.locator('[data-newton-wagon]').getAttribute('data-newton-distance'));
+     await page.locator('.lab-stage [data-pl-param="F"]').fill('0');
+     await page.locator('#pl-step').click();
+     assert(Number(await page.locator('[data-newton-wagon]').getAttribute('data-newton-distance'))<distance);
+     await page.locator('#pl-reset').click();
+    }
     if(apparatus){
      const [,parameter,marker,attribute]=apparatus;
      const control=page.locator('.lab-stage [data-pl-param="'+parameter+'"]');

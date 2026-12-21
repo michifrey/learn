@@ -217,7 +217,7 @@ Das siebenseitige PDF im Materialbereich enthält Lernspick, vier kurze Übungsb
 
 Erzeugen: `python3 tools/build_plus_minus_1000.py`, danach `python3 tools/validate.py --fix`. Prüfen: `node tools/test_plus_minus_1000.cjs` und `node tools/test_plus_minus_1000_browser.cjs`.
 
-Die [Recheninsel](https://michifrey.github.io/learn/#/t/mathe-plus-minus-1000/spiel) ergänzt das Paket um drei Spiele: Schatzinsel (Zahlenschlösser), Roboter-Baustelle (Zahlenblöcke einsetzen) und Frosch-Sprung (H/Z/E-Sprünge planen und Zielzahlen berechnen). Je fünf Aufgaben, drei Niveaus, neue Zahlen, Tipps und Lösungen; keine Zeitlimits oder verlorenen Leben. Spielversuche und abgeschlossene Runden werden lokal pro Profil gespeichert, mit Unterscheidung zwischen selbst gelöst, erneut versucht und Hilfe. Die Spielrunden sind keine Kompetenzmessung. Der bestehende verschlüsselte Profil-Export nimmt diese Daten mit. Tests: `node tools/test_recheninsel.cjs` und `node tools/test_recheninsel_browser.cjs`.
+Die [Recheninsel](https://michifrey.github.io/learn/#/t/mathe-plus-minus-1000/spiel) bietet fünf Spiele. Auf der Zahlenbrücke rechnest du über runde Zahlen. An der Zahlenwaage vergleichst du zwei Rechnungen durch geschicktes Verschieben. Dazu kommen Schatzinsel, Roboter-Baustelle und Frosch-Sprung. Jede Runde hat fünf Aufgaben mit Tipps und Rechenwegen. Ergebnisse erscheinen im aktiven Lernprofil und im Profil-Export. Die zugehörigen Tests stehen in `tools/test_recheninsel.cjs` und `tools/test_recheninsel_browser.cjs`.
 
 ### Schweiz-Kartentrainer, Aarau und Planeten-Steckbriefe
 

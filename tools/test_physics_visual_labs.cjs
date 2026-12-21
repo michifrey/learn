@@ -96,6 +96,11 @@ for(const lab of LABS){
 near(val('newton',0,{m:2,F:8}),2*val('newton',0,{m:4,F:8}));
 const n=scene('newton',{F:20},1),na=vector(n,'on-a'),nb=vector(n,'on-b');
 near(na[2]-na[0],-(nb[2]-nb[0]));assert(na[0]<nb[0]);assert(na[2]<na[0]&&nb[2]>nb[0]);
+const newtonPosition=(p,t)=>Number(scene('newton',p,t).match(/data-newton-wagon="([^"]+)"/)[1]);
+assert(newtonPosition({F:12,m:4},1)>newtonPosition({F:12,m:8},1));
+near(newtonPosition({F:0,v:2,m:1},1),newtonPosition({F:0,v:2,m:10},1));
+assert(!scene('newton',{F:0},1).includes('data-force="on-a"'));
+assert.match(scene('newton',{F:0,v:2},1),/data-newton-distance="2"/);
 near(val('friction',2,{F:0}),0);near(val('friction',3,{v:20}),4*val('friction',3,{v:10}));
 assert(val('drag',0,{k:.5},3)<val('drag',0,{k:.1},3));
 assert(val('pendulum',0,{L:2})<val('pendulum',0,{L:1}));
