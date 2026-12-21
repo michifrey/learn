@@ -199,7 +199,7 @@ Die Spiel-Engine unterstützt zusätzlich Schreibtraining aus bestehendem Wortsc
 
 ### Geo Explorer – Klima und Schweiz
 
-[Klima und Vegetation](https://michifrey.github.io/learn/#/geoexplorer/climate): fünf vereinfachte Klimazonen, sieben synthetische Klimadiagramme. [Schweiz](https://michifrey.github.io/learn/#/geoexplorer/swiss): 26 Kantone, Hauptorte und Kürzel, freie Erkundung und je fünf Missionen. Quellen: SRF school (Klimazonen), BFS (Kantone und Hauptorte, Stand 1.1.2026). Die Klimadiagramme sind synthetische Beispiele.
+[Klima und Vegetation](https://michifrey.github.io/learn/#/geoexplorer/climate) zeigt neun Landschaften auf der Weltkarte mit synthetischen Klimadiagrammen für fünf vereinfachte Klimazonen. Im [Kantonslexikon](https://michifrey.github.io/learn/#/geoexplorer/swiss) lassen sich alle 26 Kantone nach Name, Kürzel und Hauptort durchsuchen. Pro Quizrunde stehen fünf gemischte Fragen oder fünf Fragen zu einem gewählten Fragetyp bereit.
 
 ### Visual Labs – neue Gestaltung
 
