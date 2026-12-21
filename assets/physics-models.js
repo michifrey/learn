@@ -157,13 +157,49 @@ const wire=(U,i,parallel=false,closed=true,t=0,q=null)=>{
  if(i>0){s+=arrow(200,285,150,285,C,"I");s+='<g data-current="conventional">';for(let j=0;j<7;j++){const x=520-((j*60+t*70)%400);s+=dot(x,265,5,C)}s+="</g>";}
  return s+txt(185,315,"Konventionelle Stromrichtung: "+fmt(i)+" A");
 };
+function newtonBench(force,mass,distance,speed){
+ const camera=Math.max(0,distance-56),position=50+(distance-camera)*7;
+ const label=(x,y,value,fill="#254650",size=20)=>`<text x="${x}" y="${y}" fill="${fill}" font-size="${size}" font-weight="650">${value}</text>`;
+ const arrowLength=force?19+2*force:0;
+ const ticks=Array.from({length:8},(_,i)=>{
+  const mark=(Math.ceil(camera/10)+i)*10,x=50+(mark-camera)*7;
+  return x>584?"":line(x,271,x,281,"#546f76",1.8)+label(x-7,301,mark+"", "#345961",15);
+ }).join("");
+ const forcePair=force?
+  `<g data-force="on-a">${arrow(216,97,216-arrowLength,97,"#a96127")}</g>
+   <g data-force="on-b">${arrow(407,97,407+arrowLength,97,"#a53342")}</g>`:"";
+ return apparatusBackdrop+`
+  <rect x="24" y="18" width="592" height="120" rx="14" fill="#f9fcfb" stroke="#aac4c6" stroke-width="1.6"/>
+  ${label(43,46,"Kraft und Gegenkraft")}
+  <rect x="216" y="65" width="92" height="46" rx="8" fill="#e6bd8d" stroke="#98774f" stroke-width="2"/>
+  <rect x="315" y="65" width="92" height="46" rx="8" fill="#b6d8dd" stroke="#557e8b" stroke-width="2"/>
+  ${label(227,96,"Geber A","#64421f",17)}${label(328,96,"Wagen B","#2a5261",17)}
+  ${forcePair}
+  ${label(45,119,fmt(force)+" N auf A","#864e23",17)}
+  ${label(507,119,fmt(force)+" N auf B","#912f3c",17)}
+  ${label(32,166,"Der Wagen auf der Schiene")}
+  <ellipse cx="319" cy="281" rx="286" ry="12" fill="#9ebabc" opacity=".25"/>
+  <path d="M30 251H599l-14 21H43Z" fill="url(#pl-metal)" stroke="#55737b" stroke-width="2"/>
+  <path d="M40 254H589M49 266H577" fill="none" stroke="#e6f1ef" stroke-width="3"/>
+  ${ticks}${label(585,301,"m","#345961",15)}
+  <g transform="translate(${position} 0)" data-newton-wagon="${position}" data-newton-distance="${distance}">
+   <ellipse cx="44" cy="252" rx="50" ry="6" fill="#355865" opacity=".24"/>
+   <path d="M0 213l14 -11h80l-12 11Z" fill="#cee7e5" stroke="#456e77" stroke-width="2"/>
+   <path d="M82 213l12 -11v34l-12 12Z" fill="#527b87" stroke="#456e77" stroke-width="2"/>
+   <rect x="0" y="213" width="82" height="35" rx="6" fill="#89b7c0" stroke="#456e77" stroke-width="2"/>
+   <circle cx="19" cy="248" r="9" fill="#273f46" stroke="#668a91" stroke-width="2"/>
+   <circle cx="63" cy="248" r="9" fill="#273f46" stroke="#668a91" stroke-width="2"/>
+   ${label(16,236,fmt(mass)+" kg","#254650",16)}
+  </g>
+  ${arrow(position+23,194,position+23+arrowLength,194,"#a53342","")}
+  ${label(32,325,"Weg "+fmt(distance)+" m","#264a54",20)}
+  ${label(358,325,"Tempo "+fmt(speed)+" m/s","#264a54",20)}
+ `;
+}
 export const LABS=[
 {"id":"newton","group":"Mechanik","name":"Newtonsche Gesetze und Trägheit","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":4,"unit":"kg"},{"key":"F","label":"Äussere Kraft","min":0,"max":30,"step":1,"value":12,"unit":"N"},{"key":"v","label":"Startgeschwindigkeit","min":0,"max":5,"step":0.5,"value":1,"unit":"m/s"}],"duration":6,"formula":"ΣF = m · a; v = v₀ + at; F₁₂ = −F₂₁","explain":"Ohne resultierende Kraft bleibt die Geschwindigkeit konstant. Eine Kraft ändert die Bewegung; Gegenkräfte wirken auf verschiedene Körper.","limit":"Reibungsfreie horizontale Bewegung von B, konstante Kraft. Oben separate schematische Wechselwirkung mit dem Kraftgeber A; dessen Bewegung wird nicht berechnet.","experiment":"Setze F auf null und ändere die Masse. Ändert sich die Geschwindigkeit?","answer":"Nein. Ohne resultierende Kraft bleibt v konstant; bei gleicher Kraft halbiert doppelte Masse die Beschleunigung.","solve":function solve(s,t){
- const a=s.F/s.m,v=s.v+a*t,x=s.v*t+a*t*t/2,px=75+410*x/Math.max(1,s.v*6+a*18),L=2.4*s.F;
- let scene=txt(25,28,"Newton III · Wechselwirkung zweier Körper")+rect(235,52,85,55,O)+rect(320,52,85,55,C)+txt(250,84,"A: Geber")+txt(336,84,"B: Wagen");
- if(s.F>0)scene+='<g data-force="on-a">'+arrow(235,80,235-L,80,O,"F auf A")+'</g><g data-force="on-b">'+arrow(405,80,405+L,80,R,"F auf B")+'</g>';
- scene+=txt(25,135,"Gleich gross, entgegengesetzt, auf verschiedene Körper.")+line(25,152,615,152,"#afc4d5",1,"4 5")+txt(25,178,"Newton I + II · Bewegung von B")+line(30,267,610,267)+rect(px,207,75,50)+dot(px+20,262,9)+dot(px+55,262,9)+arrow(px+37,198,px+37+L,198,R,"F")+txt(25,309,"Weg: "+fmt(x)+" m · v: "+fmt(v)+" m/s");
- return {stats:[stat("Beschleunigung",a,"m/s²"),stat("Geschwindigkeit",v,"m/s"),stat("Weg",x,"m"),stat("Gegenkraft auf A",-s.F,"N")],scene};
+ const a=s.F/s.m,v=s.v+a*t,x=s.v*t+a*t*t/2;
+ return {stats:[stat("Beschleunigung",a,"m/s²"),stat("Geschwindigkeit",v,"m/s"),stat("Weg",x,"m"),stat("Gegenkraft auf A",-s.F,"N")],scene:()=>newtonBench(s.F,s.m,x,v)};
 }},
 {"id":"centrifugal","group":"Mechanik","name":"Zentrifugalkraft","params":[{"key":"m","label":"Masse","min":1,"max":10,"step":1,"value":3,"unit":"kg"},{"key":"r","label":"Radius","min":0.5,"max":5,"step":0.5,"value":2,"unit":"m"},{"key":"w","label":"Winkelgeschwindigkeit","min":0,"max":3,"step":0.1,"value":1.5,"unit":"rad/s"}],"duration":8,"formula":"Fzf = mω²r; Fz = mω²r","explain":"Im mitrotierenden System wirkt die Zentrifugalkraft als Scheinkraft nach aussen. Im Inertialsystem ist nur die reale resultierende Zentripetalkraft nach innen nötig.","limit":"Gleichförmige Rotation; Körper ruht relativ zur Scheibe. Im Inertialsystem wirkt die reale radiale Kraft, im mitrotierenden System zusätzlich die Scheinkraft. Pfeile schematisch.","experiment":"Verdopple ω. Was passiert mit der Kraft?","answer":"Sie vervierfacht sich.","solve":function solve(s,t){
  const f=s.m*s.w*s.w*s.r,rad=34+9*s.r,ang=s.w*t;

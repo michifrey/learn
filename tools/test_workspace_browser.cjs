@@ -20,7 +20,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
     assert.equal(await page.locator('[data-workspace-nav]:visible').count(),1);
     assert.equal(await page.locator('.ux-workspaces a[data-workspace="'+area+'"]').getAttribute('aria-current'),'true');
     const size=await page.evaluate(()=>({actual:document.documentElement.scrollWidth,visible:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth+2?[...document.querySelectorAll('#view *')].filter(e=>e.getBoundingClientRect().right>innerWidth+2).slice(0,8).map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right)})):[]}));
-    assert(size.actual<=size.visible+2,'Horizontal page overflow at '+width+' '+area+'/'+nav+' '+JSON.stringify(size));
+    assert(size.actual<=size.visible+2,'Horizontal page overflow at '+width+' '+new URL(page.url()).hash+' '+JSON.stringify(size));
     assert(await page.locator('[data-workspace-nav="'+area+'"] [data-nav="'+nav+'"]').isVisible());
    };
    await page.goto(origin+'/#/');await check('learn','home','Was lernst du heute');
@@ -199,8 +199,25 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
      buoyancy:['Auftrieb und archimedisches Prinzip','body','[data-buoyancy-body]','data-buoyancy-body'],
      bernoulli:['Bernoulli-Effekt','A2','[data-pipe-outlet]','data-pipe-outlet']
     }[id];
-    await page.goto(origin+'/#/physiklabor/'+id);await check('learn','trainieren',apparatus?.[0]??'Physik Visual Labs');
-    await page.locator('#pl-scene svg').first().waitFor({state:'visible'});assert((await page.locator('#pl-stats').textContent()).trim().length>0);
+    await page.goto(origin+'/#/physiklabor/'+id);
+    await page.locator('#pl-scene svg').first().waitFor({state:'visible'});
+    await check('learn','trainieren');
+    assert((await page.locator('#pl-stats').textContent()).trim().length>0);
+    const activeLab=await page.locator('#pl-select option:checked').textContent();
+    assert.equal(await page.locator('#view h1').textContent(),activeLab);
+    assert(await page.locator('#pl-menu').isHidden());
+    if(id==='newton'){
+     await page.locator('#pl-switch').click();
+     assert(await page.locator('#pl-select').isVisible());
+     await page.locator('#pl-switch').click();
+     assert(await page.locator('#pl-menu').isHidden());
+     await page.locator('#pl-step').click();
+     const distance=Number(await page.locator('[data-newton-wagon]').getAttribute('data-newton-distance'));
+     await page.locator('.lab-stage [data-pl-param="F"]').fill('0');
+     await page.locator('#pl-step').click();
+     assert(Number(await page.locator('[data-newton-wagon]').getAttribute('data-newton-distance'))<distance);
+     await page.locator('#pl-reset').click();
+    }
     if(apparatus){
      const [,parameter,marker,attribute]=apparatus;
      const control=page.locator('.lab-stage [data-pl-param="'+parameter+'"]');

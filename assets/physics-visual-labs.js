@@ -1,4 +1,4 @@
-import {LABS,calculate,PHYSICS_CHECKS} from "./physics-models.js?v=6";
+import {LABS,calculate,PHYSICS_CHECKS} from "./physics-models.js?v=7";
 import {mountInductionView} from "./induction-view.js?v=2";
 import {RIPPLE_TANK,calculateRippleTank} from "./ripple-tank-model.js?v=1";
 import {mountRippleTankView} from "./ripple-tank-view.js?v=2";
@@ -21,19 +21,55 @@ export function renderPhysicsLabs(root,{esc,initial,variant,stillHere}){
   +'<a class="btn btn--ghost" href="#/physiklabor/interference/wellenwanne"'+(rippleTank?' aria-current="page"':'')+'>Wellenwanne</a></nav>':'';
  const quizHtml='<section class="card lab-toolbar" aria-labelledby="pl-check-title"><h2 id="pl-check-title">Vorhersagen, experimentieren, prüfen</h2><p>1. Wähle deine Vermutung. 2. Verändere die Parameter und beobachte. 3. Prüfe deine Antwort.</p><fieldset style="min-width:0;border:0;padding:0;margin:0"><legend><strong>'+esc(quiz.question)+'</strong></legend>'+quiz.options.map((o,i)=>'<label style="display:flex;align-items:center;gap:10px;min-height:44px;overflow-wrap:anywhere"><input type="radio" name="pl-prediction" value="'+i+'"><span>'+esc(o)+'</span></label>').join("")+'</fieldset><div class="row" style="flex-wrap:wrap"><button class="btn btn--ghost" id="pl-observe" type="button">Beobachtung merken</button><button class="btn" id="pl-check" type="button">Antwort prüfen</button></div><p id="pl-observation" class="small" role="status" style="overflow-wrap:anywhere"></p><p id="pl-feedback" role="status" aria-live="polite"></p></section>';
  const apparatus={
+  newton:{mainParameter:"F",question:"Was passiert mit dem Wagen, wenn du den Schub auf null stellst?",key:"Oben siehst du das Kraftpaar. Unten fährt der Wagen auf einer Schiene mit Metermarken."},
   pressure:{mainParameter:"h",question:"Wie verändert sich der Druck, wenn der Sensor tiefer sinkt?",key:"Gelb markiert den Drucksensor. Die Skala zeigt seine Tiefe ab der Flüssigkeitsoberfläche."},
   gas:{mainParameter:"V",question:"Was passiert mit dem Druck, wenn der Kolben das Gas zusammendrückt?",key:"Links ist der Gasraum. Der Kolben bestimmt sein Volumen."},
   buoyancy:{mainParameter:"body",question:"Wann schwimmt ein Körper, wann schwebt er und wann sinkt er?",key:"Die Pfeile zeigen Auftrieb und Gewichtskraft auf derselben Skala. Der dunklere Teil des Körpers ist eingetaucht."},
   bernoulli:{mainParameter:"A2",question:"Was passiert mit Tempo und Druck, wenn das Rohr enger wird?",key:"Die Punkte zeigen das Tempo in beiden Rohrabschnitten auf derselben Skala. Gelb markiert die Messstellen."}
  }[m.id];
  const mainParameter=m.params.find(p=>p.key===apparatus?.mainParameter);
- const heading=apparatus?
-  '<header class="experiment-heading"><h1>'+esc(m.name)+'</h1><p>'+apparatus.question+'</p></header>':
-  '<header class="hero-banner ux-hero lab-hero"><div class="hero-banner__body"><p class="hero-banner__eyebrow">Learn · Visual Labs</p><h1>Physik Visual Labs</h1><p class="hero-banner__lead">22 interaktive Modelle · Mechanik, Elektrizität, Wellen und Fluide.</p></div><div class="lab-hero-art" aria-hidden="true"><svg viewBox="0 0 180 100"><path d="M10 55Q30 5 50 55T90 55T130 55T170 55" stroke="#9ee5ff" stroke-width="4" fill="none"/><circle cx="90" cy="50" r="20" fill="#ffd36a" opacity=".8"/></svg></div></header>';
- const menu='<section class="card lab-toolbar"><label for="pl-select"><strong>Simulator auswählen</strong></label><select id="pl-select" style="display:block;width:100%;margin-top:8px;min-height:44px">'+groups.map(g=>'<optgroup label="'+esc(g)+'">'+LABS.filter(x=>x.group===g).map(x=>'<option value="'+x.id+'" '+(x.id===m.id?'selected':'')+'>'+esc(x.name)+'</option>').join("")+'</optgroup>').join("")+'</select><div class="row sx-tabs" style="margin-top:12px"><a class="btn btn--ghost" href="#/physiklabor/circle">Kreisbahn, Coriolis und Wurf</a><a class="btn btn--ghost" href="#/physiklabor/reflection">Reflexion und Brechung</a><a class="btn btn--ghost" href="#/physiklabor/sound">Akustik-Missionen</a></div></section>';
- const stage='<div class="lab-layout'+(apparatus?' pl-apparatus':'')+'" id="pl-body"><section class="card lab-stage">'+(apparatus?'':'<p class="eyebrow">'+esc(m.group)+'</p><h2>'+esc(m.name)+'</h2>')+interferenceModes+'<div class="lab-scene" id="pl-scene"></div>' + (apparatus?'<p class="small pl-apparatus-key">'+apparatus.key+'</p>'+control(mainParameter):'') + '<div class="row lab-playback">'+(m.duration?'<button class="btn" id="pl-play">Abspielen</button><button class="btn btn--ghost" id="pl-step" type="button">+0,25 s</button>':'')+'<button class="btn btn--ghost" id="pl-reset">Zurücksetzen</button></div>'+(m.duration?'<label class="lab-slider">Modellzeit <strong id="pl-time-label">0 s</strong><input id="pl-time" type="range" aria-valuetext="0 s" min="0" max="'+m.duration+'" step=".01" value="0"></label>':'')+(m.duration?'<p class="small muted">Mit +0,25 s springst du einen Schritt weiter.</p>':'')+'</section><aside class="card lab-panel"><p class="eyebrow">Experimentieren</p><h2>Parameter</h2>'+m.params.filter(p=>p!==mainParameter).map(control).join("")+'<div class="lab-stats" id="pl-stats"></div><div class="lab-note"><strong>Formel</strong><p class="lab-formula">'+esc(m.formula)+'</p></div><h3>Was passiert?</h3><p>'+esc(m.explain.replaceAll("&lt;","<"))+'</p><p><a class="link" href="'+(m.group==="Wellen, Optik und Akustik"?"#/t/prisma-nervensystem-akustik-optik/lernpfad":m.group==="Mechanik"?"#/t/prisma-kraefte-bewegung/lernpfad":"#/")+'">Zum verwandten Lernangebot</a></p></aside></div>';
- const explanation='<section class="card lab-toolbar"><h2>Experiment und Merksatz</h2><p>'+esc(m.experiment)+'</p><details><summary>Erklärung aufdecken</summary><p>'+esc(m.answer)+'</p></details><div class="lab-note"><strong>Modellgrenzen</strong><p>'+esc(m.limit)+'</p></div><p class="small muted">Fachliche Grundlagen: <a href="https://openstax.org/details/books/college-physics-2e" target="_blank" rel="noopener noreferrer">OpenStax College Physics 2e</a>. Lernexperiment, kein bewerteter Kompetenznachweis.</p></section>';
- root.innerHTML='<a class="back" href="#/trainieren">‹ Training</a>'+heading+(apparatus?stage+menu:menu+stage)+quizHtml+explanation;
+ const menuGroups=groups.map(group=>`<optgroup label="${esc(group)}">${LABS.filter(item=>item.group===group).map(item=>
+  `<option value="${item.id}"${item.id===m.id?" selected":""}>${esc(item.name)}</option>`).join("")}</optgroup>`).join("");
+ const playback=m.duration?`<button class="btn" id="pl-play">Abspielen</button><button class="btn btn--ghost" id="pl-step" type="button">+0,25 s</button>`:"";
+ const timeControl=m.duration?`<label class="lab-slider">Modellzeit <strong id="pl-time-label">0 s</strong>
+  <input id="pl-time" type="range" aria-valuetext="0 s" min="0" max="${m.duration}" step=".01" value="0"></label>`:"";
+ const topic=m.group==="Wellen, Optik und Akustik"?"#/t/prisma-nervensystem-akustik-optik/lernpfad":m.group==="Mechanik"?"#/t/prisma-kraefte-bewegung/lernpfad":null;
+ root.innerHTML=`
+  <a class="back" href="#/trainieren">‹ Training</a>
+  <header class="experiment-heading pl-heading">
+   <div class="pl-heading-bar"><span>Physik Visual Labs · ${esc(m.group)}</span>
+    <button class="btn btn--ghost" type="button" id="pl-switch" aria-controls="pl-menu" aria-expanded="false">Versuch wechseln</button></div>
+   <h1>${esc(m.name)}</h1>${apparatus?`<p>${esc(apparatus.question)}</p>`:""}
+  </header>
+  <section class="card pl-menu" id="pl-menu" hidden>
+   <label class="pl-control" for="pl-select">Simulator auswählen<select id="pl-select">${menuGroups}</select></label>
+   <nav class="row sx-tabs" aria-label="Weitere Physiklabore">
+    <a class="btn btn--ghost" href="#/physiklabor/circle">Kreisbahn, Coriolis und Wurf</a>
+    <a class="btn btn--ghost" href="#/physiklabor/reflection">Reflexion und Brechung</a>
+    <a class="btn btn--ghost" href="#/physiklabor/sound">Akustik-Missionen</a>
+   </nav>
+  </section>
+  <div class="lab-layout pl-apparatus" id="pl-body">
+   <section class="card lab-stage" aria-label="Versuchsaufbau">${interferenceModes}
+    <div class="lab-scene" id="pl-scene"></div>
+    ${apparatus?`<p class="small pl-apparatus-key">${esc(apparatus.key)}</p>`:""}
+    <div class="row lab-playback">${playback}<button class="btn btn--ghost" id="pl-reset">Zurücksetzen</button></div>
+    ${timeControl}${mainParameter?control(mainParameter):""}
+   </section>
+   <section class="card lab-panel"><h2>Versuch einstellen</h2>
+    ${m.params.filter(p=>p!==mainParameter).map(control).join("")}
+    <div class="lab-stats" id="pl-stats"></div>
+   </section>
+  </div>
+  ${quizHtml}
+  <section class="card lab-toolbar"><h2>Experiment und Merksatz</h2><p>${esc(m.experiment)}</p>
+   <details><summary>Erklärung und Formel</summary>
+    <p>${esc(m.answer)}</p><p>${esc(m.explain.replaceAll("&lt;","<"))}</p><p class="lab-formula">${esc(m.formula)}</p>
+    <p class="muted small">${esc(m.limit)}</p>
+    <p class="small"><a href="https://openstax.org/details/books/college-physics-2e" target="_blank" rel="noopener noreferrer">OpenStax College Physics 2e</a></p>
+   </details>
+   ${topic?`<p><a class="link" href="${topic}">Zum verwandten Lernangebot</a></p>`:""}
+  </section>`;
  const body=root.querySelector("#pl-body"),$=q=>root.querySelector(q);
  const scene=$("#pl-scene"),statsPanel=$("#pl-stats");
  const updateInduction=m.id==="induction"?mountInductionView(scene,m.duration,fmt):null;
@@ -73,6 +109,11 @@ export function renderPhysicsLabs(root,{esc,initial,variant,stillHere}){
   }
  }
  function tick(stamp){if(!playing||!stillHere()||!body.isConnected){stop();return;}time=Math.min(m.duration,time+(last?Math.min(.05,(stamp-last)/1000):0));last=stamp;if(time>=m.duration)stop();live();if(playing)frame=requestAnimationFrame(tick);}
+ $("#pl-switch").onclick=()=>{
+  const menu=$("#pl-menu"),opening=menu.hidden;
+  menu.hidden=!opening;$("#pl-switch").setAttribute("aria-expanded",String(opening));
+  if(opening)$("#pl-select").focus();
+ };
  $("#pl-select").onchange=e=>{stop();location.hash="#/physiklabor/"+e.target.value;};
  $("#pl-reset").onclick=()=>{stop();s={...initialSettings};time=0;for(const p of m.params){$('[data-pl-param="'+p.key+'"]').value=s[p.key];$("#pl-value-"+p.key).textContent=paramValue(p,s[p.key]);const el=$('[data-pl-param="'+p.key+'"]');if(el.type==="range")el.setAttribute("aria-valuetext",paramValue(p,s[p.key]));}$("#pl-feedback").textContent="";$("#pl-observation").textContent="";snapshot=null;root.querySelectorAll('[name="pl-prediction"]').forEach(el=>el.checked=false);live();};
  if(m.duration){$("#pl-step").onclick=()=>{stop();time=Math.min(m.duration,time+.25);live();};$("#pl-play").onclick=()=>{if(playing){stop();live();return;}if(time>=m.duration)time=0;playing=true;last=0;live();frame=requestAnimationFrame(tick);};$("#pl-time").oninput=e=>{stop();time=Number(e.target.value);live();};}

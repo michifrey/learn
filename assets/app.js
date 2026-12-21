@@ -463,7 +463,7 @@ const workspaceCards={
     ["#/material","Schulmaterial","Material und Lernziele für neue Lernpakete vorbereiten.","upload"]
   ],
   train:[
-    ["#/t/mathe-plus-minus-1000/spiel","Recheninsel","3 Lernspiele: Schatzinsel, Roboter-Baustelle und Frosch-Sprung.","play"],
+    ["#/t/mathe-plus-minus-1000/spiel","Recheninsel","Kopfrechnen mit Zahlenbrücke, Zahlenwaage und drei weiteren Spielen.","play"],
     ["#/t/mathe-plus-minus-1000/aktiv/plus","Plus und Minus bis 1’000","3. Klasse: Rechenschritte, Hunderter/Zehner/Einer und Zahlenmauern.","mathe"],
     ["#/geoexplorer/cantons","Schweiz-Kartentrainer","Kantone, Hauptorte, Flüsse, Seen und Berge auf einer Karte erkennen.","nmg"],
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
@@ -555,7 +555,7 @@ async function route() {
     else if (a === "physiklabor") {
       if(["circle","coriolis","projectile"].includes(b)){const {renderMechanics}=await import("./mechanics-lab.js?v=2");if(parseHash()[0]!=="physiklabor"||parseHash()[1]!==b)return;renderMechanics(view,{esc,initial:b,stillHere:()=>parseHash()[0]==="physiklabor"&&parseHash()[1]===b});return;}
       if(["newton","centrifugal","friction","drag","pendulum","collision","lever","energy","circuit","ohm","series","magnetic","induction","doppler","interference","lens","spectrum","soundwave","buoyancy","pressure","bernoulli","gas"].includes(b)){
-        const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=8");
+        const {renderPhysicsLabs}=await import("./physics-visual-labs.js?v=9");
         const stillHere=()=>{
           const [section,lab,sub]=parseHash();
           return section===a&&lab===b&&sub===c;
@@ -1429,7 +1429,7 @@ async function tabLernspiel(topic, body, sub) {
   if (game?.typ === "recheninsel") {
     body.innerHTML = '<p role="status">Die Recheninsel wird geladen …</p>';
     try {
-      const { renderRecheninsel } = await import("./recheninsel.js?v=1");
+      const { renderRecheninsel } = await import("./recheninsel.js?v=2");
       if (body.isConnected) renderRecheninsel(topic, body, sub, { esc, store });
     } catch {
       if (body.isConnected) body.innerHTML = '<p>Die Recheninsel konnte nicht geladen werden. Lade die Seite neu.</p>';

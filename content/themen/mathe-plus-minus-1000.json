@@ -1534,8 +1534,10 @@
   ],
   "lernspiel": {
     "typ": "recheninsel",
-    "titel": "Recheninsel: drei Mathe-Abenteuer",
+    "titel": "Recheninsel – Kopfrechnen",
     "spiele": [
+      "bruecke",
+      "waage",
       "schatz",
       "mauer",
       "sprung"
