@@ -987,6 +987,13 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 
 /* Geo regional facts: keep the complete canton table usable on narrow screens. */
 #gr-main table{width:100%;table-layout:fixed;font-size:.9rem;border-collapse:collapse}#gr-main td,#gr-main th{overflow-wrap:anywhere;text-align:left;padding:6px 4px;border-bottom:1px solid var(--border)}#gr-main td:first-child,#gr-main th:first-child{width:16%}#gr-main details{margin:1rem 0}#gr-main select{max-width:100%}
+.gr-climate-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:14px}
+.gr-climate-layout figure{margin:0;min-width:0}.gr-climate-layout figcaption{margin-top:6px}
+.gr-climate-map figcaption{font-weight:700}.gr-climate-diagram svg{display:block;width:100%;height:auto;stroke:none}
+.gr-practice{display:flex;flex-wrap:wrap;gap:5px 14px;align-items:end;margin-top:12px}
+.gr-practice .pl-control{margin:0}
+#gr-search{width:100%;min-width:0;min-height:44px;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font:inherit}
+@media(max-width:650px){.gr-climate-layout{grid-template-columns:minmax(0,1fr)}}
 
 /* Visual Lab standard: responsive stage, experiment panel and explicit scientific illustrations */
 .lab-hero{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:16px}.lab-hero-art{width:170px;flex:none;max-width:30%;align-self:center}.lab-hero-art svg{display:block;width:100%;height:auto}.lab-toolbar{margin:16px 0}.lab-toolbar .btn{min-height:44px;white-space:normal}.lab-toolbar a[aria-current="page"]{background:var(--accent-soft);border-color:var(--accent)}

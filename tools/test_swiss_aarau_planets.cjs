@@ -1,6 +1,6 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
-const api=(p,names)=>{const c=vm.createContext({});vm.runInContext(read(p).replace(/export /g,'')+'\nthis.api={'+names+'};',c);return c.api;};
+const api=(p,names)=>{const c=vm.createContext({});vm.runInContext(read(p).replace(/^import [^\n]+\n/gm,'').replace(/export /g,'')+'\nthis.api={'+names+'};',c);return c.api;};
 const {CANTONS}=api('assets/geo-regions.js','CANTONS'),{CAPITALS,FEATURES,MODES,bank,project,localProject,questions}=api('assets/swiss-trainer.js','CAPITALS,FEATURES,MODES,bank,project,localProject,questions');
 const geometry=JSON.parse(read('content/geo/ch-cantons-2025.json'));
 assert.equal(Object.keys(geometry.shapes).length,26);

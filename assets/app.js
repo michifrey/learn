@@ -536,14 +536,14 @@ async function route() {
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
     else if (a === "geoexplorer" && ["cantons","capitals","rivers","lakes","mountains","aarau"].includes(b)) {
-      const [{renderSwissTrainer},{CANTONS},response]=await Promise.all([import("./swiss-trainer.js?v=1"),import("./geo-regions.js?v=2"),fetch("content/geo/ch-cantons-2025.json")]);
+      const [{renderSwissTrainer},{CANTONS},response]=await Promise.all([import("./swiss-trainer.js?v=1"),import("./geo-regions.js?v=3"),fetch("content/geo/ch-cantons-2025.json")]);
       if(!response.ok)throw Error("Kantonskarte konnte nicht geladen werden.");
       const geometry=await response.json();
       if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
       renderSwissTrainer(view,{esc,store,initial:b,cantons:CANTONS,geometry});
     }
     else if (a === "geoexplorer" && ["climate","swiss"].includes(b)) {
-      const {renderRegionalGeo}=await import("./geo-regions.js?v=2");
+      const {renderRegionalGeo}=await import("./geo-regions.js?v=3");
       if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
       renderRegionalGeo(view,{esc,store,initial:b});
     }

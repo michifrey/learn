@@ -379,14 +379,27 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.goto(origin+'/#/geoexplorer/climate');await check('learn','trainieren','Klima und Schweiz');
    await page.locator('#gr-climate').selectOption('3');
    assert((await page.locator('#gr-main').textContent()).includes('Wüste mit sehr spärlichem Bewuchs'));
+   assert.equal(await page.locator('.gr-climate-map figcaption').textContent(),'Zentrale Sahara');
+   assert.equal(await page.locator('.gr-climate-map svg circle').getAttribute('cx'),'195');
+   await page.locator('#gr-climate').selectOption({label:'Nordkasachstan'});
+   assert((await page.locator('#gr-main h3').textContent()).includes('Steppe'));
    await page.locator('[data-gr-mode="swiss"]').click();
    await page.locator('#gr-canton').selectOption('18');
    assert((await page.locator('#gr-main').textContent()).includes('Aarau'));
    await page.locator('#gr-main details summary').click();
    assert.equal(await page.locator('#gr-main tbody tr').count(),26);
+   await page.locator('#gr-search').fill('zurich');
+   assert.equal(await page.locator('#gr-main tbody tr').count(),1);
+   assert((await page.locator('#gr-main tbody tr').textContent()).includes('ZH'));
+   await page.locator('#gr-search').fill('London');
+   assert((await page.locator('#gr-main tbody').textContent()).includes('Keine passenden Kantone'));
+   await page.locator('#gr-search').fill('');
+   assert.equal(await page.locator('#gr-main tbody tr').count(),26);
+   await page.locator('#gr-quiz').selectOption('code');
    await page.evaluate(()=>{Math.random=()=>0.1;});
-   const regions=await page.evaluate(async()=>{const {makeRegionalMissions}=await import('./assets/geo-regions.js?v=2');return makeRegionalMissions('swiss',()=>0.1);});
+   const regions=await page.evaluate(async()=>{const {makeRegionalMissions}=await import('./assets/geo-regions.js?v=3');return makeRegionalMissions('swiss',()=>0.1,'code');});
    await page.locator('#gr-start').click();
+   assert((await page.locator('#gr-main h2').textContent()).startsWith('Welches Kürzel'));
    for(const q of regions){await page.locator('[data-gr-answer="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gr-next').click();}
    await page.locator('#gr-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
    const regionalRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(regionalRound.mode,'geo');assert.equal(regionalRound.topic,'geo-grundlagen');assert.equal(regionalRound.correct,5);
@@ -401,7 +414,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#st-item').selectOption('aarau-0');
    assert((await page.locator('#view').textContent()).includes('Obertorturm'));
    await page.evaluate(()=>{Math.random=()=>0.1;});
-   const swiss=await page.evaluate(async()=>{const {questions}=await import('./assets/swiss-trainer.js?v=1'),{CANTONS}=await import('./assets/geo-regions.js?v=2');return questions('aarau',CANTONS,()=>0.1);});
+   const swiss=await page.evaluate(async()=>{const {questions}=await import('./assets/swiss-trainer.js?v=1'),{CANTONS}=await import('./assets/geo-regions.js?v=3');return questions('aarau',CANTONS,()=>0.1);});
    await page.locator('#st-start').click();
    for(const q of swiss){await page.locator('[data-st-answer="'+q.id+'"]').click();await page.locator('#st-next').click();}
    await page.locator('#view h2').filter({hasText:'Alle fünf Kartenmissionen geschafft'}).waitFor({state:'visible'});
