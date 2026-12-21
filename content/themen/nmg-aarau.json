@@ -1,0 +1,1008 @@
+{
+  "quellen": [],
+  "referenzen": [
+    {
+      "titel": "Stadt Aarau: Portrait",
+      "url": "https://www.aarau.ch/stadt-aarau-portrait"
+    },
+    {
+      "titel": "Kanton Aargau: Geschichte",
+      "url": "https://www.ag.ch/de/ueber-uns/ueber-den-kanton/entdeckungsreise-unser-kanton-aargau/geschichte"
+    },
+    {
+      "titel": "Kanton Aargau: Helvetik 1798",
+      "url": "https://www.ag.ch/de/themen/kultur-sport/kultur/kulturkanton/erinnerungskultur/helvetik-1798"
+    },
+    {
+      "titel": "Stadt Aarau: Traditionen",
+      "url": "https://www.aarau.ch/traditionen"
+    },
+    {
+      "titel": "Aarau Info: Altstadtrundgang",
+      "url": "https://www.aarauinfo.ch/fuehrungen/altstadtrundgang-fuer-gruppen"
+    },
+    {
+      "titel": "Aarau Info: Entdecken",
+      "url": "https://www.aarauinfo.ch/ausflug/aarau-auf-eigene-faust-entdecken"
+    },
+    {
+      "titel": "Stadt Aarau: Einwohnerrat",
+      "url": "https://www.aarau.ch/einwohnerrat"
+    },
+    {
+      "titel": "Stadt Aarau: Stadtrat",
+      "url": "https://www.aarau.ch/stadtrat"
+    },
+    {
+      "titel": "Stadt Aarau: Einwohnerzahlen und Zusammenschluss Rohr",
+      "url": "https://www.aarau.ch/stadt-aarau-portrait/103333"
+    },
+    {
+      "titel": "Offizielle Landeskarte",
+      "url": "https://map.geo.admin.ch/"
+    },
+    {
+      "titel": "EDA: Seen und Flüsse",
+      "url": "https://www.aboutswitzerland.eda.admin.ch/de/seen-und-fluesse"
+    }
+  ],
+  "hinweis": "Selbst erstelltes NMG-Spezial für die 5. Klasse, kein offizielles Schuldossier. Stand Dezember 2026. Aufgaben zu einem Stadtrundgang nur in Begleitung einer erwachsenen Person und auf sicheren öffentlichen Wegen.",
+  "lernziele": [
+    {
+      "id": "1",
+      "nr": "1",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Lage",
+      "text": "Ich kann Aarau in der Schweiz und im Aargau einordnen.",
+      "antwort": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt."
+    },
+    {
+      "id": "2",
+      "nr": "2",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Aare und Natur",
+      "text": "Ich kann die Bedeutung der Aare und ihrer Ufer erklären.",
+      "antwort": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig."
+    },
+    {
+      "id": "3",
+      "nr": "3",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Altstadt",
+      "text": "Ich erkenne typische Merkmale der historischen Altstadt.",
+      "antwort": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel."
+    },
+    {
+      "id": "4",
+      "nr": "4",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Geschichte",
+      "text": "Ich kann wichtige Ereignisse aus Aaraus Geschichte zeitlich ordnen.",
+      "antwort": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen."
+    },
+    {
+      "id": "5",
+      "nr": "5",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Orte und Kultur",
+      "text": "Ich kann wichtige öffentliche Orte und ihre Funktion zuordnen.",
+      "antwort": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare."
+    },
+    {
+      "id": "6",
+      "nr": "6",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Bräuche",
+      "text": "Ich kann Aarauer Traditionen beschreiben.",
+      "antwort": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt."
+    },
+    {
+      "id": "7",
+      "nr": "7",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Gemeinde und Mitbestimmung",
+      "text": "Ich kann Stadtrat und Einwohnerrat unterscheiden.",
+      "antwort": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen."
+    },
+    {
+      "id": "8",
+      "nr": "8",
+      "gruppe": "Eigene NMG-Lernziele",
+      "kurz": "Orientierung und unterwegs",
+      "text": "Ich kann mich mit einer Karte und Himmelsrichtungen orientieren.",
+      "antwort": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan."
+    }
+  ],
+  "lernen": [
+    {
+      "id": "lz-1",
+      "titel": "Lage",
+      "lernziele": [
+        "1"
+      ],
+      "intro": "Ich kann Aarau in der Schweiz und im Aargau einordnen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt."
+        },
+        {
+          "t": "p",
+          "text": "Suche Aarau auf einer Schweiz-Karte. Finde Aargau, Aare und Jura."
+        }
+      ]
+    },
+    {
+      "id": "lz-2",
+      "titel": "Aare und Natur",
+      "lernziele": [
+        "2"
+      ],
+      "intro": "Ich kann die Bedeutung der Aare und ihrer Ufer erklären.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig."
+        },
+        {
+          "t": "p",
+          "text": "Beobachte vom sicheren Weg aus die Aare und ihre Ufer. Zeichne einen Lebensraum."
+        }
+      ]
+    },
+    {
+      "id": "lz-3",
+      "titel": "Altstadt",
+      "lernziele": [
+        "3"
+      ],
+      "intro": "Ich erkenne typische Merkmale der historischen Altstadt.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel."
+        },
+        {
+          "t": "p",
+          "text": "Entdecke bei einem begleiteten Altstadtspaziergang einen Dachhimmel und den Obertorturm."
+        }
+      ]
+    },
+    {
+      "id": "lz-4",
+      "titel": "Geschichte",
+      "lernziele": [
+        "4"
+      ],
+      "intro": "Ich kann wichtige Ereignisse aus Aaraus Geschichte zeitlich ordnen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen."
+        },
+        {
+          "t": "p",
+          "text": "Zeichne eine Zeitleiste mit Mittelalter, 1798, 1803 und 2010."
+        }
+      ]
+    },
+    {
+      "id": "lz-5",
+      "titel": "Orte und Kultur",
+      "lernziele": [
+        "5"
+      ],
+      "intro": "Ich kann wichtige öffentliche Orte und ihre Funktion zuordnen.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare."
+        },
+        {
+          "t": "p",
+          "text": "Ordne die Orte nach ihrer Funktion: Natur, Kunst, Geschichte, Verkehr."
+        }
+      ]
+    },
+    {
+      "id": "lz-6",
+      "titel": "Bräuche",
+      "lernziele": [
+        "6"
+      ],
+      "intro": "Ich kann Aarauer Traditionen beschreiben.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt."
+        },
+        {
+          "t": "p",
+          "text": "Erzähle, welche Tradition du kennst und weshalb sie Menschen verbindet."
+        }
+      ]
+    },
+    {
+      "id": "lz-7",
+      "titel": "Gemeinde und Mitbestimmung",
+      "lernziele": [
+        "7"
+      ],
+      "intro": "Ich kann Stadtrat und Einwohnerrat unterscheiden.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen."
+        },
+        {
+          "t": "p",
+          "text": "Überlege, was du in deinem Quartier verbessern möchtest."
+        }
+      ]
+    },
+    {
+      "id": "lz-8",
+      "titel": "Orientierung und unterwegs",
+      "lernziele": [
+        "8"
+      ],
+      "intro": "Ich kann mich mit einer Karte und Himmelsrichtungen orientieren.",
+      "bloecke": [
+        {
+          "t": "merke",
+          "titel": "Das musst du wissen",
+          "text": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan."
+        },
+        {
+          "t": "p",
+          "text": "Übe mit dem Aarau-Kartentrainer. Markiere auf einem Stadtplan einen Start und ein Ziel."
+        }
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "k-a1-1",
+      "lernziel": "1",
+      "vorne": "Welches ist der Hauptort des Kantons Aargau?",
+      "hinten": "Aarau"
+    },
+    {
+      "id": "k-a1-2",
+      "lernziel": "1",
+      "vorne": "Welcher Grosslandschaft gehört Aarau an?",
+      "hinten": "Mittelland"
+    },
+    {
+      "id": "k-a1-3",
+      "lernziel": "1",
+      "vorne": "Welches Gebirge liegt nahe nördlich von Aarau?",
+      "hinten": "Jura"
+    },
+    {
+      "id": "k-a2-1",
+      "lernziel": "2",
+      "vorne": "Welcher Fluss fliesst durch Aarau?",
+      "hinten": "Aare"
+    },
+    {
+      "id": "k-a2-2",
+      "lernziel": "2",
+      "vorne": "In welchen Fluss mündet die Aare?",
+      "hinten": "Rhein"
+    },
+    {
+      "id": "k-a2-3",
+      "lernziel": "2",
+      "vorne": "Weshalb sind Auen wichtig?",
+      "hinten": "Sie bieten Lebensräume für Pflanzen und Tiere."
+    },
+    {
+      "id": "k-a3-1",
+      "lernziel": "3",
+      "vorne": "Welches Wahrzeichen ist ein mittelalterlicher Stadtturm?",
+      "hinten": "Obertorturm"
+    },
+    {
+      "id": "k-a3-2",
+      "lernziel": "3",
+      "vorne": "Was sind Aarauer Dachhimmel?",
+      "hinten": "Bemalte Dachuntersichten"
+    },
+    {
+      "id": "k-a3-3",
+      "lernziel": "3",
+      "vorne": "Welche Familie legte den Grundstein der Altstadt?",
+      "hinten": "Kyburger"
+    },
+    {
+      "id": "k-a4-1",
+      "lernziel": "4",
+      "vorne": "In welchem Jahr war Aarau erste Hauptstadt der Helvetischen Republik?",
+      "hinten": "1798"
+    },
+    {
+      "id": "k-a4-2",
+      "lernziel": "4",
+      "vorne": "In welchem Jahr entstand der heutige Kanton Aargau?",
+      "hinten": "1803"
+    },
+    {
+      "id": "k-a4-3",
+      "lernziel": "4",
+      "vorne": "Welche Gemeinde schloss sich 2010 mit Aarau zusammen?",
+      "hinten": "Rohr"
+    },
+    {
+      "id": "k-a5-1",
+      "lernziel": "5",
+      "vorne": "Wo lerne ich etwas über Natur und Umwelt?",
+      "hinten": "Naturama"
+    },
+    {
+      "id": "k-a5-2",
+      "lernziel": "5",
+      "vorne": "Wo befindet sich das Stadtmuseum?",
+      "hinten": "Im Schlössli"
+    },
+    {
+      "id": "k-a5-3",
+      "lernziel": "5",
+      "vorne": "Wozu dient die Kettenbrücke?",
+      "hinten": "Zum Überqueren der Aare"
+    },
+    {
+      "id": "k-a6-1",
+      "lernziel": "6",
+      "vorne": "Bei welchem Brauch tragen Kinder Lampions?",
+      "hinten": "Bachfischet"
+    },
+    {
+      "id": "k-a6-2",
+      "lernziel": "6",
+      "vorne": "Welches Fest ist besonders mit Blumenkindern verbunden?",
+      "hinten": "Maienzug"
+    },
+    {
+      "id": "k-a6-3",
+      "lernziel": "6",
+      "vorne": "Welcher Markt ist nach einem Gemüse benannt?",
+      "hinten": "Rüeblimärt"
+    },
+    {
+      "id": "k-a7-1",
+      "lernziel": "7",
+      "vorne": "Wie heisst das Stadtparlament?",
+      "hinten": "Einwohnerrat"
+    },
+    {
+      "id": "k-a7-2",
+      "lernziel": "7",
+      "vorne": "Welches Organ führt die Stadt?",
+      "hinten": "Stadtrat"
+    },
+    {
+      "id": "k-a7-3",
+      "lernziel": "7",
+      "vorne": "Welche Aufgabe gehört typischerweise zur Gemeinde?",
+      "hinten": "Abfallentsorgung organisieren"
+    },
+    {
+      "id": "k-a8-1",
+      "lernziel": "8",
+      "vorne": "Welche Richtung liegt auf einer nach Norden ausgerichteten Karte rechts?",
+      "hinten": "Osten"
+    },
+    {
+      "id": "k-a8-2",
+      "lernziel": "8",
+      "vorne": "Was erklärt Kartenzeichen?",
+      "hinten": "Legende"
+    },
+    {
+      "id": "k-a8-3",
+      "lernziel": "8",
+      "vorne": "In welcher Richtung liegt das Naturama ungefähr vom Obertorturm aus?",
+      "hinten": "Osten"
+    }
+  ],
+  "uebungen": [
+    {
+      "id": "a1-1",
+      "typ": "mc",
+      "lernziel": "1",
+      "frage": "Welches ist der Hauptort des Kantons Aargau?",
+      "optionen": [
+        "Aarau",
+        "Baden",
+        "Brugg"
+      ],
+      "richtig": 0,
+      "erklaerung": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt.",
+      "punkte": 1
+    },
+    {
+      "id": "a1-2",
+      "typ": "mc",
+      "lernziel": "1",
+      "frage": "Welcher Grosslandschaft gehört Aarau an?",
+      "optionen": [
+        "Alpen",
+        "Mittelland",
+        "Tessin"
+      ],
+      "richtig": 1,
+      "erklaerung": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt.",
+      "punkte": 1
+    },
+    {
+      "id": "a1-3",
+      "typ": "mc",
+      "lernziel": "1",
+      "frage": "Welches Gebirge liegt nahe nördlich von Aarau?",
+      "optionen": [
+        "Bernina",
+        "Monte Rosa",
+        "Jura"
+      ],
+      "richtig": 2,
+      "erklaerung": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt.",
+      "punkte": 1
+    },
+    {
+      "id": "a2-1",
+      "typ": "mc",
+      "lernziel": "2",
+      "frage": "Welcher Fluss fliesst durch Aarau?",
+      "optionen": [
+        "Rhone",
+        "Aare",
+        "Inn"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig.",
+      "punkte": 1
+    },
+    {
+      "id": "a2-2",
+      "typ": "mc",
+      "lernziel": "2",
+      "frage": "In welchen Fluss mündet die Aare?",
+      "optionen": [
+        "Ticino",
+        "Rhone",
+        "Rhein"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig.",
+      "punkte": 1
+    },
+    {
+      "id": "a2-3",
+      "typ": "mc",
+      "lernziel": "2",
+      "frage": "Weshalb sind Auen wichtig?",
+      "optionen": [
+        "Sie bieten Lebensräume für Pflanzen und Tiere.",
+        "Sie bestehen nur aus Strassen.",
+        "Dort wächst nie etwas."
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig.",
+      "punkte": 1
+    },
+    {
+      "id": "a3-1",
+      "typ": "mc",
+      "lernziel": "3",
+      "frage": "Welches Wahrzeichen ist ein mittelalterlicher Stadtturm?",
+      "optionen": [
+        "Bahnhof",
+        "Naturama",
+        "Obertorturm"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel.",
+      "punkte": 1
+    },
+    {
+      "id": "a3-2",
+      "typ": "mc",
+      "lernziel": "3",
+      "frage": "Was sind Aarauer Dachhimmel?",
+      "optionen": [
+        "Bemalte Dachuntersichten",
+        "Wolken am Himmel",
+        "Unterirdische Gänge"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel.",
+      "punkte": 1
+    },
+    {
+      "id": "a3-3",
+      "typ": "mc",
+      "lernziel": "3",
+      "frage": "Welche Familie legte den Grundstein der Altstadt?",
+      "optionen": [
+        "Römer der Neuzeit",
+        "Kyburger",
+        "Helvetisches Direktorium"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel.",
+      "punkte": 1
+    },
+    {
+      "id": "a4-1",
+      "typ": "mc",
+      "lernziel": "4",
+      "frage": "In welchem Jahr war Aarau erste Hauptstadt der Helvetischen Republik?",
+      "optionen": [
+        "1798",
+        "1803",
+        "2010"
+      ],
+      "richtig": 0,
+      "erklaerung": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen.",
+      "punkte": 1
+    },
+    {
+      "id": "a4-2",
+      "typ": "mc",
+      "lernziel": "4",
+      "frage": "In welchem Jahr entstand der heutige Kanton Aargau?",
+      "optionen": [
+        "1798",
+        "1803",
+        "2010"
+      ],
+      "richtig": 1,
+      "erklaerung": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen.",
+      "punkte": 1
+    },
+    {
+      "id": "a4-3",
+      "typ": "mc",
+      "lernziel": "4",
+      "frage": "Welche Gemeinde schloss sich 2010 mit Aarau zusammen?",
+      "optionen": [
+        "Baden",
+        "Lenzburg",
+        "Rohr"
+      ],
+      "richtig": 2,
+      "erklaerung": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen.",
+      "punkte": 1
+    },
+    {
+      "id": "a5-1",
+      "typ": "mc",
+      "lernziel": "5",
+      "frage": "Wo lerne ich etwas über Natur und Umwelt?",
+      "optionen": [
+        "Kunsthaus",
+        "Naturama",
+        "Bahnhof"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare.",
+      "punkte": 1
+    },
+    {
+      "id": "a5-2",
+      "typ": "mc",
+      "lernziel": "5",
+      "frage": "Wo befindet sich das Stadtmuseum?",
+      "optionen": [
+        "Im Bahnhof",
+        "Im Kunsthaus",
+        "Im Schlössli"
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare.",
+      "punkte": 1
+    },
+    {
+      "id": "a5-3",
+      "typ": "mc",
+      "lernziel": "5",
+      "frage": "Wozu dient die Kettenbrücke?",
+      "optionen": [
+        "Zum Überqueren der Aare",
+        "Zum Aufbewahren von Gemälden",
+        "Zum Messen der Lufttemperatur"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare.",
+      "punkte": 1
+    },
+    {
+      "id": "a6-1",
+      "typ": "mc",
+      "lernziel": "6",
+      "frage": "Bei welchem Brauch tragen Kinder Lampions?",
+      "optionen": [
+        "Maienzug",
+        "Rüeblimärt",
+        "Bachfischet"
+      ],
+      "richtig": 2,
+      "erklaerung": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt.",
+      "punkte": 1
+    },
+    {
+      "id": "a6-2",
+      "typ": "mc",
+      "lernziel": "6",
+      "frage": "Welches Fest ist besonders mit Blumenkindern verbunden?",
+      "optionen": [
+        "Maienzug",
+        "Bachfischet",
+        "Rüeblimärt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt.",
+      "punkte": 1
+    },
+    {
+      "id": "a6-3",
+      "typ": "mc",
+      "lernziel": "6",
+      "frage": "Welcher Markt ist nach einem Gemüse benannt?",
+      "optionen": [
+        "Maienzug",
+        "Rüeblimärt",
+        "Bachfischet"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt.",
+      "punkte": 1
+    },
+    {
+      "id": "a7-1",
+      "typ": "mc",
+      "lernziel": "7",
+      "frage": "Wie heisst das Stadtparlament?",
+      "optionen": [
+        "Einwohnerrat",
+        "Bundesrat",
+        "Stadtrat"
+      ],
+      "richtig": 0,
+      "erklaerung": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen.",
+      "punkte": 1
+    },
+    {
+      "id": "a7-2",
+      "typ": "mc",
+      "lernziel": "7",
+      "frage": "Welches Organ führt die Stadt?",
+      "optionen": [
+        "Einwohnerrat",
+        "Stadtrat",
+        "Nationalrat"
+      ],
+      "richtig": 1,
+      "erklaerung": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen.",
+      "punkte": 1
+    },
+    {
+      "id": "a7-3",
+      "typ": "mc",
+      "lernziel": "7",
+      "frage": "Welche Aufgabe gehört typischerweise zur Gemeinde?",
+      "optionen": [
+        "Alle Schweizer Pässe weltweit ausstellen",
+        "Die Erdachse steuern",
+        "Abfallentsorgung organisieren"
+      ],
+      "richtig": 2,
+      "erklaerung": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen.",
+      "punkte": 1
+    },
+    {
+      "id": "a8-1",
+      "typ": "mc",
+      "lernziel": "8",
+      "frage": "Welche Richtung liegt auf einer nach Norden ausgerichteten Karte rechts?",
+      "optionen": [
+        "Westen",
+        "Osten",
+        "Süden"
+      ],
+      "richtig": 1,
+      "erklaerung": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan.",
+      "punkte": 1
+    },
+    {
+      "id": "a8-2",
+      "typ": "mc",
+      "lernziel": "8",
+      "frage": "Was erklärt Kartenzeichen?",
+      "optionen": [
+        "Jahreszahl",
+        "Temperatur",
+        "Legende"
+      ],
+      "richtig": 2,
+      "erklaerung": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan.",
+      "punkte": 1
+    },
+    {
+      "id": "a8-3",
+      "typ": "mc",
+      "lernziel": "8",
+      "frage": "In welcher Richtung liegt das Naturama ungefähr vom Obertorturm aus?",
+      "optionen": [
+        "Osten",
+        "Westen",
+        "Nordwesten"
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan.",
+      "punkte": 1
+    }
+  ],
+  "pruefungen": [
+    {
+      "id": "probe-aarau",
+      "titel": "Meine Stadt Aarau – Probeprüfung",
+      "richtzeit": 20,
+      "hinweis": "16 Punkte. Eine freiwillige Übungsprüfung, keine offizielle Schulnote.",
+      "aufgaben": [
+        {
+          "id": "ex-a1-1",
+          "typ": "mc",
+          "lernziel": "1",
+          "frage": "Welches ist der Hauptort des Kantons Aargau?",
+          "optionen": [
+            "Aarau",
+            "Baden",
+            "Brugg"
+          ],
+          "richtig": 0,
+          "erklaerung": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a1-2",
+          "typ": "mc",
+          "lernziel": "1",
+          "frage": "Welcher Grosslandschaft gehört Aarau an?",
+          "optionen": [
+            "Alpen",
+            "Mittelland",
+            "Tessin"
+          ],
+          "richtig": 1,
+          "erklaerung": "Aarau liegt im Schweizer Mittelland an der Aare und ist der Hauptort des Kantons Aargau. Der Jura liegt in der Nähe nördlich der Stadt.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a2-1",
+          "typ": "mc",
+          "lernziel": "2",
+          "frage": "Welcher Fluss fliesst durch Aarau?",
+          "optionen": [
+            "Rhone",
+            "Aare",
+            "Inn"
+          ],
+          "richtig": 1,
+          "erklaerung": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a2-2",
+          "typ": "mc",
+          "lernziel": "2",
+          "frage": "In welchen Fluss mündet die Aare?",
+          "optionen": [
+            "Ticino",
+            "Rhone",
+            "Rhein"
+          ],
+          "richtig": 2,
+          "erklaerung": "Die Aare fliesst durch Aarau und mündet bei Koblenz in den Rhein. Auen und Ufer sind Lebensräume und Erholungsgebiete. Hochwasser kann Ufer überschwemmen; sichere Wege und Naturschutz sind wichtig.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a3-1",
+          "typ": "mc",
+          "lernziel": "3",
+          "frage": "Welches Wahrzeichen ist ein mittelalterlicher Stadtturm?",
+          "optionen": [
+            "Bahnhof",
+            "Naturama",
+            "Obertorturm"
+          ],
+          "richtig": 2,
+          "erklaerung": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a3-2",
+          "typ": "mc",
+          "lernziel": "3",
+          "frage": "Was sind Aarauer Dachhimmel?",
+          "optionen": [
+            "Bemalte Dachuntersichten",
+            "Wolken am Himmel",
+            "Unterirdische Gänge"
+          ],
+          "richtig": 0,
+          "erklaerung": "Die Kyburger legten im Mittelalter den Grundstein der Altstadt. Obertorturm, Schlössli und enge Gassen erinnern an frühere Zeiten. Die bemalten Dachuntersichten nennt man Dachhimmel.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a4-1",
+          "typ": "mc",
+          "lernziel": "4",
+          "frage": "In welchem Jahr war Aarau erste Hauptstadt der Helvetischen Republik?",
+          "optionen": [
+            "1798",
+            "1803",
+            "2010"
+          ],
+          "richtig": 0,
+          "erklaerung": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a4-2",
+          "typ": "mc",
+          "lernziel": "4",
+          "frage": "In welchem Jahr entstand der heutige Kanton Aargau?",
+          "optionen": [
+            "1798",
+            "1803",
+            "2010"
+          ],
+          "richtig": 1,
+          "erklaerung": "Im Mittelalter entstand die Stadt. 1798 wurde Aarau für kurze Zeit erste Hauptstadt der Helvetischen Republik. 1803 entstand der heutige Kanton Aargau; Aarau wurde Kantonshauptstadt. 2010 schlossen sich Aarau und Rohr zusammen.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a5-1",
+          "typ": "mc",
+          "lernziel": "5",
+          "frage": "Wo lerne ich etwas über Natur und Umwelt?",
+          "optionen": [
+            "Kunsthaus",
+            "Naturama",
+            "Bahnhof"
+          ],
+          "richtig": 1,
+          "erklaerung": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a5-2",
+          "typ": "mc",
+          "lernziel": "5",
+          "frage": "Wo befindet sich das Stadtmuseum?",
+          "optionen": [
+            "Im Bahnhof",
+            "Im Kunsthaus",
+            "Im Schlössli"
+          ],
+          "richtig": 2,
+          "erklaerung": "Das Stadtmuseum im Schlössli zeigt Stadtgeschichte. Das Naturama vermittelt Natur und Umwelt. Das Aargauer Kunsthaus zeigt Kunst. Der Bahnhof verbindet Aarau mit anderen Orten; über die Kettenbrücke gelangt man über die Aare.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a6-1",
+          "typ": "mc",
+          "lernziel": "6",
+          "frage": "Bei welchem Brauch tragen Kinder Lampions?",
+          "optionen": [
+            "Maienzug",
+            "Rüeblimärt",
+            "Bachfischet"
+          ],
+          "richtig": 2,
+          "erklaerung": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a6-2",
+          "typ": "mc",
+          "lernziel": "6",
+          "frage": "Welches Fest ist besonders mit Blumenkindern verbunden?",
+          "optionen": [
+            "Maienzug",
+            "Bachfischet",
+            "Rüeblimärt"
+          ],
+          "richtig": 0,
+          "erklaerung": "Der Maienzug ist ein traditionelles Kinder- und Jugendfest mit Blumen. Beim Bachfischet ziehen Schulkinder mit leuchtenden Lampions durch die Altstadt. Der Rüeblimärt ist ein bekannter Markt.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a7-1",
+          "typ": "mc",
+          "lernziel": "7",
+          "frage": "Wie heisst das Stadtparlament?",
+          "optionen": [
+            "Einwohnerrat",
+            "Bundesrat",
+            "Stadtrat"
+          ],
+          "richtig": 0,
+          "erklaerung": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a7-2",
+          "typ": "mc",
+          "lernziel": "7",
+          "frage": "Welches Organ führt die Stadt?",
+          "optionen": [
+            "Einwohnerrat",
+            "Stadtrat",
+            "Nationalrat"
+          ],
+          "richtig": 1,
+          "erklaerung": "Aarau ist eine Gemeinde. Der Stadtrat führt die Stadt (Exekutive); der Einwohnerrat ist das Stadtparlament. Die Stadt organisiert öffentliche Aufgaben wie Abfallentsorgung, öffentliche Räume und Verwaltung. Kinder können Ideen für ihre Stadt einbringen.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a8-1",
+          "typ": "mc",
+          "lernziel": "8",
+          "frage": "Welche Richtung liegt auf einer nach Norden ausgerichteten Karte rechts?",
+          "optionen": [
+            "Westen",
+            "Osten",
+            "Süden"
+          ],
+          "richtig": 1,
+          "erklaerung": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan.",
+          "punkte": 1
+        },
+        {
+          "id": "ex-a8-2",
+          "typ": "mc",
+          "lernziel": "8",
+          "frage": "Was erklärt Kartenzeichen?",
+          "optionen": [
+            "Jahreszahl",
+            "Temperatur",
+            "Legende"
+          ],
+          "richtig": 2,
+          "erklaerung": "Auf einer nach Norden ausgerichteten Karte ist Norden oben, Osten rechts, Süden unten und Westen links. Vom Obertorturm liegt das Naturama östlich. Kartenzeichen, Legende und Massstab helfen beim Lesen eines Plans. Für echte Wege verwende einen aktuellen Stadtplan.",
+          "punkte": 1
+        }
+      ]
+    }
+  ],
+  "spielChronologie": [
+    {
+      "id": "helvetik",
+      "date": "1798",
+      "title": "Aarau erste Hauptstadt der Helvetischen Republik",
+      "goal": "4"
+    },
+    {
+      "id": "aargau",
+      "date": "1803",
+      "title": "Gründung des heutigen Kantons Aargau",
+      "goal": "4"
+    },
+    {
+      "id": "rohr",
+      "date": "2010",
+      "title": "Zusammenschluss Aarau und Rohr",
+      "goal": "4"
+    }
+  ]
+}

@@ -1550,3 +1550,5 @@ input:focus, select:focus, textarea:focus { border-color: var(--ink); box-shadow
 .cc-filters { flex-wrap: wrap; }
 .cc-filters label { min-width: 0; max-width: 100%; }
 .cc-filters select { width: 100%; min-width: 0; }
+
+.st-map{max-width:880px}.st-map svg{border-radius:8px;display:block;width:100%;height:auto}

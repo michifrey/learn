@@ -59,6 +59,8 @@ jobs:
         run: node tools/test_space_explorer.cjs
       - name: Check Geo Explorer coordinates and time arithmetic
         run: node tools/test_geo_explorer.cjs
+      - name: Check Swiss map trainer, Aarau and planet fact sheets
+        run: node tools/test_swiss_aarau_planets.cjs
       - name: Check regional geography climate diagrams and canton training
         run: node tools/test_geo_regions.cjs
       - name: Check Physics Explorer optics and acoustics

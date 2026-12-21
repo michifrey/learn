@@ -465,6 +465,7 @@ const workspaceCards={
   train:[
     ["#/t/mathe-plus-minus-1000/spiel","Recheninsel","3 Lernspiele: Schatzinsel, Roboter-Baustelle und Frosch-Sprung.","play"],
     ["#/t/mathe-plus-minus-1000/aktiv/plus","Plus und Minus bis 1’000","3. Klasse: Rechenschritte, Hunderter/Zehner/Einer und Zahlenmauern.","mathe"],
+    ["#/geoexplorer/cantons","Schweiz-Kartentrainer","Kantone, Hauptorte, Flüsse, Seen und Berge auf einer Karte erkennen.","nmg"],
     ["#/geoexplorer","Geo Explorer","Koordinaten, Weltorientierung, Zeit, Klima und Schweiz.","nmg"],
     ["#/physiklabor/newton","Physik Visual Labs","22 Experimente: Mechanik, Strom, Wellen, Optik und Fluide.","nmg"],
     ["#/physiklabor/circle","Mechaniklabor","Einen Puck auf der Kreisbahn lösen, eine Drehscheibe beobachten und einen Ball werfen.","nmg"],
@@ -534,8 +535,15 @@ async function route() {
     else if (a === "redaktion") renderWorkspaceHome("studio");
     else if (a === "trainieren") renderWorkspaceHome("train");
     else if (a === "profile") renderProfileManagement();
+    else if (a === "geoexplorer" && ["cantons","capitals","rivers","lakes","mountains","aarau"].includes(b)) {
+      const [{renderSwissTrainer},{CANTONS},response]=await Promise.all([import("./swiss-trainer.js?v=1"),import("./geo-regions.js?v=2"),fetch("content/geo/ch-cantons-2025.json")]);
+      if(!response.ok)throw Error("Kantonskarte konnte nicht geladen werden.");
+      const geometry=await response.json();
+      if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
+      renderSwissTrainer(view,{esc,store,initial:b,cantons:CANTONS,geometry});
+    }
     else if (a === "geoexplorer" && ["climate","swiss"].includes(b)) {
-      const {renderRegionalGeo}=await import("./geo-regions.js?v=1");
+      const {renderRegionalGeo}=await import("./geo-regions.js?v=2");
       if(parseHash()[0]!=="geoexplorer"||parseHash()[1]!==b)return;
       renderRegionalGeo(view,{esc,store,initial:b});
     }
@@ -581,7 +589,7 @@ async function route() {
       renderScience(view,{esc,store,initial:b,fullTable:renderFullTable});
     }
     else if (a === "lernspiele") {
-      const {renderGames}=await import("./learning-games.js?v=7");
+      const {renderGames}=await import("./learning-games.js?v=8");
       if(parseHash()[0]!=="lernspiele"||parseHash()[1]!==b)return;
       await renderGames(view,{esc,store,topics:INDEX.themen,loadTopic,deck,topicMatchesProfile,preselect:b,stillHere:()=>parseHash()[0]==="lernspiele"&&parseHash()[1]===b});
     }
@@ -601,7 +609,7 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=9");
+      const {renderBackup}=await import("./profile-backup.js?v=10");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }

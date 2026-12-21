@@ -385,11 +385,30 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#gr-main details summary').click();
    assert.equal(await page.locator('#gr-main tbody tr').count(),26);
    await page.evaluate(()=>{Math.random=()=>0.1;});
-   const regions=await page.evaluate(async()=>{const {makeRegionalMissions}=await import('./assets/geo-regions.js?v=1');return makeRegionalMissions('swiss',()=>0.1);});
+   const regions=await page.evaluate(async()=>{const {makeRegionalMissions}=await import('./assets/geo-regions.js?v=2');return makeRegionalMissions('swiss',()=>0.1);});
    await page.locator('#gr-start').click();
    for(const q of regions){await page.locator('[data-gr-answer="'+q.options.indexOf(q.answer)+'"]').click();await page.locator('#gr-next').click();}
    await page.locator('#gr-main h2').filter({hasText:'Alle fünf Geo-Missionen geschafft'}).waitFor({state:'visible'});
    const regionalRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(regionalRound.mode,'geo');assert.equal(regionalRound.topic,'geo-grundlagen');assert.equal(regionalRound.correct,5);
+   await page.goto(origin+'/#/geoexplorer/cantons');await check('learn','trainieren','Schweiz-Kartentrainer');
+   await page.locator('#st-item').selectOption('AG');
+   assert((await page.locator('#view').textContent()).includes('Aarau'));
+   assert.equal(await page.locator('.st-map svg path[fill-rule="evenodd"]').count(),26);
+   await page.locator('[data-st-mode="lakes"]').click();
+   await page.locator('#st-item').selectOption('lakes-13');
+   assert((await page.locator('#view').textContent()).includes('Hallwilersee'));
+   await page.locator('[data-st-mode="aarau"]').click();
+   await page.locator('#st-item').selectOption('aarau-0');
+   assert((await page.locator('#view').textContent()).includes('Obertorturm'));
+   await page.evaluate(()=>{Math.random=()=>0.1;});
+   const swiss=await page.evaluate(async()=>{const {questions}=await import('./assets/swiss-trainer.js?v=1'),{CANTONS}=await import('./assets/geo-regions.js?v=2');return questions('aarau',CANTONS,()=>0.1);});
+   await page.locator('#st-start').click();
+   for(const q of swiss){await page.locator('[data-st-answer="'+q.id+'"]').click();await page.locator('#st-next').click();}
+   await page.locator('#view h2').filter({hasText:'Alle fünf Kartenmissionen geschafft'}).waitFor({state:'visible'});
+   const localRound=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['games:v1'].at(-1));assert.equal(localRound.topic,'nmg-aarau');
+   await page.goto(origin+'/#/t/nmg-mission-weltraum/lernen/lz-5');await check('learn','home','Mission Weltraum');
+   await page.locator('img[src*="steckbrief-merkur.svg"]').waitFor({state:'visible'});
+   assert.equal(await page.locator('img[src*="steckbrief-"]').count(),8);
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }

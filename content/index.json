@@ -955,6 +955,21 @@
       ]
     },
     {
+      "id": "nmg-aarau",
+      "fach": "nmg",
+      "klasse": 5,
+      "stufen": [],
+      "titel": "Meine Stadt Aarau",
+      "untertitel": "NMG-Spezial: Altstadt, Aare, Geschichte, Bräuche und Orientierung",
+      "datei": "themen/nmg-aarau.json",
+      "lernzielBasis": "redaktionell",
+      "angebot": [
+        "8 Kapitel",
+        "24 Übungen",
+        "1 Prüfung"
+      ]
+    },
+    {
       "id": "rzg-sonnensystem-erde-9",
       "fach": "rzg",
       "klasse": 8,
