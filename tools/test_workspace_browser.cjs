@@ -546,12 +546,16 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await check('learn','trainieren','Ausmalbilder');
    const categories=page.getByRole('navigation',{name:'Lesebibliothek'});
    assert.equal(await categories.getByRole('link',{name:'Ausmalbilder'}).getAttribute('aria-current'),'page');
-   await page.waitForFunction(()=>document.querySelector('.read-coloring img')?.naturalWidth>0);
-   const [coloringDownload]=await Promise.all([
-    page.waitForEvent('download'),page.getByRole('link',{name:'Ausmalbilder herunterladen'}).click()
-   ]);
-   assert.equal(coloringDownload.suggestedFilename(),'Birkenhof-Ausmalbilder.pdf');
-   assert(fs.readFileSync(await coloringDownload.path()).subarray(0,5).equals(Buffer.from('%PDF-')));
+   assert.equal(await page.locator('.read-coloring').count(),2);
+   await page.waitForFunction(()=>[...document.querySelectorAll('.read-coloring img')].every(image=>image.naturalWidth>0));
+   for(const [label,filename] of [
+    ['Einfache Ausmalbilder herunterladen','Birkenhof-Ausmalbilder-einfach.pdf'],
+    ['Detailreiche Ausmalbilder herunterladen','Birkenhof-Ausmalbilder.pdf']
+   ]){
+    const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('link',{name:label}).click()]);
+    assert.equal(download.suggestedFilename(),filename);
+    assert(fs.readFileSync(await download.path()).subarray(0,5).equals(Buffer.from('%PDF-')));
+   }
    await categories.getByRole('link',{name:'Geschichten'}).click();
    await check('learn','trainieren','Lesebibliothek');
    const storyLink=page.locator('.read-shelf a[href$="/rabe-und-fuchs-v1"]');

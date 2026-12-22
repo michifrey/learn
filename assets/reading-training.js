@@ -4,6 +4,20 @@ import {READING_STORIES,READING_BOOK_TIPS,HORSE_STORIES,HORSE_BOOK_TIPS,HORSE_CO
 
 const libraryRoute="#/training/lesen/bibliothek";
 const coloringRoute=libraryRoute+"/ausmalbilder";
+const coloringPacks=[
+ {
+  title:"Einfach ausmalen",
+  description:"Zwei Pferdemotive mit kräftigen Linien und grossen Flächen.",
+  pdf:"content/lesen/Birkenhof-Ausmalbilder-einfach.pdf",
+  download:"Einfache Ausmalbilder herunterladen",pages:2
+ },
+ {
+  title:"Mit mehr Details",
+  description:"Drei Pferdemotive mit feineren Linien und mehr Details an Fell, Stall und Umgebung.",
+  pdf:HORSE_COLORING_PDF,
+  download:"Detailreiche Ausmalbilder herunterladen",pages:3
+ }
+];
 
 export function renderReadingTraining(root,{esc,store,stillHere,library=false,storyId}){
  const coloring=library&&storyId==="ausmalbilder";
@@ -301,14 +315,18 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
  }
  function coloringShelf(){
   changeScreen("coloring",`
-   <section class="card read-panel read-coloring" aria-labelledby="reading-coloring-title">
-    <img src="content/lesen/Birkenhof-Ausmalbilder.webp" width="360" height="509" alt="Ausmalmotiv mit Mara und Pony Mohn vor dem Stall">
-    <div>
-     <h2 id="reading-coloring-title" tabindex="-1" data-reading-heading>Ausmalbilder vom Birkenhof</h2>
-     <p>Drei detailreiche Pferdemotive für Kinder von 8 bis 11 Jahren. Zu jeder Geschichte gibt es ein Bild.</p>
-     <a class="btn" href="${HORSE_COLORING_PDF}" download>Ausmalbilder herunterladen</a>
-     <p class="small muted">PDF · 3 Seiten im A4-Format</p>
-    </div>
+   <section aria-labelledby="reading-coloring-title">
+    <h2 id="reading-coloring-title" tabindex="-1" data-reading-heading>Ausmalbilder vom Birkenhof</h2>
+    <div class="read-coloring-packs">${coloringPacks.map(pack=>`
+     <article class="card read-panel read-coloring">
+      <img src="${pack.pdf.replace(/\.pdf$/, ".webp")}" width="360" height="509" alt="">
+      <div>
+       <h3>${pack.title}</h3>
+       <p>${pack.description}</p>
+       <a class="btn" href="${pack.pdf}" download>${pack.download}</a>
+       <p class="small muted">PDF · ${pack.pages} Seiten im A4-Format</p>
+      </div>
+     </article>`).join("")}</div>
    </section>`);
   focusHeading();
  }
