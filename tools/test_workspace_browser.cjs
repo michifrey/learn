@@ -495,7 +495,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#reading-carpet-select').selectOption('silben-p-t-k-v1');
    assert(!(await page.locator('#reading-ghost-info').textContent()).includes('0:04,0'));
    await page.locator('#reading-start').click();
-   assert.equal(await page.locator('[data-reading-cell="0"]').textContent(),'pa');
+   assert.equal((await page.locator('[data-reading-cell="0"]').textContent()).trim(),'pa');
    assert.equal(await page.locator('[data-ghost]').count(),0);
    for(let i=0;i<count;i++){
     await page.evaluate(()=>{window.readingClockTest+=500;});
