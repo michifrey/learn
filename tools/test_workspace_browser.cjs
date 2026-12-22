@@ -439,6 +439,79 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.goto(origin+'/#/t/nmg-mission-weltraum/lernen/lz-5');await check('learn','home','Mission Weltraum');
    await page.locator('img[src*="steckbrief-merkur.svg"]').waitFor({state:'visible'});
    assert.equal(await page.locator('img[src*="steckbrief-"]').count(),8);
+   await page.goto(origin+'/#/t/deutsch-blitzlesen-1/lernen');
+   await page.evaluate(()=>{
+    window.readingClockTest=0;window.readingAudioTrace=[];
+    Object.defineProperty(performance,'now',{configurable:true,value:()=>window.readingClockTest});
+    Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,writable:true,value:class{constructor(text){this.text=text;}}});
+    Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+     getVoices:()=>[{lang:'de-CH',localService:true}],cancel(){},
+     speak(utterance){window.readingAudioTrace.push(utterance.text);queueMicrotask(()=>utterance.onend?.());}
+    }});
+    window.AudioContext=class{
+     state='running';currentTime=0;destination={};
+     createOscillator(){return {frequency:{},connect(){},disconnect(){},start(){window.readingAudioTrace.push(null);},stop(){queueMicrotask(()=>this.onended?.());}};}
+     createGain(){return {gain:{setValueAtTime(){},linearRampToValueAtTime(){},exponentialRampToValueAtTime(){}},connect(){},disconnect(){}};}
+     close(){this.state='closed';return Promise.resolve();}
+    };
+   });
+   await page.getByRole('link',{name:'Zum Lesetraining mit Silben und Hörlücken'}).click();
+   await check('learn','trainieren','Lesetraining');
+   await page.locator('.read-settings summary').click();
+   await page.locator('[data-reading-pref="size"]').selectOption('large');
+   await page.locator('[data-reading-pref="spacing"]').selectOption('wide');
+   assert.equal(await page.locator('.read-app').getAttribute('data-reading-size'),'large');
+   await page.locator('[data-reading-unit="silben-v1"]').click();
+   assert(!(await page.locator('#reading-timed').isChecked()));
+   await page.locator('#reading-start').click();
+   assert.equal(await page.locator('#reading-clock').count(),0);
+   await page.locator('#reading-next').click();
+   assert.equal(await page.locator('[data-reading-cell="1"]').getAttribute('aria-current'),'step');
+   await check('learn','trainieren','Lesetraining');
+   await page.locator('#reading-unit-menu').click();
+   await page.locator('#reading-timed').check();
+   await page.locator('#reading-start').click();
+   const count=await page.locator('[data-reading-cell]').count();
+   assert.equal(await page.locator('[data-ghost]').count(),0);
+   for(let i=0;i<count;i++){
+    await page.evaluate(()=>{window.readingClockTest+=250;});
+    await page.locator('#reading-next').click();
+   }
+   assert((await page.locator('.read-times').textContent()).includes('0:04,0'));
+   await page.locator('#reading-repeat').click();
+   assert.equal(await page.locator('[data-ghost]').getAttribute('data-reading-cell'),'0');
+   await page.evaluate(()=>{window.readingClockTest+=750;});
+   await page.locator('[data-reading-cell="3"][data-ghost]').waitFor();
+   await page.locator('#reading-pause').click();assert(await page.locator('#reading-carpet').isHidden());
+   await page.evaluate(()=>{window.readingClockTest+=2000;});
+   await page.locator('#reading-pause').click();
+   assert.equal(await page.locator('#reading-clock').textContent(),'0:00,7');
+   await page.locator('#reading-unit-menu').click();
+   await page.locator('#reading-listening').click();
+   const gaps=await page.evaluate(async()=>{const {READING_UNITS}=await import('./assets/reading-model.js?v=1');return READING_UNITS[0].gaps;});
+   for(const [before,answer,after,other] of gaps){
+    assert(await page.locator('#reading-sentence').isHidden());
+    assert(await page.locator('[data-reading-word]').first().isDisabled());
+    await page.evaluate(()=>{window.readingAudioTrace=[];});
+    await page.locator('#reading-audio').click();
+    await page.waitForFunction(()=>!document.querySelector('#reading-answers').disabled);
+    assert.deepEqual(await page.evaluate(()=>window.readingAudioTrace),after==='.'?[before,null]:[before,null,after]);
+    await page.locator('[data-reading-word="'+other[0]+'"]').click();
+    assert(await page.locator('#reading-listen-next').isHidden());
+    await page.locator('[data-reading-word="'+answer+'"]').click();
+    assert.equal(await page.locator('#reading-gap').textContent(),answer);
+    await page.locator('#reading-listen-next').click();
+   }
+   assert(await page.getByRole('heading',{name:'Einheit abgeschlossen'}).isVisible());
+   const readingProgress=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['lesen:v1']);
+   assert.deepEqual(readingProgress.completed['silben-v1'],{syllables:true,listening:true});
+   assert.equal(readingProgress.ghosts['silben-v1'].at(-1),4000);
+   await page.evaluate(()=>{window.SpeechSynthesisUtterance=undefined;});
+   await page.goto(origin+'/#/trainieren');await check('learn','trainieren','Training');
+   await page.locator('#view a[href="#/training/lesen"]').click();await check('learn','trainieren','Lesetraining');
+   await page.locator('[data-reading-unit="silben-v1"]').click();
+   await page.locator('#reading-listening').click();
+   assert(await page.locator('#reading-sentence').isVisible());
    assert.deepEqual(errors,[],'Browser exceptions at '+width);
    await page.close();console.log('✓ Chromium workspace navigation at '+width+'×'+height);
   }

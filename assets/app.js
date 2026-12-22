@@ -475,6 +475,7 @@ const workspaceCards={
     ["#/science","Science Explorer","Alle 118 Elemente entdecken und Atome bauen.","nmg"],
     ["#/chemielabor","Chemielabor","Moleküle zusammensetzen und Reaktionsgleichungen ausgleichen.","nmg"],
     ["#/lernspiele","Lernspiele","Memory, Zuordnungen, Quiz, Schreibtraining und Zeitstrahl.","play"],
+    ["#/training/lesen","Lesetraining","Silbenteppiche und Hörlücken in kurzen Einheiten.","book"],
     ["#/mathe-tricks","Mathe-Tricks","Rechentricks mit Erklärungen und Mini-Übungen.","mathe"],
     ["#/training/mathe-tricks","Math-Challenge","5-Minuten-Training, Einstiegscheck und adaptive Wiederholung.","play"],
     ["#/training/pythagoras","Pythagoras-Training","Grundlagen, Anwendung, Transfer und neue Aufgaben.","mathe"],
@@ -510,7 +511,10 @@ function renderProfileManagement(){
   $("#family-rename").addEventListener("click",()=>{if(store.rename($("#family-name").value))location.reload();else $("#family-status").textContent="Bitte einen Profilnamen eingeben.";});
 }
 
+let disposeReading = null;
 async function route() {
+  disposeReading?.();
+  disposeReading = null;
   await loadIndex();
   document.title = "Lernen";
   renderProfileBtn();
@@ -525,6 +529,11 @@ async function route() {
         return;
       }
       await renderTopic(target.id, target.tab, target.sub);
+    }
+    else if (a === "training" && b === "lesen") {
+      const { renderReadingTraining } = await import("./reading-training.js?v=1");
+      const stillHere = () => parseHash()[0] === "training" && parseHash()[1] === "lesen";
+      if (stillHere()) disposeReading = renderReadingTraining(view, { esc, store, stillHere });
     }
     else if (a === "training" && ["mathe-tricks","pythagoras"].includes(b)) {
       const { renderTraining } = await import("./learning-training.js?v=2");
@@ -609,7 +618,7 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=10");
+      const {renderBackup}=await import("./profile-backup.js?v=11");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }
@@ -977,6 +986,8 @@ async function renderTopic(id, tab, sub) {
           </ul>
         </div>
       </header>
+      ${["deutsch-blitzlesen-1","deutsch-blitzlesen-2"].includes(topic.id)?
+        '<p><a class="btn btn--ghost" href="#/training/lesen">Zum Lesetraining mit Silben und Hörlücken</a></p>':""}
       <nav class="tabs" role="tablist">
         ${counts.lernpfad ? `<a role="tab" class="tab ${tab === "lernpfad" ? "is-on" : ""}" aria-selected="${tab === "lernpfad"}" href="#/t/${topic.id}/lernpfad">${icon("target")}<span>Lernpfad</span></a>` : ""}
         ${TABS.filter((t) => counts[t.id]).map((t) => `<a role="tab" class="tab ${t.id === tab ? "is-on" : ""}" aria-selected="${t.id === tab}" href="#/t/${topic.id}/${t.id}">${icon(t.icon)}<span>${t.label}</span>${["ziele", "karten", "ueben"].includes(t.id) ? `<span class="tab__n">${counts[t.id]}</span>` : ""}</a>`).join("")}
