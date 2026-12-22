@@ -30,10 +30,10 @@ vm.runInContext(app + `\nthis.api = { loadTopic, renderTopic, renderHome, aufgab
   seed: (index, klasse) => { INDEX = index; store.set('profile', { klasse, stufe: 'sek' }); } };`, context);
 const api = context.api;
 const readingContext=vm.createContext({setTimeout,clearTimeout,AbortController});
-for(const file of ['reading-stories','reading-model','reading-audio']){
+for(const file of ['reading-stories','reading-model','reading-audio','reading-recordings']){
  vm.runInContext(fs.readFileSync(path.join(root,'assets',file+'.js'),'utf8').replace(/^import .*;\n/gm,'').replace(/export /g,''),readingContext);
 }
-const reading=vm.runInContext('({READING_UNITS,READING_STORIES,HORSE_STORIES,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices,readingVoice,createReadingPlayer})',readingContext);
+const reading=vm.runInContext('({READING_UNITS,READING_STORIES,HORSE_STORIES,READING_RECORDINGS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices,readingVoice,createReadingPlayer})',readingContext);
 const metas=index.themen.filter(t=>t.deutschPrimarPaket);
 assert.deepEqual(metas.map(t=>t.klasse),[1,2,2,3]);
 assert.equal(new Set(metas.map(t=>t.datei)).size,3);
@@ -95,6 +95,16 @@ const inputFor=(a,bad=false)=>{
  assert.equal(reading.HORSE_STORIES.length,3);
  for(const story of reading.HORSE_STORIES){
   assert(reading.validReading({...reading.freshReading(),storyPages:{[story.id]:story.pages.length-1}}));
+  const recordings=reading.READING_RECORDINGS[story.id];
+  assert.equal(recordings.length,story.pages.length);
+  for(const [index,page] of story.pages.entries()){
+   const {src,cues,text}=recordings[index];
+   assert.equal(text,page.join(' '));
+   assert.equal(cues.length,page.length);
+   assert.equal(cues[0],0);
+   assert(cues.every((cue,i)=>Number.isFinite(cue)&&(i===0||cue>cues[i-1])));
+   assert(fs.statSync(path.join(root,src)).size>1024);
+  }
  }
  for(const story of reading.READING_STORIES)assert(story.pages.length>1&&story.pages.every(page=>page.length>0));
  let now=10;const clock=reading.startReadingClock(()=>now);

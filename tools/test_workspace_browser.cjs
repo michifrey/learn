@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),http=require('node:http'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.pdf':'application/pdf'};
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.pdf':'application/pdf','.mp3':'audio/mpeg'};
 const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http://localhost'),file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));if(!file.startsWith(root+path.sep)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return;}res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);}catch{res.writeHead(404);res.end();}});
 (async()=>{
  let browser;
@@ -541,14 +541,30 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    assert.equal(await page.locator('[aria-labelledby="reading-horse-tips-title"] li').count(),4);
    assert.equal(await page.locator('[aria-labelledby="reading-tips-title"] li').count(),6);
    await page.locator('.read-shelf a[href$="/pony-mohn-v1"]').click();
-   await page.getByRole('heading',{name:'Ein Pony namens Mohn'}).waitFor();
+   await page.locator('#reading-story-title').filter({hasText:'Ein Pony namens Mohn'}).waitFor();
+   await page.getByText('KI-Vorlesestimme von Thorsten-Voice.').waitFor();
+   assert.equal(await page.locator('#reading-story-rate').inputValue(),'0.85');
+   await page.getByRole('button',{name:'Seite vorlesen'}).click();
+   await page.locator('[data-reading-line="0"][aria-current="true"]').waitFor();
+   if(width===1440)await page.locator('[data-reading-line="1"][aria-current="true"]').waitFor();
+   await page.getByRole('button',{name:'Stopp'}).click();
+   assert.equal(await page.locator('[data-reading-line][aria-current]').count(),0);
    await page.getByRole('link',{name:'Ausmalbilder zu den Pferdegeschichten'}).click();
    await check('learn','trainieren','Ausmalbilder');
    const categories=page.getByRole('navigation',{name:'Lesebibliothek'});
    assert.equal(await categories.getByRole('link',{name:'Ausmalbilder'}).getAttribute('aria-current'),'page');
+   assert.equal(await page.locator('.read-coloring-picture:visible').count(),10);
+   for(const [filter,count] of [['Yara',4],['Amélie',4],['Birkenhof',5],['Alle',10]]){
+    const button=page.getByRole('button',{name:filter,exact:true});
+    await button.click();
+    assert.equal(await button.getAttribute('aria-pressed'),'true');
+    assert.equal(await page.locator('.read-coloring-picture:visible').count(),count);
+   }
    assert.equal(await page.locator('.read-coloring').count(),2);
    await page.waitForFunction(()=>[...document.querySelectorAll('.read-coloring img')].every(image=>image.naturalWidth>0));
    for(const [label,filename] of [
+    ['Alle 10 als PDF herunterladen','Pferde-Ausmalbilder-alle.pdf'],
+    ['Yara springt über die Stangen als PDF herunterladen','yara-sprung.pdf'],
     ['Einfache Ausmalbilder herunterladen','Birkenhof-Ausmalbilder-einfach.pdf'],
     ['Detailreiche Ausmalbilder herunterladen','Birkenhof-Ausmalbilder.pdf']
    ]){
