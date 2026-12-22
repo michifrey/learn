@@ -1,5 +1,5 @@
 /* Local profile backup: authenticated encryption, no server. Restore only as a new profile. */
-import {READING_KEY,validReading} from "./reading-model.js?v=1";
+import {READING_KEY,validReading} from "./reading-model.js?v=2";
 
 const object=x=>x!==null&&typeof x==="object"&&!Array.isArray(x);
 const finite=x=>typeof x==="number"&&Number.isFinite(x);

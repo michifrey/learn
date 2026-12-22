@@ -30,10 +30,10 @@ vm.runInContext(app + `\nthis.api = { loadTopic, renderTopic, renderHome, aufgab
   seed: (index, klasse) => { INDEX = index; store.set('profile', { klasse, stufe: 'sek' }); } };`, context);
 const api = context.api;
 const readingContext=vm.createContext({setTimeout,clearTimeout,AbortController});
-for(const file of ['reading-model','reading-audio']){
- vm.runInContext(fs.readFileSync(path.join(root,'assets',file+'.js'),'utf8').replace(/export /g,''),readingContext);
+for(const file of ['reading-stories','reading-model','reading-audio']){
+ vm.runInContext(fs.readFileSync(path.join(root,'assets',file+'.js'),'utf8').replace(/^import .*;\n/gm,'').replace(/export /g,''),readingContext);
 }
-const reading=vm.runInContext('({READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices,readingVoice,createReadingPlayer})',readingContext);
+const reading=vm.runInContext('({READING_UNITS,READING_STORIES,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices,readingVoice,createReadingPlayer})',readingContext);
 const metas=index.themen.filter(t=>t.deutschPrimarPaket);
 assert.deepEqual(metas.map(t=>t.klasse),[1,2,2,3]);
 assert.equal(new Set(metas.map(t=>t.datei)).size,3);
@@ -74,14 +74,25 @@ const inputFor=(a,bad=false)=>{
  const t=JSON.parse(fs.readFileSync(path.join(root,'content/themen/deutsch-direkte-indirekte-rede.json'),'utf8'));
  assert.deepEqual(t.pruefungen.map(p=>p.aufgaben.reduce((s,a)=>s+a.punkte,0)),[32,45]);
  assert.equal(reading.READING_UNITS.length,3);
+ const carpetIds=new Set(),sequences=new Set();
  for(const unit of reading.READING_UNITS){
-  assert(unit.items.length>=12&&unit.items.every(item=>/^[\p{L}|]+$/u.test(item)));
+  assert.equal(unit.carpets.length,4);
+  assert.equal(unit.carpets[0].id,unit.id,'The original carpet keeps its saved timings');
+  for(const carpet of unit.carpets){
+   assert(carpet.items.length>=12&&carpet.items.every(item=>/^\p{L}+(\|\p{L}+)*$/u.test(item)));
+   carpetIds.add(carpet.id);
+   sequences.add(carpet.items.join(' '));
+  }
   assert.equal(unit.gaps.length,4);
   for(const sentence of unit.gaps){
    const [,answer]=sentence,choices=reading.readingChoices(sentence,()=>.5);
    assert(choices.includes(answer)&&new Set(choices).size===3);
   }
  }
+ assert.equal(carpetIds.size,12);
+ assert.equal(sequences.size,12);
+ assert.equal(new Set(reading.READING_STORIES.map(story=>story.id)).size,4);
+ for(const story of reading.READING_STORIES)assert(story.pages.length>1&&story.pages.every(page=>page.length>0));
  let now=10;const clock=reading.startReadingClock(()=>now);
  now=410;clock.pause();now=1110;assert.equal(clock.read(),400);
  clock.resume();now=1310;assert.equal(clock.read(),600);
@@ -97,6 +108,16 @@ const inputFor=(a,bad=false)=>{
   speechSynthesis:{getVoices:()=>[voice],speak(){uttered++;},cancel(){cancelled++;}}});
  const promise=player.play(['Vorher','Nachher']);
  player.stop();assert.equal(await promise,false);assert.equal(uttered,1);assert.equal(cancelled,1);
- console.log('✓ Lesetraining: drei Einheiten, eindeutige Hörlücken, pausierbare Uhr, Ghost-Zeitpunkte und Audioabbruch.');
+ const storyAudio=[],cues=[];
+ const narrator=reading.createReadingPlayer({
+  SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
+  speechSynthesis:{getVoices:()=>[voice],speak(utterance){storyAudio.push([utterance.text,utterance.rate]);utterance.onend();},cancel(){}}
+ });
+ assert(narrator.available(false));
+ assert(!narrator.available());
+ assert(await narrator.play(['Erster Satz.','Zweiter Satz.'],(cue,i)=>cues.push([cue,i]),{rate:.7}));
+ assert.deepEqual(storyAudio,[['Erster Satz.',.7],['Zweiter Satz.',.7]]);
+ assert.deepEqual(cues,[['speech',0],['speech',1]]);
+ console.log('✓ Lesetraining: zwölf Teppiche, Hörlücken, Ghost-Zeitpunkte und Geschichten mit Vorlesetempo.');
  console.log(`✓ Deutsch Primar: 4 class views, 3 files, ${automatic} auto-graded and ${open} open tasks; exact spelling and backward compatibility checked.`);
 })().catch(e=>{console.error(e);process.exitCode=1;});
