@@ -1010,6 +1010,52 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .pl-heading-bar .btn,.pl-menu .btn{min-height:44px;white-space:normal}
 .pl-menu{margin-bottom:12px}.pl-menu[hidden]{display:none}
 .pl-apparatus .lab-panel{padding:clamp(10px,2vw,18px)}
+
+/* Quiet reading practice */
+.read-app{max-width:820px;margin-inline:auto;--read-spacing:.03em;--read-size:clamp(1.35rem,4vw,2rem)}
+.read-app[data-reading-size=large]{--read-size:clamp(1.7rem,5vw,2.55rem)}
+.read-app[data-reading-spacing=wide]{--read-spacing:.085em;--read-word-spacing:.2em}
+.read-settings{margin:0 0 12px}
+.read-settings summary{min-height:42px;cursor:pointer;font-weight:650}
+.read-setting-options{display:flex;flex-wrap:wrap;gap:10px 18px}
+.read-setting-options label{display:grid;gap:5px;min-width:0}
+.read-setting-options select{min-height:44px;padding:7px;max-width:100%;font:inherit;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
+.read-units{padding:0;list-style:none;display:grid;gap:10px}
+.read-units li{display:flex;justify-content:space-between;align-items:center;gap:10px 18px;flex-wrap:wrap}
+.read-units li p,.read-units li h3{margin:0}
+.read-app .btn{min-height:44px;white-space:normal}
+.read-panel{overflow-wrap:anywhere;padding:clamp(12px,3vw,24px)}
+.read-panel h2,.read-panel h3{margin-top:6px}
+.read-back{cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.read-unit-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.read-unit-parts section{min-width:0;border:1px solid var(--border);border-radius:12px;padding:12px}
+.read-unit-parts p{line-height:1.55}
+.read-switch{display:flex;align-items:center;gap:8px;margin:8px 0;min-height:44px}
+.read-switch input{accent-color:var(--accent)}
+.read-carpet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,2vw,14px);padding:0;list-style:none}
+.read-app .read-carpet[hidden]{display:none}
+.read-carpet li,.read-sentence,.read-answers button{font-family:"Atkinson Hyperlegible",Verdana,Arial,sans-serif;font-size:var(--read-size);letter-spacing:var(--read-spacing);word-spacing:var(--read-word-spacing,normal);line-height:1.55}
+.read-carpet li{display:block;text-align:center;padding:9px 3px;background:var(--surface-2);border:2px solid var(--border);border-radius:10px}
+.read-carpet [data-read=current]{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
+.read-carpet [data-read=done]{background:var(--surface);border-color:transparent}
+.read-carpet [data-ghost]{outline:2px dashed #747cb6;outline-offset:2px}
+.read-second-syllable{color:var(--accent-strong,var(--accent))}
+.read-progress,.read-actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px 16px}
+.read-carpet-actions{position:sticky;bottom:0;z-index:1;padding-block:6px;background:var(--surface)}
+.read-progress{font-size:.95rem;font-variant-numeric:tabular-nums}
+.read-ghost-key{border-bottom:2px dashed #747cb6}
+.read-sentence{padding:10px 14px;border-radius:10px;background:var(--surface-2)}
+.read-sentence span{font-weight:800}
+.read-beep{font-weight:800;color:var(--text);padding:4px 10px;border-radius:8px;background:var(--accent-soft)}
+.read-answers{min-width:0;border:0;padding:0;margin:14px 0;display:flex;flex-wrap:wrap;gap:8px}
+.read-answers legend{font-weight:700;margin-bottom:8px}
+.read-answers .btn{max-width:100%;font-size:clamp(1.05rem,3vw,1.35rem);text-align:left}
+.read-answers .btn:disabled{opacity:.68}
+.read-times{display:flex;flex-wrap:wrap;gap:12px 24px}
+.read-times dd{margin:0;font-variant-numeric:tabular-nums;font-size:1.5rem;font-weight:750}
+.read-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:560px){.read-unit-parts{grid-template-columns:minmax(0,1fr)}.read-carpet{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:400px){.read-carpet{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lab-mode-links{flex-wrap:wrap;margin:0 0 12px}
 .lab-mode-links .btn{min-height:44px}
 .lab-mode-links [aria-current="page"]{background:var(--accent-soft);border-color:var(--accent)}
