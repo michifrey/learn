@@ -1,9 +1,23 @@
 import {READING_KEY,READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices} from "./reading-model.js?v=3";
-import {createReadingPlayer} from "./reading-audio.js?v=2";
+import {createReadingPlayer} from "./reading-audio.js?v=3";
+import {READING_RECORDINGS} from "./reading-recordings.js?v=1";
 import {READING_STORIES,READING_BOOK_TIPS,HORSE_STORIES,HORSE_BOOK_TIPS,HORSE_COLORING_PDF} from "./reading-stories.js?v=2";
 
 const libraryRoute="#/training/lesen/bibliothek";
 const coloringRoute=libraryRoute+"/ausmalbilder";
+const coloringDirectory="content/lesen/ausmalbilder/";
+const coloringPictures=[
+ {id:"gemeinsamer-sprung",title:"Yara und Amélie springen gemeinsam",group:"yara amelie"},
+ {id:"yara-sprung",title:"Yara springt über die Stangen",group:"yara"},
+ {id:"amelie-sprung",title:"Amélie springt über das Kreuz",group:"amelie"},
+ {id:"reiterhof",title:"Yara und Amélie auf dem Reiterhof",group:"yara amelie"},
+ {id:"ausritt",title:"Yara und Amélie beim Ausritt",group:"yara amelie"},
+ {id:"pony-mohn-einfach",title:"Ein Pony namens Mohn",group:"birkenhof",detail:"Einfach"},
+ {id:"schal-am-zaun-einfach",title:"Der Schal am Zaun",group:"birkenhof",detail:"Einfach"},
+ {id:"pony-mohn-detail",title:"Pony Mohn im Stall",group:"birkenhof",detail:"Detailreich"},
+ {id:"schal-am-zaun-detail",title:"Eren findet den Schal",group:"birkenhof",detail:"Detailreich"},
+ {id:"klappern-am-stall",title:"Das Klappern am Stall",group:"birkenhof",detail:"Detailreich"}
+];
 const coloringPacks=[
  {
   title:"Einfach ausmalen",
@@ -315,8 +329,28 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
  }
  function coloringShelf(){
   changeScreen("coloring",`
+   <section aria-labelledby="reading-gallery-title" class="read-coloring-gallery">
+    <div class="read-section-heading">
+     <h2 id="reading-gallery-title" tabindex="-1" data-reading-heading>Pferde-Ausmalbilder</h2>
+     <a class="btn" href="content/lesen/Pferde-Ausmalbilder-alle.pdf" download>Alle 10 als PDF herunterladen</a>
+    </div>
+    <div class="row read-actions read-coloring-filters" role="group" aria-label="Ausmalbilder filtern">
+     ${[["all","Alle"],["yara","Yara"],["amelie","Amélie"],["birkenhof","Birkenhof"]].map(([key,label])=>
+      `<button type="button" class="btn btn--ghost" data-coloring-filter="${key}" aria-pressed="${key==="all"}">${label}</button>`).join("")}
+    </div>
+    <p class="small muted" id="reading-coloring-count" role="status">10 Ausmalbilder</p>
+    <ul class="read-coloring-grid">${coloringPictures.map(picture=>`
+     <li class="card read-coloring-picture" data-coloring-group="${picture.group}">
+      <img src="${coloringDirectory+picture.id}.webp" alt="" loading="lazy">
+      <div>
+       <h3>${esc(picture.title)}</h3>
+       ${picture.detail?`<p class="small muted">${picture.detail}</p>`:""}
+       <a class="btn btn--ghost" href="${coloringDirectory+picture.id}.pdf" aria-label="${esc(picture.title)} als PDF herunterladen" download>PDF herunterladen</a>
+      </div>
+     </li>`).join("")}</ul>
+   </section>
    <section aria-labelledby="reading-coloring-title">
-    <h2 id="reading-coloring-title" tabindex="-1" data-reading-heading>Ausmalbilder vom Birkenhof</h2>
+    <h2 id="reading-coloring-title">Birkenhof-Pakete</h2>
     <div class="read-coloring-packs">${coloringPacks.map(pack=>`
      <article class="card read-panel read-coloring">
       <img src="${pack.pdf.replace(/\.pdf$/, ".webp")}" width="360" height="509" alt="">
@@ -328,10 +362,25 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
       </div>
      </article>`).join("")}</div>
    </section>`);
+  const buttons=[...body.querySelectorAll("[data-coloring-filter]")];
+  const cards=[...body.querySelectorAll("[data-coloring-group]")];
+  for(const button of buttons)button.onclick=()=>{
+   for(const other of buttons)other.setAttribute("aria-pressed",String(other===button));
+   const filter=button.dataset.coloringFilter;
+   let visible=0;
+   for(const card of cards){
+    card.hidden=filter!=="all"&&!card.dataset.coloringGroup.split(" ").includes(filter);
+    if(!card.hidden)visible++;
+   }
+   $("#reading-coloring-count").textContent=visible+" Ausmalbilder";
+  };
   focusHeading();
  }
  function storyPage(story,page,moveFocus=false){
-  const lines=story.pages[page],last=page===story.pages.length-1,canRead=audio.available(false);
+  const lines=story.pages[page],last=page===story.pages.length-1;
+  const prepared=READING_RECORDINGS[story.id]?.[page];
+  const recording=audio.recordingAvailable()&&prepared?.text===lines.join(" ")?prepared:null;
+  const canRead=Boolean(recording)||audio.available(false);
   let playing=false;
   state.storyPages[story.id]=page;
   save();
@@ -346,6 +395,7 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
       `<option value="${value}"${storyRate===value?" selected":""}>${label}</option>`).join("")}</select>
     </label>
    </div>
+   ${recording?'<p class="small muted">KI-Vorlesestimme von Thorsten-Voice.</p>':""}
    <p class="small muted" id="reading-story-status" role="status">${canRead?"":"Du kannst die Geschichte hier selbst lesen."}</p>
    <div class="read-story-text">${lines.map((line,index)=>`<p data-reading-line="${index}">${esc(line)}</p>`).join("")}</div>
    <div class="row read-actions">
@@ -379,9 +429,11 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
    player.textContent="Stopp";
    rate.disabled=true;
    status.textContent="";
-   const spoken=await audio.play(lines,(_,index)=>{
+   const onCue=(_,index)=>{
     if(token===listenToken&&live())markLine(index);
-   },{rate:storyRate});
+   };
+   const spoken=recording?await audio.playRecording(recording,onCue,{rate:storyRate}):
+    await audio.play(lines,onCue,{rate:storyRate});
    if(token!==listenToken||!live())return;
    settlePlayback();
    if(!spoken)status.textContent="Die Seite konnte gerade nicht vorgelesen werden. Du kannst sie selbst lesen.";
