@@ -93,7 +93,7 @@ const inputFor=(a,bad=false)=>{
  assert.equal(sequences.size,12);
  assert.equal(new Set(reading.READING_STORIES.map(story=>story.id)).size,7);
  assert.equal(reading.HORSE_STORIES.length,3);
- for(const story of reading.HORSE_STORIES){
+ for(const story of reading.READING_STORIES){
   assert(reading.validReading({...reading.freshReading(),storyPages:{[story.id]:story.pages.length-1}}));
   const recordings=reading.READING_RECORDINGS[story.id];
   assert.equal(recordings.length,story.pages.length);
