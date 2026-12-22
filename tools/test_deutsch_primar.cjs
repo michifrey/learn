@@ -33,7 +33,7 @@ const readingContext=vm.createContext({setTimeout,clearTimeout,AbortController})
 for(const file of ['reading-stories','reading-model','reading-audio']){
  vm.runInContext(fs.readFileSync(path.join(root,'assets',file+'.js'),'utf8').replace(/^import .*;\n/gm,'').replace(/export /g,''),readingContext);
 }
-const reading=vm.runInContext('({READING_UNITS,READING_STORIES,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices,readingVoice,createReadingPlayer})',readingContext);
+const reading=vm.runInContext('({READING_UNITS,READING_STORIES,HORSE_STORIES,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices,readingVoice,createReadingPlayer})',readingContext);
 const metas=index.themen.filter(t=>t.deutschPrimarPaket);
 assert.deepEqual(metas.map(t=>t.klasse),[1,2,2,3]);
 assert.equal(new Set(metas.map(t=>t.datei)).size,3);
@@ -91,7 +91,11 @@ const inputFor=(a,bad=false)=>{
  }
  assert.equal(carpetIds.size,12);
  assert.equal(sequences.size,12);
- assert.equal(new Set(reading.READING_STORIES.map(story=>story.id)).size,4);
+ assert.equal(new Set(reading.READING_STORIES.map(story=>story.id)).size,7);
+ assert.equal(reading.HORSE_STORIES.length,3);
+ for(const story of reading.HORSE_STORIES){
+  assert(reading.validReading({...reading.freshReading(),storyPages:{[story.id]:story.pages.length-1}}));
+ }
  for(const story of reading.READING_STORIES)assert(story.pages.length>1&&story.pages.every(page=>page.length>0));
  let now=10;const clock=reading.startReadingClock(()=>now);
  now=410;clock.pause();now=1110;assert.equal(clock.read(),400);

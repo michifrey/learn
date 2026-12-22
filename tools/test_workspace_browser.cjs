@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),http=require('node:http'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg'};
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.pdf':'application/pdf'};
 const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http://localhost'),file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));if(!file.startsWith(root+path.sep)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return;}res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);}catch{res.writeHead(404);res.end();}});
 (async()=>{
  let browser;
@@ -515,7 +515,7 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#reading-overview').click();
    await page.locator('[data-reading-unit="silben-v1"]').click();
    await page.locator('#reading-listening').click();
-   const gaps=await page.evaluate(async()=>{const {READING_UNITS}=await import('./assets/reading-model.js?v=2');return READING_UNITS[0].gaps;});
+   const gaps=await page.evaluate(async()=>{const {READING_UNITS}=await import('./assets/reading-model.js?v=3');return READING_UNITS[0].gaps;});
    for(const [before,answer,after,other] of gaps){
     assert(await page.locator('#reading-sentence').isHidden());
     assert(await page.locator('[data-reading-word]').first().isDisabled());
@@ -537,8 +537,23 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#reading-overview').click();
    await page.getByRole('link',{name:'Lesebibliothek'}).click();
    await check('learn','trainieren','Lesebibliothek');
-   assert.equal(await page.locator('.read-shelf li').count(),4);
-   assert.equal(await page.locator('.read-book-tips li').count(),6);
+   assert.equal(await page.locator('.read-shelf li').count(),7);
+   assert.equal(await page.locator('[aria-labelledby="reading-horse-tips-title"] li').count(),4);
+   assert.equal(await page.locator('[aria-labelledby="reading-tips-title"] li').count(),6);
+   await page.locator('.read-shelf a[href$="/pony-mohn-v1"]').click();
+   await page.getByRole('heading',{name:'Ein Pony namens Mohn'}).waitFor();
+   await page.getByRole('link',{name:'Ausmalbilder zu den Pferdegeschichten'}).click();
+   await check('learn','trainieren','Ausmalbilder');
+   const categories=page.getByRole('navigation',{name:'Lesebibliothek'});
+   assert.equal(await categories.getByRole('link',{name:'Ausmalbilder'}).getAttribute('aria-current'),'page');
+   await page.waitForFunction(()=>document.querySelector('.read-coloring img')?.naturalWidth>0);
+   const [coloringDownload]=await Promise.all([
+    page.waitForEvent('download'),page.getByRole('link',{name:'Ausmalbilder herunterladen'}).click()
+   ]);
+   assert.equal(coloringDownload.suggestedFilename(),'Birkenhof-Ausmalbilder.pdf');
+   assert(fs.readFileSync(await coloringDownload.path()).subarray(0,5).equals(Buffer.from('%PDF-')));
+   await categories.getByRole('link',{name:'Geschichten'}).click();
+   await check('learn','trainieren','Lesebibliothek');
    const storyLink=page.locator('.read-shelf a[href$="/rabe-und-fuchs-v1"]');
    await storyLink.click();
    await page.locator('#reading-story-title').waitFor({state:'visible'});

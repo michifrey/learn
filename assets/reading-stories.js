@@ -1,3 +1,39 @@
+export const HORSE_COLORING_PDF="content/lesen/Birkenhof-Ausmalbilder.pdf";
+
+export const HORSE_STORIES=[
+ {
+  id:"pony-mohn-v1",title:"Ein Pony namens Mohn",level:"Kurzer Text",
+  description:"Mara lernt auf dem Birkenhof ein Pony kennen.",
+  pages:[
+   ["Mara ist auf dem Birkenhof.","Da steht ein Pony an der Stalltür.","Es heisst Mohn."],
+   ["Mara bleibt neben Mohn stehen.","Sie hält ihm die Hand hin.","Mohn schnuppert kurz."],
+   ["Mara nimmt eine weiche Bürste.","Sie putzt Mohns Fell.","Mohn steht ganz ruhig."],
+   ["Bald ist das Fell sauber.","Ein bisschen Staub klebt nun an Maras Hose.","Mara lacht und klopft ihn ab."]
+  ]
+ },
+ {
+  id:"schal-am-zaun-v1",title:"Der Schal am Zaun",level:"Kurze Geschichte",
+  description:"Eren hat seinen Schal verloren. Auf dem Birkenhof entdeckt er etwas am Zaun.",
+  pages:[
+   ["Auf dem Birkenhof weht ein kühler Wind.","Eren greift nach seinem Schal.","Doch sein Hals ist frei."],
+   ["Er schaut im Stall nach und sucht bei der Bank.","Dort findet er nur einen leeren Eimer.","Da hört er ein Schnauben von der Weide."],
+   ["Mohn steht beim Zaun und streckt den Kopf vor.","Am Pfosten zappelt etwas mit Streifen.","Eren erkennt die Farben seines Schals."],
+   ["Eine Franse hängt an einem Holzsplitter.","Eren löst sie vorsichtig und wickelt sich den Schal um den Hals.","Auf dem Rückweg hält er das Ende gut fest."]
+  ]
+ },
+ {
+  id:"klappern-am-stall-v1",title:"Das Klappern am Stall",level:"Längere Geschichte",
+  description:"Als es auf dem Birkenhof dunkel wird, hören Mara und Eren ein seltsames Geräusch.",
+  pages:[
+   ["Über dem Birkenhof steht schon der Mond.","Mara und Eren helfen der Hofbesitzerin beim Aufräumen.","Gerade als Mara ihre Jacke holt, klappert es draussen am Stall."],
+   ["Eren hält inne und lauscht.","Für einen Moment ist alles still, dann kommt das Klappern zurück.","Die Hofbesitzerin kommt mit ihnen hinaus, und Eren leuchtet mit der Taschenlampe auf den Weg."],
+   ["Mohn schaut über die halbe Stalltür.","Als das Geräusch wieder ertönt, spitzt das Pony die Ohren.","Mara entdeckt einen Blecheimer, der auf der Seite liegt."],
+   ["Bei jedem Windstoss rollt der Eimer ein Stück gegen die Wand.","Mara hebt ihn am Henkel hoch und trägt ihn in den Schuppen.","Jetzt hören die beiden nur noch, wie Mohn leise auf seinem Heu kaut."],
+   ["Auf dem Heimweg klappert es plötzlich noch einmal.","Eren zieht seine Jacke aus und schüttelt sie leicht.","Diesmal sind es nur seine Schlüssel, und beide müssen lachen."]
+  ]
+ }
+];
+
 export const READING_STORIES=[
  {
   id:"rabe-und-fuchs-v1",title:"Der Rabe und der Fuchs",level:"Kurzer Text",
@@ -45,7 +81,15 @@ export const READING_STORIES=[
    ["Oben liegt frisches Heu.","Durch eine kleine Öffnung sieht Heidi weit ins Tal hinunter.","Hier oben möchte sie schlafen."],
    ["Der Grossvater hilft ihr, aus dem Heu ein Bett zu machen.","Am Abend kuschelt sich Heidi hinein.","Die Hütte ist still, und draussen wird es langsam dunkel."]
   ]
- }
+ },
+ ...HORSE_STORIES
+];
+
+export const HORSE_BOOK_TIPS=[
+ {title:"Bibi & Tina – Die grosse Pony-Party",note:"Kurzes Erstlesebuch · Antolin-Quiz ab Klasse 1",url:"https://antolin.westermann.de/all/bookdetail.jsp?book_id=128316"},
+ {title:"Wendy 2 – Freundschaft für immer",note:"Erstlesebuch zum Film · Antolin-Quiz ab Klasse 3",url:"https://antolin.westermann.de/all/bookdetail.jsp?book_id=150980"},
+ {title:"Ponyherz – Anni findet ein Pony",note:"Band 1 · Antolin-Quiz ab Klasse 3",url:"https://antolin.westermann.de/all/bookdetail.jsp?book_id=122107"},
+ {title:"Wendy – Spuk im Wald",note:"Reiterhof-Abenteuer · Antolin-Quiz ab Klasse 5",url:"https://antolin.westermann.de/all/bookdetail.jsp?book_id=64272"}
 ];
 
 export const READING_BOOK_TIPS=[

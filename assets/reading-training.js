@@ -1,11 +1,15 @@
-import {READING_KEY,READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices} from "./reading-model.js?v=2";
+import {READING_KEY,READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices} from "./reading-model.js?v=3";
 import {createReadingPlayer} from "./reading-audio.js?v=2";
-import {READING_STORIES,READING_BOOK_TIPS} from "./reading-stories.js?v=1";
+import {READING_STORIES,READING_BOOK_TIPS,HORSE_STORIES,HORSE_BOOK_TIPS,HORSE_COLORING_PDF} from "./reading-stories.js?v=2";
 
 const libraryRoute="#/training/lesen/bibliothek";
+const coloringRoute=libraryRoute+"/ausmalbilder";
 
 export function renderReadingTraining(root,{esc,store,stillHere,library=false,storyId}){
- document.title=(library?"Lesebibliothek":"Lesetraining")+" · Learn";
+ const coloring=library&&storyId==="ausmalbilder";
+ const story=library?READING_STORIES.find(entry=>entry.id===storyId):null;
+ const title=coloring?"Ausmalbilder":library?"Lesebibliothek":"Lesetraining";
+ document.title=title+" · Learn";
  const saved=store.get(READING_KEY,null),state=validReading(saved)?structuredClone(saved):freshReading();
  const audio=createReadingPlayer();
  state.storyPages??={};
@@ -14,12 +18,16 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
  root.innerHTML=`
   <div class="read-app" data-reading-size="${state.size}" data-reading-spacing="${state.spacing}">
    ${library?'<a class="back" href="#/training/lesen">‹ Leseserie</a>':'<a class="back" href="#/trainieren">‹ Training</a>'}
-   <header class="experiment-heading"><h1>${library?"Lesebibliothek":"Lesetraining"}</h1>
-    <p>${library?"Lies eine Geschichte oder lass sie dir vorlesen.":"Kurze Einheiten zum lauten Lesen und Zuhören."}</p></header>
-   <details class="read-settings"><summary>Leseansicht einstellen</summary><div class="read-setting-options">
+   <header class="experiment-heading"><h1>${title}</h1>
+    ${coloring?"":`<p>${library?"Lies eine Geschichte oder lass sie dir vorlesen.":"Kurze Einheiten zum lauten Lesen und Zuhören."}</p>`}</header>
+   ${library&&!story?`<nav class="row read-actions read-library-nav" aria-label="Lesebibliothek">
+    <a class="btn${coloring?" btn--ghost":""}" href="${libraryRoute}"${coloring?"":' aria-current="page"'}>Geschichten</a>
+    <a class="btn${coloring?"":" btn--ghost"}" href="${coloringRoute}"${coloring?' aria-current="page"':""}>Ausmalbilder</a>
+   </nav>`:""}
+   ${coloring?"":`<details class="read-settings"><summary>Leseansicht einstellen</summary><div class="read-setting-options">
     <label>Schriftgrösse<select data-reading-pref="size"><option value="normal">Standard</option><option value="large"${state.size==="large"?" selected":""}>Grösser</option></select></label>
     <label>Abstände<select data-reading-pref="spacing"><option value="normal">Standard</option><option value="wide"${state.spacing==="wide"?" selected":""}>Weiter</option></select></label>
-   </div></details>
+   </div></details>`}
    <div data-reading-content></div>
   </div>`;
  const app=root.querySelector(".read-app"),body=app.querySelector("[data-reading-content]"),$=selector=>body.querySelector(selector);
@@ -253,27 +261,54 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
   });
   focusHeading();
  }
- function libraryShelf(){
-  changeScreen("shelf",`
-   <section aria-labelledby="reading-shelf-title">
-    <h2 id="reading-shelf-title" tabindex="-1" data-reading-heading>Geschichten in Learn</h2>
-    <ul class="read-shelf">${READING_STORIES.map(story=>{
+ function storyCards(stories){
+  return `<ul class="read-shelf">${stories.map(story=>{
      const resume=state.storyPages[story.id]??0;
      const action=resume>0?"Weiterlesen auf Seite "+(resume+1):"Geschichte öffnen";
      return `<li class="card">
       <p class="small muted">${esc(story.level)}</p><h3>${esc(story.title)}</h3><p>${esc(story.description)}</p>
       <a class="btn btn--ghost" href="${libraryRoute}/${story.id}" aria-label="${esc(action+", "+story.title)}">${esc(action)}</a>
      </li>`;
-    }).join("")}</ul>
+    }).join("")}</ul>`;
+ }
+ function bookLinks(books){
+  return `<ul>${books.map(book=>`<li>
+     <a href="${esc(book.url)}" target="_blank" rel="noopener noreferrer">${esc(book.title)}</a>
+     <span class="small muted">${esc(book.note)}</span>
+    </li>`).join("")}</ul>`;
+ }
+ function libraryShelf(){
+  changeScreen("shelf",`
+   <section aria-labelledby="reading-horse-title">
+    <h2 id="reading-horse-title" tabindex="-1" data-reading-heading>Pferdegeschichten vom Birkenhof</h2>
+    ${storyCards(HORSE_STORIES)}
+   </section>
+   <section class="card read-panel read-book-tips" aria-labelledby="reading-horse-tips-title">
+    <h2 id="reading-horse-tips-title">Pferdebücher mit Antolin-Quiz</h2>
+    ${bookLinks(HORSE_BOOK_TIPS)}
+   </section>
+   <section aria-labelledby="reading-shelf-title">
+    <h2 id="reading-shelf-title">Weitere Geschichten</h2>
+    ${storyCards(READING_STORIES.filter(entry=>!HORSE_STORIES.includes(entry)))}
    </section>
    <section class="card read-panel read-book-tips" aria-labelledby="reading-tips-title">
     <h2 id="reading-tips-title">Buchtipps</h2>
-    <ul>${READING_BOOK_TIPS.map(book=>`<li>
-     <a href="${esc(book.url)}" target="_blank" rel="noopener noreferrer">${esc(book.title)}</a>
-     <span class="small muted">${esc(book.note)}</span>
-    </li>`).join("")}</ul>
+    ${bookLinks(READING_BOOK_TIPS)}
     <p class="small">Bei <a href="https://www.amira-lesen.de/" target="_blank" rel="noopener noreferrer">AMIRA</a> findest du Geschichten zum Lesen und Zuhören.
      Auf <a href="https://antolin.westermann.de/" target="_blank" rel="noopener noreferrer">Antolin</a> findest du Buchquiz und kannst dein bestehendes Konto nutzen.</p>
+   </section>`);
+  focusHeading();
+ }
+ function coloringShelf(){
+  changeScreen("coloring",`
+   <section class="card read-panel read-coloring" aria-labelledby="reading-coloring-title">
+    <img src="content/lesen/Birkenhof-Ausmalbilder.webp" width="360" height="509" alt="Ausmalmotiv mit Mara und Pony Mohn vor dem Stall">
+    <div>
+     <h2 id="reading-coloring-title" tabindex="-1" data-reading-heading>Ausmalbilder vom Birkenhof</h2>
+     <p>Drei detailreiche Pferdemotive für Kinder von 8 bis 11 Jahren. Zu jeder Geschichte gibt es ein Bild.</p>
+     <a class="btn" href="${HORSE_COLORING_PDF}" download>Ausmalbilder herunterladen</a>
+     <p class="small muted">PDF · 3 Seiten im A4-Format</p>
+    </div>
    </section>`);
   focusHeading();
  }
@@ -299,8 +334,9 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
     <button class="btn btn--ghost" id="reading-story-prev"${page===0?" disabled":""}>Zurückblättern</button>
     ${last?`<a class="btn" href="${libraryRoute}">Zur Bibliothek</a>`:'<button class="btn" id="reading-story-next">Weiterblättern</button>'}
    </div>
-   <footer class="small muted read-story-source">${esc(story.credit)}.
-    <a href="${esc(story.source)}" target="_blank" rel="noopener noreferrer">Original öffnen</a>
+   <footer class="small muted read-story-source">${story.source?
+    `${esc(story.credit)}. <a href="${esc(story.source)}" target="_blank" rel="noopener noreferrer">Original öffnen</a>`:
+    `<a href="${coloringRoute}">Ausmalbilder zu den Pferdegeschichten</a>`}
    </footer>
   </article>`);
   const player=$("#reading-story-play"),rate=$("#reading-story-rate"),status=$("#reading-story-status");
@@ -338,8 +374,8 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
  }
  const visibility=()=>{if(document.hidden)setPaused(true);};
  document.addEventListener("visibilitychange",visibility);
- const story=library?READING_STORIES.find(entry=>entry.id===storyId):null;
- if(story)storyPage(story,state.storyPages[story.id]??0,true);
+ if(coloring)coloringShelf();
+ else if(story)storyPage(story,state.storyPages[story.id]??0,true);
  else if(library)libraryShelf();
  else overview();
  return ()=>{
