@@ -123,5 +123,154 @@ export const READING_RECORDINGS={
       ],
       "text": "Auf dem Heimweg klappert es plötzlich noch einmal. Eren zieht seine Jacke aus und schüttelt sie leicht. Diesmal sind es nur seine Schlüssel, und beide müssen lachen."
     }
+  ],
+  "rabe-und-fuchs-v1": [
+    {
+      "src": "content/lesen/vorlesen/rabe-und-fuchs-v1/seite-1.mp3",
+      "cues": [
+        0.0,
+        1.776,
+        3.767
+      ],
+      "text": "Ein Rabe sitzt auf einem Ast. Er hält ein Stück Käse im Schnabel. Ein Fuchs riecht den Käse und bleibt unter dem Baum stehen."
+    },
+    {
+      "src": "content/lesen/vorlesen/rabe-und-fuchs-v1/seite-2.mp3",
+      "cues": [
+        0.0,
+        2.702,
+        4.276
+      ],
+      "text": "«Was für schöne Federn du hast!», ruft der Fuchs. «Kannst du auch so schön singen?» Der Rabe hebt den Kopf und öffnet den Schnabel."
+    },
+    {
+      "src": "content/lesen/vorlesen/rabe-und-fuchs-v1/seite-3.mp3",
+      "cues": [
+        0.0,
+        1.771,
+        4.153
+      ],
+      "text": "Der Käse fällt ins Gras. Der Fuchs schnappt ihn und läuft davon. Jetzt weiss der Rabe, warum der Fuchs so freundlich war."
+    }
+  ],
+  "suesser-brei-v1": [
+    {
+      "src": "content/lesen/vorlesen/suesser-brei-v1/seite-1.mp3",
+      "cues": [
+        0.0,
+        2.55,
+        4.972
+      ],
+      "text": "Ein Kind lebt mit seiner Mutter in einem kleinen Haus. Eines Tages haben die beiden nichts zu essen. Im Wald schenkt eine alte Frau dem Kind einen besonderen Topf."
+    },
+    {
+      "src": "content/lesen/vorlesen/suesser-brei-v1/seite-2.mp3",
+      "cues": [
+        0.0,
+        2.958,
+        5.061,
+        7.475
+      ],
+      "text": "«Töpfchen, koche!», sagt das Kind zu Hause. Schon blubbert süsser Brei im Topf. «Töpfchen, steh!», sagt das Kind. Da hält der Topf an."
+    },
+    {
+      "src": "content/lesen/vorlesen/suesser-brei-v1/seite-3.mp3",
+      "cues": [
+        0.0,
+        2.165,
+        5.303
+      ],
+      "text": "Später ist die Mutter allein daheim. Sie lässt den Topf kochen und isst eine Schale voll Brei. Doch sie hat vergessen, wie sie ihn anhalten kann."
+    },
+    {
+      "src": "content/lesen/vorlesen/suesser-brei-v1/seite-4.mp3",
+      "cues": [
+        0.0,
+        2.557,
+        6.042,
+        7.982
+      ],
+      "text": "Der Brei läuft über den Tisch und zur Tür hinaus. «Töpfchen, steh!», ruft das Kind, als es zurückkommt. Endlich hört der Topf auf zu kochen. Wer ins Dorf will, muss sich erst einen Weg durch den Brei löffeln."
+    }
+  ],
+  "stadtmusikanten-v1": [
+    {
+      "src": "content/lesen/vorlesen/stadtmusikanten-v1/seite-1.mp3",
+      "cues": [
+        0.0,
+        2.9,
+        4.488,
+        8.059
+      ],
+      "text": "Ein alter Esel macht sich auf den Weg nach Bremen. Dort will er Musik machen. Auf dem Weg begegnet er einem Hund, einer Katze und einem Hahn. Alle drei wollen mit."
+    },
+    {
+      "src": "content/lesen/vorlesen/stadtmusikanten-v1/seite-2.mp3",
+      "cues": [
+        0.0,
+        3.033,
+        4.673,
+        7.822
+      ],
+      "text": "Als es dunkel wird, leuchtet zwischen den Bäumen ein Fenster. Die Tiere schauen hinein. In der Stube sitzen Räuber an einem reich gedeckten Tisch. Die vier sind hungrig und haben einen Plan."
+    },
+    {
+      "src": "content/lesen/vorlesen/stadtmusikanten-v1/seite-3.mp3",
+      "cues": [
+        0.0,
+        1.882,
+        6.094,
+        9.303
+      ],
+      "text": "Der Esel stellt sich ans Fenster. Der Hund klettert auf seinen Rücken, die Katze auf den Hund und der Hahn ganz nach oben. Alle vier machen gleichzeitig so viel Lärm, wie sie können. Die Räuber erschrecken und rennen in den Wald."
+    },
+    {
+      "src": "content/lesen/vorlesen/stadtmusikanten-v1/seite-4.mp3",
+      "cues": [
+        0.0,
+        2.473,
+        4.428,
+        6.63
+      ],
+      "text": "Die Tiere essen sich satt und schlafen ein. In der Nacht kommt ein Räuber zurück. Im Dunkeln wecken seine Schritte die Tiere. Der Hund bellt, der Esel tritt aus, die Katze kratzt und der Hahn kräht."
+    },
+    {
+      "src": "content/lesen/vorlesen/stadtmusikanten-v1/seite-5.mp3",
+      "cues": [
+        0.0,
+        3.924,
+        6.973
+      ],
+      "text": "Der Räuber läuft weg und keiner seiner Freunde traut sich mehr zum Haus. Den vier Tieren gefällt es dort so gut, dass sie bleiben. Bis nach Bremen sind sie nie gekommen."
+    }
+  ],
+  "heidi-v1": [
+    {
+      "src": "content/lesen/vorlesen/heidi-v1/seite-1.mp3",
+      "cues": [
+        0.0,
+        2.303,
+        5.165
+      ],
+      "text": "Heidi kommt zur Hütte ihres Grossvaters. Sie sieht sich in der Hütte um und entdeckt eine Leiter. Neugierig steigt sie hinauf."
+    },
+    {
+      "src": "content/lesen/vorlesen/heidi-v1/seite-2.mp3",
+      "cues": [
+        0.0,
+        1.492,
+        4.568
+      ],
+      "text": "Oben liegt frisches Heu. Durch eine kleine Öffnung sieht Heidi weit ins Tal hinunter. Hier oben möchte sie schlafen."
+    },
+    {
+      "src": "content/lesen/vorlesen/heidi-v1/seite-3.mp3",
+      "cues": [
+        0.0,
+        3.123,
+        5.168
+      ],
+      "text": "Der Grossvater hilft ihr, aus dem Heu ein Bett zu machen. Am Abend kuschelt sich Heidi hinein. Die Hütte ist still, und draussen wird es langsam dunkel."
+    }
   ]
 };

@@ -532,7 +532,7 @@ async function route() {
     }
     else if (a === "training" && b === "lesen") {
       const readingHash = location.hash;
-      const { renderReadingTraining } = await import("./reading-training.js?v=5");
+      const { renderReadingTraining } = await import("./reading-training.js?v=6");
       const stillHere = () => location.hash === readingHash;
       if (stillHere()) disposeReading = renderReadingTraining(view, { esc, store, stillHere, library: c === "bibliothek", storyId: d });
     }

@@ -577,6 +577,18 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    const storyLink=page.locator('.read-shelf a[href$="/rabe-und-fuchs-v1"]');
    await storyLink.click();
    await page.locator('#reading-story-title').waitFor({state:'visible'});
+   await page.getByText('KI-Vorlesestimme von Thorsten-Voice.').waitFor();
+   if(width===1440){
+    await page.locator('#reading-story-rate').selectOption('0.7');
+    await page.getByRole('button',{name:'Seite vorlesen'}).click();
+    await page.locator('[data-reading-line="1"][aria-current="true"]').waitFor();
+    await page.getByRole('button',{name:'Stopp'}).click();
+    assert.equal(await page.locator('[data-reading-line][aria-current]').count(),0);
+   }
+   await page.evaluate(()=>{window.Audio=undefined;});
+   await page.getByRole('link',{name:'Alle Geschichten'}).click();
+   await storyLink.click();
+   await page.locator('#reading-story-title').waitFor({state:'visible'});
    assert.equal(await page.locator('.read-app').getAttribute('data-reading-size'),'large');
    const firstPage=await page.locator('[data-reading-line]').allTextContents();
    await page.locator('#reading-story-rate').selectOption('0.7');

@@ -1,6 +1,6 @@
 import {READING_KEY,READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices} from "./reading-model.js?v=3";
 import {createReadingPlayer} from "./reading-audio.js?v=3";
-import {READING_RECORDINGS} from "./reading-recordings.js?v=1";
+import {READING_RECORDINGS} from "./reading-recordings.js?v=2";
 import {READING_STORIES,READING_BOOK_TIPS,HORSE_STORIES,HORSE_BOOK_TIPS,HORSE_COLORING_PDF} from "./reading-stories.js?v=2";
 
 const libraryRoute="#/training/lesen/bibliothek";
