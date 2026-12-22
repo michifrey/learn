@@ -17,9 +17,9 @@ export const READING_STORIES=[
   source:"https://de.wikisource.org/wiki/Der_s%C3%BC%C3%9Fe_Brei_(1857)",
   pages:[
    ["Ein Kind lebt mit seiner Mutter in einem kleinen Haus.","Eines Tages haben die beiden nichts zu essen.","Im Wald schenkt eine alte Frau dem Kind einen besonderen Topf."],
-   ["«Töpfchen, koche!», sagt das Kind zu Hause.","Schon blubbert süsser Brei im Topf.","Das Kind sagt «Töpfchen, steh!».","Da hält der Topf an."],
+   ["«Töpfchen, koche!», sagt das Kind zu Hause.","Schon blubbert süsser Brei im Topf.","«Töpfchen, steh!», sagt das Kind.","Da hält der Topf an."],
    ["Später ist die Mutter allein daheim.","Sie lässt den Topf kochen und isst eine Schale voll Brei.","Doch sie hat vergessen, wie sie ihn anhalten kann."],
-   ["Der Brei läuft über den Tisch und zur Tür hinaus.","Da kommt das Kind zurück und ruft «Töpfchen, steh!».","Endlich hört der Topf auf zu kochen.","Wer ins Dorf will, muss sich erst einen Weg durch den Brei löffeln."]
+   ["Der Brei läuft über den Tisch und zur Tür hinaus.","«Töpfchen, steh!», ruft das Kind, als es zurückkommt.","Endlich hört der Topf auf zu kochen.","Wer ins Dorf will, muss sich erst einen Weg durch den Brei löffeln."]
   ]
  },
  {

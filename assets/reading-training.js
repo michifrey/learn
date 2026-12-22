@@ -284,8 +284,8 @@ export function renderReadingTraining(root,{esc,store,stillHere,library=false,st
   save();
   changeScreen("story",`<article class="card read-panel read-book" aria-labelledby="reading-story-title">
    <a class="back" href="${libraryRoute}">‹ Alle Geschichten</a>
-   <h2 id="reading-story-title" tabindex="-1" data-reading-heading>${esc(story.title)}</h2>
-   <p class="small muted">Seite ${page+1} von ${story.pages.length}</p>
+   <h2 id="reading-story-title" aria-describedby="reading-story-page" tabindex="-1" data-reading-heading>${esc(story.title)}</h2>
+   <p id="reading-story-page" class="small muted">Seite ${page+1} von ${story.pages.length}</p>
    <div class="row read-actions read-story-player"${canRead?"":" hidden"}>
     <button class="btn" id="reading-story-play">Seite vorlesen</button>
     <label class="read-picker">Vorlesetempo
