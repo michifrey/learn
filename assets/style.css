@@ -1069,6 +1069,11 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 .read-story-text p{margin:.16em 0;padding:.25em .35em .25em .5em;border-inline-start:3px solid transparent}
 .read-story-text [aria-current]{background:var(--surface-2);border-inline-start-color:var(--accent);border-radius:6px}
 .read-story-source{margin-top:18px}
+.read-library-nav{margin:0 0 16px}
+.read-coloring-packs{display:grid;gap:12px}
+.read-coloring{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px;align-items:center}
+.read-coloring img{display:block;width:100%;height:auto;max-width:180px;border:1px solid var(--border);border-radius:8px;background:white}
+@media(max-width:480px){.read-coloring{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.read-unit-parts,.read-shelf,.read-book-tips ul{grid-template-columns:minmax(0,1fr)}.read-carpet{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:400px){.read-carpet{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lab-mode-links{flex-wrap:wrap;margin:0 0 12px}

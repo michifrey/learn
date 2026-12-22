@@ -532,7 +532,7 @@ async function route() {
     }
     else if (a === "training" && b === "lesen") {
       const readingHash = location.hash;
-      const { renderReadingTraining } = await import("./reading-training.js?v=2");
+      const { renderReadingTraining } = await import("./reading-training.js?v=4");
       const stillHere = () => location.hash === readingHash;
       if (stillHere()) disposeReading = renderReadingTraining(view, { esc, store, stillHere, library: c === "bibliothek", storyId: d });
     }
@@ -619,7 +619,7 @@ async function route() {
       await renderParent(view,{esc,store,topics:INDEX.themen,loadTopic,profileLabel,topicMatchesProfile,review,planner,stillHere:()=>parseHash()[0]==="eltern"});
     }
     else if (a === "sicherung") {
-      const {renderBackup}=await import("./profile-backup.js?v=12");
+      const {renderBackup}=await import("./profile-backup.js?v=13");
       if(parseHash()[0]!=="sicherung")return;
       renderBackup(view,{esc,store,stillHere:()=>parseHash()[0]==="sicherung"});
     }

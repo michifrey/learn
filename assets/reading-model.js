@@ -1,4 +1,4 @@
-import {READING_STORIES} from "./reading-stories.js?v=1";
+import {READING_STORIES} from "./reading-stories.js?v=2";
 
 /* Versioned syllable sequences keep timing comparisons tied to the same text and order. */
 export const READING_KEY="lesen:v1";
