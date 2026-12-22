@@ -541,8 +541,8 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    assert.equal(await page.locator('[aria-labelledby="reading-horse-tips-title"] li').count(),4);
    assert.equal(await page.locator('[aria-labelledby="reading-tips-title"] li').count(),6);
    await page.locator('.read-shelf a[href$="/pony-mohn-v1"]').click();
-   await page.getByRole('heading',{name:'Ein Pony namens Mohn'}).waitFor();
-   assert(await page.getByText('KI-Vorlesestimme von Thorsten-Voice.').isVisible());
+   await page.locator('#reading-story-title').filter({hasText:'Ein Pony namens Mohn'}).waitFor();
+   await page.getByText('KI-Vorlesestimme von Thorsten-Voice.').waitFor();
    assert.equal(await page.locator('#reading-story-rate').inputValue(),'0.85');
    await page.getByRole('button',{name:'Seite vorlesen'}).click();
    await page.locator('[data-reading-line="0"][aria-current="true"]').waitFor();
