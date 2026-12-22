@@ -441,12 +441,16 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    assert.equal(await page.locator('img[src*="steckbrief-"]').count(),8);
    await page.goto(origin+'/#/t/deutsch-blitzlesen-1/lernen');
    await page.evaluate(()=>{
-    window.readingClockTest=0;window.readingAudioTrace=[];
+    window.readingClockTest=0;window.readingAudioTrace=[];window.readingAudioRates=[];
     Object.defineProperty(performance,'now',{configurable:true,value:()=>window.readingClockTest});
     Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,writable:true,value:class{constructor(text){this.text=text;}}});
     Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
      getVoices:()=>[{lang:'de-CH',localService:true}],cancel(){},
-     speak(utterance){window.readingAudioTrace.push(utterance.text);queueMicrotask(()=>utterance.onend?.());}
+     speak(utterance){
+      window.readingAudioTrace.push(utterance.text);
+      window.readingAudioRates.push(utterance.rate);
+      if(!window.readingHoldSpeech)queueMicrotask(()=>utterance.onend?.());
+     }
     }});
     window.AudioContext=class{
      state='running';currentTime=0;destination={};
@@ -487,8 +491,31 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    await page.locator('#reading-pause').click();
    assert.equal(await page.locator('#reading-clock').textContent(),'0:00,7');
    await page.locator('#reading-unit-menu').click();
+   assert.equal(await page.locator('#reading-carpet-select option').count(),4);
+   await page.locator('#reading-carpet-select').selectOption('silben-p-t-k-v1');
+   assert(!(await page.locator('#reading-ghost-info').textContent()).includes('0:04,0'));
+   await page.locator('#reading-start').click();
+   assert.equal((await page.locator('[data-reading-cell="0"]').textContent()).trim(),'pa');
+   assert.equal(await page.locator('[data-ghost]').count(),0);
+   for(let i=0;i<count;i++){
+    await page.evaluate(()=>{window.readingClockTest+=500;});
+    await page.locator('#reading-next').click();
+   }
+   assert((await page.locator('.read-times').textContent()).includes('0:08,0'));
+   await page.locator('#reading-unit-menu').click();
+   assert((await page.locator('#reading-ghost-info').textContent()).includes('0:08,0'));
+   await page.locator('#reading-carpet-select').selectOption('silben-v1');
+   assert((await page.locator('#reading-ghost-info').textContent()).includes('0:04,0'));
+   await page.locator('#reading-overview').click();
+   await page.locator('[data-reading-unit="woerter-v1"]').click();
+   await page.locator('#reading-carpet-select').selectOption('woerter-kueche-v1');
+   await page.locator('#reading-start').click();
+   await check('learn','trainieren','Lesetraining');
+   await page.locator('#reading-unit-menu').click();
+   await page.locator('#reading-overview').click();
+   await page.locator('[data-reading-unit="silben-v1"]').click();
    await page.locator('#reading-listening').click();
-   const gaps=await page.evaluate(async()=>{const {READING_UNITS}=await import('./assets/reading-model.js?v=1');return READING_UNITS[0].gaps;});
+   const gaps=await page.evaluate(async()=>{const {READING_UNITS}=await import('./assets/reading-model.js?v=2');return READING_UNITS[0].gaps;});
    for(const [before,answer,after,other] of gaps){
     assert(await page.locator('#reading-sentence').isHidden());
     assert(await page.locator('[data-reading-word]').first().isDisabled());
@@ -506,7 +533,39 @@ const server=http.createServer((req,res)=>{try{const url=new URL(req.url,'http:/
    const readingProgress=await page.evaluate(()=>JSON.parse(localStorage.getItem('learn:v1'))['lesen:v1']);
    assert.deepEqual(readingProgress.completed['silben-v1'],{syllables:true,listening:true});
    assert.equal(readingProgress.ghosts['silben-v1'].at(-1),4000);
+   assert.equal(readingProgress.ghosts['silben-p-t-k-v1'].at(-1),8000);
+   await page.locator('#reading-overview').click();
+   await page.getByRole('link',{name:'Lesebibliothek'}).click();
+   await check('learn','trainieren','Lesebibliothek');
+   assert.equal(await page.locator('.read-shelf li').count(),4);
+   assert.equal(await page.locator('.read-book-tips li').count(),6);
+   const storyLink=page.locator('.read-shelf a[href$="/rabe-und-fuchs-v1"]');
+   await storyLink.click();
+   await page.locator('#reading-story-title').waitFor({state:'visible'});
+   assert.equal(await page.locator('.read-app').getAttribute('data-reading-size'),'large');
+   const firstPage=await page.locator('[data-reading-line]').allTextContents();
+   await page.locator('#reading-story-rate').selectOption('0.7');
+   await page.evaluate(()=>{window.readingHoldSpeech=true;});
+   await page.locator('#reading-story-play').click();
+   assert.equal(await page.locator('[data-reading-line][aria-current]').getAttribute('data-reading-line'),'0');
+   await page.locator('#reading-story-play').click();
+   assert.equal(await page.locator('[data-reading-line][aria-current]').count(),0);
+   await page.evaluate(()=>{window.readingHoldSpeech=false;window.readingAudioTrace=[];window.readingAudioRates=[];});
+   await page.locator('#reading-story-play').click();
+   await page.getByRole('button',{name:'Seite vorlesen'}).waitFor();
+   assert.deepEqual(await page.evaluate(()=>window.readingAudioTrace),firstPage);
+   assert.deepEqual(await page.evaluate(()=>window.readingAudioRates),firstPage.map(()=>.7));
+   await page.locator('#reading-story-next').click();
+   assert((await page.locator('.read-book').textContent()).includes('Seite 2 von 3'));
+   await page.getByRole('link',{name:'Alle Geschichten'}).click();
+   await storyLink.waitFor();
+   assert.equal((await storyLink.textContent()).trim(),'Weiterlesen auf Seite 2');
    await page.evaluate(()=>{window.SpeechSynthesisUtterance=undefined;});
+   await storyLink.click();
+   await page.locator('#reading-story-title').waitFor({state:'visible'});
+   assert((await page.locator('.read-book').textContent()).includes('Seite 2 von 3'));
+   assert(await page.locator('[data-reading-line]').first().isVisible());
+   assert(await page.locator('#reading-story-play').isHidden());
    await page.goto(origin+'/#/trainieren');await check('learn','trainieren','Training');
    await page.locator('#view a[href="#/training/lesen"]').click();await check('learn','trainieren','Lesetraining');
    await page.locator('[data-reading-unit="silben-v1"]').click();

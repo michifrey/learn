@@ -34,12 +34,12 @@ export function createReadingPlayer(host=window){
   active.abort();active=null;
   speech.cancel();
  }
- function speak(text,signal,v){
+ function speak(text,signal,v,rate){
   return waitForCue(signal,10000,done=>{
    const utterance=new Voice(text);
    utterance.lang=v?.lang??"de-CH";
    if(v)utterance.voice=v;
-   utterance.rate=.85;
+   utterance.rate=rate;
    utterance.onend=()=>done(true);
    utterance.onerror=()=>done(false);
    speech.speak(utterance);
@@ -59,30 +59,30 @@ export function createReadingPlayer(host=window){
    return ()=>{oscillator.onended=null;try{oscillator.stop();}catch{}oscillator.disconnect();volume.disconnect();};
   });
  }
- const available=()=>Boolean(speech?.speak&&speech?.cancel&&Voice&&Audio);
- async function play(parts,onCue=()=>{}){
+ const available=(needsTone=true)=>Boolean(speech?.speak&&speech?.cancel&&Voice&&(!needsTone||Audio));
+ async function play(parts,onCue=()=>{},{rate=.85}={}){
   stop();
-  if(!available())return false;
+  const needsTone=parts.includes(null);
+  if(!available(needsTone))return false;
   const voices=speech.getVoices?.()??[],voice=readingVoice(voices);
   if(voices.length&&!voice)return false;
   const job=new AbortController();
   active=job;
   let ok=false;
   try{
-   const needsTone=parts.includes(null);
    let unlocked=Promise.resolve(true);
    if(needsTone){
     context??=new Audio();
     if(context.state!=="running")unlocked=Promise.resolve(context.resume()).then(()=>true,()=>false);
    }
-   for(const part of parts){
+   for(const [index,part] of parts.entries()){
     if(job.signal.aborted)return false;
     if(part==="")continue;
-    onCue(part===null?"gap":"speech");
+    onCue(part===null?"gap":"speech",index);
     const contextReady=part===null?await waitForCue(job.signal,2000,done=>{
      unlocked.then(done);return ()=>{};
     }):false;
-    const reached=part===null?contextReady&&await beep(job.signal):await speak(part,job.signal,voice);
+    const reached=part===null?contextReady&&await beep(job.signal):await speak(part,job.signal,voice,rate);
     if(!reached)return false;
    }
    ok=true;return true;

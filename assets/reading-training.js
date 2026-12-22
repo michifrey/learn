@@ -1,15 +1,21 @@
-import {READING_KEY,READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices} from "./reading-model.js?v=1";
-import {createReadingPlayer} from "./reading-audio.js?v=1";
+import {READING_KEY,READING_UNITS,freshReading,validReading,validMarks,ghostProgress,formatReadingTime,startReadingClock,readingChoices} from "./reading-model.js?v=2";
+import {createReadingPlayer} from "./reading-audio.js?v=2";
+import {READING_STORIES,READING_BOOK_TIPS} from "./reading-stories.js?v=1";
 
-export function renderReadingTraining(root,{esc,store,stillHere}){
- document.title="Lesetraining · Learn";
+const libraryRoute="#/training/lesen/bibliothek";
+
+export function renderReadingTraining(root,{esc,store,stillHere,library=false,storyId}){
+ document.title=(library?"Lesebibliothek":"Lesetraining")+" · Learn";
  const saved=store.get(READING_KEY,null),state=validReading(saved)?structuredClone(saved):freshReading();
  const audio=createReadingPlayer();
- let unit=null,timed=false,carpet=null,interval=null,listenToken=0,screen="overview";
+ state.storyPages??={};
+ let unit=null,selection=null,timed=false,carpet=null,interval=null,listenToken=0,screen="overview";
+ let storyRate=.85;
  root.innerHTML=`
   <div class="read-app" data-reading-size="${state.size}" data-reading-spacing="${state.spacing}">
-   <a class="back" href="#/trainieren">‹ Training</a>
-   <header class="experiment-heading"><h1>Lesetraining</h1><p>Kurze Einheiten zum lauten Lesen und Zuhören.</p></header>
+   ${library?'<a class="back" href="#/training/lesen">‹ Leseserie</a>':'<a class="back" href="#/trainieren">‹ Training</a>'}
+   <header class="experiment-heading"><h1>${library?"Lesebibliothek":"Lesetraining"}</h1>
+    <p>${library?"Lies eine Geschichte oder lass sie dir vorlesen.":"Kurze Einheiten zum lauten Lesen und Zuhören."}</p></header>
    <details class="read-settings"><summary>Leseansicht einstellen</summary><div class="read-setting-options">
     <label>Schriftgrösse<select data-reading-pref="size"><option value="normal">Standard</option><option value="large"${state.size==="large"?" selected":""}>Grösser</option></select></label>
     <label>Abstände<select data-reading-pref="spacing"><option value="normal">Standard</option><option value="wide"${state.spacing==="wide"?" selected":""}>Weiter</option></select></label>
@@ -43,7 +49,8 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
  function overview(moveFocus=false){
   carpet=null;
   changeScreen("overview",`<section aria-labelledby="reading-series-title">
-   <h2 id="reading-series-title" tabindex="-1" data-reading-heading>Deine Leseserie</h2>
+   <div class="read-section-heading"><h2 id="reading-series-title" tabindex="-1" data-reading-heading>Deine Leseserie</h2>
+    <a class="btn btn--ghost" href="${libraryRoute}">Lesebibliothek</a></div>
    <ol class="read-units">${READING_UNITS.map((entry,i)=>{
     const done=state.completed[entry.id]??{};
     const count=Number(!!done.syllables)+Number(!!done.listening);
@@ -54,6 +61,7 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
   </section>`);
   body.querySelectorAll("[data-reading-unit]").forEach(button=>button.onclick=()=>{
    unit=READING_UNITS.find(entry=>entry.id===button.dataset.readingUnit);
+   selection=unit.carpets[0];
    timed=false;
    unitMenu();
   });
@@ -61,15 +69,18 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
  }
  function unitMenu(){
   carpet=null;
-  const prior=state.ghosts[unit.id];
   changeScreen("unit",`<section class="card read-panel">
    <button class="link read-back" type="button" id="reading-overview">‹ Alle Einheiten</button>
    <h2 tabindex="-1" data-reading-heading>${esc(unit.name)}</h2>
    <div class="read-unit-parts">
     <section aria-labelledby="reading-carpet-label"><h3 id="reading-carpet-label">Silbenteppich</h3>
      <p>Lies von links nach rechts. Tippe nach jedem Feld auf «Gelesen».</p>
+     <label class="read-picker">Teppich wählen
+      <select id="reading-carpet-select">${unit.carpets.map(entry=>
+       `<option value="${entry.id}"${entry===selection?" selected":""}>${esc(entry.title)}</option>`).join("")}</select>
+     </label>
      <label class="read-switch"><input type="checkbox" id="reading-timed"${timed?" checked":""}> Zeit und Ghost anzeigen</label>
-     <p class="muted small" id="reading-ghost-info"${timed?"":" hidden"}>${prior?"Letzte gemessene Runde auf diesem Teppich "+formatReadingTime(prior.at(-1))+".":"Nach deiner ersten gemessenen Runde kann der Ghost dein letztes Tempo zeigen."}</p>
+     <p class="muted small" id="reading-ghost-info" hidden></p>
      <button class="btn" id="reading-start">Silbenteppich starten</button>
     </section>
     <section aria-labelledby="reading-listen-label"><h3 id="reading-listen-label">Hörlücken</h3>
@@ -77,7 +88,18 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
      <button class="btn btn--ghost" id="reading-listening">Hörlücken starten</button>
     </section>
    </div></section>`);
-  $("#reading-timed").onchange=event=>{timed=event.target.checked;$("#reading-ghost-info").hidden=!timed;};
+  function showGhostInfo(){
+   const info=$("#reading-ghost-info"),prior=state.ghosts[selection.id];
+   info.hidden=!timed;
+   info.textContent=prior?"Letzte gemessene Runde auf diesem Teppich "+formatReadingTime(prior.at(-1))+"."
+    :"Nach deiner ersten gemessenen Runde kann der Ghost dein letztes Tempo zeigen.";
+  }
+  $("#reading-carpet-select").onchange=event=>{
+   selection=unit.carpets.find(entry=>entry.id===event.target.value)??unit.carpets[0];
+   showGhostInfo();
+  };
+  $("#reading-timed").onchange=event=>{timed=event.target.checked;showGhostInfo();};
+  showGhostInfo();
   on("#reading-overview",()=>overview(true));on("#reading-start",startCarpet);
   on("#reading-listening",startListening);
   focusHeading();
@@ -89,14 +111,14 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
   </li>`;
  }
  function startCarpet(){
-  carpet={index:0,paused:false,marks:[],clock:timed?startReadingClock():null,ghost:timed?state.ghosts[unit.id]:null};
+  carpet={index:0,paused:false,marks:[],clock:timed?startReadingClock():null,ghost:timed?state.ghosts[selection.id]:null};
   changeScreen("carpet",`<section class="card read-panel">
    <button class="link read-back" type="button" id="reading-unit-menu">‹ Zur Einheit</button>
-   <h2>Silbenteppich</h2>
+   <h2>Silbenteppich</h2><p class="read-carpet-title">${esc(selection.title)}</p>
    <div class="read-progress"><span id="reading-count"></span>
     ${carpet.clock?'<span>Deine Zeit <strong id="reading-clock">0:00,0</strong></span>':""}
     ${carpet.ghost?'<span class="read-ghost-key" id="reading-ghost-count">Ghost</span>':""}</div>
-   <ol class="read-carpet" id="reading-carpet" aria-label="Silbenteppich">${unit.items.map(cell).join("")}</ol>
+   <ol class="read-carpet" id="reading-carpet" aria-label="Silbenteppich">${selection.items.map(cell).join("")}</ol>
    <p id="reading-paused" hidden>Die Runde ist pausiert.</p>
    <div class="row read-actions read-carpet-actions"><button class="btn" id="reading-next">Gelesen</button>
     ${carpet.clock?'<button class="btn btn--ghost" id="reading-pause">Pause</button>':""}
@@ -115,8 +137,8 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
    if(i===current)tile.setAttribute("aria-current","step");
    else tile.removeAttribute("aria-current");
   });
-  $("#reading-count").textContent=(current+1)+" von "+unit.items.length;
-  $("#reading-current").textContent="Lies "+unit.items[current].replaceAll("|","");
+  $("#reading-count").textContent=(current+1)+" von "+selection.items.length;
+  $("#reading-current").textContent="Lies "+selection.items[current].replaceAll("|","");
   tick();
  }
  function tick(){
@@ -130,7 +152,7 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
   carpet.cells[carpet.ghostIndex]?.removeAttribute("data-ghost");
   carpet.cells[i]?.setAttribute("data-ghost","true");
   carpet.ghostIndex=i;
-  $("#reading-ghost-count").textContent="Ghost "+i+" von "+unit.items.length+" gelesen";
+  $("#reading-ghost-count").textContent="Ghost "+i+" von "+selection.items.length+" gelesen";
  }
  function startClock(){if(carpet.clock&&!carpet.paused)interval=setInterval(tick,95);}
  function setPaused(paused){
@@ -146,20 +168,20 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
   if(!live()||screen!=="carpet"||carpet.paused)return;
   if(carpet.clock)carpet.marks.push(carpet.clock.read());
   carpet.index++;
-  if(carpet.index<unit.items.length){
+  if(carpet.index<selection.items.length){
    drawProgress();carpet.cells[carpet.index].scrollIntoView({block:"nearest",inline:"nearest"});return;
   }
   const duration=carpet.marks.at(-1),previous=carpet.ghost?.at(-1);
-  if(timed&&validMarks(carpet.marks,unit.items.length))state.ghosts[unit.id]=carpet.marks;
+  if(timed&&validMarks(carpet.marks,selection.items.length))state.ghosts[selection.id]=carpet.marks;
   complete("syllables");
   changeScreen("carpet-done",`<section class="card read-panel">
    <h2 tabindex="-1" data-reading-heading>Silbenteppich gelesen</h2>
-   <p>${unit.items.length} Felder geschafft.</p>
+   <p>${esc(selection.title)} · ${selection.items.length} Felder geschafft.</p>
    ${timed?`<dl class="read-times"><div><dt>Deine Zeit</dt><dd>${formatReadingTime(duration)}</dd></div>
     ${previous===undefined?"":`<div><dt>Letzte Runde</dt><dd>${formatReadingTime(previous)}</dd></div>`}</dl>`:""}
    <div class="row read-actions"><button class="btn" id="reading-continue">Weiter zu den Hörlücken</button>
     <button class="btn btn--ghost" id="reading-repeat">Teppich wiederholen</button>
-    <button class="btn btn--ghost" id="reading-unit-menu">Zur Einheit</button></div>
+    <button class="btn btn--ghost" id="reading-unit-menu">Anderen Teppich wählen</button></div>
   </section>`);
   on("#reading-continue",startListening);on("#reading-repeat",startCarpet);on("#reading-unit-menu",unitMenu);focusHeading();
  }
@@ -231,9 +253,95 @@ export function renderReadingTraining(root,{esc,store,stillHere}){
   });
   focusHeading();
  }
+ function libraryShelf(){
+  changeScreen("shelf",`
+   <section aria-labelledby="reading-shelf-title">
+    <h2 id="reading-shelf-title" tabindex="-1" data-reading-heading>Geschichten in Learn</h2>
+    <ul class="read-shelf">${READING_STORIES.map(story=>{
+     const resume=state.storyPages[story.id]??0;
+     const action=resume>0?"Weiterlesen auf Seite "+(resume+1):"Geschichte öffnen";
+     return `<li class="card">
+      <p class="small muted">${esc(story.level)}</p><h3>${esc(story.title)}</h3><p>${esc(story.description)}</p>
+      <a class="btn btn--ghost" href="${libraryRoute}/${story.id}" aria-label="${esc(action+", "+story.title)}">${esc(action)}</a>
+     </li>`;
+    }).join("")}</ul>
+   </section>
+   <section class="card read-panel read-book-tips" aria-labelledby="reading-tips-title">
+    <h2 id="reading-tips-title">Buchtipps</h2>
+    <ul>${READING_BOOK_TIPS.map(book=>`<li>
+     <a href="${esc(book.url)}" target="_blank" rel="noopener noreferrer">${esc(book.title)}</a>
+     <span class="small muted">${esc(book.note)}</span>
+    </li>`).join("")}</ul>
+    <p class="small">Bei <a href="https://www.amira-lesen.de/" target="_blank" rel="noopener noreferrer">AMIRA</a> findest du Geschichten zum Lesen und Zuhören.
+     Auf <a href="https://antolin.westermann.de/" target="_blank" rel="noopener noreferrer">Antolin</a> findest du Buchquiz und kannst dein bestehendes Konto nutzen.</p>
+   </section>`);
+  focusHeading();
+ }
+ function storyPage(story,page,moveFocus=false){
+  const lines=story.pages[page],last=page===story.pages.length-1,canRead=audio.available(false);
+  let playing=false;
+  state.storyPages[story.id]=page;
+  save();
+  changeScreen("story",`<article class="card read-panel read-book" aria-labelledby="reading-story-title">
+   <a class="back" href="${libraryRoute}">‹ Alle Geschichten</a>
+   <h2 id="reading-story-title" aria-describedby="reading-story-page" tabindex="-1" data-reading-heading>${esc(story.title)}</h2>
+   <p id="reading-story-page" class="small muted">Seite ${page+1} von ${story.pages.length}</p>
+   <div class="row read-actions read-story-player"${canRead?"":" hidden"}>
+    <button class="btn" id="reading-story-play">Seite vorlesen</button>
+    <label class="read-picker">Vorlesetempo
+     <select id="reading-story-rate">${[[.7,"Langsam"],[.85,"Ruhig"],[1,"Normal"]].map(([value,label])=>
+      `<option value="${value}"${storyRate===value?" selected":""}>${label}</option>`).join("")}</select>
+    </label>
+   </div>
+   <p class="small muted" id="reading-story-status" role="status">${canRead?"":"Du kannst die Geschichte hier selbst lesen."}</p>
+   <div class="read-story-text">${lines.map((line,index)=>`<p data-reading-line="${index}">${esc(line)}</p>`).join("")}</div>
+   <div class="row read-actions">
+    <button class="btn btn--ghost" id="reading-story-prev"${page===0?" disabled":""}>Zurückblättern</button>
+    ${last?`<a class="btn" href="${libraryRoute}">Zur Bibliothek</a>`:'<button class="btn" id="reading-story-next">Weiterblättern</button>'}
+   </div>
+   <footer class="small muted read-story-source">${esc(story.credit)}.
+    <a href="${esc(story.source)}" target="_blank" rel="noopener noreferrer">Original öffnen</a>
+   </footer>
+  </article>`);
+  const player=$("#reading-story-play"),rate=$("#reading-story-rate"),status=$("#reading-story-status");
+  const markLine=index=>{
+   $("p[data-reading-line][aria-current]")?.removeAttribute("aria-current");
+   if(index!==undefined)$(`[data-reading-line="${index}"]`)?.setAttribute("aria-current","true");
+  };
+  function settlePlayback(){
+   playing=false;
+   player.textContent="Seite vorlesen";
+   rate.disabled=false;
+   markLine();
+  }
+  rate.onchange=()=>{storyRate=Number(rate.value);};
+  on("#reading-story-play",async()=>{
+   if(playing){
+    stopVoice();settlePlayback();
+    return;
+   }
+   const token=++listenToken;
+   playing=true;
+   player.textContent="Stopp";
+   rate.disabled=true;
+   status.textContent="";
+   const spoken=await audio.play(lines,(_,index)=>{
+    if(token===listenToken&&live())markLine(index);
+   },{rate:storyRate});
+   if(token!==listenToken||!live())return;
+   settlePlayback();
+   if(!spoken)status.textContent="Die Seite konnte gerade nicht vorgelesen werden. Du kannst sie selbst lesen.";
+  });
+  on("#reading-story-prev",()=>storyPage(story,page-1,true));
+  on("#reading-story-next",()=>storyPage(story,page+1,true));
+  if(moveFocus)focusHeading();
+ }
  const visibility=()=>{if(document.hidden)setPaused(true);};
  document.addEventListener("visibilitychange",visibility);
- overview();
+ const story=library?READING_STORIES.find(entry=>entry.id===storyId):null;
+ if(story)storyPage(story,state.storyPages[story.id]??0,true);
+ else if(library)libraryShelf();
+ else overview();
  return ()=>{
   document.removeEventListener("visibilitychange",visibility);
   stopClock();listenToken++;audio.close();
